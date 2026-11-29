@@ -239,6 +239,36 @@
       color: #9fc3ff;
       text-decoration: none;
     }
+
+    /* "Myelin Sheaths are still developing." pop-up message, in grey.
+       Fades in, stays a few seconds, fades out; the x closes it early. */
+    .not-ready {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.8rem;
+      width: fit-content;
+      margin-top: 0.7rem;
+      padding: 0.6rem 0.8rem 0.6rem 1rem;
+      background: #15151f;
+      border: 1px solid #2a2a35;
+      border-radius: 10px;
+      color: #8a8a8a;
+      font-size: 0.95rem;
+      opacity: 0;
+      transform: translateY(-4px);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+    .not-ready[hidden] { display: none; }
+    .not-ready.show { opacity: 1; transform: none; }
+    .close-msg {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.15rem;
+      line-height: 0;
+    }
+    .close-msg svg { width: 11px; height: 11px; stroke: #6a6a6a; stroke-width: 1.8; stroke-linecap: round; }
+    .close-msg:hover svg { stroke: #b0b0b0; }
   </style>
 </head>
 <body>
@@ -299,7 +329,14 @@
     <section id="roots">
       <h2>Roots</h2>
       <p class="placeholder">Where the Library begins. Yet to ideate.</p>
-      <a class="next-link" href="trunk/">Continue to the Trunk →</a>
+      <a class="next-link check-link" href="trunk/">Continue to the Trunk (Coming Soon) →</a>
+      <!-- shown only if the linked page doesn't exist yet -->
+      <div class="not-ready" role="status" hidden>
+        <span>Myelin Sheaths are still developing.<br>Check back soon.</span>
+        <button class="close-msg" aria-label="Close message">
+          <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2 L10 10 M10 2 L2 10"/></svg>
+        </button>
+      </div>
     </section>
 
   </main>
@@ -395,6 +432,39 @@
         return;
       }
       typeLine(lines[index], () => typeAll(index + 1));
+    }
+
+    // ============ LINKS TO PAGES THAT MAY NOT EXIST YET ============
+    // Before following the link, check whether the page is there.
+    // If it isn't (404), stay here and show the grey "not ready" message instead.
+    // Show the grey pop-up, then hide it again after a few seconds
+    function popUp(message) {
+      clearTimeout(message.hideTimer);
+      message.hidden = false;
+      requestAnimationFrame(() => message.classList.add("show")); // fade in
+      message.hideTimer = setTimeout(() => closePopUp(message), 3140); // 3.14 s
+    }
+    function closePopUp(message) {
+      clearTimeout(message.hideTimer);
+      message.classList.remove("show");                            // fade out
+      setTimeout(() => { message.hidden = true; }, 400);
+    }
+
+    for (const link of document.querySelectorAll(".check-link")) {
+      const message = link.nextElementSibling;        // the .not-ready pop-up
+      message.querySelector(".close-msg").addEventListener("click", () => closePopUp(message));
+
+      link.addEventListener("click", async (event) => {
+        event.preventDefault();                       // wait, don't go yet
+        try {
+          const response = await fetch(link.href, { method: "HEAD" });
+          if (response.ok) {
+            window.location.href = link.href;          // page exists: go (same tab)
+            return;
+          }
+        } catch (e) { /* no connection etc.: treat as not ready */ }
+        popUp(message);                               // page missing: show the pop-up
+      });
     }
 
     // ============ SEARCH ============
