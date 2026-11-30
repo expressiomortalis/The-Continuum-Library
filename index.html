@@ -15,6 +15,9 @@
     /* ============ BASICS ============ */
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
+    /* stop phone browsers from enlarging small text on their own */
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       background: #0b0b12;
@@ -46,7 +49,7 @@
     /* --- Upper section: Team SYNAPSE --- */
     #line-team {
       align-self: end;                  /* sits at the bottom of the upper half */
-      font-size: clamp(3rem, 11vw, 10rem);
+      font-size: clamp(1.8rem, 10vw, 10rem);   /* shrinks to fit narrow phone screens */
       line-height: 1;
       letter-spacing: 0.04em;
     }
@@ -57,17 +60,17 @@
 
     /* --- Middle: brings you --- */
     #line-brings {
-      font-size: clamp(1rem, 2.2vw, 1.5rem);
+      font-size: min(2.2vw, 1.5rem);    /* scales with the screen, same as on desktop */
       color: #8c8c8c;
       padding-left: 2.2em;
-      margin: 1.2rem 0;
+      margin: min(1.2rem, 1.6vw) 0;     /* gap shrinks on phones, same proportions as desktop */
     }
 
     /* --- Lower section: The Continuum Library --- */
     #line-library {
       align-self: start;                /* sits at the top of the lower half */
       font-family: "Cinzel", Georgia, serif;
-      font-size: clamp(1.4rem, 4.6vw, 4rem);
+      font-size: clamp(0.9rem, 4.6vw, 4rem);   /* shrinks to fit narrow phone screens */
       letter-spacing: 0.18em;           /* spread out */
       line-height: 1.2;
     }
@@ -112,6 +115,27 @@
     }
     .credit a { color: inherit; }
 
+    /* phones: Proceed and credit scale down with the screen, like a shrunk desktop view */
+    @media (max-width: 600px) {
+      /* small, quiet text, but a normal button-sized area you can tap easily
+         (the extra area is invisible, so the word doesn't stand out) */
+      #splash #proceed {                 /* "#splash" makes this win over the normal Proceed rule */
+        font-size: 0.75rem;              /* 25% smaller than the 1rem phones were showing */
+        min-width: 44px;
+        min-height: 36px;
+        padding: 0.45rem 0.7rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* tap area stays, but it's fully invisible: no box over the background */
+        background: none;
+        border: none;
+        right: 0;
+        bottom: 0;
+      }
+      .credit  { font-size: 1.05vw; white-space: nowrap; left: 1.5vw; bottom: 1.2vw; }
+    }
+
     #proceed {
       position: absolute;
       right: 2rem;
@@ -148,14 +172,24 @@
     }
     header .search { grid-column: 3; justify-self: end; }
 
-    /* on narrow phone screens: title on top, search underneath */
-    @media (max-width: 600px) {
-      header { grid-template-columns: 1fr; }
-      header .logo, header .search { grid-column: 1; justify-self: center; }
-      header .search { width: 100%; }
+    /* narrower screens (about 25% smaller than a normal desktop, and phones):
+       still ONE line - title moves to the left, search shrinks to just "Search" */
+    @media (max-width: 1080px) {
+      header {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.8rem 1rem;
+      }
+      header .logo {
+        text-align: left;
+        white-space: nowrap;
+        font-size: clamp(0.72rem, 2.6vw, 1.1rem);
+        letter-spacing: 0.14em;
+      }
+      header .search { flex-shrink: 0; }
     }
     /* --- Search: box with a magnifying glass, results drop down below --- */
-    .search { position: relative; width: min(280px, 55vw); }
+    .search { position: relative; width: fit-content; max-width: 55vw; }
     .search svg {                       /* the magnifying glass icon */
       position: absolute;
       left: 0.75rem;
@@ -167,8 +201,10 @@
       pointer-events: none;             /* clicks go through to the box */
     }
     .search input {
-      width: 100%;
-      padding: 0.45rem 0.9rem 0.45rem 2.2rem; /* room on the left for the icon */
+      /* width is set by JavaScript to exactly fit the placeholder text */
+      width: calc(28ch + 3.1rem);
+      max-width: 55vw;
+      padding: 0.4rem 0.25rem 0.4rem 2.1rem; /* room on the left for the icon, tight on the right */
       border-radius: 999px;
       border: 1px solid #333;
       background: #15151f;
@@ -189,8 +225,8 @@
     #results {
       position: absolute;
       top: calc(100% + 6px);
-      left: 0;
       right: 0;
+      width: max(100%, 260px);          /* results list stays readable even if the box is small */
       z-index: 5;
       background: #15151f;
       border: 1px solid #333;
@@ -474,6 +510,26 @@
 
     const searchBox = document.getElementById("search");
     const resultsList = document.getElementById("results");
+
+    // Make the search box exactly as wide as its placeholder text (+ icon and padding)
+    function fitSearchBox() {
+      const cs = getComputedStyle(searchBox);
+      measure.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+      const textWidth = measure.measureText(searchBox.placeholder).width;
+      const extra = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) +
+                    parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth);
+      // +20px: room the browser keeps for the little clear "x" on search boxes
+      searchBox.style.width = Math.ceil(textWidth + extra + 16) + "px";
+    }
+    // On narrower screens the placeholder is just "Search"
+    const narrowScreen = window.matchMedia("(max-width: 1080px)");
+    function setPlaceholder() {
+      searchBox.placeholder = narrowScreen.matches ? "Search" : "Search events (coming soon)";
+      fitSearchBox();
+    }
+    setPlaceholder();
+    narrowScreen.addEventListener("change", setPlaceholder);
+    if (document.fonts) document.fonts.ready.then(fitSearchBox);
 
     function runSearch() {
       const query = searchBox.value.trim().toLowerCase();
