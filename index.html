@@ -482,6 +482,19 @@
     #card .who { color: #ffd9a0; }
     #card .note { margin-top: 0.9rem; }
     #card .note.pending { color: #8a8a8a; font-style: italic; }
+    /* the small web of linked events */
+    #card .web { margin-top: 1.2rem; }
+    #card .web svg { display: block; max-width: 100%; }
+    #card .web path { fill: none; stroke: #4a4a58; stroke-width: 1.2; transition: stroke 0.2s; }
+    #card .web rect { fill: transparent; }
+    #card .web text { fill: #c4c4cc; font-size: 12.5px; transition: fill 0.2s; }
+    #card .web .more { fill: #8a8a8a; }
+    #card .web .dot { cursor: pointer; }
+    #card .web:has(.dot:hover) .dot:not(:hover) { opacity: 0.35; }
+    #card .web .dot { transition: opacity 0.2s; }
+    #card .web .dot:hover path { stroke: #ffd9a0; }
+    #card .web .dot:hover text { fill: #fff; }
+    #card .web .middle { filter: drop-shadow(0 0 6px rgba(255, 217, 160, 0.8)); }
     /* "Going back" and "Going ahead": drop-downs, closed until clicked */
     #card .part { border-top: 1px solid #2a2a35; }
     #card .part:first-of-type { margin-top: 1.4rem; }
@@ -740,32 +753,32 @@
 
     // ============ TRUNK ============
     // Branches grow out of the trunk just after the event where the subject appears.
-    // They take turns: right, left, right...
+    // They take turns: right, left, right... Each branch has its own colour for its dots.
     const branches = {
-      "TR-0580": { name: "Language",     key: "language",    side: "left"  },
-      "TR-0610": { name: "Religion",     key: "religion",    side: "right" },
-      "TR-0700": { name: "Sports",       key: "sport",       side: "left"  },
-      "TR-0730": { name: "Art",          key: "art",         side: "right" },
-      "TR-0760": { name: "Geography",    key: "geography",   side: "left"  },
-      "TR-0820": { name: "Music",        key: "music",       side: "right" },
-      "TR-1180": { name: "Architecture", key: "architecture",side: "left"  },
-      "TR-1330": { name: "Economics",    key: "economics",   side: "right" },
-      "TR-1630": { name: "Chemistry",    key: "chemistry",   side: "left"  },
-      "TR-1690": { name: "Astronomy",    key: "astronomy",   side: "right" },
-      "TR-1840": { name: "Engineering",  key: "engineering", side: "left"  },
-      "TR-1990": { name: "History",      key: "history",     side: "right" },
-      "TR-2110": { name: "Media",        key: "media",       side: "left"  },
-      "TR-2260": { name: "Education",    key: "education",   side: "right" },
-      "TR-2350": { name: "Literature",   key: "literature",  side: "left"  },
-      "TR-2380": { name: "Politics",     key: "politics",    side: "right" },
-      "TR-2530": { name: "Medicine",     key: "medicine",    side: "left"  },
-      "TR-2560": { name: "Mathematics",  key: "mathematics", side: "right" },
-      "TR-2770": { name: "Philosophy",   key: "philosophy",  side: "left"  },
-      "TR-2830": { name: "Biology",      key: "biology",     side: "right" },
-      "TR-2920": { name: "Psychology",   key: "psychology",  side: "left"  },
-      "TR-2950": { name: "Physics",      key: "physics",     side: "right" },
-      "TR-3010": { name: "Earth Science",key: "earth",       side: "left"  },
-      "TR-3160": { name: "Computing",    key: "computing",   side: "right" },
+      "TR-0580": { name: "Language",     key: "language",    side: "left", color: "#e07a5a" },
+      "TR-0610": { name: "Religion",     key: "religion",    side: "right", color: "#f0b23c" },
+      "TR-0700": { name: "Sports",       key: "sport",       side: "left", color: "#ff7a63" },
+      "TR-0730": { name: "Art",          key: "art",         side: "right", color: "#f27aa6" },
+      "TR-0760": { name: "Geography",    key: "geography",   side: "left", color: "#4fcf9f" },
+      "TR-0820": { name: "Music",        key: "music",       side: "right", color: "#5cc0e0" },
+      "TR-1180": { name: "Architecture", key: "architecture",side: "left", color: "#a8c265" },
+      "TR-1330": { name: "Economics",    key: "economics",   side: "right", color: "#45c284" },
+      "TR-1630": { name: "Chemistry",    key: "chemistry",   side: "left", color: "#f08a4b" },
+      "TR-1690": { name: "Astronomy",    key: "astronomy",   side: "right", color: "#7ea6e8" },
+      "TR-1840": { name: "Engineering",  key: "engineering", side: "left", color: "#a3b4c2" },
+      "TR-1990": { name: "History",      key: "history",     side: "right", color: "#e0bd3f" },
+      "TR-2110": { name: "Media",        key: "media",       side: "left", color: "#cf82ac" },
+      "TR-2260": { name: "Education",    key: "education",   side: "right", color: "#6ea2ff" },
+      "TR-2350": { name: "Literature",   key: "literature",  side: "left", color: "#b687d0" },
+      "TR-2380": { name: "Politics",     key: "politics",    side: "right", color: "#8b9bff" },
+      "TR-2530": { name: "Medicine",     key: "medicine",    side: "left", color: "#e8707f" },
+      "TR-2560": { name: "Mathematics",  key: "mathematics", side: "right", color: "#5fa8e6" },
+      "TR-2770": { name: "Philosophy",   key: "philosophy",  side: "left", color: "#e88a98" },
+      "TR-2830": { name: "Biology",      key: "biology",     side: "right", color: "#86c973" },
+      "TR-2920": { name: "Psychology",   key: "psychology",  side: "left", color: "#e07ac8" },
+      "TR-2950": { name: "Physics",      key: "physics",     side: "right", color: "#b59be0" },
+      "TR-3010": { name: "Earth Science",key: "earth",       side: "left", color: "#d9a066" },
+      "TR-3160": { name: "Computing",    key: "computing",   side: "right", color: "#45c6c6" },
     };
 
     const trunkList = document.querySelector("#trunk ol");
@@ -936,7 +949,8 @@
     const cardBody = card.querySelector(".scroll");
     const peek = document.getElementById("peek");
     const branchNames = { trunk: "Trunk" };
-    for (const b of Object.values(branches)) branchNames[b.key] = b.name;
+    const branchColors = { Trunk: "#d7b9ad" };
+    for (const b of Object.values(branches)) { branchNames[b.key] = b.name; branchColors[b.name] = b.color; }
 
     // find any event, and the branch it is on, by its ID
     const eventById = new Map();
@@ -982,6 +996,7 @@
       cardBody.append(title);
       if (e.figures) cardBody.append(make("p", "who", e.figures));
       cardBody.append(e.note ? make("p", "note", e.note) : make("p", "note pending", "Details are being added. This event has not been checked against a source yet."));
+      cardBody.append(smallWeb(id));
       cardBody.append(linkList("Going back: what it built on", LIBRARY.links.filter(l => l.to === id), "from", cameFrom));
       cardBody.append(linkList("Going ahead: what it led to", LIBRARY.links.filter(l => l.from === id), "to", cameFrom));
 
@@ -997,6 +1012,61 @@
       });
       cardBody.append(sources);
       cardBody.scrollTop = 0;
+    }
+
+    // The small web on a card: this event in the middle, what it built on to the left,
+    // what it led to on the right. Clicking a dot or its name goes there.
+    // (Hidden from screen readers: the two drop-downs hold the same links.)
+    function smallWeb(id) {
+      const back = LIBRARY.links.filter(l => l.to === id).map(l => l.from);
+      const ahead = LIBRARY.links.filter(l => l.from === id).map(l => l.to);
+      if (!back.length && !ahead.length) return "";
+      const MOST = 7, ROW = 30;                       // names on each side, and the space between them
+      const wide = Math.min(640, root.clientWidth - 32) - (root.clientWidth > 600 ? 58 : 38);
+      const high = Math.max(2, Math.min(MOST, back.length), Math.min(MOST, ahead.length)) * ROW + 10;
+      const svgNS = "http://www.w3.org/2000/svg";
+      const draw = (tag, values, parent) => {
+        const el = document.createElementNS(svgNS, tag);
+        for (const name in values) el.setAttribute(name, values[name]);
+        parent.append(el);
+        return el;
+      };
+      const holder = make("div", "web");
+      const svg = draw("svg", { viewBox: `0 0 ${wide} ${high}`, width: wide, height: high, "aria-hidden": "true" }, holder);
+      // the middle dot moves aside when one side is empty, so the names get more room
+      const midX = !back.length ? wide * 0.12 : !ahead.length ? wide * 0.88 : wide / 2;
+      const midY = high / 2, reach = wide * 0.13;
+
+      for (const [ids, sign] of [[back, -1], [ahead, 1]]) {
+        const shown = ids.slice(0, ids.length > MOST ? MOST - 1 : MOST);
+        const rows = shown.length + (ids.length > shown.length ? 1 : 0);
+        shown.forEach((otherId, i) => {
+          const other = eventById.get(otherId);
+          const x = midX + sign * reach, y = midY + (i - (rows - 1) / 2) * ROW;
+          const g = draw("g", { class: "dot" }, svg);
+          draw("path", { d: `M${midX} ${midY}C${midX + sign * reach * 0.6} ${midY} ${midX + sign * reach * 0.4} ${y} ${x} ${y}` }, g);
+          draw("rect", { x: sign > 0 ? x - 8 : 0, y: y - ROW / 2, width: (sign > 0 ? wide - x : x) + 8, height: ROW }, g);  // easy to tap
+          draw("circle", { cx: x, cy: y, r: 5, fill: branchColors[other.branch] }, g);
+          const text = draw("text", { x: x + sign * 12, y: y + 4, "text-anchor": sign > 0 ? "start" : "end" }, g);
+          text.textContent = other.title;
+          draw("title", {}, g).textContent = other.title + " · " + other.branch + " · " + yearText(other);
+          g.addEventListener("click", () => followLink(otherId));
+        });
+        if (rows > shown.length) {
+          draw("text", { class: "more", x: midX + sign * (reach + 12), y: midY + (rows - 1) / 2 * ROW + 4,
+                         "text-anchor": sign > 0 ? "start" : "end" }, svg).textContent = `+${ids.length - shown.length} more below`;
+        }
+      }
+      draw("circle", { class: "middle", cx: midX, cy: midY, r: 7, fill: branchColors[eventById.get(id).branch] }, svg);
+      return holder;
+    }
+    // Names that are too long for the small web end in "…" (needs the card on screen to measure)
+    function trimNames() {
+      for (const text of cardBody.querySelectorAll(".web .dot text")) {
+        const room = Number(text.previousElementSibling.previousElementSibling.getAttribute("width")) - 22;
+        while (text.getComputedTextLength() > room && text.textContent.length > 4)
+          text.textContent = text.textContent.replace(/\s*…$/, "").slice(0, -1).trimEnd() + "…";
+      }
     }
 
     // A drop-down with the events on one side: closed at first, opens on a click
@@ -1035,6 +1105,7 @@
       openId = id;
       fillCard(id, cameFrom);
       if (!card.open) card.showModal();
+      trimNames();
       card.querySelector("h2").focus({ preventScroll: true });
     }
 
