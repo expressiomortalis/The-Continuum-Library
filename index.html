@@ -320,7 +320,6 @@
       position: relative;
       width: 50%;
       padding: 0 2.2rem;
-      scroll-margin-top: 45vh;           /* links to an event put it mid-screen */
     }
     #trunk li + li { margin-top: 30vh; }
     .event.right { margin-left: 50%; }
@@ -339,30 +338,82 @@
     .event h3 { font-weight: 400; font-size: clamp(1rem, 2vw, 1.4rem); line-height: 1.4; }
     .event .year { color: #8a8a8a; font-size: 0.9rem; }
 
-    /* a branch: a line that leaves the trunk and runs off the screen */
+    /* --- Branches: they leave the trunk and carry on past the edge of the screen --- */
     .branch { position: relative; width: 50%; }
     .branch.right { margin-left: 50%; }
     .branch.left  { text-align: right; }
-    .branch a {
+    .branch button {                    /* the name, standing on the branch line */
       display: block;
+      width: calc(100% + 1.5rem);       /* the line reaches the edge of the screen */
       padding: 0 2.2rem 0.6rem;
+      background: none;
+      border: none;
       border-bottom: 2px solid #5d4a42;
       font-family: "Cinzel", Georgia, serif;
       font-size: clamp(0.85rem, 2vw, 1.4rem);
       letter-spacing: 0.12em;
+      text-align: inherit;
       color: #e8e8f0;
-      text-decoration: none;
+      cursor: pointer;
       transition: border-color 0.3s;
     }
-    .branch a:hover, .branch a:focus-visible { border-color: #bcaaa4; outline: none; }
-    .branch.right a { margin-right: -1.5rem; }   /* reaches the edge of the screen */
-    .branch.left a  { margin-left: -1.5rem; }
+    .branch.left button { margin-left: -1.5rem; }
+    .branch button:hover, .branch button:focus-visible { border-color: #bcaaa4; outline: none; }
 
-    /* the page slides away when a branch is opened */
-    main { transition: transform 0.6s ease-in; }
-    main.to-right { transform: translateX(-100%); }
-    main.to-left  { transform: translateX(100%); }
-    body { overflow-x: clip; }
+    /* the rest of the branch, waiting just outside the screen */
+    .strip { display: none; position: absolute; bottom: 0; height: 2px; background: #5d4a42; }
+    .branch.open .strip { display: block; }
+    .branch.right .strip { left: calc(100% + 1.5rem); }
+    .branch.left  .strip { right: calc(100% + 1.5rem); }
+    .stop {                             /* one event on a branch */
+      position: absolute;
+      width: 350px;                     /* wider than its step: texts take turns above and below */
+      margin-left: -175px;
+      text-align: center;
+    }
+    .stop.above { bottom: 1.6rem; }
+    .stop.below { top: 1.6rem; }
+    .stop h3 { font-weight: 400; font-size: 1.15rem; line-height: 1.4; }
+    .stop .year { color: #8a8a8a; font-size: 0.9rem; }
+    .dot {
+      position: absolute;
+      top: -5px;
+      width: 12px; height: 12px;
+      margin-left: -6px;
+      border-radius: 50%;
+      background: #bcaaa4;
+      box-shadow: 0 0 0 5px #0b0b12;
+    }
+
+    html {
+      overflow-x: hidden;
+      overscroll-behavior-x: none;    /* a sideways swipe must not go "back" a page */
+      touch-action: pan-y;            /* up/down: the browser. Sideways: our code */
+    }
+    body { overflow-x: clip; }        /* the branches stick out; phones must not zoom out to fit them */
+    html.on-branch, .on-branch body { touch-action: none; }
+    #trunk { user-select: none; -webkit-user-select: none; }   /* dragging must not select text */
+    .dragging { user-select: none; -webkit-user-select: none; cursor: grabbing; }
+
+    #to-trunk {
+      position: fixed;
+      left: 50%;
+      bottom: 1.2rem;
+      transform: translateX(-50%);
+      z-index: 4;
+      padding: 0.6rem 1rem;
+      background: none;
+      border: none;
+      color: #8a8a8a;
+      font: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s, visibility 0.3s;
+    }
+    .on-branch #to-trunk { opacity: 1; visibility: visible; }
+    #to-trunk:hover, #to-trunk:focus-visible { color: #dcdcdc; outline: none; }
 
     /* --- Video: fills the whole screen --- */
     #video {
@@ -441,7 +492,10 @@
 
   </main>
 
-  <!-- all the events: LIBRARY.trunk, LIBRARY.mathematics, LIBRARY.biology -->
+  <!-- shown while the visitor is out on a branch -->
+  <button id="to-trunk">Back to the Trunk</button>
+
+  <!-- all the events: LIBRARY.trunk, LIBRARY.physics, ... and LIBRARY.links -->
   <script src="data/events.js"></script>
   <script>
   {
@@ -542,15 +596,24 @@
       typeLine(lines[index], () => typeAll(index + 1));
     }
 
+    const root = document.documentElement;
+
     // ============ TRUNK ============
     // Branches grow out of the trunk just after the event where the subject appears.
     // They take turns: right, left, right...
     const branches = {
-      "TR-2560": { name: "Mathematics", page: "mathematics/", side: "right" },
-      "TR-2830": { name: "Biology",     page: "biology/",     side: "left"  },
+      "TR-1630": { name: "Chemistry",   key: "chemistry",   side: "right" },
+      "TR-1690": { name: "Astronomy",   key: "astronomy",   side: "left"  },
+      "TR-1990": { name: "History",     key: "history",     side: "right" },
+      "TR-2530": { name: "Medicine",    key: "medicine",    side: "left"  },
+      "TR-2560": { name: "Mathematics", key: "mathematics", side: "right" },
+      "TR-2770": { name: "Philosophy",  key: "philosophy",  side: "left"  },
+      "TR-2830": { name: "Biology",     key: "biology",     side: "right" },
+      "TR-2920": { name: "Psychology",  key: "psychology",  side: "left"  },
+      "TR-2950": { name: "Physics",     key: "physics",     side: "right" },
+      "TR-3160": { name: "Computing",   key: "computing",   side: "left"  },
     };
 
-    const trunkMain = document.querySelector("main");
     const trunkList = document.querySelector("#trunk ol");
     LIBRARY.trunk.forEach((e, i) => {
       const li = document.createElement("li");
@@ -560,37 +623,239 @@
       title.textContent = e.title;
       const year = document.createElement("p");
       year.className = "year";
-      year.textContent = e.year + " " + e.scale.replace(/^[MTB](?=[a-z])/, c => c.toLowerCase());
+      year.textContent = yearText(e);
       li.append(title, year);
       trunkList.prepend(li);            // each newer event goes on top
       if (branches[e.id]) trunkList.prepend(makeBranch(branches[e.id]));
     });
 
+    // "4.2 million years ago", "1600 CE"
+    function yearText(e) {
+      return e.year + " " + e.scale.replace(/^[MTB](?=[a-z])/, c => c.toLowerCase());
+    }
+
     function makeBranch(branch) {
       const li = document.createElement("li");
       li.className = "branch " + branch.side;
-      const a = document.createElement("a");
-      a.href = branch.page;
-      a.textContent = branch.name;
-      a.addEventListener("click", (event) => {
-        if (event.ctrlKey || event.metaKey || event.shiftKey || noMotion) return;
-        event.preventDefault();
-        trunkMain.classList.add("to-" + branch.side);      // slide, then open the page
-        setTimeout(() => { window.location.href = a.href; }, 550);
-      });
-      li.append(a);
+      const name = document.createElement("button");
+      name.textContent = branch.name;
+      name.addEventListener("click", () => { if (!justDragged) openBranch(branch); });
+      const strip = document.createElement("div");
+      strip.className = "strip";
+      li.append(name, strip);
+      branch.li = li;
+      branch.strip = strip;
+      branch.sign = branch.side === "right" ? 1 : -1;
+      branch.events = LIBRARY[branch.key];
       return li;
     }
-    // coming back with the browser's Back button: undo the slide
-    window.addEventListener("pageshow", () => trunkMain.classList.remove("to-right", "to-left"));
 
-    // Coming from a branch page (address ends in #TR-....): go straight to that event
-    const cameTo = LIBRARY.trunk.some(e => "#" + e.id === window.location.hash)
-      ? document.getElementById(window.location.hash.slice(1)) : null;
-    if (cameTo) seen = true;                               // no opening in that case
+    // ============ SLIDING ALONG A BRANCH ============
+    // The trunk and its branches are one big drawing, and the screen is a camera.
+    // "x" is how far the camera has moved sideways from the trunk (0 = at the trunk).
+    const STEP = 230;           // pixels between two events on a branch
+    const page = document.querySelector("main");
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let active = null;          // the branch we are on (null = at the trunk)
+    let x = 0;
+    let fromY = 0, toY = 0;     // the page also moves up/down a little, to centre the branch
+    let glide = 0;              // the running animation
+    let justDragged = false;
+
+    // where the trunk has just left the screen and the first event is near the middle
+    const homeX = () => root.clientWidth / 2 + 30;
+    // where the last event is in the middle
+    const endX = () => root.clientWidth / 2 + STEP / 2 + (active.events.length - 1) * STEP;
+
+    // Draw a branch's events the first time it is opened
+    function fillStrip(branch) {
+      if (branch.strip.childElementCount) return;
+      branch.strip.style.width = (branch.events.length * STEP + 2000) + "px";
+      branch.events.forEach((e, i) => {
+        const at = STEP / 2 + i * STEP - 24;        // distance from the edge of the screen
+        const place = branch.sign > 0 ? at + "px" : "calc(100% - " + at + "px)";
+        const dot = document.createElement("span");
+        dot.className = "dot";
+        dot.style.left = place;
+        const stop = document.createElement("div");
+        stop.className = "stop " + (i % 2 === 0 ? "above" : "below");
+        stop.style.left = place;
+        stop.id = e.id;
+        const title = document.createElement("h3");
+        title.textContent = e.title;
+        const year = document.createElement("p");
+        year.className = "year";
+        year.textContent = yearText(e);
+        stop.append(title, year);
+        branch.strip.append(dot, stop);
+      });
+    }
+
+    function startBranch(branch) {
+      cancelAnimationFrame(glide);
+      if (active && active !== branch) active.li.classList.remove("open");
+      active = branch;
+      fillStrip(branch);
+      branch.li.classList.add("open");
+      fromY = window.scrollY;
+      toY = fromY + branch.li.getBoundingClientRect().bottom - window.innerHeight / 2;
+    }
+
+    // Move the camera to x
+    function moveTo(newX) {
+      if (!active) return;
+      x = Math.max(0, Math.min(endX(), newX));
+      page.style.transform = x ? "translateX(" + (-active.sign * x) + "px)" : "";
+      window.scrollTo(0, fromY + (toY - fromY) * Math.min(1, x / homeX()));
+      root.classList.toggle("on-branch", x > homeX() / 2);
+    }
+
+    // A glide has finished: if it ended at the trunk, put the branch away
+    function arrived() {
+      if (x > 0) return;
+      active.li.classList.remove("open");
+      active = null;
+    }
+
+    // Glide there smoothly
+    function glideTo(target, time = 650) {
+      cancelAnimationFrame(glide);
+      if (!active) return;
+      const start = x, goal = Math.max(0, Math.min(endX(), target)), t0 = performance.now();
+      if (calm.matches) { moveTo(goal); arrived(); return; }
+      (function frame(now) {
+        const t = Math.min(1, Math.max(0, (now - t0) / time));
+        moveTo(start + (goal - start) * (1 - Math.pow(1 - t, 3)));
+        if (t < 1) glide = requestAnimationFrame(frame);
+        else arrived();
+      })(t0);
+    }
+
+    function openBranch(branch) {
+      startBranch(branch);
+      glideTo(homeX());
+    }
+
+    // Which branch is on screen for a swipe in this direction? (1 = right side, -1 = left side)
+    function branchInView(sign) {
+      let best = null, bestGap = window.innerHeight * 0.42;
+      for (const branch of Object.values(branches)) {
+        if (branch.sign !== sign) continue;
+        const gap = Math.abs(branch.li.getBoundingClientRect().bottom - window.innerHeight / 2);
+        if (gap < bestGap) { best = branch; bestGap = gap; }
+      }
+      return best;
+    }
+
+    // --- Finger, pen or mouse drag ---
+    let finger = null;
+    document.addEventListener("pointerdown", (event) => {
+      if (event.button !== 0 || finger || root.classList.contains("locked")) return;
+      if (event.target.closest?.("header, #to-trunk, #intro")) return;
+      cancelAnimationFrame(glide);
+      justDragged = false;
+      finger = { id: event.pointerId, x: event.clientX, y: event.clientY, startX: x,
+                 sideways: false, lastX: event.clientX, lastT: event.timeStamp, speed: 0 };
+    });
+    document.addEventListener("pointermove", (event) => {
+      if (!finger || event.pointerId !== finger.id) return;
+      const dx = event.clientX - finger.x, dy = event.clientY - finger.y;
+
+      if (!finger.sideways) {
+        if (active && Math.abs(dy) > 45 && Math.abs(dy) > Math.abs(dx)) {
+          finger = null;                           // swiping up or down on a branch: leave it
+          glideTo(0);
+          return;
+        }
+        if (Math.abs(dx) < 8 || Math.abs(dx) < Math.abs(dy)) return;
+        if (!active) {
+          const branch = branchInView(dx < 0 ? 1 : -1);   // swipe left = go right
+          if (!branch) return;
+          startBranch(branch);
+        }
+        finger.sideways = true;
+        finger.x = event.clientX;                  // no jump when the slide begins
+        root.setPointerCapture(event.pointerId);
+        root.classList.add("dragging");
+        return;
+      }
+      const dt = Math.max(1, event.timeStamp - finger.lastT);
+      finger.speed = 0.7 * finger.speed + 0.3 * (event.clientX - finger.lastX) / dt;
+      finger.lastX = event.clientX;
+      finger.lastT = event.timeStamp;
+      moveTo(finger.startX - active.sign * dx);
+    });
+    function letGo(event) {
+      if (!finger || event.pointerId !== finger.id) return;
+      const { sideways, startX, lastT } = finger;
+      const speed = event.timeStamp - lastT > 80 ? 0 : -active?.sign * finger.speed;  // + = outwards
+      finger = null;
+      root.classList.remove("dragging");
+      if (!active) return;
+      if (sideways) { justDragged = true; setTimeout(() => { justDragged = false; }, 50); }
+
+      const home = homeX();
+      const target = x + (speed || 0) * 350;       // carry on a little, like normal scrolling
+      if (startX < home - 5) glideTo(x > 12 && speed > -0.1 ? Math.max(home, target) : 0);
+      else if (target < home - 40) glideTo(0);     // pulled back past the start: the trunk
+      else glideTo(Math.max(home, target), 800);
+    }
+    document.addEventListener("pointerup", letGo);
+    document.addEventListener("pointercancel", letGo);
+
+    // --- Trackpad and mouse wheel ---
+    // A trackpad keeps sending "wheel" after the fingers lift, so after entering or leaving
+    // a branch we ignore it until it goes quiet.
+    let lastWheel = 0, waitForQuiet = false;
+    window.addEventListener("wheel", (event) => {
+      if (event.ctrlKey || root.classList.contains("locked")) return;
+      const sideways = Math.abs(event.deltaX) > Math.abs(event.deltaY);
+      const quiet = event.timeStamp - lastWheel > 160;
+      lastWheel = event.timeStamp;
+      if (quiet) waitForQuiet = false;
+
+      if (!active) {
+        if (!sideways) return;                     // normal scrolling up and down
+        event.preventDefault();
+        if (waitForQuiet || Math.abs(event.deltaX) < 4) return;
+        const branch = branchInView(Math.sign(event.deltaX));
+        if (branch) { waitForQuiet = true; openBranch(branch); }
+        return;
+      }
+      event.preventDefault();
+      if (waitForQuiet) return;
+      const unit = event.deltaMode === 1 ? 30 : 1;
+      const move = unit * (sideways ? event.deltaX * active.sign : event.deltaY);
+      if (move < 0 && x + move < homeX() - 5) { waitForQuiet = true; glideTo(0); }
+      else { cancelAnimationFrame(glide); moveTo(Math.max(homeX(), x + move)); }
+    }, { passive: false });
+
+    // --- Keyboard and button ---
+    document.addEventListener("keydown", (event) => {
+      if (root.classList.contains("locked") || event.target.closest("input")) return;
+      const sign = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+      if (!active) {
+        const branch = sign && branchInView(sign);
+        if (branch) { event.preventDefault(); openBranch(branch); }
+        return;
+      }
+      if (sign) {
+        const target = x + sign * active.sign * STEP * 1.5;
+        glideTo(target < homeX() - 5 && x <= homeX() + 5 ? 0 : Math.max(homeX(), target), 350);
+      } else if (["Escape", "ArrowUp", "ArrowDown", "PageUp", "PageDown", " "].includes(event.key)) {
+        if (event.target.closest("button") && event.key === " ") return;
+        glideTo(0);
+      } else return;
+      event.preventDefault();
+    });
+    document.getElementById("to-trunk").addEventListener("click", () => glideTo(0, 900));
+    window.addEventListener("resize", () => {
+      if (!active) return;
+      toY = window.scrollY + active.li.getBoundingClientRect().bottom - window.innerHeight / 2;
+      moveTo(Math.max(homeX(), x));
+    });
 
     // ============ OPENING: sentence, then video ============
-    const root = document.documentElement;
     const opening = document.getElementById("opening");
     const sentence = opening.querySelector("p");
     const videoSection = document.getElementById("video");
@@ -777,8 +1042,7 @@
     if (seen) {
       splash.remove();                    // already seen this visit: skip it
       opening.remove();
-      if (cameTo) cameTo.scrollIntoView({ block: "center" });
-      else goToVideo();
+      goToVideo();
       loadVideo(false);                   // browsers block autoplay without a click
     } else if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       // people who turned off animations get the text all at once
