@@ -463,6 +463,7 @@
     #card h2:focus { outline: none; }
     #card .who { color: #ffd9a0; }
     #card .note { margin-top: 0.9rem; }
+    #card .note.pending { color: #8a8a8a; font-style: italic; }
     #card h3 { font-weight: 400; font-size: 1.05rem; margin: 1.6rem 0 0.6rem; color: #bcaaa4; }
     #card .links { list-style: none; display: grid; gap: 0.5rem; }
     #card .links button {
@@ -698,16 +699,30 @@
     // Branches grow out of the trunk just after the event where the subject appears.
     // They take turns: right, left, right...
     const branches = {
-      "TR-1630": { name: "Chemistry",   key: "chemistry",   side: "right" },
-      "TR-1690": { name: "Astronomy",   key: "astronomy",   side: "left"  },
-      "TR-1990": { name: "History",     key: "history",     side: "right" },
-      "TR-2530": { name: "Medicine",    key: "medicine",    side: "left"  },
-      "TR-2560": { name: "Mathematics", key: "mathematics", side: "right" },
-      "TR-2770": { name: "Philosophy",  key: "philosophy",  side: "left"  },
-      "TR-2830": { name: "Biology",     key: "biology",     side: "right" },
-      "TR-2920": { name: "Psychology",  key: "psychology",  side: "left"  },
-      "TR-2950": { name: "Physics",     key: "physics",     side: "right" },
-      "TR-3160": { name: "Computing",   key: "computing",   side: "left"  },
+      "TR-0580": { name: "Language",     key: "language",    side: "left"  },
+      "TR-0610": { name: "Religion",     key: "religion",    side: "right" },
+      "TR-0700": { name: "Sport",        key: "sport",       side: "left"  },
+      "TR-0730": { name: "Art",          key: "art",         side: "right" },
+      "TR-0760": { name: "Geography",    key: "geography",   side: "left"  },
+      "TR-0820": { name: "Music",        key: "music",       side: "right" },
+      "TR-1180": { name: "Architecture", key: "architecture",side: "left"  },
+      "TR-1330": { name: "Economics",    key: "economics",   side: "right" },
+      "TR-1630": { name: "Chemistry",    key: "chemistry",   side: "left"  },
+      "TR-1690": { name: "Astronomy",    key: "astronomy",   side: "right" },
+      "TR-1840": { name: "Engineering",  key: "engineering", side: "left"  },
+      "TR-1990": { name: "History",      key: "history",     side: "right" },
+      "TR-2110": { name: "Media",        key: "media",       side: "left"  },
+      "TR-2260": { name: "Education",    key: "education",   side: "right" },
+      "TR-2350": { name: "Literature",   key: "literature",  side: "left"  },
+      "TR-2380": { name: "Politics",     key: "politics",    side: "right" },
+      "TR-2530": { name: "Medicine",     key: "medicine",    side: "left"  },
+      "TR-2560": { name: "Mathematics",  key: "mathematics", side: "right" },
+      "TR-2770": { name: "Philosophy",   key: "philosophy",  side: "left"  },
+      "TR-2830": { name: "Biology",      key: "biology",     side: "right" },
+      "TR-2920": { name: "Psychology",   key: "psychology",  side: "left"  },
+      "TR-2950": { name: "Physics",      key: "physics",     side: "right" },
+      "TR-3010": { name: "Earth Science",key: "earth",       side: "left"  },
+      "TR-3160": { name: "Computing",    key: "computing",   side: "right" },
     };
 
     const trunkList = document.querySelector("#trunk ol");
@@ -899,7 +914,7 @@
       peekTimer = setTimeout(() => {
         peek.replaceChildren();
         if (e.figures) peek.append(make("div", "who", e.figures));
-        peek.append(make("div", "", e.note));
+        peek.append(make("div", "", e.note || "Details are being added."));
         const box = button.getBoundingClientRect();
         const below = !button.closest(".stop.above") && box.bottom + 40 + peek.offsetHeight < window.innerHeight;
         peek.style.left = Math.max(12, Math.min(root.clientWidth - 312, box.left + box.width / 2 - 150)) + "px";
@@ -923,10 +938,11 @@
       title.tabIndex = -1;
       cardBody.append(title);
       if (e.figures) cardBody.append(make("p", "who", e.figures));
-      cardBody.append(make("p", "note", e.note));
+      cardBody.append(e.note ? make("p", "note", e.note) : make("p", "note pending", "Details are being added. This event has not been checked against a source yet."));
       cardBody.append(linkList("Going back: what it built on", LIBRARY.links.filter(l => l.to === id), "from", cameFrom));
       cardBody.append(linkList("Going ahead: what it led to", LIBRARY.links.filter(l => l.from === id), "to", cameFrom));
 
+      if (!e.source) return;  // new events get their sources a batch at a time
       const sources = make("p", "sources", "Source: ");
       e.source.split("; ").forEach((url, i) => {
         const a = make("a", "", new URL(url).hostname.replace("www.", ""));
