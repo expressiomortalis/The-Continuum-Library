@@ -320,8 +320,9 @@
       position: relative;
       width: 50%;
       padding: 0 2.2rem;
+      scroll-margin-top: 45vh;           /* links to an event put it mid-screen */
     }
-    .event + .event { margin-top: 45vh; }
+    #trunk li + li { margin-top: 30vh; }
     .event.right { margin-left: 50%; }
     .event.left  { text-align: right; }
     .event::before {                    /* the dot on the trunk */
@@ -337,6 +338,31 @@
     .event.left::before  { right: -6px; }
     .event h3 { font-weight: 400; font-size: clamp(1rem, 2vw, 1.4rem); line-height: 1.4; }
     .event .year { color: #8a8a8a; font-size: 0.9rem; }
+
+    /* a branch: a line that leaves the trunk and runs off the screen */
+    .branch { position: relative; width: 50%; }
+    .branch.right { margin-left: 50%; }
+    .branch.left  { text-align: right; }
+    .branch a {
+      display: block;
+      padding: 0 2.2rem 0.6rem;
+      border-bottom: 2px solid #5d4a42;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: clamp(0.85rem, 2vw, 1.4rem);
+      letter-spacing: 0.12em;
+      color: #e8e8f0;
+      text-decoration: none;
+      transition: border-color 0.3s;
+    }
+    .branch a:hover, .branch a:focus-visible { border-color: #bcaaa4; outline: none; }
+    .branch.right a { margin-right: -1.5rem; }   /* reaches the edge of the screen */
+    .branch.left a  { margin-left: -1.5rem; }
+
+    /* the page slides away when a branch is opened */
+    main { transition: transform 0.6s ease-in; }
+    main.to-right { transform: translateX(-100%); }
+    main.to-left  { transform: translateX(100%); }
+    body { overflow-x: clip; }
 
     /* --- Video: fills the whole screen --- */
     #video {
@@ -391,7 +417,7 @@
   <!-- ============ 3. THE PAGE: trunk, video, text ============ -->
   <main>
 
-    <!-- Trunk: filled in by JavaScript from trunkEvents -->
+    <!-- Trunk: filled in by JavaScript from data/events.js -->
     <section id="trunk" aria-label="The Trunk">
       <ol reversed></ol>
     </section>
@@ -415,6 +441,8 @@
 
   </main>
 
+  <!-- all the events: LIBRARY.trunk, LIBRARY.mathematics, LIBRARY.biology -->
+  <script src="data/events.js"></script>
   <script>
   {
     // ============ SPLASH LOGIC ============
@@ -515,15 +543,16 @@
     }
 
     // ============ TRUNK ============
-    // A few events for now, copied from the sheet's Trunk tab. Oldest first.
-    const trunkEvents = [
-      { id: "TR-0100", title: "Habitual upright walking in hominins", year: "4.2 million years ago" },
-      { id: "TR-0130", title: "Earliest known stone tools",           year: "3.3 million years ago" },
-      { id: "TR-0160", title: "Appearance of the genus Homo",         year: "2.8 million years ago" },
-    ];
+    // Branches grow out of the trunk just after the event where the subject appears.
+    // They take turns: right, left, right...
+    const branches = {
+      "TR-2560": { name: "Mathematics", page: "mathematics/", side: "right" },
+      "TR-2830": { name: "Biology",     page: "biology/",     side: "left"  },
+    };
 
+    const trunkMain = document.querySelector("main");
     const trunkList = document.querySelector("#trunk ol");
-    trunkEvents.forEach((e, i) => {
+    LIBRARY.trunk.forEach((e, i) => {
       const li = document.createElement("li");
       li.className = "event " + (i % 2 === 0 ? "right" : "left");  // right, left, right...
       li.id = e.id;
@@ -531,10 +560,34 @@
       title.textContent = e.title;
       const year = document.createElement("p");
       year.className = "year";
-      year.textContent = e.year;
+      year.textContent = e.year + " " + e.scale.replace(/^[MTB](?=[a-z])/, c => c.toLowerCase());
       li.append(title, year);
       trunkList.prepend(li);            // each newer event goes on top
+      if (branches[e.id]) trunkList.prepend(makeBranch(branches[e.id]));
     });
+
+    function makeBranch(branch) {
+      const li = document.createElement("li");
+      li.className = "branch " + branch.side;
+      const a = document.createElement("a");
+      a.href = branch.page;
+      a.textContent = branch.name;
+      a.addEventListener("click", (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || noMotion) return;
+        event.preventDefault();
+        trunkMain.classList.add("to-" + branch.side);      // slide, then open the page
+        setTimeout(() => { window.location.href = a.href; }, 550);
+      });
+      li.append(a);
+      return li;
+    }
+    // coming back with the browser's Back button: undo the slide
+    window.addEventListener("pageshow", () => trunkMain.classList.remove("to-right", "to-left"));
+
+    // Coming from a branch page (address ends in #TR-....): go straight to that event
+    const cameTo = LIBRARY.trunk.some(e => "#" + e.id === window.location.hash)
+      ? document.getElementById(window.location.hash.slice(1)) : null;
+    if (cameTo) seen = true;                               // no opening in that case
 
     // ============ OPENING: sentence, then video ============
     const root = document.documentElement;
@@ -724,7 +777,8 @@
     if (seen) {
       splash.remove();                    // already seen this visit: skip it
       opening.remove();
-      goToVideo();
+      if (cameTo) cameTo.scrollIntoView({ block: "center" });
+      else goToVideo();
       loadVideo(false);                   // browsers block autoplay without a click
     } else if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       // people who turned off animations get the text all at once
