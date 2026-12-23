@@ -194,6 +194,24 @@
     #opening p.fade-out { opacity: 0; filter: blur(6px); }
     #opening.fade-out { opacity: 0; }
     #opening.fade-out { pointer-events: none; }
+    /* faint way out while the sentence is typed: straight to the video */
+    #skip, #leave-video {
+      min-width: 44px;                  /* easy to tap on a phone */
+      min-height: 44px;
+      padding: 0.6rem;
+      background: none;
+      border: none;
+      color: #6b6b6b;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      animation: skip-in 1.2s ease both;
+      transition: color 0.3s;
+    }
+    #skip { position: absolute; top: 0; right: 0.8rem; }
+    #skip:hover, #skip:focus-visible,
+    #leave-video:hover, #leave-video:focus-visible { color: #cfcfcf; outline: none; }
+    @keyframes skip-in { from { opacity: 0; } to { opacity: 1; } }
 
     /* no scrolling until the opening is over */
     html.locked { overflow: hidden; }
@@ -464,7 +482,28 @@
     #card .who { color: #ffd9a0; }
     #card .note { margin-top: 0.9rem; }
     #card .note.pending { color: #8a8a8a; font-style: italic; }
-    #card h3 { font-weight: 400; font-size: 1.05rem; margin: 1.6rem 0 0.6rem; color: #bcaaa4; }
+    /* "Going back" and "Going ahead": drop-downs, closed until clicked */
+    #card .part { border-top: 1px solid #2a2a35; }
+    #card .part:first-of-type { margin-top: 1.4rem; }
+    #card .part:last-of-type { border-bottom: 1px solid #2a2a35; }
+    #card .part summary {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      min-height: 48px;
+      color: #bcaaa4;
+      font-size: 1.05rem;
+      list-style: none;                 /* our own arrow instead of the browser's */
+      cursor: pointer;
+    }
+    #card .part summary::-webkit-details-marker { display: none; }
+    #card .part summary .count { margin-left: auto; color: #8a8a8a; font-size: 0.9rem; }
+    #card .part summary .arrow { width: 12px; height: 12px; flex-shrink: 0; fill: none;
+                                 stroke: #8a8a8a; stroke-width: 1.6; stroke-linecap: round; transition: transform 0.2s; }
+    #card .part[open] summary .arrow { transform: rotate(180deg); }
+    #card .part summary:hover, #card .part summary:focus-visible { color: #ececec; outline: none; }
+    #card .part.empty summary { color: #77706d; cursor: default; }
+    #card .part .links { padding-bottom: 1rem; }
     #card .links { list-style: none; display: grid; gap: 0.5rem; }
     #card .links button {
       width: 100%;
@@ -480,7 +519,6 @@
     #card .links small { display: block; color: #8a8a8a; font-size: 0.85rem; }
     #card .links .why { display: block; margin-top: 0.25rem; color: #c4c4cc; font-size: 0.9rem; }
     #card .links .came { color: #ffd9a0; }
-    #card .none { color: #8a8a8a; }
     #card .sources { margin-top: 1.8rem; color: #8a8a8a; font-size: 0.85rem; }
     #card .sources a { color: #9fc3ff; text-decoration: none; }
     #card .sources a:hover { text-decoration: underline; }
@@ -508,8 +546,12 @@
       height: 100vh;
       height: 100svh;                   /* phones: leaves out the address bar */
       background: #000;
+      display: flex;
+      flex-direction: column;
     }
-    #video iframe { display: block; width: 100%; height: 100%; border: 0; }
+    /* the Skip button has its own thin black strip, so it never covers the player */
+    #leave-video { align-self: flex-end; margin-right: 0.8rem; }
+    #video iframe { display: block; width: 100%; flex: 1; min-height: 0; border: 0; }
 
     /* --- Text below the video --- */
     #intro {
@@ -537,7 +579,7 @@
 
   <!-- ============ 1b. OPENING SENTENCE (typed after Proceed) ============ -->
   <!-- the words are in "parts" in the JavaScript below -->
-  <div id="opening"><p></p></div>
+  <div id="opening"><p></p><button id="skip" title="Skip to the video (Esc)" hidden>Skip</button></div>
 
   <!-- ============ 2. HEADER (hidden while the video fills the screen) ============ -->
   <header>
@@ -563,6 +605,7 @@
 
     <!-- Intro video: visitors start here -->
     <section id="video">
+      <button id="leave-video" title="Stop the video and go up to the trunk (Esc)">Skip</button>
       <iframe id="player"
               title="The Continuum Library – Intro"
               referrerpolicy="strict-origin-when-cross-origin"
@@ -956,13 +999,19 @@
       cardBody.scrollTop = 0;
     }
 
+    // A drop-down with the events on one side: closed at first, opens on a click
     function linkList(heading, links, end, cameFrom) {
-      const part = make("section");
-      part.append(make("h3", "", heading));
+      const part = make("details", "part");
+      const summary = make("summary", "", heading);
+      summary.append(make("span", "count", links.length ? String(links.length) : "none yet"));
+      part.append(summary);
       if (links.length === 0) {
-        part.append(make("p", "none", "No linked events yet."));
+        part.classList.add("empty");
+        summary.tabIndex = -1;
+        summary.addEventListener("click", (event) => event.preventDefault());  // nothing to open
         return part;
       }
+      summary.insertAdjacentHTML("beforeend", '<svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg>');
       const ul = make("ul", "links");
       const sorted = [...links].sort((a, b) => (b[end] === cameFrom) - (a[end] === cameFrom));
       for (const link of sorted) {
@@ -1153,6 +1202,7 @@
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     function goToVideo() { window.scrollTo(0, videoSection.offsetTop); }
 
+    let ytPlayer = null;          // YouTube's controls for the video, once they have loaded
     function loadVideo(autoplay) {
       const options = new URLSearchParams({ rel: 0, playsinline: 1, enablejsapi: 1,
                                             autoplay: autoplay ? 1 : 0 });
@@ -1161,7 +1211,7 @@
 
       // YouTube's own script tells us when the video ends
       window.onYouTubeIframeAPIReady = () => {
-        new YT.Player(player, { events: { onStateChange: (event) => {
+        ytPlayer = new YT.Player(player, { events: { onStateChange: (event) => {
           if (event.data === YT.PlayerState.ENDED) climbToTrunk();
         } } });
       };
@@ -1179,7 +1229,26 @@
         behavior: noMotion ? "auto" : "smooth", block: "center" });
     }
 
+    // Skip button on the video (or the Esc key): stop it and go up to the trunk
+    function leaveVideo() {
+      if (ytPlayer?.stopVideo) ytPlayer.stopVideo();
+      else player.src = player.src.replace("autoplay=1", "autoplay=0");  // controls not loaded yet
+      climbToTrunk();
+    }
+    document.getElementById("leave-video").addEventListener("click", leaveVideo);
+
+    // Skip button on the sentence (or the Esc key): go straight to the video
+    const skipBtn = document.getElementById("skip");
+    skipBtn.addEventListener("click", startVideo);
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || document.body.contains(splash) || card.open) return;
+      if (document.body.contains(opening)) { if (!videoStarted) startVideo(); }
+      else if (Math.abs(window.scrollY - videoSection.offsetTop) < window.innerHeight / 4) leaveVideo();
+    });
+
     function playOpening(index = 0) {
+      if (videoStarted) return;                    // skipped
+      skipBtn.hidden = false;
       if (index === parts.length) { startVideo(); return; }
 
       sentence.textContent = parts[index];
@@ -1220,7 +1289,10 @@
       }
     }
 
+    let videoStarted = false;
     function startVideo() {
+      if (videoStarted) return;
+      videoStarted = true;
       root.classList.remove("locked");
       goToVideo();
       loadVideo(true);
