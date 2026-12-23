@@ -277,7 +277,7 @@
       position: absolute;
       top: calc(100% + 6px);
       right: 0;
-      width: max(100%, 260px);          /* results list stays readable even if the box is small */
+      width: max(100%, min(340px, 88vw)); /* results list stays readable even if the box is small */
       z-index: 5;
       background: #15151f;
       border: 1px solid #333;
@@ -293,7 +293,7 @@
       color: #e8e8f0;
       text-decoration: none;
     }
-    #results a:hover, #results a:focus { background: #222232; outline: none; }
+    #results a:hover, #results a:focus, #results a.first { background: #222232; outline: none; }
     #results .meta { display: block; font-size: 0.8rem; color: #8a8a8a; }
     #results .none { padding: 0.7rem 0.9rem; color: #8a8a8a; } /* "No relevant matches found." */
 
@@ -342,7 +342,7 @@
     .branch { position: relative; width: 50%; }
     .branch.right { margin-left: 50%; }
     .branch.left  { text-align: right; }
-    .branch button {                    /* the name, standing on the branch line */
+    .branch > button {                    /* the name, standing on the branch line */
       display: block;
       width: calc(100% + 1.5rem);       /* the line reaches the edge of the screen */
       padding: 0 2.2rem 0.6rem;
@@ -357,8 +357,8 @@
       cursor: pointer;
       transition: border-color 0.3s;
     }
-    .branch.left button { margin-left: -1.5rem; }
-    .branch button:hover, .branch button:focus-visible { border-color: #bcaaa4; outline: none; }
+    .branch.left > button { margin-left: -1.5rem; }
+    .branch > button:hover, .branch > button:focus-visible { border-color: #bcaaa4; outline: none; }
 
     /* the rest of the branch, waiting just outside the screen */
     .strip { display: none; position: absolute; bottom: 0; height: 2px; background: #5d4a42; }
@@ -415,6 +415,93 @@
     .on-branch #to-trunk { opacity: 1; visibility: visible; }
     #to-trunk:hover, #to-trunk:focus-visible { color: #dcdcdc; outline: none; }
 
+    /* --- Events can be opened --- */
+    .open-card {
+      background: none; border: none; padding: 0;
+      font: inherit; color: inherit; text-align: inherit; letter-spacing: inherit;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    .open-card:hover, .open-card:focus-visible { color: #ffd9a0; outline: none; }
+
+    /* the short preview when the mouse rests on an event */
+    #peek {
+      position: fixed;
+      z-index: 6;
+      width: 300px;
+      padding: 0.8rem 1rem;
+      background: #15151f;
+      border: 1px solid #333;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: #c4c4cc;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    #peek.show { opacity: 1; }
+    #peek .who { color: #ffd9a0; }
+
+    /* --- Event card --- */
+    #card {
+      width: min(640px, calc(100vw - 2rem));
+      max-height: min(86vh, 900px);
+      margin: auto;
+      background: #101018;
+      color: #e8e8f0;
+      border: 1px solid #333;
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    #card::backdrop { background: rgba(0, 0, 0, 0.6); }
+    #card[open] { animation: card-in 0.3s ease-out; }
+    @keyframes card-in { from { opacity: 0; transform: translateY(16px); } }
+    #card .scroll { max-height: min(86vh, 900px); overflow-y: auto; overscroll-behavior: contain; padding: 1.8rem; }
+    #card .where { color: #bcaaa4; font-size: 0.9rem; padding-right: 2.5rem; }
+    #card h2 { font-weight: 400; font-size: clamp(1.4rem, 4vw, 1.9rem); line-height: 1.3; margin: 0.2rem 0 0.3rem; }
+    #card h2:focus { outline: none; }
+    #card .who { color: #ffd9a0; }
+    #card .note { margin-top: 0.9rem; }
+    #card h3 { font-weight: 400; font-size: 1.05rem; margin: 1.6rem 0 0.6rem; color: #bcaaa4; }
+    #card .links { list-style: none; display: grid; gap: 0.5rem; }
+    #card .links button {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      background: #181823;
+      border: 1px solid #2a2a35;
+      border-radius: 12px;
+      font: inherit; color: inherit; text-align: left;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    #card .links button:hover, #card .links button:focus-visible { border-color: #bcaaa4; outline: none; }
+    #card .links small { display: block; color: #8a8a8a; font-size: 0.85rem; }
+    #card .links .why { display: block; margin-top: 0.25rem; color: #c4c4cc; font-size: 0.9rem; }
+    #card .links .came { color: #ffd9a0; }
+    #card .none { color: #8a8a8a; }
+    #card .sources { margin-top: 1.8rem; color: #8a8a8a; font-size: 0.85rem; }
+    #card .sources a { color: #9fc3ff; text-decoration: none; }
+    #card .sources a:hover { text-decoration: underline; }
+    #card-close {
+      position: absolute;
+      top: 0.9rem; right: 0.9rem;
+      width: 40px; height: 40px;
+      display: grid; place-items: center;
+      background: #101018;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+    #card-close svg { width: 14px; height: 14px; stroke: #8a8a8a; stroke-width: 1.6; stroke-linecap: round; }
+    #card-close:hover svg, #card-close:focus-visible svg { stroke: #fff; }
+    #card-close:focus-visible { outline: 1px solid #666; }
+    @media (max-width: 600px) { #card .scroll { padding: 1.4rem 1.1rem; } }
+
+    /* the event you jumped to from the search lights up for a moment */
+    .found .open-card { animation: found 2.6s ease-out; }
+    @keyframes found { 0%, 50% { color: #ffd9a0; text-shadow: 0 0 24px rgba(255, 200, 130, 0.7); } }
+
     /* --- Video: fills the whole screen --- */
     #video {
       height: 100vh;
@@ -460,7 +547,7 @@
         <circle cx="11" cy="11" r="7"></circle>
         <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
       </svg>
-      <input type="search" id="search" placeholder="Search events (coming soon)" autocomplete="off" aria-label="Search events">
+      <input type="search" id="search" placeholder="Search events" autocomplete="off" aria-label="Search events">
       <ul id="results" hidden></ul>
     </div>
   </header>
@@ -494,6 +581,15 @@
 
   <!-- shown while the visitor is out on a branch -->
   <button id="to-trunk">Back to the Trunk</button>
+
+  <!-- short preview on hover, and the full event card (both filled in by JavaScript) -->
+  <div id="peek" aria-hidden="true"></div>
+  <dialog id="card" aria-labelledby="card-title">
+    <div class="scroll"></div>
+    <button id="card-close" aria-label="Close">
+      <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1 L11 11 M11 1 L1 11"/></svg>
+    </button>
+  </dialog>
 
   <!-- all the events: LIBRARY.trunk, LIBRARY.physics, ... and LIBRARY.links -->
   <script src="data/events.js"></script>
@@ -619,15 +715,26 @@
       const li = document.createElement("li");
       li.className = "event " + (i % 2 === 0 ? "right" : "left");  // right, left, right...
       li.id = e.id;
-      const title = document.createElement("h3");
-      title.textContent = e.title;
       const year = document.createElement("p");
       year.className = "year";
       year.textContent = yearText(e);
-      li.append(title, year);
+      li.append(makeTitle(e), year);
       trunkList.prepend(li);            // each newer event goes on top
       if (branches[e.id]) trunkList.prepend(makeBranch(branches[e.id]));
     });
+
+    // An event's title: a button that opens its card
+    function makeTitle(e) {
+      const h3 = document.createElement("h3");
+      const button = document.createElement("button");
+      button.className = "open-card";
+      button.textContent = e.title;
+      button.addEventListener("click", () => { if (!justDragged) openCard(e.id); });
+      button.addEventListener("pointerenter", (event) => { if (event.pointerType === "mouse") showPeek(e, button); });
+      button.addEventListener("pointerleave", hidePeek);
+      h3.append(button);
+      return h3;
+    }
 
     // "4.2 million years ago", "1600 CE"
     function yearText(e) {
@@ -681,12 +788,10 @@
         stop.className = "stop " + (i % 2 === 0 ? "above" : "below");
         stop.style.left = place;
         stop.id = e.id;
-        const title = document.createElement("h3");
-        title.textContent = e.title;
         const year = document.createElement("p");
         year.className = "year";
         year.textContent = yearText(e);
-        stop.append(title, year);
+        stop.append(makeTitle(e), year);
         branch.strip.append(dot, stop);
       });
     }
@@ -747,10 +852,165 @@
       return best;
     }
 
+    // Travel to any event (used by the search)
+    function goToEvent(id) {
+      cancelAnimationFrame(glide);
+      if (active) { moveTo(0); arrived(); }              // leave the branch we are on
+      const branch = Object.values(branches).find(b => b.events.some(e => e.id === id));
+      if (branch) {
+        const button = branch.li.querySelector("button");
+        button.scrollIntoView({ block: "center", behavior: "instant" });
+        startBranch(branch);
+        const i = branch.events.findIndex(e => e.id === id);
+        glideTo(root.clientWidth / 2 + STEP / 2 + i * STEP, 1100);
+      } else {
+        document.getElementById(id).scrollIntoView({ block: "center", behavior: "instant" });
+      }
+      const target = document.getElementById(id);
+      target.classList.remove("found");
+      void target.offsetWidth;                            // lets the glow start again
+      target.classList.add("found");
+      setTimeout(() => target.classList.remove("found"), 2600);
+    }
+
+    // ============ EVENT CARDS ============
+    const card = document.getElementById("card");
+    const cardBody = card.querySelector(".scroll");
+    const peek = document.getElementById("peek");
+    const branchNames = { trunk: "Trunk" };
+    for (const b of Object.values(branches)) branchNames[b.key] = b.name;
+
+    // find any event, and the branch it is on, by its ID
+    const eventById = new Map();
+    for (const key in branchNames) for (const e of LIBRARY[key]) eventById.set(e.id, { ...e, branch: branchNames[key] });
+
+    // a small helper: make an element with a class and some text
+    function make(tag, className, text) {
+      const el = document.createElement(tag);
+      if (className) el.className = className;
+      if (text) el.textContent = text;
+      return el;
+    }
+
+    // --- The short preview (mouse only) ---
+    let peekTimer;
+    function showPeek(e, button) {
+      clearTimeout(peekTimer);
+      peekTimer = setTimeout(() => {
+        peek.replaceChildren();
+        if (e.figures) peek.append(make("div", "who", e.figures));
+        peek.append(make("div", "", e.note));
+        const box = button.getBoundingClientRect();
+        const below = !button.closest(".stop.above") && box.bottom + 40 + peek.offsetHeight < window.innerHeight;
+        peek.style.left = Math.max(12, Math.min(root.clientWidth - 312, box.left + box.width / 2 - 150)) + "px";
+        peek.style.top = (below ? box.bottom + 34 : box.top - peek.offsetHeight - 12) + "px";
+        peek.classList.add("show");
+      }, 250);
+    }
+    function hidePeek() { clearTimeout(peekTimer); peek.classList.remove("show"); }
+    window.addEventListener("scroll", hidePeek, { passive: true });
+    window.addEventListener("wheel", hidePeek, { passive: true });
+    window.addEventListener("pointerdown", hidePeek);
+
+    // --- The full card ---
+    // cameFrom: the event whose card we followed a link from (shown on top of its list)
+    function fillCard(id, cameFrom) {
+      const e = eventById.get(id);
+      cardBody.replaceChildren();
+      cardBody.append(make("p", "where", e.branch + " · " + yearText(e)));
+      const title = make("h2", "", e.title);
+      title.id = "card-title";
+      title.tabIndex = -1;
+      cardBody.append(title);
+      if (e.figures) cardBody.append(make("p", "who", e.figures));
+      cardBody.append(make("p", "note", e.note));
+      cardBody.append(linkList("Going back: what it built on", LIBRARY.links.filter(l => l.to === id), "from", cameFrom));
+      cardBody.append(linkList("Going ahead: what it led to", LIBRARY.links.filter(l => l.from === id), "to", cameFrom));
+
+      const sources = make("p", "sources", "Source: ");
+      e.source.split("; ").forEach((url, i) => {
+        const a = make("a", "", new URL(url).hostname.replace("www.", ""));
+        a.href = url;
+        a.target = "_blank";
+        a.rel = "noopener";
+        if (i > 0) sources.append(", ");
+        sources.append(a);
+      });
+      cardBody.append(sources);
+      cardBody.scrollTop = 0;
+    }
+
+    function linkList(heading, links, end, cameFrom) {
+      const part = make("section");
+      part.append(make("h3", "", heading));
+      if (links.length === 0) {
+        part.append(make("p", "none", "No linked events yet."));
+        return part;
+      }
+      const ul = make("ul", "links");
+      const sorted = [...links].sort((a, b) => (b[end] === cameFrom) - (a[end] === cameFrom));
+      for (const link of sorted) {
+        const other = eventById.get(link[end]);
+        const li = make("li");
+        const button = make("button", "", other.title);
+        const info = make("small", "", other.branch + " · " + yearText(other));
+        if (other.id === cameFrom) info.append(" · ", make("span", "came", "you came from here"));
+        button.append(info, make("span", "why", link.why));
+        button.addEventListener("click", () => followLink(other.id));
+        li.append(button);
+        ul.append(li);
+      }
+      part.append(ul);
+      return part;
+    }
+
+    let openId = null;
+    function showCard(id, cameFrom) {
+      hidePeek();
+      openId = id;
+      fillCard(id, cameFrom);
+      if (!card.open) card.showModal();
+      card.querySelector("h2").focus({ preventScroll: true });
+    }
+
+    // Every card has its own address (ending in #PHY-1720), to share or bookmark
+    function openCard(id) {
+      history.pushState({ cameFrom: null }, "", "#" + id);
+      showCard(id, null);
+    }
+    // From one card to another: the page behind travels there too
+    function followLink(id) {
+      const cameFrom = openId;
+      history.pushState({ cameFrom }, "", "#" + id);
+      goToEvent(id);
+      showCard(id, cameFrom);
+    }
+    const idInAddress = () => {
+      const id = window.location.hash.slice(1);
+      return eventById.has(id) ? id : null;
+    };
+    // the browser's Back and Forward buttons
+    window.addEventListener("popstate", (event) => {
+      const id = idInAddress();
+      if (id) { goToEvent(id); showCard(id, event.state?.cameFrom); }
+      else if (card.open) { openId = null; card.close(); }
+    });
+    card.addEventListener("close", () => {
+      if (openId === null) return;                 // closed by the Back button
+      openId = null;
+      history.pushState(null, "", window.location.pathname + window.location.search);
+    });
+    document.getElementById("card-close").addEventListener("click", () => card.close());
+    card.addEventListener("click", (event) => { if (event.target === card) card.close(); });  // outside the card
+
+    // Opened from a shared link: skip the opening and go straight to the event
+    const sharedId = idInAddress();
+    if (sharedId) seen = true;
+
     // --- Finger, pen or mouse drag ---
     let finger = null;
     document.addEventListener("pointerdown", (event) => {
-      if (event.button !== 0 || finger || root.classList.contains("locked")) return;
+      if (event.button !== 0 || finger || card.open || root.classList.contains("locked")) return;
       if (event.target.closest?.("header, #to-trunk, #intro")) return;
       cancelAnimationFrame(glide);
       justDragged = false;
@@ -808,7 +1068,7 @@
     // a branch we ignore it until it goes quiet.
     let lastWheel = 0, waitForQuiet = false;
     window.addEventListener("wheel", (event) => {
-      if (event.ctrlKey || root.classList.contains("locked")) return;
+      if (event.ctrlKey || card.open || root.classList.contains("locked")) return;
       const sideways = Math.abs(event.deltaX) > Math.abs(event.deltaY);
       const quiet = event.timeStamp - lastWheel > 160;
       lastWheel = event.timeStamp;
@@ -832,7 +1092,7 @@
 
     // --- Keyboard and button ---
     document.addEventListener("keydown", (event) => {
-      if (root.classList.contains("locked") || event.target.closest("input")) return;
+      if (card.open || root.classList.contains("locked") || event.target.closest("input")) return;
       const sign = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
       if (!active) {
         const branch = sign && branchInView(sign);
@@ -959,9 +1219,20 @@
     }, { threshold: [0.85] }).observe(videoSection);
 
     // ============ SEARCH ============
-    // The list of events to search. Empty for now: no events are on the site yet.
-    // Later it will be loaded from data/events.json.
+    // Small letters without accents, so "schrodinger" finds "Schrödinger"
+    function plain(text) {
+      return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ø/gi, "o").toLowerCase();
+    }
+
+    // Every event, with the words it can be found by
     const events = [];
+    for (const key in branchNames) {
+      for (const e of LIBRARY[key]) {
+        events.push({ id: e.id, title: e.title, figures: e.figures, year: yearText(e), branch: branchNames[key],
+                      t: plain(e.title), f: plain(e.figures), rest: plain(yearText(e) + " " + branchNames[key]), note: plain(e.note) });
+      }
+    }
+    const MAX_RESULTS = 40;
 
     const searchBox = document.getElementById("search");
     const resultsList = document.getElementById("results");
@@ -979,7 +1250,7 @@
     // On narrower screens the placeholder is just "Search"
     const narrowScreen = window.matchMedia("(max-width: 1080px)");
     function setPlaceholder() {
-      searchBox.placeholder = narrowScreen.matches ? "Search" : "Search events (coming soon)";
+      searchBox.placeholder = narrowScreen.matches ? "Search" : "Search events";
       fitSearchBox();
     }
     setPlaceholder();
@@ -987,20 +1258,30 @@
     if (document.fonts) document.fonts.ready.then(fitSearchBox);
 
     function runSearch() {
-      const query = searchBox.value.trim().toLowerCase();
+      const words = plain(searchBox.value).split(/\s+/).filter(Boolean);
       resultsList.innerHTML = "";               // clear old results
 
-      if (query === "") {                       // empty box: hide the list
+      if (words.length === 0) {                       // empty box: hide the list
         resultsList.hidden = true;
         return;
       }
 
-      // keep events whose title or leading figures contain the words;
-      // title matches come first
-      const inTitle   = events.filter(e => e.title.toLowerCase().includes(query));
-      const inFigures = events.filter(e => !inTitle.includes(e) &&
-                                           e.figures.toLowerCase().includes(query));
-      const matches = [...inTitle, ...inFigures];
+      // An event matches when every word is somewhere in it. Better matches come first:
+      // 0 = a title word starts with it, 1 = a name, 2 = inside a title word, 3 = year or branch, 6 = its note
+      const scored = [];
+      for (const e of events) {
+        let score = 0;
+        for (const word of words) {
+          const s = (" " + e.t).includes(" " + word) ? 0 : (" " + e.f).includes(" " + word) ? 1
+                  : (e.t + " " + e.f).includes(word) ? 2 : (" " + e.rest).includes(" " + word) ? 3
+                  : (" " + e.note).includes(" " + word) ? 6 : -1;
+          if (s < 0) { score = -1; break; }
+          score += s;
+        }
+        if (score >= 0) scored.push({ e, score });
+      }
+      scored.sort((a, b) => a.score - b.score);           // equal scores stay in time order
+      const matches = scored.slice(0, MAX_RESULTS).map(m => m.e);
 
       if (matches.length === 0) {
         const li = document.createElement("li");
@@ -1012,18 +1293,35 @@
           // built with textContent (never innerHTML) so typed text can't inject code
           const li = document.createElement("li");
           const a = document.createElement("a");
-          a.href = "event/" + e.id + "/";       // same tab
+          a.href = "#" + e.id;
+          a.addEventListener("click", (event) => {
+            event.preventDefault();
+            resultsList.hidden = true;
+            searchBox.blur();
+            goToEvent(e.id);
+          });
           a.textContent = e.title;
           const meta = document.createElement("span");
           meta.className = "meta";
-          meta.textContent = e.year + (e.figures ? " · " + e.figures : "");
+          meta.textContent = e.branch + " · " + e.year + (e.figures ? " · " + e.figures : "");
           a.appendChild(meta);
           li.appendChild(a);
           resultsList.appendChild(li);
         }
       }
+      resultsList.querySelector("a")?.classList.add("first");   // Enter opens this one
+      resultsList.scrollTop = 0;
       resultsList.hidden = false;
     }
+
+    searchBox.addEventListener("keydown", (event) => {
+      if (event.key === "Enter") {
+        clearTimeout(searchTimer);
+        runSearch();
+        resultsList.querySelector("a")?.click();
+      }
+      if (event.key === "Escape") { resultsList.hidden = true; searchBox.blur(); }
+    });
 
     // search as you type, with a tiny pause so it doesn't run on every keystroke
     let searchTimer;
@@ -1044,6 +1342,7 @@
       opening.remove();
       goToVideo();
       loadVideo(false);                   // browsers block autoplay without a click
+      if (sharedId) { goToEvent(sharedId); showCard(sharedId, null); }
     } else if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       // people who turned off animations get the text all at once
       lines.flat().forEach(ch => ch.classList.add("typed"));
