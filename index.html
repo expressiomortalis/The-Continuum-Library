@@ -195,7 +195,7 @@
     #opening.fade-out { opacity: 0; }
     #opening.fade-out { pointer-events: none; }
     /* faint way out while the sentence is typed: straight to the video */
-    #skip, #leave-video {
+    #skip, #leave-video, #sound-on {
       min-width: 44px;                  /* easy to tap on a phone */
       min-height: 44px;
       padding: 0.6rem;
@@ -210,7 +210,9 @@
     }
     #skip { position: absolute; top: 0; right: 0.8rem; }
     #skip:hover, #skip:focus-visible,
-    #leave-video:hover, #leave-video:focus-visible { color: #cfcfcf; outline: none; }
+    #leave-video:hover, #leave-video:focus-visible,
+    #sound-on:hover, #sound-on:focus-visible { color: #cfcfcf; outline: none; }
+    #sound-on { color: #a8a8a8; }
     @keyframes skip-in { from { opacity: 0; } to { opacity: 1; } }
 
     /* no scrolling until the opening is over */
@@ -562,8 +564,8 @@
       display: flex;
       flex-direction: column;
     }
-    /* the Skip button has its own thin black strip, so it never covers the player */
-    #leave-video { align-self: flex-end; margin-right: 0.8rem; }
+    /* the buttons have their own thin black strip, so they never cover the player */
+    #video .controls { display: flex; justify-content: flex-end; min-height: 44px; padding-right: 0.8rem; }
     #video iframe { display: block; width: 100%; flex: 1; min-height: 0; border: 0; }
 
     /* --- Text below the video --- */
@@ -618,7 +620,10 @@
 
     <!-- Intro video: visitors start here -->
     <section id="video">
-      <button id="leave-video" title="Stop the video and go up to the trunk (Esc)">Skip</button>
+      <div class="controls">
+        <button id="sound-on" hidden>Sound on</button>
+        <button id="leave-video" title="Stop the video and go up to the trunk (Esc)">Skip</button>
+      </div>
       <iframe id="player"
               title="The Continuum Library – Intro"
               referrerpolicy="strict-origin-when-cross-origin"
@@ -1273,28 +1278,58 @@
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     function goToVideo() { window.scrollTo(0, videoSection.offsetTop); }
 
+    const soundBtn = document.getElementById("sound-on");
     let ytPlayer = null;          // YouTube's controls for the video, once they have loaded
     function loadVideo(autoplay) {
       const options = new URLSearchParams({ rel: 0, playsinline: 1, enablejsapi: 1,
                                             autoplay: autoplay ? 1 : 0 });
       if (location.origin.startsWith("http")) options.set("origin", location.origin);
+      // nothing clicked yet (a reload): sound would be blocked, so start silently
+      if (autoplay && navigator.userActivation && !navigator.userActivation.hasBeenActive) {
+        options.set("mute", 1);
+        soundBtn.hidden = false;
+      }
       player.src = "https://www.youtube-nocookie.com/embed/bgyfQJlgiEI?" + options;
 
       // YouTube's own script tells us when the video ends
       window.onYouTubeIframeAPIReady = () => {
-        ytPlayer = new YT.Player(player, { events: { onStateChange: (event) => {
-          if (event.data === YT.PlayerState.ENDED) climbToTrunk();
-        } } });
+        ytPlayer = new YT.Player(player, { events: {
+          onReady: () => { if (autoplay) setTimeout(playAnyway, 1500); },
+          onAutoplayBlocked: playAnyway,
+          onStateChange: (event) => {
+            if (event.data === YT.PlayerState.ENDED) climbToTrunk();
+          },
+        } });
       };
       const api = document.createElement("script");
       api.src = "https://www.youtube.com/iframe_api";
       document.head.appendChild(api);
     }
 
+    // Some browsers block sound even after a click (many phones do).
+    // Then the video still starts by itself, silently, with a button to turn the sound on.
+    function atVideo() { return Math.abs(window.scrollY - videoSection.offsetTop) < window.innerHeight / 4; }
+    function playAnyway() {
+      const state = ytPlayer.getPlayerState?.();
+      if (state === YT.PlayerState.PLAYING || !atVideo()) return;            // fine already, or visitor has moved on
+      if (state === YT.PlayerState.BUFFERING) { setTimeout(playAnyway, 1500); return; }
+      ytPlayer.mute();
+      ytPlayer.playVideo();
+      soundBtn.hidden = false;
+    }
+    soundBtn.addEventListener("click", () => {
+      if (ytPlayer?.unMute) {
+        ytPlayer.unMute();
+        ytPlayer.setVolume(100);
+        ytPlayer.playVideo();
+      } else player.src = player.src.replace("mute=1", "mute=0");             // controls not loaded yet
+      soundBtn.hidden = true;
+    });
+
     // When the video ends, glide up to the oldest event
     // (only if the visitor is still at the video)
     function climbToTrunk() {
-      if (Math.abs(window.scrollY - videoSection.offsetTop) > window.innerHeight / 4) return;
+      if (!atVideo()) return;
       if (document.fullscreenElement) document.exitFullscreen();
       trunkList.lastElementChild.scrollIntoView({
         behavior: noMotion ? "auto" : "smooth", block: "center" });
@@ -1314,7 +1349,7 @@
     document.addEventListener("keydown", (event) => {
       if (event.key !== "Escape" || document.body.contains(splash) || card.open) return;
       if (document.body.contains(opening)) { if (!videoStarted) startVideo(); }
-      else if (Math.abs(window.scrollY - videoSection.offsetTop) < window.innerHeight / 4) leaveVideo();
+      else if (atVideo()) leaveVideo();
     });
 
     function playOpening(index = 0) {
@@ -1500,8 +1535,17 @@
       splash.remove();                    // already seen this visit: skip it
       opening.remove();
       goToVideo();
-      loadVideo(false);                   // browsers block autoplay without a click
+      loadVideo(!sharedId);               // plays by itself, unless a shared link opened an event
       if (sharedId) { goToEvent(sharedId); showCard(sharedId, null); }
+      else {
+        // the page can still change height while its fonts load: stay lined up with the video
+        let moved = false;
+        for (const type of ["wheel", "touchstart", "pointerdown", "keydown"])
+          window.addEventListener(type, () => { moved = true; }, { once: true, passive: true });
+        const lineUp = () => { if (!moved) goToVideo(); };
+        document.fonts.ready.then(lineUp);
+        window.addEventListener("load", lineUp);
+      }
     } else if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       // people who turned off animations get the text all at once
       lines.flat().forEach(ch => ch.classList.add("typed"));
