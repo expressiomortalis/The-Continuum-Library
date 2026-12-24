@@ -1324,11 +1324,16 @@
       // YouTube's own script tells us when the video ends
       window.onYouTubeIframeAPIReady = () => {
         ytPlayer = new YT.Player(player, { events: {
-          onReady: () => { if (autoplay) setTimeout(playAnyway, 1500); },
+          onReady: () => {
+            if (autoplay) setTimeout(playAnyway, 1500);
+            else if (videoOnScreen() && !card.open) startPlaying();
+          },
           onAutoplayBlocked: playAnyway,
           onStateChange: (event) => {
             if (event.data === YT.PlayerState.ENDED) climbToTrunk();
-            if (event.data === YT.PlayerState.PLAYING && !videoOnScreen()) ytPlayer.pauseVideo();  // it started too late
+            if (event.data !== YT.PlayerState.PLAYING) return;
+            hasPlayed = true;
+            if (!videoOnScreen()) ytPlayer.pauseVideo();                        // it started too late
           },
         } });
       };
@@ -1345,9 +1350,15 @@
       const box = player.getBoundingClientRect();
       return Math.min(box.bottom, window.innerHeight) - Math.max(box.top, 0) >= box.height / 2;
     }
+    let hasPlayed = false;        // has it really started since we last asked it to?
+    function startPlaying() {
+      hasPlayed = false;
+      ytPlayer.playVideo();
+      setTimeout(playAnyway, 1500);
+    }
     function playAnyway() {
+      if (hasPlayed || !videoOnScreen()) return;                             // fine already, or visitor has moved on
       const state = ytPlayer.getPlayerState?.();
-      if (state === YT.PlayerState.PLAYING || !atVideo() || pausedBySpace) return;  // fine already, or visitor has moved on
       if (state === YT.PlayerState.BUFFERING) { setTimeout(playAnyway, 1500); return; }
       ytPlayer.mute();
       ytPlayer.playVideo();
@@ -1383,7 +1394,6 @@
     // ============ SPACE BAR ============
     // Video playing: pause it. Video on screen: play it. Otherwise: move towards the present
     // (up the trunk, or further along a branch). Shift + space goes the other way.
-    let pausedBySpace = false;
     let usingTab = false;         // is the visitor moving between buttons with the Tab key?
     document.addEventListener("pointerdown", () => { usingTab = false; }, true);
     document.addEventListener("keydown", (event) => {
@@ -1402,7 +1412,6 @@
       const onScreen = !active && videoOnScreen();
       if (playing || onScreen) {
         if (event.repeat || !ytPlayer?.playVideo) return;                    // key held down, or video not ready
-        pausedBySpace = playing;
         if (playing) ytPlayer.pauseVideo(); else ytPlayer.playVideo();
         return;
       }
@@ -1412,11 +1421,15 @@
         glideTo(target < homeX() - 5 && x <= homeX() + 5 ? 0 : Math.max(homeX(), target), 500);
       } else window.scrollBy({ top: -way * window.innerHeight * 0.85, behavior: noMotion ? "auto" : "smooth" });
     });
-    // Scrolling away from the video pauses it at that point
-    new IntersectionObserver(() => {
-      if (videoOnScreen()) return;
+    // Scrolling away from the video pauses it at that point. Scrolling back to it plays it from there.
+    new IntersectionObserver((entries) => {
       const state = ytPlayer?.getPlayerState?.();
-      if (state === 1 || state === 3) ytPlayer.pauseVideo();
+      const playing = state === 1 || state === 3;
+      if (entries.at(-1).intersectionRatio >= 0.5) {
+        if (state !== undefined && !playing && !card.open) startPlaying();
+        return;
+      }
+      if (playing) ytPlayer.pauseVideo();
       // after a click on the video, YouTube gets the keys: take them back
       if (document.activeElement === player) { player.blur(); window.focus(); }
     }, { threshold: 0.5 }).observe(player);
@@ -1615,15 +1628,13 @@
       goToVideo();
       loadVideo(!sharedId);               // plays by itself, unless a shared link opened an event
       if (sharedId) { goToEvent(sharedId); showCard(sharedId, null); }
-      else {
-        // the page can still change height while its fonts load: stay lined up with the video
-        let moved = false;
-        for (const type of ["wheel", "touchstart", "pointerdown", "keydown"])
-          window.addEventListener(type, () => { moved = true; }, { once: true, passive: true });
-        const lineUp = () => { if (!moved) goToVideo(); };
-        document.fonts.ready.then(lineUp);
-        window.addEventListener("load", lineUp);
-      }
+      // the page can still change height while its fonts load: stay lined up with the video (or the event)
+      let moved = false;
+      for (const type of ["wheel", "touchstart", "pointerdown", "keydown"])
+        window.addEventListener(type, () => { moved = true; }, { once: true, passive: true });
+      const lineUp = () => { if (!moved) sharedId ? goToEvent(sharedId) : goToVideo(); };
+      document.fonts.ready.then(lineUp);
+      window.addEventListener("load", lineUp);
     } else if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       // people who turned off animations get the text all at once
       lines.flat().forEach(ch => ch.classList.add("typed"));
