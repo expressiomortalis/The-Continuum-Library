@@ -27,7 +27,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   const dots = events.map((e) => ({ id: e.id, title: e.title, branch: e.branch, when: e.when,
                                     year: yearNumber(e), back: [], ahead: [] }));
   const dotById = new Map(dots.map((d) => [d.id, d]));
-  const lines = links.map((l) => ({ from: dotById.get(l.from), to: dotById.get(l.to), why: l.why }))
+  const lines = links.map((l) => ({ from: dotById.get(l.from), to: dotById.get(l.to), why: l.why, broad: !!l.broad }))
                      .filter((l) => l.from && l.to);
   for (const line of lines) { line.from.ahead.push(line); line.to.back.push(line); }
 
@@ -234,9 +234,10 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       if (line.to.up > limit) continue;
       const on = !path?.way && bright?.lines.has(line);
       const fresh = film ? Math.max(0, 1 - (limit - line.to.up) / (H * 0.03)) : 0;   // new links glow for a moment
-      pen.globalAlpha = on ? 0.95 : bright ? 0.05 : 0.2 + fresh * 0.6;
+      const calm = line.broad ? 0.09 : 0.22;      // broad links are fainter than direct ones
+      pen.globalAlpha = on ? (line.broad ? 0.55 : 0.95) : bright ? 0.05 : calm + fresh * 0.6;
       pen.strokeStyle = on || fresh > 0.02 ? GOLD : "#8f8fa8";
-      pen.lineWidth = on ? 1.8 : 0.8 + fresh;
+      pen.lineWidth = on ? (line.broad ? 1.1 : 1.8) : (line.broad ? 0.6 : 0.8) + fresh;
       trace(line);
     }
 
@@ -577,31 +578,44 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
 
   // ---------- 6. PATH FINDER ----------
   // The shortest way from one event to another along the links, in any direction.
-  // When several are equally short, one that only goes forwards (or only back) in time wins.
+  // A broad link counts as one and a half steps, so a way along direct links wins when both are about as long.
+  // When several are equally good, one that only goes forwards (or only back) in time wins.
   function shortest(from, to, ways) {
-    const cameBy = new Map([[from, null]]);
-    let edgeOf = [from];
-    while (edgeOf.length && !cameBy.has(to)) {
-      const next = [];
-      for (const dot of edgeOf) {
+    const cost = new Map([[from, 0]]), cameBy = new Map([[from, null]]), done = new Set();
+    const waiting = new Map([[0, [from]]]);      // events by their cost, which goes up in halves
+    for (let c = 0; waiting.size; c += 0.5) {
+      const here = waiting.get(c) || [];
+      waiting.delete(c);
+      for (const dot of here) {
+        if (done.has(dot) || cost.get(dot) !== c) continue;
+        done.add(dot);
+        if (dot === to) {
+          const way = [{ dot: to, line: null }]; // each step holds the link to the next one
+          for (let step = cameBy.get(to); step; step = cameBy.get(step.dot)) way.unshift({ dot: step.dot, line: step.line });
+          way.cost = c;
+          return way;
+        }
         const steps = [];
         if (ways !== "back") for (const l of dot.ahead) steps.push([l.to, l]);
         if (ways !== "ahead") for (const l of dot.back) steps.push([l.from, l]);
-        for (const [other, line] of steps) if (!cameBy.has(other)) { cameBy.set(other, { dot, line }); next.push(other); }
+        for (const [other, line] of steps) {
+          const sum = c + (line.broad ? 1.5 : 1);
+          if (sum >= (cost.get(other) ?? Infinity)) continue;
+          cost.set(other, sum);
+          cameBy.set(other, { dot, line });
+          if (!waiting.has(sum)) waiting.set(sum, []);
+          waiting.get(sum).push(other);
+        }
       }
-      edgeOf = next;
     }
-    if (!cameBy.has(to)) return null;
-    const way = [{ dot: to, line: null }];
-    for (let step = cameBy.get(to); step; step = cameBy.get(step.dot)) way.unshift({ dot: step.dot, line: step.line });
-    return way;                                  // each step holds the link to the next one
+    return null;
   }
   function findWay(from, to) {
     const any = shortest(from, to, "both");
     if (!any) return throughTrunk(from, to);
     for (const ways of ["ahead", "back"]) {
       const straight = shortest(from, to, ways);
-      if (straight && straight.length === any.length) return straight;
+      if (straight && straight.cost === any.cost) return straight;
     }
     return any;
   }
@@ -706,6 +720,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
         const ahead = s.line.to === way[i + 1].dot;
         const why = make("p", "why");
         why.append(make("b", "", ahead ? "led to" : "built on"), " " + s.line.why);
+        if (s.line.broad) why.append(" ", make("i", "", "(broad link)"));
         li.append(why);
       }
       if (s.route) {

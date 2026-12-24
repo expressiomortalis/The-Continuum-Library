@@ -562,6 +562,10 @@
     #card .links small { display: block; color: #8a8a8a; font-size: 0.85rem; }
     #card .links .why { display: block; margin-top: 0.25rem; color: #c4c4cc; font-size: 0.9rem; }
     #card .links .came { color: #ffd9a0; }
+    #card .links .broad { color: #a99a8f; font-style: italic; }
+    #card .links .from { margin: 0.2rem 0 0 0.95rem; color: #77706d; font-size: 0.76rem; }
+    #card .links .from a { color: #8fa6c9; text-decoration: none; }
+    #card .links .from a:hover, #card .links .from a:focus-visible { text-decoration: underline; }
     #card .sources { margin-top: 1.8rem; color: #8a8a8a; font-size: 0.85rem; }
     #card .sources a { color: #9fc3ff; text-decoration: none; }
     #card .sources a:hover { text-decoration: underline; }
@@ -924,8 +928,8 @@
 
   <!-- all the events: LIBRARY.trunk, LIBRARY.physics, ... and LIBRARY.links -->
   <script src="sound.js?v=9a20b2ec"></script>
-  <script src="data/events.js?v=8a476da7"></script>
-  <script src="web.js?v=1b4ec7e1"></script>
+  <script src="data/events.js?v=894acb61"></script>
+  <script src="web.js?v=285983b6"></script>
   <script>
   {
     // ============ SPLASH LOGIC ============
@@ -1418,16 +1422,30 @@
       }
       summary.insertAdjacentHTML("beforeend", '<svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg>');
       const ul = make("ul", "links");
-      const sorted = [...links].sort((a, b) => (b[end] === cameFrom) - (a[end] === cameFrom));
+      const sorted = [...links].sort((a, b) => (b[end] === cameFrom) - (a[end] === cameFrom) || !!a.broad - !!b.broad);  // direct links first
       for (const link of sorted) {
         const other = eventById.get(link[end]);
         const li = make("li");
         const button = make("button", "", other.title);
         const info = make("small", "", other.branch + " · " + yearText(other));
         if (other.id === cameFrom) info.append(" · ", make("span", "came", "you came from here"));
+        if (link.broad) {
+          const broad = make("span", "broad", "broad link");
+          broad.title = "A general tool, material or setting that it needed, not a direct cause";
+          info.append(" · ", broad);
+        }
         button.append(info, make("span", "why", link.why));
         button.addEventListener("click", () => followLink(other.id));
         li.append(button);
+        if (link.source) {                       // where this link was checked
+          const a = make("a", "", new URL(link.source).hostname.replace("www.", ""));
+          a.href = link.source;
+          a.target = "_blank";
+          a.rel = "noopener";
+          const from = make("p", "from", "Source: ");
+          from.append(a);
+          li.append(from);
+        }
         ul.append(li);
       }
       part.append(ul);
