@@ -380,14 +380,9 @@
     .branch.left > button { margin-left: -1.5rem; }
     .branch > button:hover, .branch > button:focus-visible { border-color: #bcaaa4; outline: none; }
 
-    /* --- Folded trunk: only the line and its branches, looking just as they do between the events --- */
-    .folded #trunk { padding: 50vh 1.5rem 60vh; }
-    .folded #trunk .event { display: none; }
-    .folded #trunk li.branch { margin-top: 0; }
-    .folded #trunk li.branch + li.branch, .folded #trunk li.event ~ li.branch { margin-top: max(56px, 7.5vh); }
-    /* on a branch, its close neighbours step aside */
-    .folded .branch { transition: opacity 0.3s; }
-    .folded.on-branch .branch:not(.open) { opacity: 0; pointer-events: none; }
+    /* --- Only the branches: the trunk's events fade out but keep their places, so nothing moves --- */
+    #trunk .event { transition: opacity 0.45s, visibility 0.45s; }
+    .folded #trunk .event { opacity: 0; visibility: hidden; }
 
     /* the rest of the branch, waiting just outside the screen */
     .strip { display: none; position: absolute; bottom: 0; height: 2px; background: #5d4a42; }
@@ -894,7 +889,6 @@
       fillStrip(branch);
       branch.li.classList.add("open");
       fromY = window.scrollY;
-      before = branch.li;                              // unfolding comes back to this branch
       toY = fromY + branch.li.getBoundingClientRect().bottom - window.innerHeight / 2;
     }
 
@@ -934,9 +928,9 @@
     }
 
     // Which branch is on screen for a swipe in this direction? (1 = right side, -1 = left side)
-    // The nearest one to the middle of the screen, or, on the folded trunk, to the finger or mouse
-    function branchInView(sign, y) {
-      const level = root.classList.contains("folded") && y !== undefined ? y : window.innerHeight / 2;
+    // The nearest one to the middle of the screen
+    function branchInView(sign) {
+      const level = window.innerHeight / 2;
       let best = null, bestGap = window.innerHeight * 0.42;
       for (const branch of Object.values(branches)) {
         if (branch.sign !== sign) continue;
@@ -946,24 +940,12 @@
       return best;
     }
 
-    // ============ FOLDING THE TRUNK ============
-    // Folded: only the trunk's line and its branches, all close together.
+    // ============ ONLY THE BRANCHES ============
+    // Hides the trunk's events. Everything else stays exactly where it is.
     const foldBtn = document.getElementById("fold");
-    let before = null;          // what was in the middle of the screen before folding
-    function middleOf(items) {
-      const gap = li => { const box = li.getBoundingClientRect(); return Math.abs((box.top + box.bottom) / 2 - window.innerHeight / 2); };
-      return items.reduce((best, li) => gap(li) < gap(best) ? li : best);
-    }
     function foldTrunk(fold) {
-      if (fold === root.classList.contains("folded")) return;
-      const all = [...trunkList.children], tree = all.filter(li => li.classList.contains("branch"));
-      const near = middleOf(tree);
-      if (fold) before = middleOf(all);
       root.classList.toggle("folded", fold);
       foldBtn.textContent = fold ? "Show all events" : "Show only the branches";
-      // stay where we were: folding goes to the nearest branch, unfolding comes back
-      (fold ? near : before).scrollIntoView({ block: "center", behavior: "instant" });
-      page.animate?.([{ opacity: 0 }, { opacity: 1 }], calm.matches ? 0 : 450);
     }
     foldBtn.addEventListener("click", () => foldTrunk(!root.classList.contains("folded")));
     // the button is there only while the trunk is on screen
@@ -1213,7 +1195,7 @@
         }
         if (Math.abs(dx) < 8 || Math.abs(dx) < Math.abs(dy)) return;
         if (!active) {
-          const branch = branchInView(dx < 0 ? 1 : -1, finger.y);   // swipe left = go right
+          const branch = branchInView(dx < 0 ? 1 : -1);   // swipe left = go right
           if (!branch) return;
           startBranch(branch);
         }
@@ -1262,7 +1244,7 @@
         if (!sideways) return;                     // normal scrolling up and down
         event.preventDefault();
         if (waitForQuiet || Math.abs(event.deltaX) < 4) return;
-        const branch = branchInView(Math.sign(event.deltaX), event.clientY);
+        const branch = branchInView(Math.sign(event.deltaX));
         if (branch) { waitForQuiet = true; openBranch(branch); }
         return;
       }
@@ -1373,8 +1355,7 @@
     function climbToTrunk() {
       if (!atVideo()) return;
       if (document.fullscreenElement) document.exitFullscreen();
-      const oldest = root.classList.contains("folded") ? [...trunkList.querySelectorAll(".branch")].at(-1) : trunkList.lastElementChild;
-      oldest.scrollIntoView({
+      trunkList.lastElementChild.scrollIntoView({
         behavior: noMotion ? "auto" : "smooth", block: "center" });
     }
 
