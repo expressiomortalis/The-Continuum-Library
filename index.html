@@ -353,9 +353,8 @@
       content: "";
       position: absolute;
       top: 0; bottom: 0;
-      left: 50%;
-      width: 2px;
-      margin-left: -1px;
+      left: calc(50% - var(--line, 2px) / 2);
+      width: var(--line, 2px);          /* the same thickness as the branches (set by JavaScript) */
       background: linear-gradient(transparent, #5d4a42 30vh);
     }
     #trunk ol { list-style: none; }
@@ -391,7 +390,7 @@
       padding: 0 2.2rem 0.6rem;
       background: none;
       border: none;
-      border-bottom: 2px solid #5d4a42;
+      border-bottom: var(--line, 2px) solid #5d4a42;
       font-family: "Cinzel", Georgia, serif;
       font-size: clamp(0.85rem, 2vw, 1.4rem);
       letter-spacing: 0.12em;
@@ -407,7 +406,7 @@
     .folded #trunk .event { display: none; }
 
     /* the rest of the branch, waiting just outside the screen */
-    .strip { display: none; position: absolute; bottom: 0; height: 2px; background: #5d4a42; }
+    .strip { display: none; position: absolute; bottom: 0; height: var(--line, 2px); background: #5d4a42; }
     .branch.open .strip { display: block; }
     .branch.right .strip { left: calc(100% + 1.5rem); }
     .branch.left  .strip { right: calc(100% + 1.5rem); }
@@ -1071,11 +1070,18 @@
       toY = fromY + branch.li.getBoundingClientRect().bottom - window.innerHeight / 2;
     }
 
+    // Lines look equally thick only when they fill whole pixels of the screen,
+    // and one CSS pixel can be 1.25 or 1.5 of those.
+    const wholePixels = (length) => Math.round(length * devicePixelRatio) / devicePixelRatio;
+    const setLine = () => root.style.setProperty("--line", wholePixels(2) + "px");
+    setLine();
+    window.addEventListener("resize", setLine);
+
     // Move the camera to x
     function moveTo(newX) {
       if (!active) return;
       x = Math.max(0, Math.min(endX(), newX));
-      page.style.transform = x ? "translateX(" + (-active.sign * x) + "px)" : "";
+      page.style.transform = x ? "translateX(" + wholePixels(-active.sign * x) + "px)" : "";
       window.scrollTo(0, fromY + (toY - fromY) * Math.min(1, x / homeX()));
       root.classList.toggle("on-branch", x > homeX() / 2);
     }
