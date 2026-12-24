@@ -1,0 +1,15 @@
+#!/bin/bash
+# publish.sh "message": stamp the two script files with their version, commit, push, wait until live
+cd /home/claude/site || exit 1
+node --check data/events.js && node --check web.js && node --check sound.js || exit 1
+for f in data/events.js web.js sound.js; do
+  v=$(sha1sum "$f" | cut -c1-8)
+  sed -i -E "s#(<script src=\"$f)(\?v=[0-9a-f]+)?\"#\1?v=$v\"#" index.html
+done
+grep -n 'script src=' index.html
+git add -A && git -c user.name="$(git log -1 --format=%an)" -c user.email="$(git log -1 --format=%ae)" commit -qm "$1" && git push -q origin HEAD:main 2>&1 | tail -1
+git status -sb | head -1
+want=$(sha1sum index.html | cut -d' ' -f1)
+for i in $(seq 1 "${2:-8}"); do
+  [ "$(curl -s "https://expressiomortalis.github.io/The-Continuum-Library/?$RANDOM" | sha1sum | cut -d' ' -f1)" = "$want" ] && echo LIVE && break; sleep 10
+done

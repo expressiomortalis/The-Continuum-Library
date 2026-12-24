@@ -1,0 +1,24 @@
+# Writes the whole site as rows for the Draft sheet (columns A-R) into one CSV on the branch "sheet-sync",
+# from where the sheet reads it. Line breaks are written as ⏎ and turned back in the sheet.
+import json,csv,subprocess,os,re
+F=json.load(open('/home/claude/data/r2/state.json')); K=[k for k in F if k!='links']
+name=dict(re.findall(r'name: "([^"]+)",\s*key: "([^"]+)"',open('/home/claude/site/index.html').read())); name={v:k for k,v in name.items()}
+at={e['id']:k for k in K for e in F[k]}
+back={};ahead={}
+for l in F['links']: back.setdefault(l['to'],[]).append(l); ahead.setdefault(l['from'],[]).append(l)
+rows=[]; where={}
+ORDER=['trunk','biology','mathematics','physics','chemistry','history','philosophy','computing','psychology','astronomy','medicine','economics','engineering','earth','politics','religion','art','architecture','literature','music','language','geography','sport','media','education']   # as the tabs stand in the sheet
+assert sorted(ORDER)==sorted(K)
+for k in ORDER:
+    where[k]=[len(rows),len(F[k])]
+    for e in F[k]:
+        b,a=back.get(e['id'],[]),ahead.get(e['id'],[])
+        same=lambda ls,end:', '.join(l[end] for l in ls if at[l[end]]==k); other=lambda ls,end:', '.join(l[end] for l in ls if at[l[end]]!=k)
+        note=[e['note']] if e['note'] else []
+        note+=[f"Built on {l['from']}: {l['why']}" for l in b]+[f"Led to {l['to']}: {l['why']}" for l in a]+['Card: '+('done' if e['note'] and e['source'] else 'to do')]
+        rows.append(['24/12/2026',e['id'],e['title'],e['figures'],e['year'],e['scale'],name.get(k,'Trunk'),same(b,'from'),same(a,'to'),other(b,'from'),other(a,'to'),e['source'],'','','','Chirag J.','Draft','⏎'.join(note)])
+W='/home/claude/data/sheetsync'
+if not os.path.exists(W): subprocess.run(['git','-C','/home/claude/site','worktree','add','--orphan','-b','sheet-sync',W],check=True)
+csv.writer(open(W+'/draft.csv','w',encoding='utf-8',newline='')).writerows(rows)
+json.dump(where,open('/home/claude/data/r2/sync_where.json','w'))
+print(len(rows),'rows',os.path.getsize(W+'/draft.csv')//1024,'KB',where)
