@@ -6,6 +6,8 @@ name=dict(re.findall(r'name: "([^"]+)",\s*key: "([^"]+)"',open('/home/claude/sit
 at={e['id']:k for k in K for e in F[k]}
 back={};ahead={}
 for l in F['links']: back.setdefault(l['to'],[]).append(l); ahead.setdefault(l['from'],[]).append(l)
+hms=lambda s:f'{s//3600:02d}:{s//60%60:02d}:{s%60:02d}'
+yt=lambda v:'https://www.youtube.com/watch?v='+v['id']
 rows=[]; where={}
 ORDER=['trunk','biology','mathematics','physics','chemistry','history','philosophy','computing','psychology','astronomy','medicine','economics','engineering','earth','politics','religion','art','architecture','literature','music','language','geography','sport','media','education']   # as the tabs stand in the sheet
 assert sorted(ORDER)==sorted(K)
@@ -14,9 +16,10 @@ for k in ORDER:
     for e in F[k]:
         b,a=back.get(e['id'],[]),ahead.get(e['id'],[])
         same=lambda ls,end:', '.join(l[end] for l in ls if at[l[end]]==k); other=lambda ls,end:', '.join(l[end] for l in ls if at[l[end]]!=k)
+        media=e.get('media',[]); films=[m for m in media if m['type']=='video']; first=[yt(films[0]),hms(films[0]['start']),hms(films[0]['end'])] if films else ['','','']   # the first video has its own columns, the rest stand in Notes
         note=[e['note']] if e['note'] else []
-        note+=[f"Built on {l['from']}: {l['why']}" for l in b]+[f"Led to {l['to']}: {l['why']}" for l in a]+['Card: '+('done' if e['note'] and e['source'] else 'to do')]
-        rows.append(['24/12/2026',e['id'],e['title'],e['figures'],e['year'],e['scale'],name.get(k,'Trunk'),same(b,'from'),same(a,'to'),other(b,'from'),other(a,'to'),e['source'],'','','','Chirag J.','Draft','⏎'.join(note)])
+        note+=[f"Built on {l['from']}: {l['why']}" for l in b]+[f"Led to {l['to']}: {l['why']}" for l in a]+[f"Image: {m['caption']} | {m['credit']} | {m['link']}" for m in media if m['type']=='image']+[f"Video: {m['title']} | {yt(m)} | {hms(m['start'])} to {hms(m['end'])}" for m in films[1:]]+['Card: '+('done' if e['note'] and e['source'] else 'to do')]
+        rows.append(['24/12/2026',e['id'],e['title'],e['figures'],e['year'],e['scale'],name.get(k,'Trunk'),same(b,'from'),same(a,'to'),other(b,'from'),other(a,'to'),e['source'],*first,'Chirag J.','Draft','⏎'.join(note)])
 W='/home/claude/data/sheetsync'
 if not os.path.exists(W): subprocess.run(['git','-C','/home/claude/site','worktree','add','--orphan','-b','sheet-sync',W],check=True)
 csv.writer(open(W+'/draft.csv','w',encoding='utf-8',newline='')).writerows(rows)
