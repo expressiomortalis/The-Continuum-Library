@@ -1322,6 +1322,7 @@
           onAutoplayBlocked: playAnyway,
           onStateChange: (event) => {
             if (event.data === YT.PlayerState.ENDED) climbToTrunk();
+            if (event.data === YT.PlayerState.PLAYING && !videoOnScreen()) ytPlayer.pauseVideo();  // it started too late
           },
         } });
       };
@@ -1333,6 +1334,11 @@
     // Some browsers block sound even after a click (many phones do).
     // Then the video still starts by itself, silently, with a button to turn the sound on.
     function atVideo() { return Math.abs(window.scrollY - videoSection.offsetTop) < window.innerHeight / 4; }
+    // Is at least half of the video on the screen?
+    function videoOnScreen() {
+      const box = player.getBoundingClientRect();
+      return Math.min(box.bottom, window.innerHeight) - Math.max(box.top, 0) >= box.height / 2;
+    }
     function playAnyway() {
       const state = ytPlayer.getPlayerState?.();
       if (state === YT.PlayerState.PLAYING || !atVideo() || pausedBySpace) return;  // fine already, or visitor has moved on
@@ -1386,9 +1392,7 @@
       event.preventDefault();
       if (!card.open) document.activeElement?.blur();   // or the last button clicked would be pressed again
 
-      const box = player.getBoundingClientRect();
-      const seen = Math.min(box.bottom, window.innerHeight) - Math.max(box.top, 0);
-      const onScreen = !active && seen > box.height / 2;
+      const onScreen = !active && videoOnScreen();
       if (playing || onScreen) {
         if (event.repeat || !ytPlayer?.playVideo) return;                    // key held down, or video not ready
         pausedBySpace = playing;
@@ -1401,9 +1405,13 @@
         glideTo(target < homeX() - 5 && x <= homeX() + 5 ? 0 : Math.max(homeX(), target), 500);
       } else window.scrollBy({ top: -way * window.innerHeight * 0.85, behavior: noMotion ? "auto" : "smooth" });
     });
-    // After a click on the video, YouTube gets the keys. Take them back once the video leaves the screen.
-    new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting && document.activeElement === player) { player.blur(); window.focus(); }
+    // Scrolling away from the video pauses it at that point
+    new IntersectionObserver(() => {
+      if (videoOnScreen()) return;
+      const state = ytPlayer?.getPlayerState?.();
+      if (state === 1 || state === 3) ytPlayer.pauseVideo();
+      // after a click on the video, YouTube gets the keys: take them back
+      if (document.activeElement === player) { player.blur(); window.focus(); }
     }, { threshold: 0.5 }).observe(player);
 
     // Skip button on the sentence (or the Esc key): go straight to the video
