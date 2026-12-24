@@ -1286,8 +1286,7 @@
       if (sign) {
         const target = x + sign * active.sign * STEP * 1.5;
         glideTo(target < homeX() - 5 && x <= homeX() + 5 ? 0 : Math.max(homeX(), target), 350);
-      } else if (["Escape", "ArrowUp", "ArrowDown", "PageUp", "PageDown", " "].includes(event.key)) {
-        if (event.target.closest("button") && event.key === " ") return;
+      } else if (["Escape", "ArrowUp", "ArrowDown", "PageUp", "PageDown"].includes(event.key)) {
         glideTo(0);
       } else return;
       event.preventDefault();
@@ -1354,7 +1353,7 @@
     function atVideo() { return Math.abs(window.scrollY - videoSection.offsetTop) < window.innerHeight / 4; }
     function playAnyway() {
       const state = ytPlayer.getPlayerState?.();
-      if (state === YT.PlayerState.PLAYING || !atVideo()) return;            // fine already, or visitor has moved on
+      if (state === YT.PlayerState.PLAYING || !atVideo() || pausedBySpace) return;  // fine already, or visitor has moved on
       if (state === YT.PlayerState.BUFFERING) { setTimeout(playAnyway, 1500); return; }
       ytPlayer.mute();
       ytPlayer.playVideo();
@@ -1386,6 +1385,45 @@
       climbToTrunk();
     }
     document.getElementById("leave-video").addEventListener("click", leaveVideo);
+
+    // ============ SPACE BAR ============
+    // Video playing: pause it. Video on screen: play it. Otherwise: move towards the present
+    // (up the trunk, or further along a branch). Shift + space goes the other way.
+    let pausedBySpace = false;
+    let usingTab = false;         // is the visitor moving between buttons with the Tab key?
+    document.addEventListener("pointerdown", () => { usingTab = false; }, true);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Tab") usingTab = true;
+      if (event.key !== " " || event.ctrlKey || event.altKey || event.metaKey) return;
+      if (root.classList.contains("locked") || document.body.contains(opening)) return;
+      if (event.target.closest("input, textarea")) return;                   // typing a space
+      if (usingTab && event.target.closest("button, a, summary")) return;    // pressing the chosen button
+
+      const state = ytPlayer?.getPlayerState?.();
+      const playing = state === 1 || state === 3;                            // playing or loading
+      if (card.open && !playing) return;
+      event.preventDefault();
+      if (!card.open) document.activeElement?.blur();   // or the last button clicked would be pressed again
+
+      const box = player.getBoundingClientRect();
+      const seen = Math.min(box.bottom, window.innerHeight) - Math.max(box.top, 0);
+      const onScreen = !active && seen > box.height / 2;
+      if (playing || onScreen) {
+        if (event.repeat || !ytPlayer?.playVideo) return;                    // key held down, or video not ready
+        pausedBySpace = playing;
+        if (playing) ytPlayer.pauseVideo(); else ytPlayer.playVideo();
+        return;
+      }
+      const way = event.shiftKey ? -1 : 1;
+      if (active) {
+        const target = x + way * root.clientWidth * 0.8;
+        glideTo(target < homeX() - 5 && x <= homeX() + 5 ? 0 : Math.max(homeX(), target), 500);
+      } else window.scrollBy({ top: -way * window.innerHeight * 0.85, behavior: noMotion ? "auto" : "smooth" });
+    });
+    // After a click on the video, YouTube gets the keys. Take them back once the video leaves the screen.
+    new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting && document.activeElement === player) { player.blur(); window.focus(); }
+    }, { threshold: 0.5 }).observe(player);
 
     // Skip button on the sentence (or the Esc key): go straight to the video
     const skipBtn = document.getElementById("skip");
