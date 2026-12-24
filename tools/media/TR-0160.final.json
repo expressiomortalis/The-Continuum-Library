@@ -1,0 +1,50 @@
+{
+ "images": [
+  {
+   "commons": "LD 350-1 mandible.jpg",
+   "w": 2484,
+   "crop": [
+    0.07,
+    0.02,
+    0.93,
+    0.46
+   ],
+   "caption": "The real Ledi-Geraru jaw (LD 350-1), about 2.8 million years old, seen from the side",
+   "credit": "Brian Villmoare, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Resti di homo habilis, da 2,4 a 2,3 milioni di anni fa 01.jpg",
+   "w": 2964,
+   "caption": "Later fossils labelled Homo habilis, about 2.3–2.4 million years old: upper jaw and teeth, National Museum of Ethiopia",
+   "credit": "Sailko, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Fonds Raymonde Bonnefille - Ethiopie, Afar - Mission 1968 - Nappe alluviale vers Ledi (MédiHAL 5347657).jpg",
+   "w": 2485,
+   "crop": [
+    0.0,
+    0.21,
+    1.0,
+    0.61
+   ],
+   "caption": "Dry land near Ledi in Ethiopia's Afar region, where the jaw was later found. Photo from 1968",
+   "credit": "Raymonde Bonnefille, Wikimedia Commons, Licence Ouverte 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_ANNQKKwWGk",
+   "title": "Who belongs to our genus, Homo?",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 742
+  },
+  {
+   "id": "pk_ElWVbwU0",
+   "title": "The 2025 find of more early Homo fossils",
+   "credit": "Arizona PBS on YouTube",
+   "start": 0,
+   "end": 379
+  }
+ ]
+}
