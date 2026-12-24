@@ -1,0 +1,1831 @@
+TR-0100 | Habitual upright walking in hominins |  | 4.2 Million years ago
+TR-0130 | Earliest known stone tools |  | 3.3 Million years ago
+TR-0160 | Appearance of the genus Homo |  | 2.8 Million years ago
+TR-0190 | Oldowan stone toolmaking |  | 2.6 Million years ago
+TR-0220 | Early humans spread beyond Africa |  | 1.8 Million years ago
+TR-0250 | Acheulean hand axes appear |  | 1.76 Million years ago
+TR-0280 | Early controlled use of fire |  | 1 Million years ago
+TR-0310 | Earliest evidence of cooked fish |  | 780 Thousand years ago
+TR-0340 | Oldest known shaped wooden structure |  | 476 Thousand years ago
+TR-0370 | Earliest known deliberate fire-making |  | 400 Thousand years ago
+TR-0400 | Emergence of Homo sapiens |  | 315 Thousand years ago
+TR-0430 | Prepared-core stone toolmaking |  | 300 Thousand years ago
+TR-0460 | Long-distance exchange of stone materials |  | 300 Thousand years ago
+TR-0490 | Tar glue for hafting tools |  | 200 Thousand years ago
+TR-0520 | Clothing comes into regular use |  | 170 Thousand years ago
+TR-0550 | Shell beads worn as ornaments |  | 142 Thousand years ago
+TR-0580 | Capacity for spoken language emerges |  | 135 Thousand years ago
+TR-0610 | Deliberate burial of the dead |  | 100 Thousand years ago
+TR-0640 | Ochre paint-making workshop |  | 100 Thousand years ago
+TR-0670 | Engraved geometric patterns on ochre |  | 77 Thousand years ago
+TR-0700 | Early bow and arrow hunting |  | 64 Thousand years ago
+TR-0730 | Oldest known figurative cave painting |  | 51.2 Thousand years ago
+TR-0760 | Sea crossings to Australia |  | 50 Thousand years ago
+TR-0790 | Notched bones for possible tallying |  | 43 Thousand years ago
+TR-0820 | Bone and ivory flutes |  | 40 Thousand years ago
+TR-0850 | Carved ivory figurines |  | 40 Thousand years ago
+TR-0880 | Eyed needles for sewn clothing |  | 40 Thousand years ago
+TR-0910 | Spun and dyed plant fibres |  | 30 Thousand years ago
+TR-0940 | Fired clay figurines |  | 29 Thousand years ago
+TR-0970 | Gathering and grinding wild cereals |  | 23 Thousand years ago
+TR-1000 | Spear-throwers extend hunting range |  | 22 Thousand years ago
+TR-1030 | Grouped tally marks on bone |  | 20 Thousand years ago
+TR-1060 | First pottery vessels |  | 20 Thousand years ago
+TR-1090 | Domestication of the dog |  | 15.8 Thousand years ago
+TR-1120 | First settled Natufian villages |  | 14.6 Thousand years ago
+TR-1150 | Earliest known bread |  | 14.4 Thousand years ago
+TR-1180 | Monumental stone enclosures at Göbekli Tepe |  | 9600 BCE
+TR-1210 | Purpose-built granaries store grain |  | 9300 BCE
+TR-1240 | Domestication of wheat and barley |  | 8500 BCE
+TR-1270 | Domestication of sheep and goats |  | 8500 BCE
+TR-1300 | Stone wall and tower of Jericho |  | 8000 BCE
+TR-1330 | Clay tokens for counting goods |  | 8000 BCE
+TR-1360 | Oldest known dugout canoe |  | 8000 BCE
+TR-1390 | Hammering of native copper |  | 8000 BCE
+TR-1420 | Dense farming settlement at Çatalhöyük |  | 7400 BCE
+TR-1450 | Domestication of rice |  | 7000 BCE
+TR-1480 | Domestication of maize |  | 7000 BCE
+TR-1510 | Early woven textiles |  | 6700 BCE
+TR-1540 | Earliest known grape wine |  | 6000 BCE
+TR-1570 | Early salt production from brine |  | 6000 BCE
+TR-1600 | Early irrigation canals |  | 5500 BCE
+TR-1630 | Smelting of copper from ore |  | 5000 BCE
+TR-1660 | Ploughing with animal power |  | 5000 BCE
+TR-1690 | Solar alignment of the Goseck circle |  | 4900 BCE
+TR-1720 | Earliest known worked gold |  | 4600 BCE
+TR-1750 | Potter's wheel comes into use |  | 4000 BCE
+TR-1780 | Engineered timber trackway across wetland |  | 3807 BCE
+TR-1810 | Early horse keeping and milking |  | 3500 BCE
+TR-1840 | Wheeled vehicles appear |  | 3500 BCE
+TR-1870 | Sailing boats on the Nile |  | 3300 BCE
+TR-1900 | Bronze alloying begins |  | 3300 BCE
+TR-1930 | Number signs on clay tablets |  | 3300 BCE
+TR-1960 | Growth of Uruk into a city |  | 3200 BCE
+TR-1990 | Proto-cuneiform writing in Mesopotamia |  | 3200 BCE
+TR-2020 | Egyptian hieroglyphic writing |  | 3200 BCE
+TR-2050 | Unification of Egypt into one state | Narmer | 3100 BCE
+TR-2080 | Base-60 counting in Sumer |  | 3000 BCE
+TR-2110 | Papyrus made as writing material |  | 2900 BCE
+TR-2140 | Planned Indus cities with drainage |  | 2600 BCE
+TR-2170 | Standardised Indus weights |  | 2600 BCE
+TR-2200 | Building of the Great Pyramid | Khufu, Hemiunu | 2560 BCE
+TR-2230 | Raising of Stonehenge's great stones |  | 2500 BCE
+TR-2260 | Schools train scribes in Mesopotamia |  | 2500 BCE
+TR-2290 | Egyptian 365-day civil calendar |  | 2450 BCE
+TR-2320 | Rise of the Akkadian Empire | Sargon of Akkad | 2334 BCE
+TR-2350 | First author known by name | Enheduanna | 2300 BCE
+TR-2380 | Earliest surviving written law code | Ur-Nammu | 2100 BCE
+TR-2410 | Babylonian place-value numerals |  | 2000 BCE
+TR-2440 | Early alphabetic writing in Sinai |  | 1840 BCE
+TR-2470 | Babylonian tablet of Pythagorean triples |  | 1800 BCE
+TR-2500 | Law code inscribed in Babylon | Hammurabi | 1755 BCE
+TR-2530 | Surgical cases recorded on papyrus |  | 1600 BCE
+TR-2560 | Egyptian mathematical problems on papyrus | Ahmes | 1550 BCE
+TR-2590 | Shadow clocks divide the day |  | 1500 BCE
+TR-2620 | Chinese oracle bone script |  | 1250 BCE
+TR-2650 | Iron begins to replace bronze |  | 1200 BCE
+TR-2680 | Phoenician alphabet spreads |  | 1100 BCE
+TR-2710 | Greek alphabet adds vowels |  | 800 BCE
+TR-2740 | First coins minted in Lydia | Alyattes of Lydia | 625 BCE
+TR-2770 | Natural explanations of the world | Thales of Miletus | 585 BCE
+TR-2800 | Democracy established in Athens | Cleisthenes | 508 BCE
+TR-2830 | Hippocratic medicine seeks natural causes | Hippocrates | 400 BCE
+TR-2860 | Systematic grammar of Sanskrit | Pāṇini | 400 BCE
+TR-2890 | Founding of the Academy | Plato | 387 BCE
+TR-2920 | Formal logic set out in writing | Aristotle | 350 BCE
+TR-2950 | Geometry organised from axioms | Euclid | 300 BCE
+TR-2980 | Founding of the Library of Alexandria | Ptolemy I Soter, Demetrius of Phalerum | 295 BCE
+TR-3010 | Measurement of Earth's circumference | Eratosthenes | 240 BCE
+TR-3040 | Silk Road trade routes open | Zhang Qian | 130 BCE
+TR-3070 | Papermaking process reported in China | Cai Lun | 105 CE
+TR-3100 | Mathematical model of the heavens | Claudius Ptolemy | 150 CE
+TR-3130 | Rules for zero as a number | Brahmagupta | 628 CE
+TR-3160 | Algebra set out as a subject | Muhammad ibn Musa al-Khwarizmi | 820 CE
+TR-3190 | Oldest dated printed book | Wang Jie | 868 CE
+TR-3220 | Experimental study of light and vision | Ibn al-Haytham | 1021 CE
+TR-3250 | Invention of movable type | Bi Sheng | 1041 CE
+TR-3280 | Hindu-Arabic numerals popularised in Europe | Leonardo of Pisa | 1202 CE
+TR-3310 | Movable-type printing press in Europe | Johannes Gutenberg | 1450 CE
+MATH-1000 | Altar geometry recorded in Sulbasutras | Baudhayana | 800 BCE
+MATH-1030 | Paradoxes of motion and infinity | Zeno of Elea | 450 BCE
+MATH-1060 | Discovery of incommensurable lengths | Hippasus of Metapontum | 430 BCE
+MATH-1090 | General theory of proportion | Eudoxus of Cnidus | 370 BCE
+MATH-1120 | Areas, volumes and bounds for pi | Archimedes | 250 BCE
+MATH-1150 | Sieve finds prime numbers | Eratosthenes | 200 BCE
+MATH-1180 | Systematic study of conic sections | Apollonius of Perga | 200 BCE
+MATH-1210 | First known table of chords | Hipparchus | 140 BCE
+MATH-1240 | Chinese handbook of practical mathematics |  | 100 BCE
+MATH-1270 | Equations solved with abbreviated symbols | Diophantus of Alexandria | 250 CE
+MATH-1300 | Remainder problems solved in China | Sun Zi | 400 CE
+MATH-1330 | Pi found to seven decimal places | Zu Chongzhi | 480 CE
+MATH-1360 | Table of sines in India | Aryabhata | 499 CE
+MATH-1390 | Cubic equations solved with conic sections | Omar Khayyam | 1070 CE
+MATH-1420 | Cyclic method for whole-number quadratic equations | Bhaskara II | 1150 CE
+MATH-1450 | Triangle of number patterns recorded | Yang Hui, Jia Xian | 1261 CE
+MATH-1480 | Infinite series for trigonometric functions | Madhava of Sangamagrama | 1400 CE
+MATH-1510 | Pi calculated to sixteen decimals | Jamshid al-Kashi | 1424 CE
+MATH-1540 | General solutions of cubics and quartics | Gerolamo Cardano, Niccolò Tartaglia, Lodovico Ferrari, Scipione del Ferro | 1545 CE
+MATH-1570 | Rules for calculating with complex numbers | Rafael Bombelli | 1572 CE
+MATH-1600 | Decimal fractions explained for everyday use | Simon Stevin | 1585 CE
+MATH-1630 | Letters used for knowns and unknowns | François Viète | 1591 CE
+MATH-1660 | Invention of logarithms | John Napier | 1614 CE
+MATH-1690 | Claim about sums of higher powers | Pierre de Fermat | 1630 CE
+MATH-1720 | Coordinate geometry joins algebra and geometry | René Descartes | 1637 CE
+MATH-1750 | Projective geometry begins | Girard Desargues | 1639 CE
+MATH-1780 | Mathematical theory of probability begins | Blaise Pascal, Pierre de Fermat | 1654 CE
+MATH-1810 | First general method of calculus | Isaac Newton | 1666 CE
+MATH-1840 | Determinants studied in Japan | Seki Takakazu | 1683 CE
+MATH-1870 | First published account of differential calculus | Gottfried Wilhelm Leibniz | 1684 CE
+MATH-1900 | First law of large numbers | Jacob Bernoulli | 1713 CE
+MATH-1930 | General rule for writing functions as series | Brook Taylor | 1715 CE
+MATH-1960 | Königsberg bridges problem solved | Leonhard Euler | 1736 CE
+MATH-1990 | Claim that even numbers are two primes added | Christian Goldbach, Leonhard Euler | 1742 CE
+MATH-2020 | Analysis rebuilt around functions | Leonhard Euler | 1748 CE
+MATH-2050 | Probability of causes from evidence | Thomas Bayes, Richard Price | 1764 CE
+MATH-2080 | Proof that every polynomial has roots | Carl Friedrich Gauss | 1799 CE
+MATH-2110 | Modern number theory set out | Carl Friedrich Gauss | 1801 CE
+MATH-2140 | Method of least squares published | Adrien-Marie Legendre | 1805 CE
+MATH-2170 | Functions expressed as trigonometric series | Joseph Fourier | 1807 CE
+MATH-2200 | Bell curve used for errors | Carl Friedrich Gauss | 1809 CE
+MATH-2230 | Analytical theory of probability published | Pierre-Simon Laplace | 1812 CE
+MATH-2260 | Calculus given a rigorous foundation | Augustin-Louis Cauchy | 1821 CE
+MATH-2290 | Quintic equations proved unsolvable by radicals | Niels Henrik Abel | 1824 CE
+MATH-2320 | First published non-Euclidean geometry | Nikolai Lobachevsky | 1829 CE
+MATH-2350 | Groups used to study equations | Évariste Galois | 1832 CE
+MATH-2380 | Discovery of quaternions | William Rowan Hamilton | 1843 CE
+MATH-2410 | Logic written as algebra | George Boole | 1854 CE
+MATH-2440 | Geometry extended to curved spaces | Bernhard Riemann | 1854 CE
+MATH-2470 | Matrices treated as algebraic objects | Arthur Cayley | 1858 CE
+MATH-2500 | One-sided surface described | Johann Benedict Listing, August Ferdinand Möbius | 1858 CE
+MATH-2530 | Hypothesis linking primes and zeta function | Bernhard Riemann | 1859 CE
+MATH-2560 | Real numbers defined by cuts | Richard Dedekind | 1872 CE
+MATH-2590 | Continuous curve with no smooth point | Karl Weierstrass | 1872 CE
+MATH-2620 | Geometry organised by symmetry | Felix Klein | 1872 CE
+MATH-2650 | Continuous symmetry groups studied | Sophus Lie | 1873 CE
+MATH-2680 | Proof that some infinities are larger | Georg Cantor | 1874 CE
+MATH-2710 | Modern predicate logic introduced | Gottlob Frege | 1879 CE
+MATH-2740 | Diagrams show relations between sets | John Venn | 1880 CE
+MATH-2770 | Axioms for the natural numbers | Giuseppe Peano | 1889 CE
+MATH-2800 | Foundations of algebraic topology | Henri Poincaré | 1895 CE
+MATH-2830 | Proof of the prime number theorem | Jacques Hadamard, Charles-Jean de la Vallée Poussin | 1896 CE
+MATH-2860 | Problems set for the new century | David Hilbert | 1900 CE
+MATH-2890 | Paradox found in naive set theory | Bertrand Russell | 1901 CE
+MATH-2920 | New theory of integration | Henri Lebesgue | 1902 CE
+MATH-2950 | First axioms for set theory | Ernst Zermelo | 1908 CE
+MATH-2980 | Work of Ramanujan reaches Cambridge | Srinivasa Ramanujan, G. H. Hardy | 1913 CE
+MATH-3010 | Symmetry linked to conservation laws | Emmy Noether | 1918 CE
+MATH-3040 | Abstract theory of rings and ideals | Emmy Noether | 1921 CE
+MATH-3070 | Guide to statistical tests for researchers | Ronald Fisher | 1925 CE
+MATH-3100 | Discovery of the incompleteness theorems | Kurt Gödel | 1931 CE
+MATH-3130 | Axioms for probability | Andrey Kolmogorov | 1933 CE
+MATH-3160 | Computability defined by an abstract machine | Alan Turing | 1936 CE
+MATH-3190 | Theory of games founded | John von Neumann, Oskar Morgenstern | 1944 CE
+MATH-3220 | Linear programming method invented | George Dantzig | 1947 CE
+MATH-3250 | Mathematical theory of information | Claude Shannon | 1948 CE
+MATH-3280 | Balance point proved for every finite game | John Nash | 1950 CE
+MATH-3310 | Algebraic geometry rebuilt on schemes | Alexander Grothendieck | 1960 CE
+MATH-3340 | Continuum hypothesis shown to be independent | Paul Cohen | 1963 CE
+MATH-3370 | Deterministic chaos in weather equations | Edward Lorenz | 1963 CE
+MATH-3400 | Bridges proposed between number and symmetry | Robert Langlands | 1967 CE
+MATH-3430 | Fractals named and studied | Benoit Mandelbrot | 1975 CE
+MATH-3460 | Four colour theorem proved by computer | Kenneth Appel, Wolfgang Haken | 1976 CE
+MATH-3490 | Proof of Fermat's Last Theorem | Andrew Wiles, Richard Taylor | 1994 CE
+MATH-3520 | Proof of the Poincaré conjecture | Grigori Perelman | 2003 CE
+MATH-3550 | Classification of finite simple groups completed |  | 2004 CE
+MATH-3580 | Bounded gaps between primes proved | Yitang Zhang | 2013 CE
+MATH-3610 | First woman awarded Fields Medal | Maryam Mirzakhani | 2014 CE
+MATH-3640 | Eight-dimensional sphere packing solved | Maryna Viazovska | 2016 CE
+MATH-3670 | Single shape tiles without repeating | David Smith, Joseph Samuel Myers, Craig S. Kaplan, Chaim Goodman-Strauss | 2023 CE
+BIO-1000 | First systematic study of animals | Aristotle | 350 BCE
+BIO-1030 | First systematic study of plants | Theophrastus | 300 BCE
+BIO-1060 | Anatomy built from animal dissection | Galen | 170 CE
+BIO-1090 | Animals described in Book of Animals | Al-Jahiz | 847 CE
+BIO-1120 | Blood's passage through the lungs described | Ibn al-Nafis | 1242 CE
+BIO-1150 | Human anatomy based on direct dissection | Andreas Vesalius | 1543 CE
+BIO-1180 | Circulation of the blood demonstrated | William Harvey | 1628 CE
+BIO-1210 | Capillaries seen under the microscope | Marcello Malpighi | 1661 CE
+BIO-1240 | Discovery of the cell | Robert Hooke | 1665 CE
+BIO-1270 | Experiment against maggots arising from meat | Francesco Redi | 1668 CE
+BIO-1300 | Discovery of microscopic life | Antonie van Leeuwenhoek | 1674 CE
+BIO-1330 | Plants shown to reproduce sexually | Rudolf Jakob Camerarius | 1694 CE
+BIO-1360 | Modern classification of living things | Carl Linnaeus | 1735 CE
+BIO-1390 | Plants shown to need light | Jan Ingenhousz | 1779 CE
+BIO-1420 | First tested vaccine against smallpox | Edward Jenner | 1796 CE
+BIO-1450 | Extinction established as a fact | Georges Cuvier | 1796 CE
+BIO-1480 | Plant life mapped by height and climate | Alexander von Humboldt, Aimé Bonpland | 1807 CE
+BIO-1510 | First full theory of evolution | Jean-Baptiste Lamarck | 1809 CE
+BIO-1540 | Mammal egg discovered | Karl Ernst von Baer | 1827 CE
+BIO-1570 | Nucleus named as part of cells | Robert Brown | 1831 CE
+BIO-1600 | Cells recognised as units of life | Matthias Schleiden, Theodor Schwann | 1839 CE
+BIO-1630 | Cells shown to come from cells | Rudolf Virchow, Robert Remak | 1855 CE
+BIO-1660 | Theory of evolution by natural selection | Charles Darwin, Alfred Russel Wallace | 1859 CE
+BIO-1690 | Spontaneous generation of microbes disproved | Louis Pasteur | 1861 CE
+BIO-1720 | Laws of inheritance found in peas | Gregor Mendel | 1865 CE
+BIO-1750 | Ecology named as a science | Ernst Haeckel | 1866 CE
+BIO-1780 | First isolation of DNA | Friedrich Miescher | 1869 CE
+BIO-1810 | Nerve cells made visible by staining | Camillo Golgi | 1873 CE
+BIO-1840 | One germ linked to one disease | Robert Koch | 1876 CE
+BIO-1870 | Division of chromosomes in cells described | Walther Flemming | 1882 CE
+BIO-1900 | Neurons shown to be separate cells | Santiago Ramón y Cajal | 1888 CE
+BIO-1930 | Germ cells separated from body cells | August Weismann | 1892 CE
+BIO-1960 | Discovery of viruses | Dmitri Ivanovsky, Martinus Beijerinck | 1898 CE
+BIO-1990 | Rediscovery of Mendel's laws | Hugo de Vries, Carl Correns | 1900 CE
+BIO-2020 | Discovery of human blood groups | Karl Landsteiner | 1901 CE
+BIO-2050 | Chromosomes proposed as carriers of heredity | Walter Sutton, Theodor Boveri | 1902 CE
+BIO-2080 | First hormone discovered | William Bayliss, Ernest Starling | 1902 CE
+BIO-2110 | Gene named | Wilhelm Johannsen | 1909 CE
+BIO-2140 | Gene located on a chromosome | Thomas Hunt Morgan | 1910 CE
+BIO-2170 | Need for vitamins in food shown | Frederick Gowland Hopkins, Christiaan Eijkman | 1912 CE
+BIO-2200 | First genetic map made | Alfred Sturtevant | 1913 CE
+BIO-2230 | Isolation of insulin | Frederick Banting, Charles Best, John Macleod, James Collip | 1921 CE
+BIO-2260 | Nerves shown to signal with chemicals | Otto Loewi | 1921 CE
+BIO-2290 | Embryo's organising centre found | Hans Spemann, Hilde Mangold | 1924 CE
+BIO-2320 | Discovery of penicillin | Alexander Fleming | 1928 CE
+BIO-2350 | Heritable change passed between bacteria | Frederick Griffith | 1928 CE
+BIO-2380 | Invention of the electron microscope | Ernst Ruska, Max Knoll | 1931 CE
+BIO-2410 | Goslings shown to imprint | Konrad Lorenz | 1935 CE
+BIO-2440 | Ecosystem named | Arthur Tansley | 1935 CE
+BIO-2470 | Citric acid cycle worked out | Hans Krebs, William Johnson | 1937 CE
+BIO-2500 | Genetics and natural selection joined | Theodosius Dobzhansky | 1937 CE
+BIO-2530 | Genes shown to direct enzymes | George Beadle, Edward Tatum | 1941 CE
+BIO-2560 | DNA identified as genetic material | Oswald Avery, Colin MacLeod, Maclyn McCarty | 1944 CE
+BIO-2590 | Honeybee dance language decoded | Karl von Frisch | 1945 CE
+BIO-2620 | Bacteria found to exchange genes | Joshua Lederberg, Edward Tatum | 1946 CE
+BIO-2650 | Matching base ratios found in DNA | Erwin Chargaff | 1950 CE
+BIO-2680 | Path of carbon in photosynthesis traced | Melvin Calvin, Andrew Benson, James Bassham | 1950 CE
+BIO-2710 | Jumping genes found in maize | Barbara McClintock | 1950 CE
+BIO-2740 | Phage experiment confirms role of DNA | Alfred Hershey, Martha Chase | 1952 CE
+BIO-2770 | Nerve impulse explained by ion flows | Alan Hodgkin, Andrew Huxley | 1952 CE
+BIO-2800 | Amino acids made from simple gases | Stanley Miller, Harold Urey | 1953 CE
+BIO-2830 | Double helix structure of DNA | James Watson, Francis Crick, Rosalind Franklin, Maurice Wilkins | 1953 CE
+BIO-2860 | Order of parts in insulin found | Frederick Sanger | 1955 CE
+BIO-2890 | Flow of information in cells proposed | Francis Crick | 1958 CE
+BIO-2920 | DNA copying shown to be semiconservative | Matthew Meselson, Franklin Stahl | 1958 CE
+BIO-2950 | First protein structure seen | John Kendrew | 1958 CE
+BIO-2980 | Wild chimpanzees seen making tools | Jane Goodall | 1960 CE
+BIO-3010 | Genes shown to be switched | François Jacob, Jacques Monod | 1961 CE
+BIO-3040 | Proton gradients shown to power cells | Peter Mitchell | 1961 CE
+BIO-3070 | Silent Spring warns about pesticides | Rachel Carson | 1962 CE
+BIO-3100 | Kin selection explains animal altruism | W. D. Hamilton | 1964 CE
+BIO-3130 | Genetic code fully read | Marshall Nirenberg, Har Gobind Khorana, Heinrich Matthaei | 1966 CE
+BIO-3160 | Mitochondria traced to ancient bacteria | Lynn Margulis | 1967 CE
+BIO-3175 | New wheat varieties multiply harvests | Norman Borlaug | 1968 CE
+BIO-3190 | Enzymes that cut DNA at sites | Hamilton Smith, Werner Arber, Daniel Nathans | 1970 CE
+BIO-3220 | Virus copies RNA into DNA | Howard Temin, David Baltimore | 1970 CE
+BIO-3250 | First recombinant DNA molecules made | Paul Berg | 1972 CE
+BIO-3280 | Evolution in bursts proposed | Niles Eldredge, Stephen Jay Gould | 1972 CE
+BIO-3310 | Method for making monoclonal antibodies | Georges Köhler, César Milstein | 1975 CE
+BIO-3340 | Cancer genes traced to normal genes | J. Michael Bishop, Harold Varmus, Dominique Stehelin | 1976 CE
+BIO-3370 | Fast method for sequencing DNA | Frederick Sanger | 1977 CE
+BIO-3400 | Archaea recognised as separate group | Carl Woese, George Fox | 1977 CE
+BIO-3430 | Life found at deep-sea vents | Robert Ballard, John Corliss | 1977 CE
+BIO-3460 | Genes found to be split | Phillip Sharp, Richard Roberts | 1977 CE
+BIO-3490 | Genes controlling body plan identified | Christiane Nüsslein-Volhard, Eric Wieschaus | 1980 CE
+BIO-3520 | RNA found to act as enzyme | Thomas Cech, Sidney Altman | 1982 CE
+BIO-3550 | Polymerase chain reaction invented | Kary Mullis | 1983 CE
+BIO-3580 | Telomerase enzyme discovered | Elizabeth Blackburn, Carol Greider | 1984 CE
+BIO-3610 | DNA fingerprinting invented | Alec Jeffreys | 1984 CE
+BIO-3640 | Green fluorescent protein lights up cells | Martin Chalfie, Osamu Shimomura, Roger Tsien | 1994 CE
+BIO-3670 | First bacterium genome sequenced | Craig Venter, Hamilton Smith | 1995 CE
+BIO-3700 | First mammal cloned from adult cell | Ian Wilmut, Keith Campbell | 1996 CE
+BIO-3730 | RNA interference discovered | Andrew Fire, Craig Mello | 1998 CE
+BIO-3760 | Human embryonic stem cells grown | James Thomson | 1998 CE
+BIO-3790 | First drafts of human genome published | International Human Genome Sequencing Consortium, Celera Genomics | 2001 CE
+BIO-3820 | Adult cells reprogrammed to stem cells | Shinya Yamanaka | 2006 CE
+BIO-3850 | Fossil links fish and land animals | Neil Shubin, Ted Daeschler, Farish Jenkins | 2006 CE
+BIO-3880 | Neanderthal genome sequenced | Svante Pääbo | 2010 CE
+BIO-3910 | CRISPR turned into gene-editing tool | Emmanuelle Charpentier, Jennifer Doudna | 2012 CE
+BIO-3940 | Protein structures predicted with AI | DeepMind, Demis Hassabis, John Jumper | 2020 CE
+BIO-3970 | Human genome completed without gaps | Telomere-to-Telomere Consortium | 2022 CE
+PHY-1000 | Law of buoyancy | Archimedes | 250 BCE
+PHY-1030 | Bending of light worked out in Baghdad | Ibn Sahl | 984 CE
+PHY-1060 | Motion shown with graphs | Nicole Oresme | 1350 CE
+PHY-1090 | Sun placed at the centre | Nicolaus Copernicus | 1543 CE
+PHY-1120 | Earth described as a giant magnet | William Gilbert | 1600 CE
+PHY-1150 | Planets shown to follow elliptical orbits | Johannes Kepler | 1609 CE
+PHY-1180 | Moons of Jupiter seen by telescope | Galileo Galilei | 1610 CE
+PHY-1210 | Orbit times linked to distance | Johannes Kepler | 1619 CE
+PHY-1240 | Law of refraction worked out | Willebrord Snell | 1621 CE
+PHY-1270 | Law of falling bodies | Galileo Galilei | 1638 CE
+PHY-1300 | Air pressure measured with a barometer | Evangelista Torricelli | 1643 CE
+PHY-1330 | White light split into colours | Isaac Newton | 1672 CE
+PHY-1360 | Speed of light first estimated | Ole Rømer | 1676 CE
+PHY-1390 | Laws of motion and universal gravitation | Isaac Newton | 1687 CE
+PHY-1420 | Wave theory of light published | Christiaan Huygens | 1690 CE
+PHY-1450 | Pressure and speed linked in fluids | Daniel Bernoulli | 1738 CE
+PHY-1480 | Lightning shown to be electricity | Benjamin Franklin | 1752 CE
+PHY-1510 | Law of electric force measured | Charles-Augustin de Coulomb | 1785 CE
+PHY-1540 | Density of the Earth measured | Henry Cavendish | 1798 CE
+PHY-1570 | Friction suggests heat is motion | Benjamin Thompson | 1798 CE
+PHY-1600 | First electric battery | Alessandro Volta | 1800 CE
+PHY-1630 | Invisible infrared light discovered | William Herschel | 1800 CE
+PHY-1660 | Interference shows light behaves as waves | Thomas Young | 1801 CE
+PHY-1690 | Mathematical wave theory of light | Augustin-Jean Fresnel | 1818 CE
+PHY-1720 | Electric current found to deflect compass | Hans Christian Ørsted | 1820 CE
+PHY-1750 | Limit on the efficiency of engines | Sadi Carnot | 1824 CE
+PHY-1780 | Mathematical theory of electric currents' forces | André-Marie Ampère | 1826 CE
+PHY-1810 | Voltage, current and resistance linked | Georg Ohm | 1827 CE
+PHY-1840 | Discovery of electromagnetic induction | Michael Faraday | 1831 CE
+PHY-1870 | Pitch and colour change with motion | Christian Doppler | 1842 CE
+PHY-1900 | Conservation of energy stated generally | Hermann von Helmholtz, James Prescott Joule, Julius Robert von Mayer | 1847 CE
+PHY-1930 | Absolute temperature scale proposed | William Thomson | 1848 CE
+PHY-1960 | Speed of light measured on Earth | Hippolyte Fizeau | 1849 CE
+PHY-1990 | Second law of thermodynamics | Rudolf Clausius, William Thomson | 1850 CE
+PHY-2020 | Earth's spin shown with a pendulum | Léon Foucault | 1851 CE
+PHY-2050 | Light explained as electromagnetic wave | James Clerk Maxwell | 1865 CE
+PHY-2080 | Entropy explained by counting arrangements | Ludwig Boltzmann | 1877 CE
+PHY-2110 | Search for the ether finds nothing | Albert Michelson, Edward Morley | 1887 CE
+PHY-2140 | Radio waves produced and detected | Heinrich Hertz | 1888 CE
+PHY-2170 | Discovery of X-rays | Wilhelm Conrad Röntgen | 1895 CE
+PHY-2200 | Discovery of radioactivity | Henri Becquerel | 1896 CE
+PHY-2230 | Discovery of the electron | Joseph John Thomson | 1897 CE
+PHY-2260 | Energy found to come in packets | Max Planck | 1900 CE
+PHY-2290 | Light treated as particles | Albert Einstein | 1905 CE
+PHY-2320 | Special theory of relativity | Albert Einstein | 1905 CE
+PHY-2350 | Jiggling grains prove atoms are real | Albert Einstein, Jean Perrin | 1908 CE
+PHY-2380 | Charge of the electron measured | Robert Millikan, Harvey Fletcher | 1909 CE
+PHY-2410 | Discovery of superconductivity | Heike Kamerlingh Onnes | 1911 CE
+PHY-2440 | Atomic nucleus discovered | Ernest Rutherford, Hans Geiger, Ernest Marsden | 1911 CE
+PHY-2470 | Cosmic rays discovered | Victor Hess | 1912 CE
+PHY-2500 | Crystals shown to diffract X-rays | Max von Laue, Walter Friedrich, Paul Knipping, William Lawrence Bragg | 1912 CE
+PHY-2530 | Quantum model of the atom | Niels Bohr | 1913 CE
+PHY-2560 | General theory of relativity | Albert Einstein | 1915 CE
+PHY-2590 | Eclipse confirms bending of starlight | Arthur Eddington, Frank Dyson | 1919 CE
+PHY-2620 | Nitrogen nucleus broken apart | Ernest Rutherford | 1919 CE
+PHY-2650 | Atoms found to line up in set directions | Otto Stern, Walther Gerlach | 1922 CE
+PHY-2680 | X-rays shown to bounce like particles | Arthur Compton | 1923 CE
+PHY-2710 | Particles proposed to behave as waves | Louis de Broglie | 1924 CE
+PHY-2740 | Quantum statistics of identical particles | Satyendra Nath Bose | 1924 CE
+PHY-2770 | Exclusion principle for electrons | Wolfgang Pauli | 1925 CE
+PHY-2800 | First complete form of quantum mechanics | Werner Heisenberg, Max Born, Pascual Jordan | 1925 CE
+PHY-2830 | Wave equation for quantum mechanics | Erwin Schrödinger | 1926 CE
+PHY-2860 | Uncertainty principle | Werner Heisenberg | 1927 CE
+PHY-2890 | Relativistic equation for the electron | Paul Dirac | 1928 CE
+PHY-2920 | Scattered light found to change colour | C. V. Raman, K. S. Krishnan | 1928 CE
+PHY-2950 | Distant galaxies found to be receding | Edwin Hubble, Milton Humason, Georges Lemaître | 1929 CE
+PHY-2980 | First cyclotron speeds up particles | Ernest Lawrence, M. Stanley Livingston | 1931 CE
+PHY-3010 | Discovery of the neutron | James Chadwick | 1932 CE
+PHY-3040 | Discovery of the positron | Carl David Anderson | 1932 CE
+PHY-3070 | Cat paradox questions quantum theory | Erwin Schrödinger | 1935 CE
+PHY-3100 | Particle proposed to bind the nucleus | Hideki Yukawa | 1935 CE
+PHY-3130 | Discovery of nuclear fission | Otto Hahn, Fritz Strassmann, Lise Meitner, Otto Robert Frisch | 1938 CE
+PHY-3160 | First controlled nuclear chain reaction | Enrico Fermi | 1942 CE
+PHY-3190 | First nuclear weapon tested | J. Robert Oppenheimer | 1945 CE
+PHY-3220 | Invention of the transistor | John Bardeen, Walter Brattain, William Shockley | 1947 CE
+PHY-3250 | Quantum theory of light and matter | Richard Feynman, Julian Schwinger, Sin-Itiro Tomonaga | 1948 CE
+PHY-3280 | Neutrino detected | Clyde Cowan, Frederick Reines | 1956 CE
+PHY-3310 | Mirror symmetry broken in weak force | Tsung-Dao Lee, Chen Ning Yang, Chien-Shiung Wu | 1957 CE
+PHY-3340 | Superconductivity explained | John Bardeen, Leon Cooper, John Robert Schrieffer | 1957 CE
+PHY-3370 | First working laser | Theodore Maiman | 1960 CE
+PHY-3400 | Quarks proposed as building blocks | Murray Gell-Mann, George Zweig | 1964 CE
+PHY-3430 | Mechanism proposed for particle mass | Peter Higgs, François Englert, Robert Brout | 1964 CE
+PHY-3460 | Test proposed for hidden quantum variables | John Stewart Bell | 1964 CE
+PHY-3490 | Small difference found between matter and antimatter | James Cronin, Val Fitch | 1964 CE
+PHY-3520 | Afterglow of the Big Bang found | Arno Penzias, Robert Wilson | 1965 CE
+PHY-3550 | Electromagnetic and weak forces united | Steven Weinberg, Abdus Salam, Sheldon Glashow | 1967 CE
+PHY-3580 | Black holes predicted to emit radiation | Stephen Hawking | 1974 CE
+PHY-3610 | Stricter tests confirm quantum entanglement | Alain Aspect, Jean Dalibard, Gérard Roger | 1982 CE
+PHY-3640 | W and Z particles discovered | Carlo Rubbia, Simon van der Meer | 1983 CE
+PHY-3670 | String theory gains attention | Michael Green, John Schwarz | 1984 CE
+PHY-3700 | Superconductivity at higher temperatures | Johannes Georg Bednorz, Karl Alexander Müller | 1986 CE
+PHY-3730 | New state of matter near absolute zero | Eric Cornell, Carl Wieman, Wolfgang Ketterle | 1995 CE
+PHY-3760 | Heaviest quark discovered | Fermilab | 1995 CE
+PHY-3790 | Expansion of universe found speeding up | Saul Perlmutter, Brian Schmidt, Adam Riess | 1998 CE
+PHY-3820 | Neutrinos found to have mass | Takaaki Kajita, Arthur McDonald | 1998 CE
+PHY-3850 | Graphene isolated with sticky tape | Andre Geim, Konstantin Novoselov | 2004 CE
+PHY-3880 | Large Hadron Collider starts up | CERN | 2008 CE
+PHY-3910 | Higgs boson discovered | ATLAS Collaboration, CMS Collaboration | 2012 CE
+PHY-3940 | Gravitational waves detected directly | LIGO Scientific Collaboration, Virgo Collaboration | 2015 CE
+PHY-3970 | First image of a black hole | Event Horizon Telescope Collaboration | 2019 CE
+PHY-4000 | Fusion reaction gives net energy gain | National Ignition Facility | 2022 CE
+CHEM-1000 | Four elements said to form everything | Empedocles | 450 BCE
+CHEM-1030 | Laboratory methods recorded in Arabic alchemy | Jabir ibn Hayyan | 800 CE
+CHEM-1060 | Gunpowder mixture recorded in China |  | 850 CE
+CHEM-1075 | Alcohol distilled for use as medicine | Taddeo Alderotti | 1280 CE
+CHEM-1082 | Strong acids described in alchemy texts |  | 1300 CE
+CHEM-1086 | Early chemistry textbook published | Andreas Libavius | 1597 CE
+CHEM-1088 | Gases told apart from ordinary air | Jan Baptist van Helmont | 1648 CE
+CHEM-1090 | Old ideas of elements questioned | Robert Boyle | 1661 CE
+CHEM-1120 | Pressure and volume of gases linked | Robert Boyle | 1662 CE
+CHEM-1150 | Discovery of phosphorus | Hennig Brand | 1669 CE
+CHEM-1180 | First true porcelain made in Europe | Johann Friedrich Böttger, Ehrenfried Walther von Tschirnhaus | 1709 CE
+CHEM-1210 | Carbon dioxide identified as separate gas | Joseph Black | 1756 CE
+CHEM-1240 | Hydrogen identified as separate gas | Henry Cavendish | 1766 CE
+CHEM-1270 | Discovery of oxygen | Joseph Priestley, Carl Wilhelm Scheele | 1774 CE
+CHEM-1300 | Chlorine gas prepared | Carl Wilhelm Scheele | 1774 CE
+CHEM-1330 | Burning explained by oxygen | Antoine Lavoisier, Marie-Anne Paulze Lavoisier | 1777 CE
+CHEM-1360 | First modern list of elements | Antoine Lavoisier | 1789 CE
+CHEM-1390 | Compounds found to have fixed proportions | Joseph Proust | 1799 CE
+CHEM-1420 | Sodium and potassium isolated by electricity | Humphry Davy | 1807 CE
+CHEM-1450 | Atomic theory of matter | John Dalton | 1808 CE
+CHEM-1480 | Gases combine in simple volumes | Joseph Louis Gay-Lussac | 1808 CE
+CHEM-1510 | Equal gas volumes hold equal particles | Amedeo Avogadro | 1811 CE
+CHEM-1540 | Letters used as chemical symbols | Jöns Jacob Berzelius | 1813 CE
+CHEM-1570 | Benzene isolated from oil residue | Michael Faraday | 1825 CE
+CHEM-1600 | Urea made from inorganic starting material | Friedrich Wöhler | 1828 CE
+CHEM-1630 | Laws of electrolysis | Michael Faraday | 1833 CE
+CHEM-1660 | Catalysis named | Jöns Jacob Berzelius | 1835 CE
+CHEM-1690 | Rubber made durable by vulcanisation | Charles Goodyear | 1839 CE
+CHEM-1720 | Mineral theory of plant feeding popularised | Justus von Liebig | 1840 CE
+CHEM-1750 | Mirror-image molecules discovered | Louis Pasteur | 1848 CE
+CHEM-1780 | Atoms found to have combining power | Edward Frankland | 1852 CE
+CHEM-1810 | First commercial synthetic dye made | William Henry Perkin | 1856 CE
+CHEM-1840 | Carbon atoms shown to form chains | August Kekulé, Archibald Scott Couper | 1858 CE
+CHEM-1870 | Standard atomic weights proposed | Stanislao Cannizzaro | 1860 CE
+CHEM-1900 | Elements identified by their light | Robert Bunsen, Gustav Kirchhoff | 1860 CE
+CHEM-1930 | Industrial soda process invented | Ernest Solvay | 1861 CE
+CHEM-1960 | Ring structure proposed for benzene | August Kekulé | 1865 CE
+CHEM-1990 | Invention of dynamite | Alfred Nobel | 1867 CE
+CHEM-2020 | Periodic table of the elements | Dmitri Mendeleev, Lothar Meyer | 1869 CE
+CHEM-2050 | Celluloid plastic produced | John Wesley Hyatt | 1869 CE
+CHEM-2080 | Molecules pictured in three dimensions | Jacobus van 't Hoff, Joseph Le Bel | 1874 CE
+CHEM-2110 | Thermodynamics applied to chemical change | Josiah Willard Gibbs | 1876 CE
+CHEM-2140 | Salts shown to split into ions | Svante Arrhenius | 1884 CE
+CHEM-2170 | Cheap process for making aluminium | Charles Martin Hall, Paul Héroult | 1886 CE
+CHEM-2200 | Shape of sugars worked out | Emil Fischer | 1891 CE
+CHEM-2230 | Structure of metal complexes explained | Alfred Werner | 1893 CE
+CHEM-2260 | Discovery of the noble gases begins | William Ramsay, Lord Rayleigh | 1894 CE
+CHEM-2290 | Enzymes compared to lock and key | Emil Fischer | 1894 CE
+CHEM-2320 | Fermentation shown to work without cells | Eduard Buchner | 1897 CE
+CHEM-2350 | Discovery of polonium and radium | Marie Curie, Pierre Curie | 1898 CE
+CHEM-2380 | Organomagnesium reagents introduced | Victor Grignard | 1900 CE
+CHEM-2410 | Invention of chromatography | Mikhail Tsvet | 1903 CE
+CHEM-2440 | First fully synthetic plastic | Leo Baekeland | 1907 CE
+CHEM-2470 | Ammonia made from nitrogen in air | Fritz Haber, Carl Bosch | 1909 CE
+CHEM-2500 | pH scale introduced | Søren Sørensen | 1909 CE
+CHEM-2530 | Atomic number given physical meaning | Henry Moseley | 1913 CE
+CHEM-2560 | Isotopes recognised | Frederick Soddy | 1913 CE
+CHEM-2590 | Bonds explained by shared electrons | Gilbert Newton Lewis | 1916 CE
+CHEM-2620 | Giant chain molecules proposed | Hermann Staudinger | 1920 CE
+CHEM-2650 | Theory of acids and bases widened | Johannes Brønsted, Thomas Lowry | 1923 CE
+CHEM-2680 | Chemical bonds explained by quantum mechanics | Linus Pauling | 1931 CE
+CHEM-2710 | Heavy hydrogen discovered | Harold Urey | 1931 CE
+CHEM-2740 | Scale of electron attraction in bonds proposed | Linus Pauling | 1932 CE
+CHEM-2770 | Artificial radioactivity created | Irène Joliot-Curie, Frédéric Joliot | 1934 CE
+CHEM-2800 | Chain reactions in chemistry explained | Nikolay Semyonov, Cyril Hinshelwood | 1934 CE
+CHEM-2830 | Nylon made in the laboratory | Wallace Carothers | 1935 CE
+CHEM-2860 | Slippery polymer Teflon found by accident | Roy Plunkett | 1938 CE
+CHEM-2890 | Insecticide power of DDT discovered | Paul Müller | 1939 CE
+CHEM-2920 | Plutonium made and identified | Glenn Seaborg, Edwin McMillan, Arthur Wahl, Joseph Kennedy | 1941 CE
+CHEM-2950 | Laboratory route towards quinine announced | Robert Burns Woodward, William von Eggers Doering | 1944 CE
+CHEM-2980 | Structure of penicillin solved | Dorothy Hodgkin | 1945 CE
+CHEM-3010 | Radiocarbon dating developed | Willard Libby | 1949 CE
+CHEM-3040 | Hormone later used in contraceptive pills made | Luis Miramontes, Carl Djerassi, George Rosenkranz | 1951 CE
+CHEM-3070 | Sandwich structure of ferrocene explained | Geoffrey Wilkinson, Robert Burns Woodward, Ernst Otto Fischer | 1952 CE
+CHEM-3100 | Catalysts give control over plastics | Karl Ziegler, Giulio Natta | 1953 CE
+CHEM-3130 | Structure of vitamin B12 solved | Dorothy Crowfoot Hodgkin | 1956 CE
+CHEM-3160 | Noble gas compound made | Neil Bartlett | 1962 CE
+CHEM-3190 | Drug designed to block a receptor | James Black | 1964 CE
+CHEM-3220 | Strong fibre Kevlar discovered | Stephanie Kwolek | 1965 CE
+CHEM-3250 | Crown ethers grab metal ions | Charles Pedersen | 1967 CE
+CHEM-3280 | Chiral catalyst favours one mirror form | William Knowles | 1968 CE
+CHEM-3310 | Palladium joins carbon atoms | Richard Heck | 1972 CE
+CHEM-3340 | Threat to ozone layer explained | Mario Molina, Sherwood Rowland, Paul Crutzen | 1974 CE
+CHEM-3370 | Plastics made to conduct electricity | Hideki Shirakawa, Alan MacDiarmid, Alan Heeger | 1977 CE
+CHEM-3400 | Tiny crystals change colour with size | Alexei Ekimov, Louis Brus | 1981 CE
+CHEM-3430 | Quasicrystals found in metal alloy | Dan Shechtman | 1982 CE
+CHEM-3460 | Interlocked molecules made efficiently | Jean-Pierre Sauvage | 1983 CE
+CHEM-3490 | Football-shaped carbon molecule discovered | Harold Kroto, Robert Curl, Richard Smalley | 1985 CE
+CHEM-3520 | Practical lithium-ion battery developed | Akira Yoshino, John Goodenough, Stanley Whittingham | 1985 CE
+CHEM-3550 | Carbon nanotubes described | Sumio Iijima | 1991 CE
+CHEM-3580 | Enzymes improved by directed evolution | Frances Arnold | 1993 CE
+CHEM-3610 | Twelve principles of green chemistry | Paul Anastas, John Warner | 1998 CE
+CHEM-3640 | Stable metal-organic frameworks made | Omar Yaghi, Susumu Kitagawa, Richard Robson | 1999 CE
+CHEM-3670 | Small organic molecules used as catalysts | Benjamin List, David MacMillan | 2000 CE
+CHEM-3700 | Click chemistry introduced | Barry Sharpless, Morten Meldal | 2001 CE
+CHEM-3730 | Heaviest element so far created | Yuri Oganessian | 2002 CE
+HIST-1000 | Hittite and Egyptian armies clash at Kadesh | Ramesses II, Muwatalli II | 1274 BCE
+HIST-1030 | Bronze Age kingdoms collapse |  | 1177 BCE
+HIST-1060 | First recorded Olympic Games |  | 776 BCE
+HIST-1075 | Kushite kings rule Egypt | Piye | 730 BCE
+HIST-1090 | Assyrian capital Nineveh falls | Nabopolassar, Cyaxares | 612 BCE
+HIST-1120 | Persian Empire founded | Cyrus the Great | 550 BCE
+HIST-1150 | Roman Republic replaces the kings |  | 509 BCE
+HIST-1180 | Greeks defeat Persians at Marathon | Miltiades, Darius I | 490 BCE
+HIST-1210 | Greek fleet defeats Persia at Salamis | Themistocles, Xerxes I | 480 BCE
+HIST-1240 | Peloponnesian War begins |  | 431 BCE
+HIST-1270 | First great work of history written | Herodotus | 430 BCE
+HIST-1300 | Persian Empire falls to Macedonians | Alexander the Great, Darius III | 331 BCE
+HIST-1330 | Maurya Empire unites much of India | Chandragupta Maurya | 321 BCE
+HIST-1360 | Mauryan emperor turns to Buddhism | Ashoka | 260 BCE
+HIST-1390 | China unified under first emperor | Qin Shi Huang | 221 BCE
+HIST-1420 | Carthaginian army crosses the Alps | Hannibal | 218 BCE
+HIST-1450 | Han dynasty founded in China | Liu Bang | 202 BCE
+HIST-1480 | Roman dictator assassinated by senators | Julius Caesar, Marcus Junius Brutus | 44 BCE
+HIST-1510 | Egypt's last pharaoh dies | Cleopatra | 30 BCE
+HIST-1540 | Rome becomes an empire | Augustus | 27 BCE
+HIST-1570 | Vesuvius buries Pompeii |  | 79 CE
+HIST-1600 | Three Kingdoms divide China |  | 220 CE
+HIST-1630 | Maya cities flourish in Central America |  | 250 CE
+HIST-1660 | Christianity made legal in Rome | Constantine I, Licinius | 313 CE
+HIST-1690 | Gupta Empire begins in India | Chandragupta I | 320 CE
+HIST-1720 | Western Roman Empire ends | Romulus Augustulus, Odoacer | 476 CE
+HIST-1750 | Roman law collected and organised | Justinian I, Tribonian | 529 CE
+HIST-1780 | Tang dynasty begins in China | Emperor Gaozu | 618 CE
+HIST-1810 | Migration from Mecca to Medina | Muhammad | 622 CE
+HIST-1825 | Srivijaya rises as a sea-trading power | Jayanasa | 682 CE
+HIST-1840 | Baghdad founded as Abbasid capital | Al-Mansur | 762 CE
+HIST-1870 | Frankish king crowned emperor in Rome | Charlemagne, Pope Leo III | 800 CE
+HIST-1900 | Ghana Empire controls gold trade |  | 800 CE
+HIST-1930 | Kievan Rus adopts Christianity | Vladimir the Great | 988 CE
+HIST-1945 | Swahili trading towns grow rich |  | 1000 CE
+HIST-1960 | Chola fleet raids Southeast Asia | Rajendra Chola I | 1025 CE
+HIST-1990 | Eastern and Western churches split |  | 1054 CE
+HIST-2020 | Normans conquer England | William the Conqueror, Harold Godwinson | 1066 CE
+HIST-2050 | First Crusade called | Pope Urban II | 1095 CE
+HIST-2080 | Jerusalem retaken by Muslim army | Saladin | 1187 CE
+HIST-2110 | Mongol Empire founded | Genghis Khan | 1206 CE
+HIST-2140 | Delhi Sultanate founded | Qutb al-Din Aibak | 1206 CE
+HIST-2170 | Magna Carta limits the king | King John of England | 1215 CE
+HIST-2200 | Mongols destroy Baghdad | Hulagu Khan | 1258 CE
+HIST-2230 | Mongols found Yuan dynasty in China | Kublai Khan | 1271 CE
+HIST-2260 | Malian ruler's pilgrimage to Mecca | Mansa Musa | 1324 CE
+HIST-2290 | Vijayanagara Empire founded | Harihara I, Bukka Raya I | 1336 CE
+HIST-2320 | Hundred Years' War begins | Edward III of England | 1337 CE
+HIST-2350 | Black Death reaches Europe |  | 1347 CE
+HIST-2380 | Ming dynasty founded | Zhu Yuanzhang | 1368 CE
+HIST-2410 | Chinese treasure fleets begin voyages | Zheng He | 1405 CE
+HIST-2440 | Peasant girl leads French at Orléans | Joan of Arc | 1429 CE
+HIST-2470 | Inca Empire begins rapid expansion | Pachacuti | 1438 CE
+HIST-2500 | Constantinople falls to the Ottomans | Mehmed II | 1453 CE
+HIST-2530 | Songhai Empire rises in West Africa | Sunni Ali | 1464 CE
+HIST-2560 | Spanish expedition reaches the Americas | Christopher Columbus | 1492 CE
+HIST-2590 | Last Muslim kingdom in Spain falls | Ferdinand II of Aragon, Isabella I of Castile | 1492 CE
+HIST-2620 | Sea route from Europe to India | Vasco da Gama | 1498 CE
+HIST-2650 | Protestant Reformation begins | Martin Luther | 1517 CE
+HIST-2680 | Aztec capital falls to Spain | Hernán Cortés, Cuauhtémoc | 1521 CE
+HIST-2710 | First voyage around the world | Ferdinand Magellan, Juan Sebastián Elcano | 1522 CE
+HIST-2740 | Mughal Empire founded in India | Babur | 1526 CE
+HIST-2770 | Inca ruler captured by Spanish force | Atahualpa, Francisco Pizarro | 1532 CE
+HIST-2800 | Spanish Armada defeated | Elizabeth I, Philip II of Spain | 1588 CE
+HIST-2830 | English East India Company founded | Elizabeth I | 1600 CE
+HIST-2860 | Tokugawa rule begins in Japan | Tokugawa Ieyasu | 1603 CE
+HIST-2890 | First enslaved Africans brought to Virginia |  | 1619 CE
+HIST-2920 | Pilgrims land at Plymouth |  | 1620 CE
+HIST-2950 | Qing dynasty takes Beijing |  | 1644 CE
+HIST-2980 | Peace of Westphalia ends religious wars |  | 1648 CE
+HIST-3010 | Maratha kingdom founded | Shivaji | 1674 CE
+HIST-3040 | Ottoman siege of Vienna fails | John III Sobieski | 1683 CE
+HIST-3070 | Parliament's power secured in England | William III, Mary II | 1689 CE
+HIST-3100 | Great Northern War reshapes Russia | Peter the Great | 1700 CE
+HIST-3130 | Company gains Bengal at Plassey | Robert Clive, Siraj ud-Daulah | 1757 CE
+HIST-3160 | Improved steam engine patented | James Watt | 1769 CE
+HIST-3190 | United States declares independence | Thomas Jefferson, John Adams, Benjamin Franklin | 1776 CE
+HIST-3220 | British fleet reaches Botany Bay | Arthur Phillip | 1788 CE
+HIST-3250 | French Revolution begins |  | 1789 CE
+HIST-3280 | Haiti wins independence from France | Toussaint Louverture, Jean-Jacques Dessalines | 1804 CE
+HIST-3310 | Slave trade banned by Britain | William Wilberforce | 1807 CE
+HIST-3340 | French emperor defeated at Waterloo | Napoleon Bonaparte, Duke of Wellington, Gebhard von Blücher | 1815 CE
+HIST-3370 | Zulu kingdom expands in southern Africa | Shaka | 1816 CE
+HIST-3400 | Gran Colombia founded in South America | Simón Bolívar | 1819 CE
+HIST-3430 | Greece fights for independence |  | 1821 CE
+HIST-3460 | Slavery abolished in most British colonies | William Wilberforce, Thomas Fowell Buxton | 1833 CE
+HIST-3490 | First Opium War begins |  | 1839 CE
+HIST-3520 | Potato famine strikes Ireland |  | 1845 CE
+HIST-3550 | Revolutions spread across Europe |  | 1848 CE
+HIST-3580 | Taiping Rebellion begins in China | Hong Xiuquan | 1850 CE
+HIST-3610 | American ships press Japan to open | Matthew Perry | 1853 CE
+HIST-3640 | Indian Rebellion against Company rule | Bahadur Shah II, Rani Lakshmibai | 1857 CE
+HIST-3670 | Italy unified as one kingdom | Giuseppe Garibaldi, Victor Emmanuel II | 1861 CE
+HIST-3700 | American Civil War begins | Abraham Lincoln | 1861 CE
+HIST-3730 | Slavery abolished in the United States | Abraham Lincoln | 1865 CE
+HIST-3760 | Meiji Restoration begins in Japan | Emperor Meiji | 1868 CE
+HIST-3790 | Suez Canal opens | Ferdinand de Lesseps | 1869 CE
+HIST-3820 | German states unified into empire | Otto von Bismarck, Wilhelm I | 1871 CE
+HIST-3850 | European powers set rules for dividing Africa | Otto von Bismarck | 1884 CE
+HIST-3880 | Women win national vote in New Zealand | Kate Sheppard | 1893 CE
+HIST-3910 | Ethiopia defeats Italy at Adwa | Menelik II | 1896 CE
+HIST-3940 | Japan defeats Russia |  | 1905 CE
+HIST-3970 | Mexican Revolution begins | Francisco Madero | 1910 CE
+HIST-4000 | First World War begins | Archduke Franz Ferdinand | 1914 CE
+HIST-4030 | Armenian genocide begins |  | 1915 CE
+HIST-4060 | Russian Revolution brings Bolsheviks to power | Vladimir Lenin, Leon Trotsky, Nicholas II | 1917 CE
+HIST-4090 | Treaty of Versailles signed | Woodrow Wilson, Georges Clemenceau, David Lloyd George | 1919 CE
+HIST-4120 | Troops fire on crowd at Amritsar | Reginald Dyer | 1919 CE
+HIST-4150 | Turkish Republic founded | Mustafa Kemal Atatürk | 1923 CE
+HIST-4180 | Great Depression begins |  | 1929 CE
+HIST-4210 | Nazi Party takes power in Germany | Adolf Hitler | 1933 CE
+HIST-4240 | Long March begins in China | Mao Zedong | 1934 CE
+HIST-4270 | Spanish Civil War begins | Francisco Franco | 1936 CE
+HIST-4300 | Second World War begins in Europe | Adolf Hitler | 1939 CE
+HIST-4330 | Systematic mass murder of Europe's Jews | Adolf Hitler, Heinrich Himmler | 1941 CE
+HIST-4360 | Pearl Harbor attacked by Japan |  | 1941 CE
+HIST-4390 | Quit India Movement launched | Mahatma Gandhi | 1942 CE
+HIST-4420 | Famine kills millions in Bengal |  | 1943 CE
+HIST-4450 | Allied troops land in Normandy | Dwight D. Eisenhower | 1944 CE
+HIST-4480 | Atomic bombs dropped on Japan | Harry Truman, J. Robert Oppenheimer | 1945 CE
+HIST-4510 | United Nations founded |  | 1945 CE
+HIST-4540 | India and Pakistan become independent | Mahatma Gandhi, Jawaharlal Nehru, Muhammad Ali Jinnah | 1947 CE
+HIST-4570 | Universal Declaration of Human Rights | Eleanor Roosevelt, René Cassin, Peng Chun Chang | 1948 CE
+HIST-4600 | State of Israel declared | David Ben-Gurion | 1948 CE
+HIST-4630 | People's Republic of China founded | Mao Zedong | 1949 CE
+HIST-4660 | Korean War begins |  | 1950 CE
+HIST-4690 | Suez Crisis weakens old empires | Gamal Abdel Nasser | 1956 CE
+HIST-4720 | Ghana leads wave of African independence | Kwame Nkrumah | 1957 CE
+HIST-4750 | Cuban Revolution succeeds | Fidel Castro | 1959 CE
+HIST-4780 | Berlin Wall built |  | 1961 CE
+HIST-4810 | Cuban Missile Crisis | John F. Kennedy, Nikita Khrushchev, Fidel Castro | 1962 CE
+HIST-4840 | March on Washington for civil rights | Martin Luther King Jr., A. Philip Randolph, Bayard Rustin | 1963 CE
+HIST-4870 | Cultural Revolution begins in China | Mao Zedong | 1966 CE
+HIST-4900 | First humans walk on the Moon | Neil Armstrong, Buzz Aldrin, Michael Collins | 1969 CE
+HIST-4930 | Bangladesh becomes independent | Sheikh Mujibur Rahman | 1971 CE
+HIST-4960 | Vietnam War ends |  | 1975 CE
+HIST-4990 | Khmer Rouge takes power in Cambodia | Pol Pot | 1975 CE
+HIST-5020 | Islamic Revolution in Iran | Ruhollah Khomeini | 1979 CE
+HIST-5050 | Gas leak kills thousands in Bhopal |  | 1984 CE
+HIST-5080 | Chernobyl nuclear reactor explodes |  | 1986 CE
+HIST-5110 | Berlin Wall opened |  | 1989 CE
+HIST-5140 | Protests crushed at Tiananmen Square |  | 1989 CE
+HIST-5170 | Soviet Union breaks up | Mikhail Gorbachev, Boris Yeltsin | 1991 CE
+HIST-5200 | Apartheid ends in South Africa | Nelson Mandela, F. W. de Klerk | 1994 CE
+HIST-5230 | Genocide in Rwanda |  | 1994 CE
+HIST-5260 | September 11 attacks |  | 2001 CE
+HIST-5290 | Iraq War begins |  | 2003 CE
+HIST-5320 | Indian Ocean tsunami strikes |  | 2004 CE
+HIST-5350 | Arab Spring uprisings begin |  | 2010 CE
+HIST-5380 | COVID-19 declared a pandemic | World Health Organization | 2020 CE
+HIST-5410 | Russia launches full invasion of Ukraine |  | 2022 CE
+PHIL-1000 | Early Upanishads explore self and reality |  | 700 BCE
+PHIL-1030 | Ethics of virtue and good relationships | Confucius | 500 BCE
+PHIL-1060 | Teaching on suffering and its end | Siddhartha Gautama | 500 BCE
+PHIL-1090 | World described as constant change | Heraclitus | 500 BCE
+PHIL-1120 | Change argued to be impossible | Parmenides of Elea | 475 BCE
+PHIL-1150 | Impartial care for everyone taught | Mozi | 430 BCE
+PHIL-1180 | Everything said to be made of atoms | Leucippus, Democritus | 420 BCE
+PHIL-1210 | Philosopher tried and executed in Athens | Socrates | 399 BCE
+PHIL-1240 | Justice and ideal state examined | Plato | 375 BCE
+PHIL-1270 | Teaching of the Dao written down | Laozi | 350 BCE
+PHIL-1300 | Ethics based on character and flourishing | Aristotle | 330 BCE
+PHIL-1330 | Philosophy of simple pleasure taught | Epicurus | 306 BCE
+PHIL-1360 | Stoic school founded | Zeno of Citium | 300 BCE
+PHIL-1390 | Fixed viewpoints questioned through stories | Zhuangzi | 300 BCE
+PHIL-1420 | Human nature argued to be good | Mencius | 300 BCE
+PHIL-1450 | Strict law said to order the state | Han Fei | 240 BCE
+PHIL-1480 | Nature explained through atoms in verse | Lucretius | 55 BCE
+PHIL-1510 | Stoic letters on living well | Seneca | 64 CE
+PHIL-1540 | Freedom found in what we control | Epictetus | 107 CE
+PHIL-1570 | Emperor writes private Stoic reflections | Marcus Aurelius | 175 CE
+PHIL-1600 | Nyaya school studies valid reasoning | Akshapada Gautama | 200 CE
+PHIL-1630 | Everything argued to be empty of essence | Nagarjuna | 200 CE
+PHIL-1660 | Doubt used to reach peace of mind | Sextus Empiricus | 200 CE
+PHIL-1690 | Neoplatonism founded | Plotinus | 250 CE
+PHIL-1720 | Inner life and time examined | Augustine of Hippo | 397 CE
+PHIL-1735 | Yoga practice set out in short verses | Patanjali | 400 CE
+PHIL-1750 | Consolation found in reason | Boethius | 524 CE
+PHIL-1780 | Non-dual Vedanta set out | Adi Shankara | 750 CE
+PHIL-1810 | Early Arabic philosophy takes shape | Al-Kindi | 840 CE
+PHIL-1840 | Virtuous city described | Al-Farabi | 943 CE
+PHIL-1870 | Floating man argument for the soul | Ibn Sina | 1027 CE
+PHIL-1900 | Ontological argument for God | Anselm of Canterbury | 1078 CE
+PHIL-1930 | Philosophers' certainty challenged | Al-Ghazali | 1095 CE
+PHIL-1960 | Aristotle defended against his critics | Ibn Rushd | 1180 CE
+PHIL-1990 | Reason and scripture reconciled | Moses Maimonides | 1190 CE
+PHIL-2020 | Neo-Confucian thought drawn together | Zhu Xi | 1190 CE
+PHIL-2050 | Christian thought joined with Aristotle | Thomas Aquinas | 1265 CE
+PHIL-2080 | Simpler explanations preferred | William of Ockham | 1323 CE
+PHIL-2110 | Knowledge and action said to be one | Wang Yangming | 1509 CE
+PHIL-2140 | Politics described without idealism | Niccolò Machiavelli | 1513 CE
+PHIL-2170 | Essays explore the thinking self | Michel de Montaigne | 1580 CE
+PHIL-2200 | Method of building knowledge from observation | Francis Bacon | 1620 CE
+PHIL-2230 | Doubt used to find certainty | René Descartes | 1641 CE
+PHIL-2260 | State justified by social contract | Thomas Hobbes | 1651 CE
+PHIL-2290 | Wager argues for belief | Blaise Pascal | 1670 CE
+PHIL-2320 | God and nature argued to be one | Baruch Spinoza | 1677 CE
+PHIL-2350 | Knowledge traced to experience | John Locke | 1689 CE
+PHIL-2380 | Government based on consent and rights | John Locke | 1689 CE
+PHIL-2410 | Matter argued to depend on minds | George Berkeley | 1710 CE
+PHIL-2440 | Reality described as simple substances | Gottfried Wilhelm Leibniz | 1714 CE
+PHIL-2470 | Limits of reason and causation shown | David Hume | 1739 CE
+PHIL-2500 | Morality grounded in shared sympathy | Adam Smith | 1759 CE
+PHIL-2530 | Rule by the general will | Jean-Jacques Rousseau | 1762 CE
+PHIL-2560 | Mind shown to shape experience | Immanuel Kant | 1781 CE
+PHIL-2590 | Duty based on universal law | Immanuel Kant | 1785 CE
+PHIL-2620 | Right action measured by happiness | Jeremy Bentham | 1789 CE
+PHIL-2650 | Tradition defended against revolution | Edmund Burke | 1790 CE
+PHIL-2680 | Equal education argued for women | Mary Wollstonecraft | 1792 CE
+PHIL-2710 | History described as development of spirit | Georg Wilhelm Friedrich Hegel | 1807 CE
+PHIL-2740 | World seen as will and representation | Arthur Schopenhauer | 1818 CE
+PHIL-2770 | Positivism puts science first | Auguste Comte | 1830 CE
+PHIL-2800 | Self-reliance urged | Ralph Waldo Emerson | 1841 CE
+PHIL-2830 | Individual choice put at centre | Søren Kierkegaard | 1843 CE
+PHIL-2860 | History explained by class struggle | Karl Marx, Friedrich Engels | 1848 CE
+PHIL-2890 | Peaceful refusal to obey unjust law | Henry David Thoreau | 1849 CE
+PHIL-2920 | Individual liberty defended | John Stuart Mill, Harriet Taylor Mill | 1859 CE
+PHIL-2950 | Pragmatism ties meaning to consequences | Charles Sanders Peirce | 1878 CE
+PHIL-2980 | Traditional morality questioned at its roots | Friedrich Nietzsche | 1887 CE
+PHIL-3010 | Time as lived experience | Henri Bergson | 1889 CE
+PHIL-3040 | Double consciousness described | W. E. B. Du Bois | 1897 CE
+PHIL-3070 | Phenomenology studies experience itself | Edmund Husserl | 1900 CE
+PHIL-3100 | Logic used to analyse language | Bertrand Russell | 1905 CE
+PHIL-3130 | Philosophy joins East and West in Japan | Kitaro Nishida | 1911 CE
+PHIL-3160 | Democracy and learning linked | John Dewey | 1916 CE
+PHIL-3190 | Limits of language mapped | Ludwig Wittgenstein | 1921 CE
+PHIL-3220 | Question of being reopened | Martin Heidegger | 1927 CE
+PHIL-3250 | Vienna Circle publishes its manifesto | Rudolf Carnap, Otto Neurath, Hans Hahn | 1929 CE
+PHIL-3280 | Reality described as process | Alfred North Whitehead | 1929 CE
+PHIL-3310 | Science defined by being falsifiable | Karl Popper | 1934 CE
+PHIL-3340 | Unverifiable claims called meaningless | A. J. Ayer | 1936 CE
+PHIL-3370 | Existentialism stresses radical freedom | Jean-Paul Sartre | 1943 CE
+PHIL-3400 | Mass culture criticised | Theodor Adorno, Max Horkheimer | 1944 CE
+PHIL-3430 | Womanhood examined as social condition | Simone de Beauvoir | 1949 CE
+PHIL-3460 | Ghost in the machine rejected | Gilbert Ryle | 1949 CE
+PHIL-3490 | Line between logic and fact questioned | Willard Van Orman Quine | 1951 CE
+PHIL-3520 | Roots of totalitarian rule examined | Hannah Arendt | 1951 CE
+PHIL-3550 | Colonialism's effect on minds analysed | Frantz Fanon | 1952 CE
+PHIL-3580 | Meaning explained by use | Ludwig Wittgenstein | 1953 CE
+PHIL-3610 | Return to virtue ethics urged | Elizabeth Anscombe | 1958 CE
+PHIL-3640 | Two concepts of liberty separated | Isaiah Berlin | 1958 CE
+PHIL-3670 | Science shown to change by revolutions | Thomas Kuhn | 1962 CE
+PHIL-3700 | Saying shown to be doing | J. L. Austin | 1962 CE
+PHIL-3730 | Standard definition of knowledge challenged | Edmund Gettier | 1963 CE
+PHIL-3760 | Writing and meaning taken apart | Jacques Derrida | 1967 CE
+PHIL-3790 | Trolley problem introduced | Philippa Foot | 1967 CE
+PHIL-3820 | Justice chosen behind veil of ignorance | John Rawls | 1971 CE
+PHIL-3850 | Duty to the distant poor argued | Peter Singer | 1972 CE
+PHIL-3880 | Minimal state defended | Robert Nozick | 1974 CE
+PHIL-3910 | What it is like to be a bat | Thomas Nagel | 1974 CE
+PHIL-3940 | Power traced through prisons and knowledge | Michel Foucault | 1975 CE
+PHIL-3970 | Animals argued to deserve moral concern | Peter Singer | 1975 CE
+PHIL-4000 | Meaning argued to lie outside the head | Hilary Putnam | 1975 CE
+PHIL-4030 | Capabilities used to judge a good life | Amartya Sen | 1979 CE
+PHIL-4060 | Names and necessity rethought | Saul Kripke | 1980 CE
+PHIL-4090 | Chinese Room argument against thinking machines | John Searle | 1980 CE
+PHIL-4120 | Reason grounded in open communication | Jürgen Habermas | 1981 CE
+PHIL-4150 | Ethics built on care and relationships | Carol Gilligan | 1982 CE
+PHIL-4180 | Personal identity questioned | Derek Parfit | 1984 CE
+PHIL-4210 | Overlapping identities analysed together | Kimberlé Crenshaw | 1989 CE
+PHIL-4240 | Gender described as performed | Judith Butler | 1990 CE
+PHIL-4270 | Hard problem of consciousness named | David Chalmers | 1995 CE
+PHIL-4300 | Simulation argument published | Nick Bostrom | 2003 CE
+COMP-1000 | Gear device predicts the heavens in Greece |  | 100 BCE
+COMP-1030 | Word algorithm grows from Latin translations | Muhammad ibn Musa al-Khwarizmi | 1120 CE
+COMP-1060 | Mechanical calculator built | Blaise Pascal | 1642 CE
+COMP-1090 | Calculator that multiplies and divides | Gottfried Wilhelm Leibniz | 1673 CE
+COMP-1120 | Binary arithmetic described | Gottfried Wilhelm Leibniz | 1703 CE
+COMP-1150 | Loom controlled by punched cards | Joseph Marie Jacquard | 1801 CE
+COMP-1180 | Difference engine designed | Charles Babbage | 1822 CE
+COMP-1210 | General-purpose computer designed | Charles Babbage | 1834 CE
+COMP-1240 | First published program for a machine | Ada Lovelace | 1843 CE
+COMP-1270 | Telegraph line sends coded messages | Samuel Morse, Alfred Vail | 1844 CE
+COMP-1300 | Census counted with punched cards | Herman Hollerith | 1890 CE
+COMP-1330 | Machine that solves differential equations | Vannevar Bush, Harold Hazen | 1931 CE
+COMP-1360 | Logic circuits described with algebra | Claude Shannon | 1937 CE
+COMP-1390 | Electronic digital computer prototype built | John Atanasoff, Clifford Berry | 1939 CE
+COMP-1420 | First working programmable digital computer | Konrad Zuse | 1941 CE
+COMP-1450 | Electronic code-breaking computer | Tommy Flowers, Max Newman | 1944 CE
+COMP-1480 | Electromechanical computer Mark I starts work | Howard Aiken, Grace Hopper | 1944 CE
+COMP-1510 | Design for a stored-program computer | John von Neumann, J. Presper Eckert, John Mauchly | 1945 CE
+COMP-1540 | Linked personal library imagined | Vannevar Bush | 1945 CE
+COMP-1570 | ENIAC shown to the public | John Mauchly, J. Presper Eckert | 1946 CE
+COMP-1600 | First stored program run | Frederic Williams, Tom Kilburn, Geoff Tootill | 1948 CE
+COMP-1630 | Practical stored-program computer in use | Maurice Wilkes | 1949 CE
+COMP-1660 | Test proposed for machine intelligence | Alan Turing | 1950 CE
+COMP-1690 | Codes that correct their own errors | Richard Hamming | 1950 CE
+COMP-1720 | First compiler written | Grace Hopper | 1952 CE
+COMP-1750 | UNIVAC predicts an election result | J. Presper Eckert, John Mauchly | 1952 CE
+COMP-1780 | Artificial intelligence named as a field | John McCarthy, Marvin Minsky, Claude Shannon, Nathaniel Rochester | 1956 CE
+COMP-1810 | First commercial hard disk drive shipped | Reynold Johnson | 1956 CE
+COMP-1840 | FORTRAN makes programming easier | John Backus | 1957 CE
+COMP-1870 | Integrated circuit invented | Jack Kilby, Robert Noyce | 1958 CE
+COMP-1900 | Machine that learns from examples | Frank Rosenblatt | 1958 CE
+COMP-1930 | LISP language created | John McCarthy | 1958 CE
+COMP-1960 | Shortest path method published | Edsger Dijkstra | 1959 CE
+COMP-1990 | COBOL business language introduced | Grace Hopper, Jean Sammet | 1960 CE
+COMP-2020 | Quicksort speeds up sorting | Tony Hoare | 1961 CE
+COMP-2050 | Early interactive computer game made | Steve Russell | 1962 CE
+COMP-2080 | Shared code for text agreed |  | 1963 CE
+COMP-2110 | Drawing by hand on a screen | Ivan Sutherland | 1963 CE
+COMP-2140 | BASIC brings programming to beginners | John Kemeny, Thomas Kurtz | 1964 CE
+COMP-2170 | Growth of chip power predicted | Gordon Moore | 1965 CE
+COMP-2200 | Chat program imitates a therapist | Joseph Weizenbaum | 1966 CE
+COMP-2230 | Work begins on robot that plans actions | Charles Rosen | 1966 CE
+COMP-2260 | Mouse and linked documents demonstrated | Douglas Engelbart | 1968 CE
+COMP-2290 | First message sent over ARPANET | Leonard Kleinrock, Charley Kline, Lawrence Roberts | 1969 CE
+COMP-2320 | Unix operating system created | Ken Thompson, Dennis Ritchie | 1969 CE
+COMP-2350 | Onboard computer helps land Apollo on Moon | Margaret Hamilton | 1969 CE
+COMP-2380 | Relational model for databases | Edgar Codd | 1970 CE
+COMP-2410 | Email sent between computers | Ray Tomlinson | 1971 CE
+COMP-2440 | First commercial microprocessor released | Federico Faggin, Ted Hoff, Stanley Mazor, Masatoshi Shima | 1971 CE
+COMP-2470 | Hard problems shown to be linked | Stephen Cook, Leonid Levin, Richard Karp | 1971 CE
+COMP-2500 | C programming language developed | Dennis Ritchie | 1972 CE
+COMP-2530 | Pong brings video games to the public | Nolan Bushnell, Allan Alcorn | 1972 CE
+COMP-2560 | Ethernet links nearby computers | Robert Metcalfe, David Boggs | 1973 CE
+COMP-2590 | Xerox Alto shows a graphical screen | Chuck Thacker, Alan Kay | 1973 CE
+COMP-2620 | Common language for networks designed | Vint Cerf, Bob Kahn | 1974 CE
+COMP-2650 | Altair 8800 starts home computing | Ed Roberts | 1975 CE
+COMP-2680 | Microsoft founded | Bill Gates, Paul Allen | 1975 CE
+COMP-2710 | Public-key cryptography published | Whitfield Diffie, Martin Hellman, Ralph Merkle | 1976 CE
+COMP-2740 | Cray-1 supercomputer delivered | Seymour Cray | 1976 CE
+COMP-2770 | RSA encryption invented | Ron Rivest, Adi Shamir, Leonard Adleman | 1977 CE
+COMP-2800 | Apple II sold ready to use | Steve Wozniak, Steve Jobs | 1977 CE
+COMP-2830 | Universal data compression method published | Abraham Lempel, Jacob Ziv | 1977 CE
+COMP-2860 | First electronic spreadsheet | Dan Bricklin, Bob Frankston | 1979 CE
+COMP-2890 | Pac-Man arcade game released | Toru Iwatani | 1980 CE
+COMP-2920 | IBM PC sets a standard | Don Estridge | 1981 CE
+COMP-2950 | Quantum computers proposed | Richard Feynman | 1981 CE
+COMP-2980 | Free software movement begins | Richard Stallman | 1983 CE
+COMP-3010 | ARPANET switches to TCP/IP |  | 1983 CE
+COMP-3040 | Domain Name System designed | Paul Mockapetris, Jon Postel | 1983 CE
+COMP-3070 | Macintosh popularises windows and mouse | Steve Jobs, Jef Raskin | 1984 CE
+COMP-3100 | C++ language released | Bjarne Stroustrup | 1985 CE
+COMP-3130 | Way to train layered neural networks | David Rumelhart, Geoffrey Hinton, Ronald Williams | 1986 CE
+COMP-3160 | Worm disrupts the early internet | Robert Tappan Morris | 1988 CE
+COMP-3190 | World Wide Web proposed | Tim Berners-Lee | 1989 CE
+COMP-3220 | Linux kernel released | Linus Torvalds | 1991 CE
+COMP-3250 | Python language released | Guido van Rossum | 1991 CE
+COMP-3280 | First text message sent | Neil Papworth | 1992 CE
+COMP-3310 | JPEG standard shrinks digital photos | Joint Photographic Experts Group | 1992 CE
+COMP-3340 | Mosaic makes the web visual | Marc Andreessen, Eric Bina | 1993 CE
+COMP-3370 | Quantum method for factoring numbers | Peter Shor | 1994 CE
+COMP-3400 | Java and JavaScript introduced | James Gosling, Brendan Eich | 1995 CE
+COMP-3430 | Windows 95 reaches home users | Microsoft | 1995 CE
+COMP-3460 | Online shops Amazon and eBay open | Jeff Bezos, Pierre Omidyar | 1995 CE
+COMP-3490 | Computer beats world chess champion | Murray Campbell, Feng-hsiung Hsu, Garry Kasparov | 1997 CE
+COMP-3520 | Neural networks learn from long sequences | Sepp Hochreiter, Jürgen Schmidhuber | 1997 CE
+COMP-3550 | Wi-Fi standard published |  | 1997 CE
+COMP-3580 | Google founded | Larry Page, Sergey Brin | 1998 CE
+COMP-3610 | Y2K date problem fixed |  | 2000 CE
+COMP-3640 | Wikipedia launched | Jimmy Wales, Larry Sanger | 2001 CE
+COMP-3670 | Facebook launched | Mark Zuckerberg, Eduardo Saverin, Dustin Moskovitz, Andrew McCollum, Chris Hughes | 2004 CE
+COMP-3700 | YouTube launched | Chad Hurley, Steve Chen, Jawed Karim | 2005 CE
+COMP-3730 | Git tracks changes in code | Linus Torvalds | 2005 CE
+COMP-3760 | Cloud computing sold by the hour | Amazon Web Services | 2006 CE
+COMP-3790 | iPhone brings touchscreen computing to millions | Steve Jobs | 2007 CE
+COMP-3820 | Bitcoin design published | Satoshi Nakamoto | 2008 CE
+COMP-3850 | Android released for smartphones | Google | 2008 CE
+COMP-3880 | Computer wins Jeopardy! quiz show | IBM | 2011 CE
+COMP-3910 | Deep learning wins image contest | Alex Krizhevsky, Ilya Sutskever, Geoffrey Hinton | 2012 CE
+COMP-3940 | Images created by competing networks | Ian Goodfellow | 2014 CE
+COMP-3970 | Computer beats top Go player | David Silver, Demis Hassabis, Lee Sedol | 2016 CE
+COMP-4000 | Transformer design for language models | Ashish Vaswani, Noam Shazeer | 2017 CE
+COMP-4030 | Quantum chip claimed to beat supercomputers | Google | 2019 CE
+COMP-4060 | Images generated from written descriptions | OpenAI | 2021 CE
+COMP-4090 | ChatGPT released to the public | OpenAI | 2022 CE
+PSY-1000 | First systematic work on mind | Aristotle | 350 BCE
+PSY-1030 | Four humours said to shape temperament | Galen | 180 CE
+PSY-1045 | London hospital takes in mentally ill patients |  | 1403 CE
+PSY-1052 | Book examines the soul, memory and emotions | Juan Luis Vives | 1538 CE
+PSY-1056 | Large study of melancholy published | Robert Burton | 1621 CE
+PSY-1060 | Animal magnetism claims tested | Franz Mesmer, Benjamin Franklin, Antoine Lavoisier | 1784 CE
+PSY-1090 | Chains replaced in a Paris asylum | Jean-Baptiste Pussin, Philippe Pinel | 1797 CE
+PSY-1120 | Smallest noticeable differences measured | Ernst Heinrich Weber | 1834 CE
+PSY-1150 | Brain injury changes a man's personality | Phineas Gage, John Harlow | 1848 CE
+PSY-1180 | Mind and body linked by measurement | Gustav Fechner | 1860 CE
+PSY-1210 | Speech located in part of brain | Paul Broca | 1861 CE
+PSY-1240 | Emotions studied across people and animals | Charles Darwin | 1872 CE
+PSY-1270 | Understanding of speech located in brain | Carl Wernicke | 1874 CE
+PSY-1300 | First psychology laboratory opened | Wilhelm Wundt | 1879 CE
+PSY-1330 | Forgetting measured over time | Hermann Ebbinghaus | 1885 CE
+PSY-1360 | Principles of Psychology published | William James | 1890 CE
+PSY-1390 | Psychology clinic opened | Lightner Witmer | 1896 CE
+PSY-1420 | Learning by trial and error shown | Edward Thorndike | 1898 CE
+PSY-1450 | Interpretation of Dreams published | Sigmund Freud | 1900 CE
+PSY-1480 | Classical conditioning described | Ivan Pavlov | 1903 CE
+PSY-1510 | First practical intelligence test | Alfred Binet, Théodore Simon | 1905 CE
+PSY-1540 | Alzheimer's disease described | Alois Alzheimer | 1906 CE
+PSY-1570 | Shock strength linked to learning in mice | Robert Yerkes, John Dodson | 1908 CE
+PSY-1600 | Gestalt psychology begins | Max Wertheimer, Wolfgang Köhler, Kurt Koffka | 1912 CE
+PSY-1630 | Behaviourism launched | John Broadus Watson | 1913 CE
+PSY-1660 | Apes solve problems by insight | Wolfgang Köhler | 1917 CE
+PSY-1690 | Fear conditioned in a baby | John Broadus Watson, Rosalie Rayner | 1920 CE
+PSY-1720 | Inkblot test introduced | Hermann Rorschach | 1921 CE
+PSY-1750 | Introvert and extravert types described | Carl Jung | 1921 CE
+PSY-1780 | Children found to think differently | Jean Piaget | 1923 CE
+PSY-1810 | Observation said to change workers' output | George Pennock, Elton Mayo, Fritz Roethlisberger | 1924 CE
+PSY-1840 | Unfinished tasks reported easier to remember | Bluma Zeigarnik | 1927 CE
+PSY-1870 | Brain waves recorded in humans | Hans Berger | 1929 CE
+PSY-1900 | Learning shown to be social | Lev Vygotsky | 1934 CE
+PSY-1930 | Automatic reading found to interfere | John Ridley Stroop | 1935 CE
+PSY-1960 | Body's stress response described | Hans Selye | 1936 CE
+PSY-1990 | Behaviour shaped by consequences | Burrhus Frederic Skinner | 1938 CE
+PSY-2020 | Hierarchy of needs proposed | Abraham Maslow | 1943 CE
+PSY-2050 | Autism described in children | Leo Kanner | 1943 CE
+PSY-2080 | Doll study shows harm of segregation | Kenneth Clark, Mamie Phipps Clark | 1947 CE
+PSY-2110 | Rats found to form mental maps | Edward Tolman | 1948 CE
+PSY-2140 | Learning linked to brain connections | Donald Hebb | 1949 CE
+PSY-2170 | Lithium found to calm mania | John Cade | 1949 CE
+PSY-2200 | Stages of development across life | Erik Erikson | 1950 CE
+PSY-2230 | Client-centred therapy set out | Carl Rogers | 1951 CE
+PSY-2260 | People found to follow a wrong majority | Solomon Asch | 1951 CE
+PSY-2290 | First DSM classifies mental disorders | American Psychiatric Association | 1952 CE
+PSY-2320 | Dreaming linked to rapid eye movements | Eugene Aserinsky, Nathaniel Kleitman | 1953 CE
+PSY-2350 | Reward areas found in the brain | James Olds, Peter Milner | 1954 CE
+PSY-2380 | Rival groups made friends by shared goals | Muzafer Sherif | 1954 CE
+PSY-2410 | Limit of short-term memory measured | George Miller | 1956 CE
+PSY-2440 | Memory traced to the hippocampus | Brenda Milner, William Scoville, Henry Molaison | 1957 CE
+PSY-2470 | Discomfort of clashing beliefs explained | Leon Festinger | 1957 CE
+PSY-2500 | Attention described as a filter | Donald Broadbent | 1958 CE
+PSY-2530 | Comfort shown to matter for bonding | Harry Harlow | 1958 CE
+PSY-2560 | Stages of moral reasoning proposed | Lawrence Kohlberg | 1958 CE
+PSY-2590 | Behaviourist account of language challenged | Noam Chomsky | 1959 CE
+PSY-2620 | Brief visual memory measured | George Sperling | 1960 CE
+PSY-2650 | Visual cliff tests babies' depth sense | Eleanor Gibson, Richard Walk | 1960 CE
+PSY-2680 | Children copy aggression they see | Albert Bandura, Dorothea Ross, Sheila Ross | 1961 CE
+PSY-2710 | Brain halves shown to work differently | Roger Sperry, Michael Gazzaniga, Joseph Bogen | 1962 CE
+PSY-2740 | Obedience to authority tested | Stanley Milgram | 1963 CE
+PSY-2770 | Cognitive therapy for depression | Aaron Beck | 1964 CE
+PSY-2800 | Cognitive psychology named and defined | Ulric Neisser | 1967 CE
+PSY-2830 | Learned helplessness found in dogs | Martin Seligman, Steven Maier | 1967 CE
+PSY-2860 | Bystander effect shown | John Darley, Bibb Latané | 1968 CE
+PSY-2890 | Model of memory in stages | Richard Atkinson, Richard Shiffrin | 1968 CE
+PSY-2920 | Teacher expectations said to affect pupils | Robert Rosenthal, Lenore Jacobson | 1968 CE
+PSY-2950 | Attachment theory set out | John Bowlby, Mary Ainsworth | 1969 CE
+PSY-2980 | Strange Situation measures attachment | Mary Ainsworth | 1970 CE
+PSY-3010 | Children tested on waiting for treats | Walter Mischel | 1970 CE
+PSY-3040 | Stanford prison study | Philip Zimbardo | 1971 CE
+PSY-3070 | Basic emotions recognised across cultures | Paul Ekman | 1971 CE
+PSY-3100 | Place cells found in the brain | John O'Keefe | 1971 CE
+PSY-3130 | Homosexuality removed from illness list | American Psychiatric Association | 1973 CE
+PSY-3160 | Memories shown to be changed by questions | Elizabeth Loftus, John Palmer | 1974 CE
+PSY-3190 | Mental shortcuts found to cause errors | Amos Tversky, Daniel Kahneman | 1974 CE
+PSY-3220 | Working memory model proposed | Alan Baddeley, Graham Hitch | 1974 CE
+PSY-3250 | Flow state described | Mihaly Csikszentmihalyi | 1975 CE
+PSY-3280 | Belief in one's own ability studied | Albert Bandura | 1977 CE
+PSY-3310 | Question whether apes read minds | David Premack, Guy Woodruff | 1978 CE
+PSY-3340 | People found to fear losses more | Daniel Kahneman, Amos Tversky | 1979 CE
+PSY-3370 | Multiple intelligences proposed | Howard Gardner | 1983 CE
+PSY-3400 | Free will questioned by brain timing | Benjamin Libet | 1983 CE
+PSY-3430 | False belief test of understanding minds | Heinz Wimmer, Josef Perner | 1983 CE
+PSY-3460 | Brain activity imaged through blood oxygen | Seiji Ogawa | 1990 CE
+PSY-3490 | Mirror neurons reported in monkeys | Giacomo Rizzolatti | 1992 CE
+PSY-3520 | Revised test measures five main personality traits | Paul Costa, Robert McCrae | 1992 CE
+PSY-3550 | Planted memories shown to feel real | Elizabeth Loftus | 1995 CE
+PSY-3580 | Positive psychology launched | Martin Seligman | 1998 CE
+PSY-3610 | Hidden bias measured by reaction time | Anthony Greenwald | 1998 CE
+PSY-3640 | Gorilla missed by focused viewers | Daniel Simons, Christopher Chabris | 1999 CE
+PSY-3670 | Grid cells found in the brain | May-Britt Moser, Edvard Moser | 2005 CE
+PSY-3700 | Growth mindset idea popularised | Carol Dweck | 2006 CE
+PSY-3730 | Fast and slow thinking described | Daniel Kahneman | 2011 CE
+PSY-3760 | Many findings fail to repeat | Open Science Collaboration, Brian Nosek | 2015 CE
+AST-1000 | Babylonians predict eclipses in cycles |  | 600 BCE
+AST-1030 | Planets modelled with nested spheres | Eudoxus of Cnidus | 370 BCE
+AST-1060 | Earth suggested to circle the Sun | Aristarchus of Samos | 270 BCE
+AST-1090 | Halley's Comet recorded in China |  | 240 BCE
+AST-1120 | Slow wobble of Earth's axis found | Hipparchus | 130 BCE
+AST-1150 | Star catalogue compiled in Greece | Hipparchus | 129 BCE
+AST-1180 | Earth said to spin daily | Aryabhata | 499 CE
+AST-1210 | Length of year measured precisely | Al-Battani | 900 CE
+AST-1240 | Andromeda recorded as small cloud | Abd al-Rahman al-Sufi | 964 CE
+AST-1270 | Guest star recorded in China |  | 1054 CE
+AST-1300 | Maragha observatory founded | Nasir al-Din al-Tusi | 1259 CE
+AST-1330 | Star catalogue made in Samarkand | Ulugh Beg | 1437 CE
+AST-1360 | New star shows the heavens change | Tycho Brahe | 1572 CE
+AST-1390 | Precise planet positions recorded for years | Tycho Brahe | 1576 CE
+AST-1420 | Mountains and craters seen on Moon | Galileo Galilei | 1610 CE
+AST-1450 | Titan discovered and Saturn's rings explained | Christiaan Huygens | 1655 CE
+AST-1480 | Reflecting telescope built | Isaac Newton | 1668 CE
+AST-1510 | Greenwich Observatory founded | John Flamsteed | 1675 CE
+AST-1540 | Return of a comet predicted | Edmond Halley | 1705 CE
+AST-1570 | Stone observatories built in India | Jai Singh II | 1724 CE
+AST-1600 | Starlight shifted by Earth's motion | James Bradley | 1728 CE
+AST-1630 | Transit of Venus observed worldwide | James Cook | 1769 CE
+AST-1660 | Discovery of Uranus | William Herschel | 1781 CE
+AST-1690 | Catalogue of fuzzy objects published | Charles Messier | 1781 CE
+AST-1720 | Solar System said to form from cloud | Pierre-Simon Laplace | 1796 CE
+AST-1750 | First asteroid found | Giuseppe Piazzi | 1801 CE
+AST-1780 | Dark lines mapped in sunlight | Joseph von Fraunhofer | 1814 CE
+AST-1810 | First distance to a star measured | Friedrich Bessel | 1838 CE
+AST-1840 | Spiral shape seen in a nebula | William Parsons | 1845 CE
+AST-1870 | Neptune found by calculation | Urbain Le Verrier, John Couch Adams, Johann Galle | 1846 CE
+AST-1900 | Solar flare seen before magnetic storm | Richard Carrington | 1859 CE
+AST-1930 | Unknown element seen in the Sun | Jules Janssen, Norman Lockyer | 1868 CE
+AST-1960 | Moons of Mars discovered | Asaph Hall | 1877 CE
+AST-1990 | Stars sorted by their spectra | Annie Jump Cannon | 1896 CE
+AST-2020 | Pulsing stars become distance markers | Henrietta Swan Leavitt | 1908 CE
+AST-2050 | Star colours and brightness charted | Ejnar Hertzsprung, Henry Norris Russell | 1913 CE
+AST-2080 | First exact description of black holes | Karl Schwarzschild | 1916 CE
+AST-2110 | Size of Milky Way estimated | Harlow Shapley | 1918 CE
+AST-2140 | Andromeda shown to be another galaxy | Edwin Hubble | 1924 CE
+AST-2170 | Stars shown to be mostly hydrogen | Cecilia Payne-Gaposchkin | 1925 CE
+AST-2200 | Discovery of Pluto | Clyde Tombaugh | 1930 CE
+AST-2230 | Mass limit for white dwarfs | Subrahmanyan Chandrasekhar | 1930 CE
+AST-2260 | Beginning of the universe proposed | Georges Lemaître | 1931 CE
+AST-2290 | Radio waves detected from space | Karl Jansky | 1933 CE
+AST-2320 | Missing mass noticed in galaxy clusters | Fritz Zwicky | 1933 CE
+AST-2350 | Neutron stars predicted from supernovae | Fritz Zwicky, Walter Baade | 1934 CE
+AST-2380 | Nuclear fusion shown to power stars | Hans Bethe | 1939 CE
+AST-2410 | Elements shown to form in stars | Margaret Burbidge, Geoffrey Burbidge, William Fowler, Fred Hoyle | 1957 CE
+AST-2440 | First artificial satellite launched | Sergei Korolev | 1957 CE
+AST-2470 | Radiation belts found around Earth | James Van Allen | 1958 CE
+AST-2500 | Far side of Moon photographed | Luna 3 | 1959 CE
+AST-2530 | First human in space | Yuri Gagarin | 1961 CE
+AST-2560 | Quasars found to be very distant | Maarten Schmidt | 1963 CE
+AST-2590 | First woman in space | Valentina Tereshkova | 1963 CE
+AST-2620 | First spacewalk made | Alexei Leonov | 1965 CE
+AST-2650 | Discovery of pulsars | Jocelyn Bell Burnell, Antony Hewish | 1967 CE
+AST-2680 | Galaxy rotation points to dark matter | Vera Rubin, Kent Ford | 1970 CE
+AST-2710 | Probe sends signals from Venus's surface | Venera 7 | 1970 CE
+AST-2740 | First space station launched | Salyut 1 | 1971 CE
+AST-2770 | Viking lands on Mars | NASA | 1976 CE
+AST-2800 | Voyager probes leave for outer planets | NASA | 1977 CE
+AST-2830 | Rapid early expansion proposed | Alan Guth | 1981 CE
+AST-2860 | Nearby supernova seen with neutrinos |  | 1987 CE
+AST-2890 | Hubble Space Telescope launched | NASA, ESA | 1990 CE
+AST-2920 | Pale Blue Dot photographed | Carl Sagan | 1990 CE
+AST-2950 | Ripples found in Big Bang afterglow | George Smoot, John Mather | 1992 CE
+AST-2980 | First Kuiper belt object found | David Jewitt, Jane Luu | 1992 CE
+AST-3010 | Planets found around a pulsar | Aleksander Wolszczan, Dale Frail | 1992 CE
+AST-3040 | Comet crashes into Jupiter | Carolyn Shoemaker, Eugene Shoemaker, David Levy | 1994 CE
+AST-3070 | Planet found around Sun-like star | Michel Mayor, Didier Queloz | 1995 CE
+AST-3100 | Giant black hole found in Milky Way | Andrea Ghez, Reinhard Genzel | 2002 CE
+AST-3130 | Age of the universe measured closely | NASA | 2003 CE
+AST-3160 | Huygens probe lands on Titan | ESA | 2005 CE
+AST-3190 | Definition of a planet agreed | International Astronomical Union | 2006 CE
+AST-3220 | Water molecules found on the Moon | ISRO, NASA | 2009 CE
+AST-3250 | Kepler telescope launched to find planets | NASA | 2009 CE
+AST-3280 | Curiosity rover lands on Mars | NASA | 2012 CE
+AST-3310 | Mangalyaan reaches Mars orbit | ISRO | 2014 CE
+AST-3340 | Probe lands on a comet | ESA | 2014 CE
+AST-3370 | New Horizons flies past Pluto | NASA | 2015 CE
+AST-3400 | Object from another star system seen | Robert Weryk | 2017 CE
+AST-3430 | Neutron star merger detected in two ways | LIGO, Virgo | 2017 CE
+AST-3460 | James Webb Space Telescope launched | NASA, ESA, CSA | 2021 CE
+AST-3490 | Chandrayaan-3 lands near lunar south pole | ISRO | 2023 CE
+MED-1000 | Surgical methods recorded in India | Sushruta | 600 BCE
+MED-1030 | Human bodies studied by dissection | Herophilus, Erasistratus | 280 BCE
+MED-1060 | Acupuncture described in Chinese classic |  | 100 BCE
+MED-1090 | Encyclopedia of ayurveda compiled | Charaka | 100 CE
+MED-1120 | Chinese guide to treating fevers | Zhang Zhongjing | 220 CE
+MED-1135 | Early public hospital opens at Caesarea | Basil of Caesarea | 372 CE
+MED-1142 | First recorded plague pandemic begins |  | 541 CE
+MED-1146 | State-ordered book of medicines compiled in China | Su Jing | 659 CE
+MED-1150 | Baghdad hospital treats patients and trains doctors | Harun al-Rashid, Jibril ibn Bukhtishu | 805 CE
+MED-1180 | Smallpox told apart from measles | Abu Bakr al-Razi | 910 CE
+MED-1210 | Surgical encyclopedia written in Córdoba | Al-Zahrawi | 1000 CE
+MED-1240 | Canon of Medicine completed | Ibn Sina | 1025 CE
+MED-1270 | Medical school flourishes at Salerno | Trota of Salerno | 1100 CE
+MED-1300 | Quarantine introduced in Ragusa |  | 1377 CE
+MED-1330 | Chemicals used as medicines | Paracelsus | 1527 CE
+MED-1360 | Gentler treatment of wounds | Ambroise Paré | 1545 CE
+MED-1390 | Peruvian fever bark carried to Rome | Agostino Salumbrino | 1631 CE
+MED-1420 | Smallpox inoculation promoted in England | Mary Wortley Montagu | 1721 CE
+MED-1450 | Controlled trial of scurvy treatments | James Lind | 1747 CE
+MED-1480 | Disease traced to organs | Giovanni Battista Morgagni | 1761 CE
+MED-1510 | Foxglove shown to help heart patients | William Withering | 1785 CE
+MED-1540 | General anaesthesia used in Japan | Hanaoka Seishū | 1804 CE
+MED-1570 | Morphine isolated from opium | Friedrich Sertürner | 1805 CE
+MED-1600 | Invention of the stethoscope | René Laennec | 1816 CE
+MED-1630 | First recorded blood transfusion between people | James Blundell | 1818 CE
+MED-1660 | Ether shown to stop surgical pain | William Morton, John Collins Warren | 1846 CE
+MED-1690 | Handwashing cuts deaths after childbirth | Ignaz Semmelweis | 1847 CE
+MED-1720 | First woman earns American medical degree | Elizabeth Blackwell | 1849 CE
+MED-1750 | Hypodermic syringe used | Alexander Wood | 1853 CE
+MED-1780 | Cholera traced to a water pump | John Snow | 1854 CE
+MED-1810 | Hospital care improved with statistics | Florence Nightingale, Mary Seacole | 1854 CE
+MED-1840 | Red Cross founded | Henry Dunant | 1863 CE
+MED-1870 | Antiseptic surgery introduced | Joseph Lister | 1867 CE
+MED-1900 | Cause of tuberculosis identified | Robert Koch | 1882 CE
+MED-1930 | Rabies vaccine used on a boy | Louis Pasteur, Émile Roux, Joseph Meister | 1885 CE
+MED-1960 | Blood serum used against diphtheria | Emil von Behring, Kitasato Shibasaburō | 1890 CE
+MED-1990 | Plague bacterium identified | Alexandre Yersin | 1894 CE
+MED-2020 | X-ray images used in hospitals | John Macintyre | 1896 CE
+MED-2050 | Aspirin made in pure form | Felix Hoffmann, Arthur Eichengrün | 1897 CE
+MED-2080 | Mosquitoes shown to carry malaria | Ronald Ross | 1897 CE
+MED-2110 | Mosquitoes shown to spread yellow fever | Walter Reed, Carlos Finlay | 1900 CE
+MED-2140 | Blood vessels stitched together | Alexis Carrel | 1902 CE
+MED-2170 | Practical heart recorder built | Willem Einthoven | 1903 CE
+MED-2200 | First targeted drug for infection | Paul Ehrlich, Sahachiro Hata | 1910 CE
+MED-2230 | Influenza pandemic kills tens of millions |  | 1918 CE
+MED-2260 | Tuberculosis vaccine first given | Albert Calmette, Camille Guérin | 1921 CE
+MED-2290 | Insulin saves a diabetic boy | Frederick Banting, Charles Best, James Collip | 1922 CE
+MED-2320 | Iron lung keeps patients breathing | Philip Drinker, Louis Agassiz Shaw | 1928 CE
+MED-2350 | First widely used antibacterial drugs | Gerhard Domagk | 1935 CE
+MED-2380 | Large blood bank opened | Bernard Fantus | 1937 CE
+MED-2410 | Penicillin made into a medicine | Howard Florey, Ernst Chain, Norman Heatley | 1941 CE
+MED-2440 | First effective drug against tuberculosis | Albert Schatz, Selman Waksman | 1943 CE
+MED-2470 | Kidney dialysis machine works | Willem Kolff | 1943 CE
+MED-2500 | World Health Organization founded |  | 1948 CE
+MED-2530 | Randomised trial shows streptomycin treats tuberculosis | Austin Bradford Hill, Marc Daniels, Philip D'Arcy Hart | 1948 CE
+MED-2560 | Cortisone eases severe arthritis | Philip Hench, Edward Kendall | 1949 CE
+MED-2590 | Smoking linked to lung cancer | Richard Doll, Austin Bradford Hill | 1950 CE
+MED-2620 | Immortal cell line grown in laboratory | Henrietta Lacks, George Gey, Margaret Gey, Mary Kubicek | 1951 CE
+MED-2650 | First drug for psychosis introduced | Jean Delay, Pierre Deniker | 1952 CE
+MED-2680 | Heart-lung machine used in surgery | John Gibbon, Mary Gibbon | 1953 CE
+MED-2710 | First successful kidney transplant | Joseph Murray | 1954 CE
+MED-2740 | Polio vaccine declared safe and effective | Jonas Salk | 1955 CE
+MED-2770 | Pacemaker placed inside a patient | Rune Elmqvist, Åke Senning | 1958 CE
+MED-2800 | Contraceptive pill approved | Gregory Pincus, Margaret Sanger, John Rock | 1960 CE
+MED-2830 | Thalidomide shown to harm babies | William McBride, Widukind Lenz | 1961 CE
+MED-2860 | Long-lasting total hip replacement introduced | John Charnley | 1962 CE
+MED-2890 | Measles vaccine licensed | John Enders, Thomas Peebles | 1963 CE
+MED-2920 | Hepatitis B virus discovered | Baruch Blumberg | 1967 CE
+MED-2950 | First human heart transplant | Christiaan Barnard | 1967 CE
+MED-2980 | CT scanner shows inside the body | Godfrey Hounsfield, Allan Cormack | 1971 CE
+MED-3010 | Salt and sugar solution saves cholera patients | Dilip Mahalanabis | 1971 CE
+MED-3040 | Malaria drug found from ancient recipe | Tu Youyou | 1972 CE
+MED-3070 | MRI images made without X-rays | Paul Lauterbur, Peter Mansfield | 1973 CE
+MED-3100 | Ebola virus identified |  | 1976 CE
+MED-3130 | Statins found to lower cholesterol | Akira Endo | 1976 CE
+MED-3160 | Coronary artery opened with balloon | Andreas Grüntzig | 1977 CE
+MED-3190 | First baby born through IVF | Robert Edwards, Patrick Steptoe, Jean Purdy | 1978 CE
+MED-3220 | Human insulin made by bacteria | Genentech, City of Hope National Medical Center | 1978 CE
+MED-3250 | Smallpox declared eradicated | World Health Organization, Donald Henderson | 1980 CE
+MED-3280 | Bacteria shown to cause stomach ulcers | Barry Marshall, Robin Warren | 1982 CE
+MED-3310 | Virus that causes AIDS found | Françoise Barré-Sinoussi, Luc Montagnier | 1983 CE
+MED-3340 | Hepatitis C virus identified | Michael Houghton, Qui-Lim Choo, George Kuo | 1989 CE
+MED-3370 | First approved trial of gene therapy treatment | French Anderson, Michael Blaese, Steven Rosenberg | 1990 CE
+MED-3400 | Combination treatment controls HIV | David Ho | 1996 CE
+MED-3430 | Global fund supplies vaccines to children | Gavi | 2000 CE
+MED-3460 | SARS outbreak spreads between countries |  | 2003 CE
+MED-3490 | HPV vaccine prevents cervical cancer | Ian Frazer, Jian Zhou | 2006 CE
+MED-3520 | Immune system released to fight cancer | James Allison, Tasuku Honjo | 2010 CE
+MED-3550 | mRNA vaccines used against COVID-19 | Katalin Karikó, Drew Weissman | 2020 CE
+MED-3580 | Gene-editing treatment approved for sickle cell |  | 2023 CE
+ECON-1000 | Silver weighed out as money in Mesopotamia |  | 2500 BCE
+ECON-1030 | Cowrie shells used to value goods in China |  | 950 BCE
+ECON-1060 | Debts cancelled in Athens | Solon | 594 BCE
+ECON-1090 | Indian treatise on statecraft and economy | Kautilya | 100 CE
+ECON-1120 | Roman empire tries to cap prices | Diocletian | 301 CE
+ECON-1150 | Government issues paper money in China |  | 1023 CE
+ECON-1180 | Hanseatic trading towns hold first joint assembly |  | 1356 CE
+ECON-1210 | Rise and fall of states and economies analysed | Ibn Khaldun | 1377 CE
+ECON-1240 | Medici Bank founded in Florence | Giovanni di Bicci de' Medici | 1397 CE
+ECON-1270 | Oldest surviving bank founded in Siena |  | 1472 CE
+ECON-1300 | Double-entry bookkeeping published | Luca Pacioli | 1494 CE
+ECON-1330 | Great silver mine opened at Potosí |  | 1545 CE
+ECON-1360 | First company sells shares to the public | Dutch East India Company | 1602 CE
+ECON-1390 | Exchange bank steadies money in Amsterdam |  | 1609 CE
+ECON-1420 | Tulip price bubble bursts in Holland |  | 1637 CE
+ECON-1450 | First banknotes issued in Europe | Johan Palmstruch | 1661 CE
+ECON-1480 | London coffee house becomes marine insurance hub | Edward Lloyd | 1688 CE
+ECON-1510 | Bank of England founded | William Paterson | 1694 CE
+ECON-1540 | South Sea share bubble collapses |  | 1720 CE
+ECON-1570 | Rice futures market recognised in Osaka |  | 1730 CE
+ECON-1600 | Flow of wealth drawn as a table | François Quesnay | 1758 CE
+ECON-1630 | Division of labour and markets explained | Adam Smith | 1776 CE
+ECON-1660 | New York brokers agree on trading rules |  | 1792 CE
+ECON-1690 | Population growth said to outrun food | Thomas Malthus | 1798 CE
+ECON-1720 | Comparative advantage explains trade | David Ricardo | 1817 CE
+ECON-1750 | Britain returns its money to gold |  | 1821 CE
+ECON-1780 | Modern cooperative movement begins | Rochdale Pioneers | 1844 CE
+ECON-1810 | Britain repeals its tariffs on grain | Robert Peel | 1846 CE
+ECON-1840 | Capitalism analysed through labour and profit | Karl Marx | 1867 CE
+ECON-1870 | Value explained by marginal usefulness | William Stanley Jevons, Carl Menger | 1871 CE
+ECON-1900 | Economy described as linked markets | Léon Walras | 1874 CE
+ECON-1930 | First national health insurance law | Otto von Bismarck | 1883 CE
+ECON-1960 | Supply and demand curves made standard | Alfred Marshall | 1890 CE
+ECON-1990 | United States creates its central bank | Woodrow Wilson | 1913 CE
+ECON-2020 | Hyperinflation destroys German money |  | 1923 CE
+ECON-2050 | New Deal answers the Great Depression | Franklin D. Roosevelt | 1933 CE
+ECON-2080 | United States officially measures national income | Simon Kuznets | 1934 CE
+ECON-2110 | Government spending proposed against slumps | John Maynard Keynes | 1936 CE
+ECON-2140 | Bretton Woods system links world currencies | John Maynard Keynes, Harry Dexter White | 1944 CE
+ECON-2170 | Countries agree to lower trade barriers |  | 1947 CE
+ECON-2200 | American aid rebuilds western Europe | George Marshall | 1948 CE
+ECON-2230 | Theory of spreading investment risk | Harry Markowitz | 1952 CE
+ECON-2260 | Long-run growth traced to technology | Robert Solow, Trevor Swan | 1956 CE
+ECON-2290 | Treaty creates European Economic Community |  | 1957 CE
+ECON-2320 | Oil-exporting countries form a group | OPEC | 1960 CE
+ECON-2350 | Money supply blamed for deep slumps | Milton Friedman, Anna Schwartz | 1963 CE
+ECON-2380 | First cash machine opens in London | John Shepherd-Barron | 1967 CE
+ECON-2410 | Hidden information shown to spoil markets | George Akerlof | 1970 CE
+ECON-2440 | Dollar cut loose from gold | Richard Nixon | 1971 CE
+ECON-2470 | Formula for pricing options published | Fischer Black, Myron Scholes, Robert Merton | 1973 CE
+ECON-2500 | China opens its economy | Deng Xiaoping | 1978 CE
+ECON-2530 | Microcredit bank founded in Bangladesh | Muhammad Yunus | 1983 CE
+ECON-2560 | Stock markets crash around the world |  | 1987 CE
+ECON-2590 | Human development measured beyond income | Mahbub ul Haq, Amartya Sen | 1990 CE
+ECON-2620 | Shared resources shown to be manageable | Elinor Ostrom | 1990 CE
+ECON-2650 | India opens its economy | P. V. Narasimha Rao, Manmohan Singh | 1991 CE
+ECON-2680 | World Trade Organization founded |  | 1995 CE
+ECON-2710 | Financial crisis spreads across Asia |  | 1997 CE
+ECON-2740 | Euro launched as shared currency |  | 1999 CE
+ECON-2770 | Mobile phone money launched in Kenya | Safaricom, Vodafone | 2007 CE
+ECON-2800 | Global financial crisis |  | 2008 CE
+ENG-1000 | First Roman aqueduct built | Appius Claudius Caecus | 312 BCE
+ENG-1030 | Water-raising screw put to use | Archimedes | 250 BCE
+ENG-1060 | Romans build with concrete |  | 150 BCE
+ENG-1090 | Watermills grind grain |  | 71 BCE
+ENG-1105 | Windmills grind grain in Persia |  | 940 CE
+ENG-1120 | Gunpowder formula recorded in Chinese war manual |  | 1044 CE
+ENG-1150 | Magnetic compass needle described | Shen Kuo | 1088 CE
+ENG-1180 | Astronomical clock tower built in Kaifeng | Su Song | 1092 CE
+ENG-1210 | Book of ingenious mechanical devices | Ismail al-Jazari | 1206 CE
+ENG-1240 | Eyeglasses made in Italy |  | 1286 CE
+ENG-1270 | Mechanical clocks appear in European towers |  | 1300 CE
+ENG-1300 | Telescope presented in the Netherlands | Hans Lipperhey | 1608 CE
+ENG-1330 | Steam pump patented | Thomas Savery | 1698 CE
+ENG-1360 | Iron smelted with coke | Abraham Darby | 1709 CE
+ENG-1390 | Steam engine drains deep mines | Thomas Newcomen | 1712 CE
+ENG-1420 | Flying shuttle speeds up weaving | John Kay | 1733 CE
+ENG-1450 | Sea clock solves the longitude problem | John Harrison | 1761 CE
+ENG-1480 | Spinning jenny spins many threads | James Hargreaves | 1764 CE
+ENG-1510 | First balloon flight with people | Joseph-Michel Montgolfier, Jacques-Étienne Montgolfier, Jean-François Pilâtre de Rozier, François Laurent d'Arlandes | 1783 CE
+ENG-1540 | Cotton gin patented | Eli Whitney | 1794 CE
+ENG-1570 | Steam locomotive pulls load on rails | Richard Trevithick | 1804 CE
+ENG-1600 | Regular steamboat service begins | Robert Fulton | 1807 CE
+ENG-1630 | Method for canning food published | Nicolas Appert | 1810 CE
+ENG-1660 | Public steam railway opens | George Stephenson | 1825 CE
+ENG-1690 | Mechanical reaper patented | Cyrus McCormick | 1834 CE
+ENG-1705 | Machine for cooling by evaporation patented | Jacob Perkins | 1834 CE
+ENG-1720 | Lockstitch sewing machine patented | Elias Howe | 1846 CE
+ENG-1750 | Safety elevator shown to crowds | Elisha Otis | 1854 CE
+ENG-1780 | Cheap steel-making process announced | Henry Bessemer | 1856 CE
+ENG-1810 | Oil well drilled in Pennsylvania | Edwin Drake | 1859 CE
+ENG-1840 | Telephone patented | Alexander Graham Bell | 1876 CE
+ENG-1870 | Four-stroke engine built | Nikolaus Otto | 1876 CE
+ENG-1900 | Practical electric light bulb | Thomas Edison, Joseph Swan | 1879 CE
+ENG-1930 | Power station lights part of New York | Thomas Edison | 1882 CE
+ENG-1960 | Steam turbine generates electricity | Charles Parsons | 1884 CE
+ENG-1990 | Petrol-powered car patented | Karl Benz | 1886 CE
+ENG-2005 | Wind turbine makes electricity | James Blyth | 1887 CE
+ENG-2020 | Alternating current motor patented | Nikola Tesla | 1888 CE
+ENG-2050 | Air-filled tyre patented | John Boyd Dunlop | 1888 CE
+ENG-2080 | Efficient diesel engine runs | Rudolf Diesel | 1897 CE
+ENG-2110 | Radio signal crosses the Atlantic | Guglielmo Marconi | 1901 CE
+ENG-2140 | Modern air conditioning designed | Willis Carrier | 1902 CE
+ENG-2170 | First powered aeroplane flight | Orville Wright, Wilbur Wright | 1903 CE
+ENG-2200 | Moving assembly line builds cars | Henry Ford | 1913 CE
+ENG-2230 | Panama Canal opens |  | 1914 CE
+ENG-2260 | Liquid-fuelled rocket launched | Robert Goddard | 1926 CE
+ENG-2290 | Radar detects aircraft | Robert Watson-Watt, Arnold Wilkins | 1935 CE
+ENG-2320 | Jet engines tested | Frank Whittle, Hans von Ohain | 1937 CE
+ENG-2350 | Practical single-rotor helicopter flies | Igor Sikorsky | 1939 CE
+ENG-2380 | Microwave cooking patent filed | Percy Spencer | 1945 CE
+ENG-2410 | Aircraft breaks the sound barrier | Chuck Yeager | 1947 CE
+ENG-2440 | Silicon solar cell shown | Daryl Chapin, Calvin Fuller, Gerald Pearson | 1954 CE
+ENG-2470 | Nuclear power station feeds a grid |  | 1954 CE
+ENG-2500 | Modern container shipping begins | Malcom McLean | 1956 CE
+ENG-2530 | Industrial robot starts work | George Devol, Joseph Engelberger | 1961 CE
+ENG-2560 | Visible-light LED made | Nick Holonyak | 1962 CE
+ENG-2590 | High-speed trains run in Japan |  | 1964 CE
+ENG-2620 | Glass fibres proposed for communication | Charles Kao, George Hockham | 1966 CE
+ENG-2650 | Handheld mobile phone call made | Martin Cooper | 1973 CE
+ENG-2680 | First GPS satellite launched |  | 1978 CE
+ENG-2710 | Reusable space shuttle flies | NASA | 1981 CE
+ENG-2740 | 3D printing patent filed | Chuck Hull | 1984 CE
+ENG-2770 | Bright blue LED made | Isamu Akasaki, Hiroshi Amano, Shuji Nakamura | 1992 CE
+ENG-2800 | Channel Tunnel opens |  | 1994 CE
+ENG-2830 | First parts of International Space Station joined |  | 1998 CE
+ENG-2860 | Orbital rocket booster lands upright | SpaceX | 2015 CE
+EARTH-1000 | Earthquake detector built in China | Zhang Heng | 132 CE
+EARTH-1030 | Slow shaping of mountains described | Ibn Sina | 1027 CE
+EARTH-1060 | Fossils read as signs of changed climate | Shen Kuo | 1080 CE
+EARTH-1090 | Rock layers shown to record time | Nicolas Steno | 1669 CE
+EARTH-1120 | Trade winds explained | George Hadley | 1735 CE
+EARTH-1150 | Lisbon earthquake prompts scientific study |  | 1755 CE
+EARTH-1180 | Earth argued to be immensely old | James Hutton | 1788 CE
+EARTH-1210 | Clouds sorted and named | Luke Howard | 1803 CE
+EARTH-1240 | Scale for wind strength devised | Francis Beaufort | 1805 CE
+EARTH-1270 | Fossil sea reptile unearthed at Lyme Regis | Mary Anning, Joseph Anning | 1811 CE
+EARTH-1300 | Hardness scale for minerals | Friedrich Mohs | 1812 CE
+EARTH-1330 | Geological map of a whole country | William Smith | 1815 CE
+EARTH-1360 | Lines of equal temperature mapped | Alexander von Humboldt | 1817 CE
+EARTH-1390 | Atmosphere suggested to hold in heat | Joseph Fourier | 1824 CE
+EARTH-1420 | Slow everyday forces shape the Earth | Charles Lyell | 1830 CE
+EARTH-1450 | Forces on rotating machines described | Gaspard-Gustave de Coriolis | 1835 CE
+EARTH-1480 | Theory of a past ice age | Louis Agassiz | 1837 CE
+EARTH-1510 | Dinosaurs named as a group | Richard Owen | 1842 CE
+EARTH-1540 | Carbon dioxide shown to warm in sunlight | Eunice Foote | 1856 CE
+EARTH-1570 | Public weather forecasts published | Robert FitzRoy | 1861 CE
+EARTH-1600 | Voyage maps the deep oceans | Charles Wyville Thomson | 1872 CE
+EARTH-1630 | Modern seismograph built | John Milne, James Alfred Ewing, Thomas Gray | 1880 CE
+EARTH-1660 | Eruption of Krakatoa felt worldwide |  | 1883 CE
+EARTH-1690 | Warming from carbon dioxide calculated | Svante Arrhenius | 1896 CE
+EARTH-1720 | Earth's core detected | Richard Dixon Oldham | 1906 CE
+EARTH-1750 | Rocks dated by radioactivity | Bertram Boltwood | 1907 CE
+EARTH-1780 | Burgess Shale fossils discovered | Charles Walcott | 1909 CE
+EARTH-1810 | Boundary found between crust and mantle | Andrija Mohorovičić | 1910 CE
+EARTH-1840 | Continental drift proposed | Alfred Wegener | 1912 CE
+EARTH-1870 | Ozone layer discovered | Charles Fabry, Henri Buisson | 1913 CE
+EARTH-1900 | Weather fronts described | Jacob Bjerknes, Vilhelm Bjerknes, Halvor Solberg | 1919 CE
+EARTH-1930 | Earthquake magnitude scale made | Charles Richter, Beno Gutenberg | 1935 CE
+EARTH-1960 | Solid inner core discovered | Inge Lehmann | 1936 CE
+EARTH-1990 | Global warming measured from records | Guy Stewart Callendar | 1938 CE
+EARTH-2020 | Ice ages linked to Earth's orbit | Milutin Milanković | 1941 CE
+EARTH-2050 | Weather forecast made by computer | Jule Charney, John von Neumann | 1950 CE
+EARTH-2080 | Rift found along the Atlantic floor | Marie Tharp, Bruce Heezen | 1952 CE
+EARTH-2110 | Age of the Earth fixed | Clair Patterson | 1956 CE
+EARTH-2140 | Long record of carbon dioxide begins | Charles David Keeling | 1958 CE
+EARTH-2170 | First successful weather satellite launched | NASA | 1960 CE
+EARTH-2200 | Deepest point of the ocean reached | Jacques Piccard, Don Walsh | 1960 CE
+EARTH-2230 | Spreading of the sea floor proposed | Harry Hess, Robert Dietz | 1962 CE
+EARTH-2260 | Magnetic stripes on sea floor explained | Frederick Vine, Drummond Matthews, Lawrence Morley | 1963 CE
+EARTH-2290 | Warming from carbon dioxide modelled by computer | Syukuro Manabe, Richard Wetherald | 1967 CE
+EARTH-2320 | Theory of plate tectonics worked out | Jason Morgan, Dan McKenzie | 1967 CE
+EARTH-2350 | Life and Earth seen as one system | James Lovelock, Lynn Margulis | 1974 CE
+EARTH-2380 | Lucy fossil found in Ethiopia | Donald Johanson, Tom Gray | 1974 CE
+EARTH-2410 | Dinosaur extinction linked to asteroid | Luis Alvarez, Walter Alvarez, Frank Asaro, Helen Michel | 1980 CE
+EARTH-2440 | Ozone hole found over Antarctica | Joseph Farman, Brian Gardiner, Jonathan Shanklin | 1985 CE
+EARTH-2470 | Climate science panel created | World Meteorological Organization, United Nations Environment Programme | 1988 CE
+EARTH-2500 | Dinosaur extinction crater identified in Mexico | Alan Hildebrand, Glen Penfield | 1991 CE
+EARTH-2530 | Oldest known mineral grains dated | Simon Wilde, John Valley, William Peck, Colin Graham | 2001 CE
+EARTH-2560 | Ice core records 800,000 years of climate | European Project for Ice Coring in Antarctica | 2007 CE
+POL-1000 | Peace treaty between Egypt and Hittites | Ramesses II, Hattusili III | 1259 BCE
+POL-1030 | Roman law written on Twelve Tables |  | 450 BCE
+POL-1045 | Common people's votes become law in Rome | Quintus Hortensius | 287 BCE
+POL-1052 | Citizenship extended across the Roman Empire | Caracalla | 212 CE
+POL-1060 | Civil service examinations begin in China |  | 605 CE
+POL-1090 | Tang legal code completed |  | 653 CE
+POL-1120 | Parliament of free men meets in Iceland |  | 930 CE
+POL-1150 | English parliament includes townspeople | Simon de Montfort | 1265 CE
+POL-1180 | Modern international law set out | Hugo Grotius | 1625 CE
+POL-1210 | Protection against unlawful imprisonment |  | 1679 CE
+POL-1240 | Separation of powers proposed | Montesquieu | 1748 CE
+POL-1270 | United States constitution written | James Madison | 1787 CE
+POL-1300 | Rights of man declared in France |  | 1789 CE
+POL-1330 | Rights of women declared in France | Olympe de Gouges | 1791 CE
+POL-1360 | Napoleonic Code unifies French law | Napoleon Bonaparte | 1804 CE
+POL-1390 | Professional police force starts in London | Robert Peel | 1829 CE
+POL-1420 | Women's rights convention at Seneca Falls | Elizabeth Cady Stanton, Lucretia Mott | 1848 CE
+POL-1450 | Secret ballot used in Australian elections |  | 1856 CE
+POL-1480 | Serfs freed in Russia | Alexander II | 1861 CE
+POL-1510 | First Geneva Convention protects wounded soldiers | Henry Dunant | 1864 CE
+POL-1540 | Indian National Congress founded | Allan Octavian Hume, Dadabhai Naoroji | 1885 CE
+POL-1570 | Rules of war agreed at The Hague |  | 1899 CE
+POL-1600 | Women elected to parliament in Finland |  | 1907 CE
+POL-1630 | China becomes a republic | Sun Yat-sen | 1912 CE
+POL-1660 | League of Nations begins work |  | 1920 CE
+POL-1690 | Salt March defies British rule | Mahatma Gandhi | 1930 CE
+POL-1720 | Plan for the modern welfare state | William Beveridge | 1942 CE
+POL-1750 | Nuremberg trials judge Nazi leaders |  | 1945 CE
+POL-1780 | Genocide made an international crime | Raphael Lemkin | 1948 CE
+POL-1810 | Western countries form NATO |  | 1949 CE
+POL-1840 | Constitution of India takes effect | B. R. Ambedkar | 1950 CE
+POL-1870 | School segregation ruled unlawful in America | Thurgood Marshall, Earl Warren | 1954 CE
+POL-1900 | Montgomery bus boycott | Rosa Parks, Martin Luther King Jr. | 1955 CE
+POL-1930 | First woman becomes a prime minister | Sirimavo Bandaranaike | 1960 CE
+POL-1960 | Non-Aligned Movement founded | Jawaharlal Nehru, Josip Broz Tito, Gamal Abdel Nasser | 1961 CE
+POL-1975 | Independent African countries form a union |  | 1963 CE
+POL-1990 | Discrimination banned by Civil Rights Act | Lyndon B. Johnson, Martin Luther King Jr. | 1964 CE
+POL-2020 | Outer Space Treaty signed |  | 1967 CE
+POL-2035 | Southeast Asian countries form ASEAN | Adam Malik, Narciso R. Ramos, Abdul Razak, S. Rajaratnam, Thanat Khoman | 1967 CE
+POL-2050 | Treaty limits spread of nuclear weapons |  | 1968 CE
+POL-2080 | Treaty on equality for women adopted |  | 1979 CE
+POL-2110 | Rights of the child agreed |  | 1989 CE
+POL-2140 | Maastricht Treaty on European Union signed |  | 1992 CE
+POL-2155 | Court recognises Indigenous land rights in Australia | Eddie Koiki Mabo | 1992 CE
+POL-2170 | Truth commission hearings begin in South Africa | Desmond Tutu | 1996 CE
+POL-2200 | Netherlands legalises same-sex marriage |  | 2001 CE
+POL-2230 | International Criminal Court established |  | 2002 CE
+POL-2260 | African Union launched |  | 2002 CE
+POL-2290 | Right to Information Act in India |  | 2005 CE
+POL-2320 | Paris climate agreement adopted |  | 2015 CE
+POL-2350 | European data protection law takes effect |  | 2018 CE
+REL-1000 | Single sun god promoted in Egypt | Akhenaten | 1350 BCE
+REL-1030 | Hymns of the Rigveda composed |  | 1200 BCE
+REL-1060 | Zoroastrian hymns composed | Zarathustra | 1000 BCE
+REL-1090 | First Temple built in Jerusalem |  | 950 BCE
+REL-1120 | Teachings of Jainism spread | Mahavira | 500 BCE
+REL-1150 | Torah takes its final form |  | 450 BCE
+REL-1180 | Bhagavad Gita composed |  | 200 BCE
+REL-1210 | Ministry and crucifixion of Jesus | Jesus of Nazareth | 30 CE
+REL-1240 | Letters spread the Christian message | Paul of Tarsus | 50 CE
+REL-1270 | Buddhism first recorded in China |  | 65 CE
+REL-1300 | Second Temple destroyed in Jerusalem |  | 70 CE
+REL-1330 | Council of Nicaea agrees a creed | Constantine I | 325 CE
+REL-1345 | Kingdom of Aksum adopts Christianity | Ezana, Frumentius | 333 CE
+REL-1360 | Standard Latin Bible completed | Jerome | 405 CE
+REL-1390 | Rule for monks written | Benedict of Nursia | 530 CE
+REL-1420 | Revelation of the Quran begins | Muhammad | 610 CE
+REL-1450 | Standard text of the Quran compiled | Uthman ibn Affan, Zayd ibn Thabit | 651 CE
+REL-1480 | Battle of Karbala deepens Sunni-Shia split | Husayn ibn Ali | 680 CE
+REL-1510 | Shinto myths recorded in Japan | Ō no Yasumaro | 712 CE
+REL-1540 | First Buddhist monastery in Tibet | Trisong Detsen, Shantarakshita, Padmasambhava | 779 CE
+REL-1570 | Devotional Vedanta taught | Ramanuja | 1100 CE
+REL-1600 | Franciscan order founded | Francis of Assisi | 1209 CE
+REL-1630 | Zohar appears in Spain | Moses de León | 1290 CE
+REL-1660 | Sikh teachings begin | Guru Nanak | 1499 CE
+REL-1690 | English church breaks from Rome | Henry VIII | 1534 CE
+REL-1720 | Jesuit order approved | Ignatius of Loyola | 1540 CE
+REL-1750 | Council of Trent opens |  | 1545 CE
+REL-1780 | Edict of Nantes allows Protestant worship | Henry IV of France | 1598 CE
+REL-1810 | First Sikh scripture compiled | Guru Arjan | 1604 CE
+REL-1840 | King James Bible published |  | 1611 CE
+REL-1870 | Quaker movement begins | George Fox | 1652 CE
+REL-1900 | Khalsa founded | Guru Gobind Singh | 1699 CE
+REL-1930 | Methodist movement begins | John Wesley | 1738 CE
+REL-1960 | Hasidic Judaism begins | Baal Shem Tov | 1740 CE
+REL-1975 | Vodou ceremony precedes revolt in Haiti | Dutty Boukman | 1791 CE
+REL-1990 | Brahmo Samaj founded in Bengal | Ram Mohan Roy | 1828 CE
+REL-2020 | Latter-day Saint movement founded | Joseph Smith | 1830 CE
+REL-2050 | Baháʼí Faith declared | Baháʼu'lláh | 1863 CE
+REL-2080 | Arya Samaj founded | Dayananda Saraswati | 1875 CE
+REL-2110 | World religions meet in Chicago | Swami Vivekananda | 1893 CE
+REL-2140 | Pentecostal revival in Los Angeles | William Seymour | 1906 CE
+REL-2170 | Early Christian books found in Egypt |  | 1945 CE
+REL-2200 | Dead Sea Scrolls found |  | 1947 CE
+REL-2230 | World Council of Churches founded |  | 1948 CE
+REL-2260 | Mass conversion to Buddhism in India | B. R. Ambedkar | 1956 CE
+REL-2290 | Second Vatican Council opens | Pope John XXIII | 1962 CE
+REL-2320 | Hare Krishna society founded in New York | A. C. Bhaktivedanta Swami Prabhupada | 1966 CE
+REL-2350 | Native American religious freedom protected by law |  | 1978 CE
+REL-2380 | First pope from Latin America elected | Pope Francis | 2013 CE
+ART-0970 | Kangaroo painted on rock in Australia |  | 17.3 Thousand years ago
+ART-1000 | Painted bust of Nefertiti made | Thutmose | 1345 BCE
+ART-1030 | Nok terracotta figures made in Nigeria |  | 900 BCE
+ART-1060 | Red-figure vase painting begins in Athens |  | 530 BCE
+ART-1090 | Discus thrower captures movement | Myron | 450 BCE
+ART-1120 | Terracotta Army buried in China |  | 210 BCE
+ART-1150 | First human images of the Buddha |  | 100 CE
+ART-1180 | Ajanta cave paintings completed |  | 480 CE
+ART-1210 | Book of Kells illustrated |  | 800 CE
+ART-1240 | Great Song landscape painting | Fan Kuan | 1000 CE
+ART-1270 | Bayeux Tapestry embroidered |  | 1070 CE
+ART-1285 | Giant stone figures raised on Rapa Nui |  | 1250 CE
+ART-1300 | Lifelike brass heads cast at Ife |  | 1300 CE
+ART-1330 | Natural emotion painted in Padua | Giotto | 1305 CE
+ART-1360 | Linear perspective demonstrated | Filippo Brunelleschi | 1415 CE
+ART-1390 | Oil painting reaches new detail | Jan van Eyck | 1434 CE
+ART-1420 | Birth of Venus painted | Sandro Botticelli | 1485 CE
+ART-1450 | Last Supper painted in Milan | Leonardo da Vinci | 1498 CE
+ART-1480 | Mona Lisa begun | Leonardo da Vinci | 1503 CE
+ART-1510 | Marble statue of David finished | Michelangelo | 1504 CE
+ART-1540 | Sistine Chapel ceiling completed | Michelangelo | 1512 CE
+ART-1570 | First history of artists' lives | Giorgio Vasari | 1550 CE
+ART-1600 | Brass plaques cast in Benin |  | 1550 CE
+ART-1630 | Imperial Mughal painting workshop flourishes | Akbar, Mir Sayyid Ali, Abd al-Samad | 1570 CE
+ART-1660 | Dramatic light and shadow in painting | Caravaggio | 1600 CE
+ART-1690 | Night Watch painted | Rembrandt | 1642 CE
+ART-1720 | Las Meninas painted | Diego Velázquez | 1656 CE
+ART-1750 | Girl with a Pearl Earring painted | Johannes Vermeer | 1665 CE
+ART-1780 | Full-colour woodblock prints in Japan | Suzuki Harunobu | 1765 CE
+ART-1810 | Horror of war shown in painting | Francisco Goya | 1814 CE
+ART-1840 | Great Wave printed | Katsushika Hokusai | 1831 CE
+ART-1870 | First Impressionist exhibition | Claude Monet, Edgar Degas, Berthe Morisot | 1874 CE
+ART-1900 | Starry Night painted | Vincent van Gogh | 1889 CE
+ART-1930 | Scream expresses modern anxiety | Edvard Munch | 1893 CE
+ART-1960 | Bengal School revives Indian styles | Abanindranath Tagore | 1905 CE
+ART-1990 | Abstract painting begins | Hilma af Klint, Wassily Kandinsky | 1906 CE
+ART-2020 | Cubism breaks up the picture | Pablo Picasso, Georges Braque | 1907 CE
+ART-2050 | Ordinary object offered as art | Marcel Duchamp | 1917 CE
+ART-2080 | Bauhaus joins art and design | Walter Gropius | 1919 CE
+ART-2110 | Mural movement begins in Mexico | Diego Rivera, José Clemente Orozco, David Alfaro Siqueiros | 1922 CE
+ART-2140 | Surrealist manifesto published | André Breton | 1924 CE
+ART-2170 | Guernica protests against bombing | Pablo Picasso | 1937 CE
+ART-2200 | Double self-portrait explores identity | Frida Kahlo | 1939 CE
+ART-2230 | Dripped paint becomes a signature style | Jackson Pollock | 1947 CE
+ART-2260 | Soup can paintings shown as pop art | Andy Warhol | 1962 CE
+ART-2290 | Giant earthwork built in Utah | Robert Smithson | 1970 CE
+ART-2305 | Dinner Party honours women in history | Judy Chicago | 1979 CE
+ART-2320 | Porcelain seeds fill a London gallery hall | Ai Weiwei | 2010 CE
+ARCH-0970 | Eel traps built of stone at Budj Bim |  | 6.6 Thousand years ago
+ARCH-1000 | First great stone pyramid built | Imhotep, Djoser | 2650 BCE
+ARCH-1030 | Ziggurat of Ur built | Ur-Nammu | 2100 BCE
+ARCH-1060 | Palace of Knossos built on Crete |  | 1900 BCE
+ARCH-1090 | Rock temples cut at Abu Simbel | Ramesses II | 1255 BCE
+ARCH-1120 | Parthenon completed in Athens | Ictinus, Callicrates, Phidias | 432 BCE
+ARCH-1150 | Great Stupa begun at Sanchi | Ashoka | 250 BCE
+ARCH-1165 | Steep pyramids built for rulers at Meroë |  | 250 BCE
+ARCH-1180 | Walls joined into the Great Wall | Qin Shi Huang | 214 BCE
+ARCH-1210 | Oldest surviving book on architecture | Vitruvius | 25 BCE
+ARCH-1240 | Colosseum opens in Rome | Titus | 80 CE
+ARCH-1270 | Pantheon dome completed | Hadrian | 126 CE
+ARCH-1300 | Pyramid of the Sun built at Teotihuacan |  | 200 CE
+ARCH-1330 | Hagia Sophia completed | Anthemius of Tralles, Isidore of Miletus | 537 CE
+ARCH-1360 | Dome of the Rock completed | Abd al-Malik | 691 CE
+ARCH-1390 | Temple carved from one rock at Ellora | Krishna I | 760 CE
+ARCH-1420 | Great Mosque of Córdoba begun | Abd al-Rahman I | 786 CE
+ARCH-1450 | Borobudur temple built in Java |  | 825 CE
+ARCH-1480 | Tall granite temple finished at Thanjavur | Rajaraja I | 1010 CE
+ARCH-1510 | Gothic style begins near Paris | Abbot Suger | 1144 CE
+ARCH-1540 | Angkor Wat built | Suryavarman II | 1150 CE
+ARCH-1570 | Churches cut from rock at Lalibela | Gebre Meskel Lalibela | 1200 CE
+ARCH-1600 | Stone city of Great Zimbabwe flourishes |  | 1300 CE
+ARCH-1630 | Forbidden City completed in Beijing | Yongle Emperor | 1420 CE
+ARCH-1660 | Machu Picchu built | Pachacuti | 1420 CE
+ARCH-1690 | Great dome raised over Florence | Filippo Brunelleschi | 1436 CE
+ARCH-1720 | Süleymaniye Mosque completed | Mimar Sinan | 1557 CE
+ARCH-1750 | St Basil's Cathedral completed in Moscow | Ivan IV | 1561 CE
+ARCH-1780 | Influential books on classical building | Andrea Palladio | 1570 CE
+ARCH-1810 | Taj Mahal completed | Shah Jahan, Ustad Ahmad Lahori | 1653 CE
+ARCH-1840 | French court moves to Versailles | Louis XIV | 1682 CE
+ARCH-1870 | New St Paul's Cathedral completed | Christopher Wren | 1710 CE
+ARCH-1900 | First large iron bridge built | Abraham Darby III | 1779 CE
+ARCH-1930 | Glass and iron Crystal Palace built | Joseph Paxton | 1851 CE
+ARCH-1960 | Sagrada Família begun in Barcelona | Francisco de Paula del Villar, Antoni Gaudí | 1882 CE
+ARCH-1990 | Metal-framed tall building completed in Chicago | William Le Baron Jenney | 1885 CE
+ARCH-2020 | Eiffel Tower completed | Gustave Eiffel | 1889 CE
+ARCH-2050 | Empire State Building completed | William F. Lamb | 1931 CE
+ARCH-2080 | Modern villa raised on columns | Le Corbusier, Pierre Jeanneret | 1931 CE
+ARCH-2110 | House built over a waterfall | Frank Lloyd Wright | 1937 CE
+ARCH-2140 | Planned city of Chandigarh designed | Le Corbusier, Pierre Jeanneret | 1951 CE
+ARCH-2170 | New capital opens at Brasília | Oscar Niemeyer, Lúcio Costa | 1960 CE
+ARCH-2200 | Sydney Opera House opens | Jørn Utzon | 1973 CE
+ARCH-2230 | Lotus Temple dedicated in Delhi | Fariborz Sahba | 1986 CE
+ARCH-2260 | Guggenheim Museum opens in Bilbao | Frank Gehry | 1997 CE
+ARCH-2290 | World's tallest tower opens in Dubai | Adrian Smith | 2010 CE
+LIT-1000 | Epic of Gilgamesh reaches standard form | Sîn-lēqi-unninni | 1200 BCE
+LIT-1030 | Iliad and Odyssey take shape | Homer | 750 BCE
+LIT-1060 | Lyric poems composed on Lesbos | Sappho | 600 BCE
+LIT-1090 | Ramayana composed in Sanskrit | Valmiki | 500 BCE
+LIT-1120 | Oldest surviving Greek tragedy performed in Athens | Aeschylus | 472 BCE
+LIT-1150 | Earliest surviving Tamil poetry |  | 100 BCE
+LIT-1180 | Aeneid tells Rome's founding story | Virgil | 19 BCE
+LIT-1210 | Metamorphoses retells the old myths | Ovid | 8 CE
+LIT-1240 | Shakuntala play written in Sanskrit | Kalidasa | 400 CE
+LIT-1270 | Panchatantra fables travel to Persia |  | 550 CE
+LIT-1300 | Golden age of Tang poetry | Li Bai, Du Fu | 750 CE
+LIT-1330 | Thousand Nights tales translated into Arabic |  | 850 CE
+LIT-1360 | Beowulf written down |  | 1000 CE
+LIT-1390 | Tale of Genji written in Japan | Murasaki Shikibu | 1008 CE
+LIT-1420 | Persian Book of Kings completed | Ferdowsi | 1010 CE
+LIT-1450 | Masnavi completed in Persian | Rumi | 1273 CE
+LIT-1480 | Divine Comedy completed | Dante Alighieri | 1321 CE
+LIT-1510 | Decameron stories written | Giovanni Boccaccio | 1353 CE
+LIT-1540 | Canterbury Tales written in English | Geoffrey Chaucer | 1390 CE
+LIT-1570 | Poems of Kabir spread in India | Kabir | 1500 CE
+LIT-1600 | Ramcharitmanas begun in Awadhi | Tulsidas | 1574 CE
+LIT-1630 | Journey to the West published | Wu Cheng'en | 1592 CE
+LIT-1660 | Hamlet written | William Shakespeare | 1600 CE
+LIT-1690 | Don Quixote published | Miguel de Cervantes | 1605 CE
+LIT-1720 | Paradise Lost published | John Milton | 1667 CE
+LIT-1750 | Haiku travel journal published | Matsuo Bashō | 1702 CE
+LIT-1780 | Robinson Crusoe published | Daniel Defoe | 1719 CE
+LIT-1810 | Dream of the Red Chamber printed | Cao Xueqin | 1791 CE
+LIT-1840 | Romantic poetry launched in English | William Wordsworth, Samuel Taylor Coleridge | 1798 CE
+LIT-1870 | Faust, Part One published | Johann Wolfgang von Goethe | 1808 CE
+LIT-1900 | Folk fairy tales collected | Jacob Grimm, Wilhelm Grimm | 1812 CE
+LIT-1930 | Pride and Prejudice published | Jane Austen | 1813 CE
+LIT-1960 | Frankenstein published | Mary Shelley | 1818 CE
+LIT-1990 | Detective story invented | Edgar Allan Poe | 1841 CE
+LIT-2020 | Jane Eyre published | Charlotte Brontë | 1847 CE
+LIT-2050 | Moby-Dick published | Herman Melville | 1851 CE
+LIT-2080 | Leaves of Grass published | Walt Whitman | 1855 CE
+LIT-2110 | Crime and Punishment published | Fyodor Dostoevsky | 1866 CE
+LIT-2140 | War and Peace published complete | Leo Tolstoy | 1869 CE
+LIT-2170 | Around the World in Eighty Days published | Jules Verne | 1873 CE
+LIT-2200 | Adventures of Huckleberry Finn published | Mark Twain | 1884 CE
+LIT-2230 | Sherlock Holmes introduced | Arthur Conan Doyle | 1887 CE
+LIT-2260 | The Time Machine published | H. G. Wells | 1895 CE
+LIT-2290 | Bengali poet wins Nobel Prize in Literature | Rabindranath Tagore | 1913 CE
+LIT-2320 | Metamorphosis published | Franz Kafka | 1915 CE
+LIT-2350 | Modern Chinese short story begins | Lu Xun | 1918 CE
+LIT-2380 | Ulysses published | James Joyce | 1922 CE
+LIT-2410 | Waste Land published | T. S. Eliot | 1922 CE
+LIT-2440 | Mrs Dalloway published | Virginia Woolf | 1925 CE
+LIT-2470 | Harlem Renaissance poetry flourishes | Langston Hughes | 1926 CE
+LIT-2500 | Godaan published in Hindi | Munshi Premchand | 1936 CE
+LIT-2530 | The Stranger published | Albert Camus | 1942 CE
+LIT-2560 | Nineteen Eighty-Four published | George Orwell | 1949 CE
+LIT-2590 | Lord of the Rings published | J. R. R. Tolkien | 1954 CE
+LIT-2620 | Things Fall Apart published | Chinua Achebe | 1958 CE
+LIT-2650 | To Kill a Mockingbird published | Harper Lee | 1960 CE
+LIT-2680 | One Hundred Years of Solitude published | Gabriel García Márquez | 1967 CE
+LIT-2710 | Midnight's Children published | Salman Rushdie | 1981 CE
+LIT-2740 | Handmaid's Tale published | Margaret Atwood | 1985 CE
+LIT-2770 | Beloved published | Toni Morrison | 1987 CE
+LIT-2800 | Harry Potter series begins | J. K. Rowling | 1997 CE
+LIT-2830 | Persepolis tells an Iranian childhood in pictures | Marjane Satrapi | 2000 CE
+LIT-2860 | Novel recalls the Nigerian civil war | Chimamanda Ngozi Adichie | 2006 CE
+LIT-2890 | Hindi novel wins International Booker Prize | Geetanjali Shree, Daisy Rockwell | 2022 CE
+MUS-1000 | Lyres played in the city of Ur |  | 2500 BCE
+MUS-1030 | Hurrian hymn written down |  | 1400 BCE
+MUS-1060 | Musical pitch linked to number ratios | Hippasus, Philolaus | 450 BCE
+MUS-1090 | Set of tuned bronze bells buried in China | Marquis Yi of Zeng | 433 BCE
+MUS-1120 | Natya Shastra describes music and drama | Bharata Muni | 200 CE
+MUS-1150 | Pipe organ sent to the Frankish king | Pepin the Short | 757 CE
+MUS-1180 | Great Book of Music written | Al-Farabi | 936 CE
+MUS-1210 | Staff notation and singing syllables taught | Guido of Arezzo | 1025 CE
+MUS-1240 | Large body of chant composed | Hildegard of Bingen | 1150 CE
+MUS-1270 | Music for several voices at Notre-Dame | Léonin, Pérotin | 1200 CE
+MUS-1300 | Persian and Indian music blend at Delhi | Amir Khusrau | 1300 CE
+MUS-1330 | Music printed with movable type | Ottaviano Petrucci | 1501 CE
+MUS-1360 | Violin takes its modern form | Andrea Amati | 1560 CE
+MUS-1390 | Raga singing thrives at the Mughal court | Tansen | 1562 CE
+MUS-1420 | Equal temperament calculated in China | Zhu Zaiyu | 1584 CE
+MUS-1450 | Early opera Orfeo performed | Claudio Monteverdi | 1607 CE
+MUS-1480 | Piano invented | Bartolomeo Cristofori | 1700 CE
+MUS-1510 | Well-Tempered Clavier covers every key | Johann Sebastian Bach | 1722 CE
+MUS-1540 | Four Seasons published | Antonio Vivaldi | 1725 CE
+MUS-1570 | Messiah first performed | George Frideric Handel | 1742 CE
+MUS-1600 | Symphony and string quartet take shape | Joseph Haydn | 1760 CE
+MUS-1630 | Marriage of Figaro first performed | Wolfgang Amadeus Mozart | 1786 CE
+MUS-1660 | Carnatic songs composed in south India | Tyagaraja | 1800 CE
+MUS-1690 | Metronome patented | Johann Maelzel | 1815 CE
+MUS-1720 | Ninth Symphony brings voices into symphony | Ludwig van Beethoven | 1824 CE
+MUS-1750 | Piano nocturnes and études published | Frédéric Chopin | 1833 CE
+MUS-1780 | Saxophone patented | Adolphe Sax | 1846 CE
+MUS-1810 | Ring cycle first performed complete | Richard Wagner | 1876 CE
+MUS-1840 | Swan Lake first performed | Pyotr Ilyich Tchaikovsky | 1877 CE
+MUS-1870 | Gramophone plays flat discs | Emile Berliner | 1887 CE
+MUS-1900 | Ragtime hit Maple Leaf Rag published | Scott Joplin | 1899 CE
+MUS-1930 | Rite of Spring shocks Paris | Igor Stravinsky | 1913 CE
+MUS-1960 | First jazz record released | Original Dixieland Jass Band | 1917 CE
+MUS-1990 | Blues recordings sell widely | Mamie Smith, Bessie Smith | 1920 CE
+MUS-2020 | Twelve-tone method developed | Arnold Schoenberg | 1923 CE
+MUS-2050 | Electric guitar goes on sale | George Beauchamp, Adolph Rickenbacker | 1932 CE
+MUS-2080 | Long-playing record introduced | Columbia Records | 1948 CE
+MUS-2110 | Silent piece questions what music is | John Cage | 1952 CE
+MUS-2140 | Rock and roll reaches the mainstream | Bill Haley, Chuck Berry | 1955 CE
+MUS-2170 | Sgt. Pepper album released | The Beatles | 1967 CE
+MUS-2200 | Sitar reaches festival crowds in America | Ravi Shankar | 1967 CE
+MUS-2230 | Hip-hop begins at a Bronx party | DJ Kool Herc | 1973 CE
+MUS-2260 | Reggae reaches a worldwide audience | Bob Marley | 1975 CE
+MUS-2290 | Music goes digital on compact disc | Philips, Sony | 1982 CE
+MUS-2320 | Best-selling album Thriller released | Michael Jackson | 1982 CE
+MUS-2350 | MIDI lets electronic instruments talk | Dave Smith, Ikutaro Kakehashi | 1983 CE
+MUS-2380 | House music grows in Chicago | Frankie Knuckles, Jesse Saunders, Vince Lawrence | 1984 CE
+MUS-2410 | File sharing service Napster launched | Shawn Fanning | 1999 CE
+MUS-2440 | Music streaming service Spotify launched | Daniel Ek, Martin Lorentzon | 2008 CE
+LANG-1000 | Oldest written word lists kept in Sumer |  | 3200 BCE
+LANG-1030 | Indus script used on seals |  | 2600 BCE
+LANG-1060 | Brahmi script used across India | Ashoka | 250 BCE
+LANG-1090 | Small seal script unifies Chinese writing | Li Si | 221 BCE
+LANG-1120 | First Greek grammar textbook | Dionysius Thrax | 100 BCE
+LANG-1150 | Dated Maya writing carved on stone |  | 292 CE
+LANG-1180 | Arabic grammar systematised | Sibawayh | 790 CE
+LANG-1210 | Cyrillic alphabet created for Slavic languages |  | 890 CE
+LANG-1240 | Korean alphabet created | King Sejong | 1443 CE
+LANG-1270 | First grammar of Spanish printed | Antonio de Nebrija | 1492 CE
+LANG-1300 | French Academy guards the language | Cardinal Richelieu | 1635 CE
+LANG-1330 | English dictionary defines the language | Samuel Johnson | 1755 CE
+LANG-1360 | Free school teaches deaf children through signs | Charles-Michel de l'Épée | 1760 CE
+LANG-1390 | Common source suggested for Sanskrit, Greek, Latin | William Jones | 1786 CE
+LANG-1420 | Regular sound changes found between languages | Rasmus Rask, Jacob Grimm | 1822 CE
+LANG-1450 | Rosetta Stone deciphered | Jean-François Champollion | 1822 CE
+LANG-1480 | Raised-dot writing system for blind readers | Louis Braille | 1824 CE
+LANG-1510 | American dictionary changes spellings | Noah Webster | 1828 CE
+LANG-1540 | Languages arranged as a family tree | August Schleicher | 1853 CE
+LANG-1570 | Cuneiform deciphered | Henry Rawlinson, Edward Hincks, William Henry Fox Talbot, Julius Oppert | 1857 CE
+LANG-1600 | First part of Oxford English Dictionary published | James Murray | 1884 CE
+LANG-1630 | Constructed language Esperanto published | L. L. Zamenhof | 1887 CE
+LANG-1660 | International Phonetic Alphabet published | Paul Passy | 1888 CE
+LANG-1690 | Language studied as a system of signs | Ferdinand de Saussure | 1916 CE
+LANG-1720 | Turkey switches to the Latin alphabet | Mustafa Kemal Atatürk | 1928 CE
+LANG-1735 | Indonesian chosen as language of unity |  | 1928 CE
+LANG-1742 | Committee sets one standard form of Swahili |  | 1930 CE
+LANG-1750 | Linear B shown to be Greek | Michael Ventris, John Chadwick | 1952 CE
+LANG-1780 | Machine translation shown in public | Georgetown University, IBM | 1954 CE
+LANG-1810 | Grammar described as rules of the mind | Noam Chomsky | 1957 CE
+LANG-1840 | Pinyin adopted for Chinese | Zhou Youguang | 1958 CE
+LANG-1870 | Sign language shown to be full language | William Stokoe | 1960 CE
+LANG-1900 | Shared patterns found across languages | Joseph Greenberg | 1963 CE
+LANG-1930 | Study of language in society | William Labov | 1966 CE
+LANG-1945 | Māori language nests open for young children |  | 1982 CE
+LANG-1960 | New sign language studied in Nicaragua | Judy Kegl | 1986 CE
+LANG-1990 | Unicode gives major scripts shared codes | Unicode Consortium | 1991 CE
+LANG-2020 | Online translation service launched | Google | 2006 CE
+LANG-2050 | Neural networks improve machine translation | Google | 2016 CE
+GEO-0970 | Lapita seafarers settle islands of the Pacific |  | 1000 BCE
+GEO-1000 | Babylonian clay map of the world |  | 600 BCE
+GEO-1030 | Persian Royal Road linked an empire | Darius I | 500 BCE
+GEO-1060 | Carthaginian voyage down Africa's west coast | Hanno the Navigator | 450 BCE
+GEO-1090 | Earth argued to be a sphere | Aristotle | 350 BCE
+GEO-1120 | Greek voyager reaches the far north | Pytheas | 330 BCE
+GEO-1150 | Encyclopedic geography of the known world | Strabo | 18 CE
+GEO-1180 | World mapped with coordinates | Claudius Ptolemy | 150 CE
+GEO-1210 | Pilgrim travels from China to India | Faxian | 399 CE
+GEO-1240 | Journey to India brings back scriptures | Xuanzang | 629 CE
+GEO-1270 | Norse settlers reach Iceland |  | 874 CE
+GEO-1300 | Norse sailors reach North America | Leif Erikson | 1000 CE
+GEO-1315 | Earth's size worked out from a mountain | Al-Biruni | 1020 CE
+GEO-1330 | Detailed world map made in Sicily | Muhammad al-Idrisi | 1154 CE
+GEO-1360 | Journey across Asia to China | Marco Polo | 1271 CE
+GEO-1375 | Polynesian voyagers settle New Zealand |  | 1280 CE
+GEO-1390 | Great journeys across Africa and Asia begin | Ibn Battuta | 1325 CE
+GEO-1420 | Sea route found around southern Africa | Bartolomeu Dias | 1488 CE
+GEO-1450 | Oldest surviving globe made | Martin Behaim | 1492 CE
+GEO-1480 | America named on a map | Martin Waldseemüller, Amerigo Vespucci | 1507 CE
+GEO-1510 | Ottoman captain's world map shows the Americas | Piri Reis | 1513 CE
+GEO-1540 | Map projection for navigators | Gerardus Mercator | 1569 CE
+GEO-1570 | First modern atlas published | Abraham Ortelius | 1570 CE
+GEO-1600 | Dutch voyage reaches Tasmania and New Zealand | Abel Tasman | 1642 CE
+GEO-1630 | Strait between Asia and America sailed | Vitus Bering | 1728 CE
+GEO-1660 | New Zealand charted on Pacific voyage | James Cook | 1769 CE
+GEO-1690 | National survey of France mapped | César-François Cassini de Thury, Dominique Cassini | 1790 CE
+GEO-1720 | Great survey of India begins | William Lambton | 1802 CE
+GEO-1750 | Overland expedition crosses North America | Meriwether Lewis, William Clark | 1805 CE
+GEO-1780 | Antarctica sighted | Fabian Gottlieb von Bellingshausen | 1820 CE
+GEO-1810 | Highest mountain measured | Radhanath Sikdar, Andrew Waugh | 1852 CE
+GEO-1840 | Victoria Falls reached by missionary explorer | David Livingstone | 1855 CE
+GEO-1870 | Lake Victoria claimed as Nile's source | John Hanning Speke | 1858 CE
+GEO-1900 | Greenwich chosen as world prime meridian |  | 1884 CE
+GEO-1930 | Expedition claims the North Pole | Robert Peary, Matthew Henson | 1909 CE
+GEO-1960 | South Pole reached | Roald Amundsen | 1911 CE
+GEO-1990 | Antarctic crew survives loss of ship | Ernest Shackleton | 1916 CE
+GEO-2020 | Central place theory explains towns | Walter Christaller | 1933 CE
+GEO-2050 | Everest climbed | Edmund Hillary, Tenzing Norgay | 1953 CE
+GEO-2080 | Computer mapping system begun in Canada | Roger Tomlinson | 1963 CE
+GEO-2110 | Astronauts photograph the whole Earth | Apollo 17 crew | 1972 CE
+GEO-2140 | Landsat begins mapping land from space |  | 1972 CE
+GEO-2155 | Canoe sails to Tahiti without instruments | Mau Piailug | 1976 CE
+GEO-2170 | World Heritage list started | UNESCO | 1978 CE
+GEO-2200 | Free street map built by volunteers | Steve Coast | 2004 CE
+GEO-2230 | Online satellite maps open to all | Google | 2005 CE
+SPORT-1000 | Ball game played in Mesoamerica |  | 1600 BCE
+SPORT-1030 | Circus Maximus enlarged for chariot races | Julius Caesar | 46 BCE
+SPORT-1060 | Chess ancestor chaturanga played in India |  | 600 CE
+SPORT-1090 | Sumo performed at Japan's imperial court |  | 734 CE
+SPORT-1120 | Early golf banned in Scotland | James II of Scotland | 1457 CE
+SPORT-1150 | First general laws of cricket written |  | 1744 CE
+SPORT-1180 | Marylebone Cricket Club founded |  | 1787 CE
+SPORT-1210 | Modern gymnastics begins in Germany | Friedrich Ludwig Jahn | 1811 CE
+SPORT-1240 | Baseball rules written in New York | William Rufus Wheaton, William H. Tucker | 1845 CE
+SPORT-1270 | Rules of rugby written | William Delafield Arnold, W. W. Shirley, Frederick Hutchins | 1845 CE
+SPORT-1300 | Laws of association football agreed | Ebenezer Cobb Morley | 1863 CE
+SPORT-1330 | Boxing rules require gloves | John Graham Chambers | 1867 CE
+SPORT-1360 | First international football match |  | 1872 CE
+SPORT-1390 | Lawn tennis patented | Walter Clopton Wingfield | 1874 CE
+SPORT-1420 | First cricket Test match |  | 1877 CE
+SPORT-1450 | First Wimbledon championship | Spencer Gore | 1877 CE
+SPORT-1480 | Judo founded | Jigoro Kano | 1882 CE
+SPORT-1510 | Basketball invented | James Naismith | 1891 CE
+SPORT-1540 | Volleyball invented | William G. Morgan | 1895 CE
+SPORT-1570 | Modern Olympic Games begin | Pierre de Coubertin | 1896 CE
+SPORT-1600 | Women compete at the Olympics | Hélène de Pourtalès, Charlotte Cooper | 1900 CE
+SPORT-1630 | First Tour de France | Henri Desgrange, Géo Lefèvre, Maurice Garin | 1903 CE
+SPORT-1660 | FIFA founded |  | 1904 CE
+SPORT-1690 | First Winter Olympics |  | 1924 CE
+SPORT-1720 | India wins first Olympic hockey gold | Dhyan Chand | 1928 CE
+SPORT-1750 | First football World Cup |  | 1930 CE
+SPORT-1780 | Four gold medals won at Berlin | Jesse Owens | 1936 CE
+SPORT-1810 | Baseball's colour bar broken | Jackie Robinson | 1947 CE
+SPORT-1840 | First Asian Games held in Delhi | Guru Dutt Sondhi | 1951 CE
+SPORT-1870 | Four-minute mile broken | Roger Bannister | 1954 CE
+SPORT-1900 | Barefoot runner wins Olympic marathon | Abebe Bikila | 1960 CE
+SPORT-1930 | First Paralympic Games | Ludwig Guttmann | 1960 CE
+SPORT-1960 | Black Power salute at Olympics | Tommie Smith, John Carlos | 1968 CE
+SPORT-1990 | Table tennis visit eases US-China tension | Glenn Cowan, Zhuang Zedong | 1971 CE
+SPORT-2020 | Law opens school sport to American women | Edith Green, Patsy Mink, Birch Bayh | 1972 CE
+SPORT-2050 | First perfect ten in Olympic gymnastics | Nadia Comăneci | 1976 CE
+SPORT-2080 | India wins cricket World Cup | Kapil Dev | 1983 CE
+SPORT-2110 | First women's football World Cup |  | 1991 CE
+SPORT-2140 | World anti-doping agency founded |  | 1999 CE
+SPORT-2170 | Indian Premier League begins |  | 2008 CE
+SPORT-2200 | Men's hundred metres record set | Usain Bolt | 2009 CE
+SPORT-2230 | Video referees used at World Cup |  | 2018 CE
+MEDIA-1000 | Daily news posted in Rome | Julius Caesar | 59 BCE
+MEDIA-1030 | Weekly printed newspaper begins in Strasbourg | Johann Carolus | 1605 CE
+MEDIA-1060 | Freedom of the press argued | John Milton | 1644 CE
+MEDIA-1090 | First daily newspaper in English | Elizabeth Mallet | 1702 CE
+MEDIA-1120 | First copyright law |  | 1710 CE
+MEDIA-1150 | First newspaper printed in India | James Augustus Hicky | 1780 CE
+MEDIA-1180 | Oldest surviving camera photograph taken | Nicéphore Niépce | 1827 CE
+MEDIA-1210 | Cheap newspapers reach the masses | Benjamin Day | 1833 CE
+MEDIA-1240 | Photography announced to the public | Louis Daguerre | 1839 CE
+MEDIA-1270 | Negative allows many prints | William Henry Fox Talbot | 1841 CE
+MEDIA-1300 | Cooperative news agency formed | Moses Yale Beach | 1846 CE
+MEDIA-1330 | Colour photograph shown | James Clerk Maxwell | 1861 CE
+MEDIA-1360 | Sound recorded and played back | Thomas Edison | 1877 CE
+MEDIA-1390 | Galloping horse photographed in motion | Eadweard Muybridge | 1878 CE
+MEDIA-1420 | Simple roll-film camera sold | George Eastman | 1888 CE
+MEDIA-1450 | Films shown to a paying audience | Auguste Lumière, Louis Lumière | 1895 CE
+MEDIA-1480 | Special effects take cinema to Moon | Georges Méliès | 1902 CE
+MEDIA-1510 | First full-length Indian feature film | Dadasaheb Phalke | 1913 CE
+MEDIA-1540 | Scheduled radio broadcasting begins |  | 1920 CE
+MEDIA-1570 | British Broadcasting Company founded |  | 1922 CE
+MEDIA-1600 | Television demonstrated | John Logie Baird | 1926 CE
+MEDIA-1630 | Electronic television works | Philo Farnsworth | 1927 CE
+MEDIA-1660 | Talking pictures arrive | Al Jolson | 1927 CE
+MEDIA-1690 | First Academy Awards held |  | 1929 CE
+MEDIA-1720 | BBC starts regular television service | BBC | 1936 CE
+MEDIA-1750 | Feature-length cel animation released | Walt Disney | 1937 CE
+MEDIA-1780 | Citizen Kane changes film storytelling | Orson Welles | 1941 CE
+MEDIA-1810 | Pather Panchali released | Satyajit Ray | 1955 CE
+MEDIA-1840 | Kennedy and Nixon debate on television | John F. Kennedy, Richard Nixon | 1960 CE
+MEDIA-1870 | Live television crosses the Atlantic |  | 1962 CE
+MEDIA-1900 | Medium said to shape the message | Marshall McLuhan | 1964 CE
+MEDIA-1930 | Home video game console sold | Ralph Baer | 1972 CE
+MEDIA-1960 | All-day television news begins | Ted Turner | 1980 CE
+MEDIA-1975 | Video film starts Nigeria's home movie boom | Kenneth Nnebue | 1992 CE
+MEDIA-1990 | Computer-animated feature film released | John Lasseter | 1995 CE
+MEDIA-2020 | Blogs open publishing to anyone | Pyra Labs | 1999 CE
+MEDIA-2050 | Podcasts named and spread | Ben Hammersley, Dave Winer, Adam Curry | 2004 CE
+MEDIA-2080 | Twitter launched for short messages | Jack Dorsey | 2006 CE
+MEDIA-2110 | Netflix begins streaming films | Reed Hastings | 2007 CE
+MEDIA-2125 | Amazon launches the Kindle electronic reader | Amazon | 2007 CE
+MEDIA-2140 | Short-video app Douyin launched in China | ByteDance | 2016 CE
+EDU-1000 | Confucian teaching open to all classes | Confucius | 500 BCE
+EDU-1030 | Lyceum founded in Athens | Aristotle | 335 BCE
+EDU-1060 | Imperial academy opened in China | Emperor Wu of Han | 124 BCE
+EDU-1090 | Handbook on teaching speakers written | Quintilian | 95 CE
+EDU-1120 | Great monastery university at Nalanda | Kumaragupta I | 427 CE
+EDU-1150 | Monasteries told to open schools | Charlemagne, Alcuin | 789 CE
+EDU-1180 | Al-Qarawiyyin mosque and school founded | Fatima al-Fihri | 859 CE
+EDU-1210 | Al-Azhar begins teaching in Cairo |  | 975 CE
+EDU-1240 | University of Bologna founded |  | 1088 CE
+EDU-1270 | Teaching grows at Oxford |  | 1167 CE
+EDU-1300 | Liberal arts taught to young nobles | Vittorino da Feltre | 1423 CE
+EDU-1315 | Timbuktu grows into a centre of learning |  | 1450 CE
+EDU-1330 | Pope authorises university in Santo Domingo | Pope Paul III | 1538 CE
+EDU-1360 | Education for all proposed | John Amos Comenius | 1657 CE
+EDU-1390 | Child-centred education described | Jean-Jacques Rousseau | 1762 CE
+EDU-1420 | Compulsory schooling ordered in Prussia | Frederick the Great | 1763 CE
+EDU-1450 | School founded for blind pupils | Valentin Haüy | 1784 CE
+EDU-1480 | Learning by doing taught in Switzerland | Johann Heinrich Pestalozzi | 1805 CE
+EDU-1510 | Research university founded in Berlin | Wilhelm von Humboldt | 1810 CE
+EDU-1540 | English-language education promoted in India | Thomas Babington Macaulay, William Bentinck | 1835 CE
+EDU-1570 | Public school movement in America | Horace Mann | 1837 CE
+EDU-1600 | First kindergarten opened | Friedrich Fröbel | 1837 CE
+EDU-1630 | Girls' school opened in Pune | Savitribai Phule, Jyotirao Phule | 1848 CE
+EDU-1660 | First modern universities in India |  | 1857 CE
+EDU-1690 | National school system planned in Japan | Oki Takato, Mitsukuri Rinsho | 1872 CE
+EDU-1720 | Laboratory school tests new teaching | John Dewey | 1896 CE
+EDU-1750 | School founded at Santiniketan | Rabindranath Tagore | 1901 CE
+EDU-1780 | First Montessori school opened | Maria Montessori | 1907 CE
+EDU-1810 | Summerhill school founded on children's freedom | A. S. Neill | 1921 CE
+EDU-1840 | American veterans funded to study |  | 1944 CE
+EDU-1870 | UNESCO begins work |  | 1946 CE
+EDU-1900 | First Indian Institute of Technology opened | Maulana Abul Kalam Azad | 1951 CE
+EDU-1930 | Mass literacy campaign in Cuba |  | 1961 CE
+EDU-1960 | Teaching as dialogue proposed | Paulo Freire | 1968 CE
+EDU-1990 | Open University founded for distance learning | Harold Wilson, Jennie Lee | 1969 CE
+EDU-2020 | Sesame Street teaches by television | Joan Ganz Cooney | 1969 CE
+EDU-2035 | Countries pledge basic education for all |  | 1990 CE
+EDU-2050 | Course materials put online free | Massachusetts Institute of Technology | 2002 CE
+EDU-2080 | Non-profit set up for free video lessons | Salman Khan | 2008 CE
+EDU-2110 | Right to Education Act in India |  | 2009 CE
+EDU-2140 | Massive open online courses take off |  | 2012 CE
+EDU-2170 | Nobel Peace Prize honours children's right to education | Malala Yousafzai, Kailash Satyarthi | 2014 CE
+EDU-2200 | Schools close and lessons move online |  | 2020 CE
