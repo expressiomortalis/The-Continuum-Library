@@ -100,6 +100,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       const far = apart * (dot.branch === "Trunk" ? 0.35 : 1.5);
       dot.x = dot.home + far * Math.tanh((dot.x - dot.home) / far);
     }
+    dots[0].x /= 3;                              // the very first event stands right beside the trunk
     for (const c of columns) {
       const own = dots.filter((d) => d.branch === c.name);
       c.low = Math.min(own[0].up, c.joins.up);
@@ -173,6 +174,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   function frame(time) {
     waiting = false;
     if (!web.open) return;
+    if (document.hidden) { lastFrame = 0; return; }        // in another tab the picture waits (the tune plays on)
     if (flight) {
       const t = Math.min(1, (time - flight.start) / flight.time), ease = 1 - Math.pow(1 - t, 3);
       cam.zoom = flight.from.zoom * Math.pow(flight.goal.zoom / flight.from.zoom, ease);
@@ -180,7 +182,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       cam.up = flight.from.up + (flight.goal.up - flight.from.up) * ease;
       if (t >= 1) flight = null;
     }
-    const seconds = Math.min(100, time - lastFrame) / 1000;
+    const seconds = lastFrame ? Math.min(100, time - lastFrame) / 1000 : 0;
     if (playing) {
       const before = now;
       now += seconds * (H / FILM_SECONDS);
@@ -385,9 +387,8 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       pen.fillStyle = strong ? "#fff" : "#b9b9c6";
       pen.fillText(text, left, y);
     };
-    if (bright) {
-      if (hovered && bright.dots.has(hovered)) write(hovered, true);
-      for (const dot of bright.dots) if (dot !== hovered && dot.up <= limit) write(dot, true);
+    if (bright) {                                // an event under the mouse: its box says its name, and
+      nameLinked(hovered, [...bright.dots].filter((dot) => dot !== hovered && dot.up <= limit));   // these are linked to it
       return;
     }
     if (film && playing) {                       // the big moments, as they happen
@@ -403,6 +404,32 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     for (const dot of byLinks) {
       if (boxes.length >= most) break;
       if (dot.up <= limit) write(dot, false);
+    }
+  }
+
+  // The names of all the events linked to the one under the mouse. Each name tries the places around its dot
+  // until it covers nothing: right, left, above, below, and then further up and down.
+  function nameLinked(main, others) {
+    const taken = [[label.offsetLeft - 6, label.offsetTop - 6, label.offsetLeft + label.offsetWidth + 6, label.offsetTop + label.offsetHeight + 6]];
+    for (const dot of [main, ...others]) { const x = toX(dot.x), y = toY(dot.up), r = 9; taken.push([x - r, y - r, x + r, y + r]); }
+    const free = (b) => b[0] > 4 && b[2] < wide - 64 && b[1] > edge().top - 40 && b[3] < high - edge().bottom + 40
+                        && !taken.some((t) => t[0] < b[2] && t[2] > b[0] && t[1] < b[3] && t[3] > b[1]);
+    for (const dot of others) {
+      const x = toX(dot.x), y = toY(dot.up);
+      if (x < -10 || x > wide + 10 || y < edge().top - 34 || y > high - edge().bottom + 34) continue;
+      const w = pen.measureText(dot.title).width, gap = Math.max(3, dot.size * Math.pow(cam.zoom, 0.7)) + 8;
+      const places = [[x + gap, y], [x - gap - w, y], [x - w / 2, y - gap - 6], [x - w / 2, y + gap + 6]];
+      for (let k = 1; k <= 4; k++) for (const up of [-1, 1]) places.push([x + gap, y + up * k * 19], [x - gap - w, y + up * k * 19]);
+      const boxOf = ([left, middle]) => [left - 4, middle - 9, left + w + 4, middle + 9];
+      const [left, middle] = places.find((place) => free(boxOf(place))) || places[0];
+      taken.push(boxOf([left, middle]));
+      pen.textAlign = "left";
+      pen.lineJoin = "round";
+      pen.lineWidth = 4;
+      pen.strokeStyle = "#0b0b12";
+      pen.strokeText(dot.title, left, middle);
+      pen.fillStyle = "#fff";
+      pen.fillText(dot.title, left, middle);
     }
   }
 
@@ -465,7 +492,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     hover(null);
     playing = true;
     lastFrame = performance.now();
-    sound.play("film", now / H, FILM_SECONDS);
+    sound.play();
     playBtn.setAttribute("aria-label", "Pause the timelapse");
     playBtn.classList.add("on");
     wake();
@@ -478,7 +505,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       if (dot.up > to) break;
       const count = dot.back.length + dot.ahead.length;
       if (dot.up <= from || count < (dot.branch === "Trunk" ? 1 : 3)) continue;
-      sound.bell(dot.x / (W / 2), Math.round((dot.home / W + 0.5) * 12), Math.min(1, count / 8));
+      sound.bell(dot.x / (W / 2), Math.round((dot.home / W + 0.5) * 9), Math.min(1, count / 8));
     }
   }
   playBtn.addEventListener("click", playFilm);
@@ -498,6 +525,12 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     hint.style.left = Math.max(60, Math.min(wide - 60, event.clientX)) + "px";
   });
   slider.addEventListener("pointerleave", () => { hint.hidden = true; });
+
+  // Coming back from another tab: go on from the same moment
+  document.addEventListener("visibilitychange", () => {
+    lastFrame = 0;
+    if (!document.hidden && (playing || path?.playing)) { waiting = false; draw(); }
+  });
 
   // The controls fade out after a moment without the mouse, only while the timelapse plays
   let restTimer = 0;
@@ -728,7 +761,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     if (path.at >= steps) { path.at = 0; lookAt([...path.dots]); }
     path.playing = true;
     lastFrame = performance.now();
-    sound.play("path");
+    sound.play();
     if (path.at === 0) ringStop(0);
     pathPlay.classList.add("on");
     pathPlay.setAttribute("aria-label", "Pause the path");
@@ -780,18 +813,26 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     return best;
   }
   const label = $("web-label");
-  function hover(dot, px, py) {
-    if (dot !== hovered) {
-      hovered = dot;
-      canvas.style.cursor = dot ? "pointer" : "";
-      label.hidden = !dot;
-      if (dot) label.replaceChildren(make("strong", "", dot.title), make("small", "", dot.branch + " · " + dot.when));
-      draw();
-    }
+  function hover(dot) {
+    if (dot === hovered) return;
+    hovered = dot;
+    canvas.style.cursor = dot ? "pointer" : "";
+    label.hidden = !dot;
     if (dot) {
-      label.style.left = Math.max(8, Math.min(wide - label.offsetWidth - 8, px + 16)) + "px";
-      label.style.top = (py + 20 + label.offsetHeight > high - 70 ? py - label.offsetHeight - 14 : py + 20) + "px";
+      label.replaceChildren(make("strong", "", dot.title), make("small", "", dot.branch + " · " + dot.when));
+      // the box goes where it covers the fewest linked events: above, below, or to a side
+      const x = toX(dot.x), y = toY(dot.up), w = label.offsetWidth, h = label.offsetHeight, gap = 20;
+      const linked = [...around(dot).dots].filter((d) => d !== dot).map((d) => [toX(d.x), toY(d.up)]);
+      const spots = [[x - w / 2, y - h - gap], [x - w / 2, y + gap], [x + gap, y - h - gap], [x - w - gap, y - h - gap], [x + gap, y + gap], [x - w - gap, y + gap],
+                     [x + gap + 6, y - h / 2], [x - w - gap - 6, y - h / 2], [x + 3 * gap, y - h - 3 * gap], [x - w - 3 * gap, y - h - 3 * gap]];
+      const cost = ([left, top], i) => i + (left < 8 || left + w > wide - 62 || top < edge().top - 40 || top + h > high - 74 ? 1000 : 0)
+        + 100 * linked.filter(([a, b]) => a > left - 12 && a < left + w + 12 && b > top - 12 && b < top + h + 12).length
+        + 20 * linked.filter(([a, b]) => { for (let t = 0.05; t < 1; t += 0.05) { const px = x + (a - x) * t, py = y + (b - y) * t; if (px > left && px < left + w && py > top && py < top + h) return true; } return false; }).length;
+      const [left, top] = spots.map((spot, i) => [cost(spot, i), spot]).sort((a, b) => a[0] - b[0])[0][1];
+      label.style.left = Math.max(8, Math.min(wide - w - 8, left)) + "px";
+      label.style.top = Math.max(8, Math.min(high - h - 8, top)) + "px";
     }
+    draw();
   }
   const fingers = new Map();
   let moved = 0, pinch = 0;
@@ -806,7 +847,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   canvas.addEventListener("pointermove", (event) => {
     const finger = fingers.get(event.pointerId);
     if (!finger) {
-      if (event.pointerType === "mouse") hover(playing && web.classList.contains("watching") ? null : dotAt(event.clientX, event.clientY, 14), event.clientX, event.clientY);
+      if (event.pointerType === "mouse") hover(playing && web.classList.contains("watching") ? null : dotAt(event.clientX, event.clientY, 14));
       return;
     }
     const dx = event.clientX - finger.x, dy = event.clientY - finger.y;

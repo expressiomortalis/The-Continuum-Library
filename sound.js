@@ -1,6 +1,6 @@
 // ============ SOUND FOR THE WHOLE WEB ============
 // All of it is made by the browser while it plays (Web Audio): no music files, no licences.
-// Soft chords underneath, and a small bell for events as they appear.
+// A slow, soft tune underneath, and a small bell for events as they appear.
 //
 // makeWebSound() gives back { play, pause, stop, bell, mute, muted }.
 
@@ -9,17 +9,20 @@ function makeWebSound() {
   let out, echo, pads, filter;
   let muted = false;
   let playing = false;
-  let chordTimer = 0, chordIndex = 0, chords = [];
+  let chordTimer = 0, chordIndex = 0;
+  const CHORD_SECONDS = 7;
+  const LOUD = 0.75;
   let bellTimes = [];
 
-  // Note numbers as on a piano: 62 is the D in the middle, 12 is one octave
+  // Note numbers as on a piano: 60 is the C in the middle, 12 is one octave
   const pitch = (note) => 440 * Math.pow(2, (note - 69) / 12);
   // The bells use only these five notes, which fit with every chord below
   const SCALE = [62, 65, 67, 69, 72];                      // D F G A C
-  // The timelapse: from dark and low to open and bright
-  const FILM = [[38, 50, 57, 65], [34, 53, 58, 65], [41, 53, 60, 69], [36, 55, 60, 64], [38, 57, 62, 65],
-                [34, 58, 62, 65], [41, 57, 60, 69], [36, 60, 64, 67], [41, 60, 65, 72]];
-  const PATH = [[41, 53, 60, 69], [38, 57, 60, 65], [34, 58, 62, 65], [36, 60, 64, 67]];
+  // Slow, warm chords in F, close together and never low or shrill. They go round and round.
+  const CHORDS = [[53, 60, 64, 69], [52, 60, 64, 67], [50, 60, 65, 69], [53, 58, 62, 69],
+                  [53, 60, 65, 69], [55, 58, 62, 65], [53, 57, 62, 65], [55, 60, 64, 67]];
+  // A few quiet notes over each chord: together they make a slow tune
+  const TUNE = [[72, 69], [67, 72], [69, 65], [74, 69], [72, 77], [74, 70], [69, 72], [67, 64]];
 
   function setUp() {
     ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -46,58 +49,52 @@ function makeWebSound() {
     wet.gain.value = 0.9;
     echo.connect(wet).connect(out);
 
-    filter = ctx.createBiquadFilter();                     // opens slowly: dark at first, brighter later
+    filter = ctx.createBiquadFilter();                     // takes away everything sharp
     filter.type = "lowpass";
-    filter.frequency.value = 350;
-    filter.Q.value = 0.3;
+    filter.frequency.value = 750;
+    filter.Q.value = 0;
     pads = ctx.createGain();
-    pads.gain.value = 0.5;
+    pads.gain.value = 0.55;
     filter.connect(pads);
     pads.connect(out);
     pads.connect(echo);
   }
 
-  // One chord: fades in, stays, fades out under the next one
-  function chord(notes, seconds) {
-    const now = ctx.currentTime, end = now + seconds + 3.5;
-    notes.forEach((note, i) => {
-      for (const [shape, detune, loud] of [["triangle", -4, 0.1], ["sawtooth", 5, 0.035]]) {
-        const tone = ctx.createOscillator(), level = ctx.createGain();
-        tone.type = shape;
-        tone.frequency.value = pitch(note);
-        tone.detune.value = detune + i;
-        level.gain.setValueAtTime(0, now);
-        level.gain.linearRampToValueAtTime(loud * (i === 0 ? 1.5 : 1), now + 2.6);
-        level.gain.setValueAtTime(loud * (i === 0 ? 1.5 : 1), now + seconds);
-        level.gain.linearRampToValueAtTime(0, end);
-        tone.connect(level).connect(filter);
-        tone.start(now);
-        tone.stop(end + 0.1);
-      }
-    });
+  // One soft tone. Two pure waves, very slightly apart, so it is warm and not flat.
+  function softTone(note, start, rise, stay, fall, loud, to) {
+    for (const detune of [-3, 3]) {
+      const tone = ctx.createOscillator(), level = ctx.createGain(), end = start + rise + stay + fall;
+      tone.type = "sine";
+      tone.frequency.value = pitch(note);
+      tone.detune.value = detune;
+      level.gain.setValueAtTime(0, start);
+      level.gain.linearRampToValueAtTime(loud, start + rise);
+      level.gain.setValueAtTime(loud, start + rise + stay);
+      level.gain.setTargetAtTime(0, start + rise + stay, fall / 4);
+      tone.connect(level).connect(to);
+      tone.start(start);
+      tone.stop(end + 0.5);
+    }
   }
-  function nextChord(seconds) {
+  function nextChord() {
     if (!playing) return;
-    chord(chords[Math.min(chordIndex, chords.length - 1)], seconds);
-    filter.frequency.linearRampToValueAtTime(350 + (1500 * chordIndex) / chords.length, ctx.currentTime + seconds);
-    chordIndex = chords === PATH ? (chordIndex + 1) % PATH.length : chordIndex + 1;
-    chordTimer = setTimeout(() => nextChord(seconds), seconds * 1000);
+    const now = ctx.currentTime + 0.05, i = chordIndex++ % CHORDS.length;
+    CHORDS[i].forEach((note, k) => softTone(note, now + k * 0.12, 2.4, CHORD_SECONDS - 3, 5, k === 0 ? 0.05 : 0.04, filter));
+    TUNE[i].forEach((note, k) => softTone(note, now + 1.2 + k * (CHORD_SECONDS / 2), 0.06, 0.05, 3.2, 0.028, pads));
+    chordTimer = setTimeout(nextChord, CHORD_SECONDS * 1000);
   }
 
   return {
-    // kind: "film" or "path". from: how far along we start (0 = the beginning, 1 = the end)
-    play(kind, from = 0, filmSeconds = 50) {
+    // Starts the tune, or takes it up again where it was. It is the same for the timelapse and for a path,
+    // and it plays on when the visitor goes to another tab.
+    play() {
       if (!ctx) setUp();
       ctx.resume();
       playing = true;
-      chords = kind === "film" ? FILM : PATH;
-      chordIndex = kind === "film" ? Math.min(FILM.length - 1, Math.floor(from * FILM.length)) : 0;
       clearTimeout(chordTimer);
-      filter.frequency.cancelScheduledValues(ctx.currentTime);
-      filter.frequency.setValueAtTime(kind === "film" ? 350 + 1500 * from : 900, ctx.currentTime);
-      nextChord(kind === "film" ? filmSeconds / FILM.length : 5);
+      nextChord();
       out.gain.cancelScheduledValues(ctx.currentTime);
-      out.gain.setTargetAtTime(muted ? 0 : 0.8, ctx.currentTime, 0.25);
+      out.gain.setTargetAtTime(muted ? 0 : LOUD, ctx.currentTime, 0.6);
     },
     // quickly quiet (pause), or slowly, letting the last chord ring (the end)
     pause(slowly = false) {
@@ -105,27 +102,28 @@ function makeWebSound() {
       playing = false;
       clearTimeout(chordTimer);
       out.gain.cancelScheduledValues(ctx.currentTime);
-      out.gain.setTargetAtTime(0, ctx.currentTime + (slowly ? 2 : 0), slowly ? 1.6 : 0.12);
+      out.gain.setTargetAtTime(0, ctx.currentTime + (slowly ? 2 : 0), slowly ? 1.6 : 0.2);
       setTimeout(() => { if (!playing) ctx.suspend(); }, slowly ? 9000 : 900);
     },
     // place: -1 (left) to 1 (right). high: which note. strong: 0 to 1.
     bell(place, high, strong) {
-      if (!ctx || !playing || muted) return;
+      if (!ctx || !playing || muted || document.hidden) return;
       const now = ctx.currentTime;
       bellTimes = bellTimes.filter((t) => t > now - 1);
-      if (bellTimes.length >= 7 || (bellTimes.length && now - bellTimes.at(-1) < 0.07)) return;   // never a clatter
+      if (bellTimes.length >= 4 || (bellTimes.length && now - bellTimes.at(-1) < 0.14)) return;   // never a clatter
       bellTimes.push(now);
-      const note = SCALE[((high % 5) + 5) % 5] + 12 * Math.floor(high / 5);
+      const step = Math.max(0, Math.min(9, high));                         // two octaves, nothing higher
+      const note = SCALE[step % 5] + 12 * Math.floor(step / 5);
       const side = ctx.createStereoPanner ? ctx.createStereoPanner() : ctx.createGain();
-      if (side.pan) side.pan.value = Math.max(-0.8, Math.min(0.8, place));
+      if (side.pan) side.pan.value = Math.max(-0.6, Math.min(0.6, place));
       side.connect(out);
       side.connect(echo);
-      const loud = 0.05 + 0.09 * strong, long = 1.4 + strong * 1.6;
-      for (const [times, part, fade] of [[1, 1, 1], [2.004, 0.35, 0.6], [3.01, 0.12, 0.35]]) {
+      const loud = 0.02 + 0.03 * strong, long = 1.8 + strong * 1.2;
+      for (const [times, part, fade] of [[1, 1, 1], [2, 0.16, 0.5]]) {
         const tone = ctx.createOscillator(), level = ctx.createGain();
         tone.frequency.value = pitch(note) * times;
         level.gain.setValueAtTime(0, now);
-        level.gain.linearRampToValueAtTime(loud * part, now + 0.008);
+        level.gain.linearRampToValueAtTime(loud * part, now + 0.03);       // a soft touch, not a strike
         level.gain.exponentialRampToValueAtTime(0.0001, now + long * fade);
         tone.connect(level).connect(side);
         tone.start(now);
@@ -136,7 +134,7 @@ function makeWebSound() {
       muted = on;
       if (!ctx) return;
       out.gain.cancelScheduledValues(ctx.currentTime);
-      out.gain.setTargetAtTime(muted || !playing ? 0 : 0.8, ctx.currentTime, 0.08);
+      out.gain.setTargetAtTime(muted || !playing ? 0 : LOUD, ctx.currentTime, 0.08);
     },
     get muted() { return muted; },
     get context() { return ctx; },
