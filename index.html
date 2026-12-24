@@ -513,6 +513,35 @@
     #card .note { margin-top: 0.9rem; }
     #card .note.pending { color: #8a8a8a; font-style: italic; }
     /* the small web of linked events */
+    #card .gallery { margin-top: 1.2rem; }
+    #card .slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+    #card .slides::-webkit-scrollbar { display: none; }
+    #card .slides figure { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+    #card .view { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; border-radius: 8px; overflow: hidden; background: #14141c; }
+    #card .view img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    #card .view:fullscreen { border-radius: 0; aspect-ratio: auto; }
+    #card .view.big { position: fixed; inset: 0; z-index: 5; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
+    #card .full { position: absolute; right: 0; bottom: 0; width: 44px; height: 44px; background: none; border: 0; cursor: pointer; }
+    #card .full svg { width: 18px; height: 18px; fill: none; stroke: #c4c4cc; stroke-width: 1.8; filter: drop-shadow(0 0 3px #000); }
+    #card .full:hover svg, #card .full:focus-visible svg { stroke: #ffd9a0; }
+    #card .full:focus-visible { outline: none; }
+    #card .play { cursor: pointer; }
+    #card .play img { object-fit: cover; opacity: 0.75; transition: opacity 0.2s; }
+    #card .play:hover img { opacity: 1; }
+    #card .play:focus-visible { outline: 2px solid #ffd9a0; outline-offset: -2px; }
+    #card .play span { position: absolute; inset: 0; margin: auto; width: 60px; height: 60px; border-radius: 50%; background: rgba(12, 12, 18, 0.8); border: 1px solid #ffd9a0; }
+    #card .play span::after { content: ""; position: absolute; left: 24px; top: 18px; border-left: 17px solid #ffd9a0; border-top: 11px solid transparent; border-bottom: 11px solid transparent; }
+    #card .nav { display: flex; justify-content: center; align-items: center; }
+    #card .nav button { width: 32px; height: 36px; background: none; border: 0; color: #c4c4cc; font: inherit; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+    #card .nav button:disabled { opacity: 0.25; cursor: default; }
+    #card .nav .spot::before { content: ""; display: block; width: 8px; height: 8px; margin: auto; border-radius: 50%; background: #4a4a58; }
+    #card .nav .spot[aria-current="true"]::before { background: #ffd9a0; }
+    #card .nav .video::before { width: 10px; height: 11px; border-radius: 0; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+    #card .nav button:not(:disabled):hover, #card .nav button:focus-visible { color: #ffd9a0; outline: none; }
+    #card .nav .spot:focus-visible::before { outline: 1px solid #ffd9a0; outline-offset: 3px; }
+    #card figcaption { margin-top: 0.5rem; color: #c4c4cc; font-size: 0.85rem; }
+    #card figcaption small { display: block; margin-top: 0.15rem; color: #6a6a6a; font-size: 0.65rem; }
+    #card figcaption a { color: inherit; }
     #card .web { margin-top: 1.2rem; }
     #card .web svg { display: block; max-width: 100%; }
     #card .web path { fill: none; stroke: #4a4a58; stroke-width: 1.2; transition: stroke 0.2s; }
@@ -928,7 +957,7 @@
 
   <!-- all the events: LIBRARY.trunk, LIBRARY.physics, ... and LIBRARY.links -->
   <script src="sound.js?v=9a20b2ec"></script>
-  <script src="data/events.js?v=b76781e3"></script>
+  <script src="data/events.js?v=132705c6"></script>
   <script src="web.js?v=285983b6"></script>
   <script>
   {
@@ -1335,6 +1364,7 @@
       cardBody.append(title);
       if (e.figures) cardBody.append(make("p", "who", e.figures));
       cardBody.append(e.note ? make("p", "note", e.note) : make("p", "note pending", "Details are being added. This event has not been checked against a source yet."));
+      if (e.media) cardBody.append(gallery(e.media.map(m => m.type === "video" ? film(m) : picture(m))));
       cardBody.append(smallWeb(id));
       cardBody.append(linkList("Going back: what it built on", LIBRARY.links.filter(l => l.to === id), "from", cameFrom));
       cardBody.append(linkList("Going ahead: what it led to", LIBRARY.links.filter(l => l.from === id), "to", cameFrom));
@@ -1351,6 +1381,106 @@
       });
       cardBody.append(sources);
       cardBody.scrollTop = 0;
+    }
+
+    // A card's pictures and videos share one frame: swipe, or use the arrows and dots below it
+    function gallery(slides) {
+      const box = make("div", "gallery");
+      const row = make("div", "slides");
+      row.append(...slides);
+      box.append(row);
+      if (slides.length < 2) return box;
+      const nav = make("div", "nav");
+      const arrow = (sign, label, step) => {
+        const b = make("button", "arrow", sign);
+        b.setAttribute("aria-label", label);
+        b.addEventListener("click", () => go(at + step));
+        return b;
+      };
+      const dots = slides.map((slide, i) => {
+        const dot = make("button", slide.classList.contains("film") ? "spot video" : "spot");
+        dot.setAttribute("aria-label", (slide.classList.contains("film") ? "Video " : "Picture ") + (i + 1) + " of " + slides.length);
+        dot.addEventListener("click", () => go(i));
+        return dot;
+      });
+      const before = arrow("‹", "Previous", -1), after = arrow("›", "Next", 1);
+      nav.append(before, ...dots, after);
+      box.append(nav);
+      let at = 0;
+      function go(i) { row.scrollTo({ left: i * row.clientWidth, behavior: "smooth" }); }
+      function show(i) {
+        at = i;
+        dots.forEach((dot, n) => dot.setAttribute("aria-current", n === i));
+        before.disabled = i === 0;
+        after.disabled = i === slides.length - 1;
+        slides.forEach((slide, n) => { slide.inert = n !== i; });
+        // swiping away from a video pauses it
+        for (const frame of row.querySelectorAll("iframe")) if (!slides[i].contains(frame)) frame.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', "*");
+      }
+      row.addEventListener("scroll", () => {
+        if (document.fullscreenElement) return;
+        const i = Math.round(row.scrollLeft / row.clientWidth);
+        if (i !== at && i >= 0) show(i);
+      });
+      show(0);
+      return box;
+    }
+
+    // What stands under a picture or video: its caption, and a small credit that links to where it came from
+    function captionFor(kind, text, credit, link) {
+      const caption = make("figcaption", "", text);
+      const a = make("a", "", credit);
+      a.href = link;
+      a.target = "_blank";
+      a.rel = "noopener";
+      const small = make("small", "", kind + ": ");
+      small.append(a);
+      caption.append(small);
+      return caption;
+    }
+
+    function picture(image) {
+      const box = make("figure", "picture");
+      const view = make("div", "view");
+      const img = make("img");
+      img.loading = "lazy";
+      img.src = image.file;
+      img.alt = image.caption;
+      const full = make("button", "full");
+      full.setAttribute("aria-label", "Full screen");
+      full.innerHTML = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 6.5V2h4.5M11.5 2H16v4.5M16 11.5V16h-4.5M6.5 16H2v-4.5"/></svg>';
+      full.addEventListener("click", () => {
+        if (document.fullscreenElement) document.exitFullscreen();
+        else if (view.requestFullscreen) view.requestFullscreen().catch(() => view.classList.toggle("big"));
+        else view.classList.toggle("big");      // iPhones only allow full screen for videos: fill the page instead
+      });
+      view.append(img, full);
+      box.append(view, captionFor("Image", image.caption, image.credit, image.link));
+      return box;
+    }
+
+    // A video: a still with a play button. Nothing plays until the visitor presses it.
+    function film(video) {
+      const box = make("figure", "film");
+      const play = make("button", "view play");
+      play.setAttribute("aria-label", "Play video: " + video.title);
+      const still = make("img");
+      still.src = "https://i.ytimg.com/vi/" + video.id + "/hqdefault.jpg";
+      still.alt = "";
+      play.append(still, make("span"));
+      play.addEventListener("click", () => {
+        const frame = make("iframe", "view");
+        frame.allow = "autoplay; encrypted-media; fullscreen";
+        frame.allowFullscreen = true;
+        frame.title = video.title;
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        frame.src = "https://www.youtube-nocookie.com/embed/" + video.id + "?autoplay=1&enablejsapi=1&playsinline=1&rel=0&start=" + video.start + "&end=" + video.end;
+        play.replaceWith(frame);
+      });
+      const minutes = Math.round((video.end - video.start) / 60);
+      box.append(play, captionFor("Video", video.title + " (" + minutes + " min)", video.credit,
+        "https://www.youtube.com/watch?v=" + video.id + "&t=" + video.start + "s"));
+      return box;
     }
 
     // The small web on a card: this event in the middle, what it built on to the left,
@@ -1487,6 +1617,7 @@
       if (window.location.hash === "#web") openWeb(); else wholeWeb.close();
     });
     card.addEventListener("close", () => {
+      card.querySelectorAll(".film iframe").forEach(frame => frame.remove());   // closing the card stops its videos
       if (openId === null) return;                 // closed by the Back button
       openId = null;
       history.pushState(null, "", webView.open ? "#web" : window.location.pathname + window.location.search);
