@@ -1561,7 +1561,8 @@
             if (event.data === YT.PlayerState.ENDED) climbToTrunk();
             if (event.data !== YT.PlayerState.PLAYING) return;
             hasPlayed = true;
-            if (!videoOnScreen()) ytPlayer.pauseVideo();                        // it started too late
+            if (document.hidden) { ytPlayer.pauseVideo(); playOnReturn = true; }  // it started while we were in another tab
+            else if (!videoOnScreen()) ytPlayer.pauseVideo();                   // it started too late
           },
         } });
       };
@@ -1585,7 +1586,7 @@
       setTimeout(playAnyway, 1500);
     }
     function playAnyway() {
-      if (hasPlayed || !videoOnScreen()) return;                             // fine already, or visitor has moved on
+      if (hasPlayed || !videoOnScreen() || document.hidden) return;          // fine already, or visitor has moved on
       const state = ytPlayer.getPlayerState?.();
       if (state === YT.PlayerState.BUFFERING) { setTimeout(playAnyway, 1500); return; }
       ytPlayer.mute();
@@ -1661,6 +1662,20 @@
       // after a click on the video, YouTube gets the keys: take them back
       if (document.activeElement === player) { player.blur(); window.focus(); }
     }, { threshold: 0.5 }).observe(player);
+
+    // Going to another tab pauses the video too. Coming back plays it from there.
+    let playOnReturn = false;
+    document.addEventListener("visibilitychange", () => {
+      const state = ytPlayer?.getPlayerState?.();
+      if (state === undefined) return;                                       // no video yet
+      if (document.hidden) {
+        playOnReturn = state === 1 || state === 3;
+        if (playOnReturn) ytPlayer.pauseVideo();
+      } else {
+        if ((playOnReturn || !hasPlayed) && videoOnScreen() && !card.open && !webView.open) startPlaying();
+        playOnReturn = false;
+      }
+    });
 
     // Skip button on the sentence (or the Esc key): go straight to the video
     const skipBtn = document.getElementById("skip");
