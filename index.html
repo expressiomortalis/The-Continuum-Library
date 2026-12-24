@@ -1673,19 +1673,26 @@
       if (document.activeElement === player) { player.blur(); window.focus(); }
     }, { threshold: 0.5 }).observe(player);
 
-    // Going to another tab pauses the video too. Coming back plays it from there.
+    // Going to another tab, window or app pauses the video too. Coming back plays it from there.
     let playOnReturn = false;
-    document.addEventListener("visibilitychange", () => {
+    let wasHere = true;           // was the visitor on this page a moment ago?
+    function checkVisitor() {
+      const here = !document.hidden && document.hasFocus();
+      if (here === wasHere) return;
+      wasHere = here;
       const state = ytPlayer?.getPlayerState?.();
       if (state === undefined) return;                                       // no video yet
-      if (document.hidden) {
-        playOnReturn = state === 1 || state === 3;
+      if (!here) {
+        playOnReturn = playOnReturn || state === 1 || state === 3;
         if (playOnReturn) ytPlayer.pauseVideo();
       } else {
         if ((playOnReturn || !hasPlayed) && videoOnScreen() && !card.open && !webView.open) startPlaying();
         playOnReturn = false;
       }
-    });
+    }
+    for (const type of ["visibilitychange", "focusin"]) document.addEventListener(type, checkVisitor);
+    for (const type of ["focus", "blur"]) window.addEventListener(type, () => setTimeout(checkVisitor, 0));
+    setInterval(checkVisitor, 400);   // after a click on the video, YouTube has the focus and we get no events
 
     // Skip button on the sentence (or the Esc key): go straight to the video
     const skipBtn = document.getElementById("skip");
