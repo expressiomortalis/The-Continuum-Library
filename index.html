@@ -613,7 +613,6 @@
     #web .plain.round { padding: 0; }
     #web .plain:hover, #web .plain:focus-visible, #web .plain[aria-expanded="true"] { border-color: #bcaaa4; color: #fff; outline: none; }
     #web .plain svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
-    #web-close { position: absolute; left: 1rem; bottom: 1.7rem; grid-auto-flow: column; gap: 0.5rem; }
     #web .zoom {
       position: absolute;
       right: 0.9rem; top: 50%;
@@ -622,24 +621,71 @@
     }
     #web-zoom { writing-mode: vertical-lr; direction: rtl; width: 26px; height: min(220px, 30vh); accent-color: #bcaaa4; cursor: pointer; }
     #web:has(#web-path:not([hidden])) .zoom { right: calc(360px + 1.7rem); }     /* beside the open panel */
-    #web-side { position: absolute; left: 1rem; right: 1rem; bottom: 0; height: 16px; cursor: pointer; touch-action: none; }
-    #web-side div { position: absolute; bottom: 4px; height: 6px; border-radius: 3px; background: #3c3c4a; transition: background 0.2s; }
+    #web-side { position: absolute; left: 1rem; right: 1rem; bottom: 0; z-index: 1; height: 13px; cursor: pointer; touch-action: none; }
+    #web-side div { position: absolute; bottom: 3px; height: 6px; border-radius: 3px; background: #3c3c4a; transition: background 0.2s; }
     #web-side:hover div { background: #6a6a7c; }
     html:has(#web[open]) { overflow: hidden; }     /* no scroll bar of the page behind */
-    #web .bar.bottom { left: 1rem; right: 1rem; bottom: 1.25rem; justify-content: center; }
-    #web .film {
-      display: flex; align-items: center; gap: 0.8rem;
-      width: min(620px, 100% - 250px);   /* leaves room for Go back */
-      padding: 0.35rem 1.1rem 0.35rem 0.35rem;
-      background: #12121b;
-      border: 1px solid #2a2a35;
-      border-radius: 999px;
+    #web-stage { position: relative; width: 100%; height: 100%; background: #0b0b12; overflow: hidden; }
+    /* the play line and its buttons, like on a video */
+    #web-player { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 1rem 12px; }
+    #web-player .shade { position: absolute; inset: -40px 0 0; background: linear-gradient(transparent, rgba(11, 11, 18, 0.92) 55%); pointer-events: none; }
+    #web-player .row { position: relative; display: flex; align-items: center; gap: 0.2rem; height: 44px; }
+    #web-full { margin-left: auto; }
+    #web .ctl {
+      min-width: 44px; height: 44px;
+      padding: 0 0.6rem;
+      display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+      background: none; border: none;
+      color: #d6d6de;
+      font: inherit; font-size: 0.95rem;
+      cursor: pointer;
+      transition: color 0.2s;
     }
-    #web-play svg { fill: currentColor; stroke: none; }
-    #web-play .pause, #web-play.on .play { display: none; }
-    #web-play.on .pause { display: block; }
-    #web-time { flex: 1; min-width: 0; height: 30px; accent-color: #bcaaa4; cursor: pointer; }
-    #web-year { min-width: 10.5em; text-align: right; color: #ffd9a0; font-size: 0.95rem; white-space: nowrap; }
+    #web .ctl:hover, #web .ctl:focus-visible { color: #ffd9a0; outline: none; }
+    #web .ctl svg, #web-sign svg { width: 22px; height: 22px; fill: currentColor; }
+    #web .ctl .line, #web .ctl .wave, #web .ctl .cross { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    #web .ctl .pause, #web .ctl.on .play, #web-sign .pause, #web-sign.on .play { display: none; }
+    #web .ctl.on .pause, #web-sign.on .pause { display: block; }
+    #web-sign:not(.on) .play { display: none; }
+    #web-sign:not(.on) .pause { display: block; }
+    #web-full .small, #web-full.on .big, #web .ctl .cross, #web .ctl.off .wave { display: none; }
+    #web-full.on .small, #web .ctl.off .cross { display: inline; }
+    /* the line itself: thin, and thicker under the mouse */
+    #web .timeline {
+      position: relative;
+      display: block; width: 100%; height: 20px; margin: 0;
+      -webkit-appearance: none; appearance: none;
+      background: linear-gradient(to right, #e0b77a var(--played, 100%), #44444f var(--played, 100%)) center / 100% 4px no-repeat;
+      cursor: pointer;
+      transition: background-size 0.15s;
+    }
+    #web .timeline:hover, #web .timeline:focus-visible { background-size: 100% 7px; outline: none; }
+    #web .timeline::-webkit-slider-runnable-track { background: none; }
+    #web .timeline::-moz-range-track { background: none; }
+    #web .timeline::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%; background: #ffd9a0; }
+    #web .timeline::-moz-range-thumb { width: 14px; height: 14px; border: none; border-radius: 50%; background: #ffd9a0; }
+    #web-hint { position: absolute; bottom: 84px; transform: translateX(-50%); padding: 0.25rem 0.6rem; background: #15151f; border-radius: 6px; font-size: 0.85rem; white-space: nowrap; pointer-events: none; }
+    #web-year {
+      position: absolute; left: 50%; bottom: 17px;
+      transform: translateX(-50%);
+      font-family: "Cinzel", Georgia, serif; font-size: 1.25rem; letter-spacing: 0.08em;
+      color: #ffd9a0; white-space: nowrap; pointer-events: none;
+      text-shadow: 0 0 12px #0b0b12;
+    }
+    #web-sign { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; display: grid; place-items: center; opacity: 0; transform: translate(-50%, -50%);
+                background: rgba(0, 0, 0, 0.6); border-radius: 50%; pointer-events: none; }
+    #web-sign svg { width: 34px; height: 34px; }
+    /* while the timelapse plays and the mouse rests: only the web and the year */
+    #web .bar, #web .zoom, #web-player, #web-side { transition: opacity 0.4s; }
+    #web.watching .bar, #web.watching .zoom, #web.watching #web-player, #web.watching #web-side { opacity: 0; }
+    #web.watching canvas { cursor: none; }
+    /* finding a path: its card has a play line of its own */
+    #web.pathing .film { display: none; }
+    #path-player { display: flex; align-items: center; margin: 0.2rem -0.5rem 0.4rem; }
+    #path-player .ctl { padding: 0; flex-shrink: 0; }
+    #web-answer li { transition: opacity 0.3s; }
+    #web-answer li.later { opacity: 0.35; }
+    #web-answer li.here > button { color: #ffd9a0; }
     #web-label {
       position: absolute;
       max-width: min(300px, 80vw);
@@ -667,7 +713,7 @@
     #web [hidden] { display: none; }
     #web-path .field { position: relative; margin-bottom: 0.6rem; }
     #web-path label { display: block; color: #bcaaa4; font-size: 0.85rem; }
-    #web-path input {
+    #web-path input[type="search"] {
       width: 100%;
       padding: 0.5rem 0.8rem;
       background: #181823;
@@ -675,7 +721,7 @@
       border-radius: 10px;
       color: inherit; font: inherit;
     }
-    #web-path input:focus { outline: none; border-color: #666; }
+    #web-path input[type="search"]:focus { outline: none; border-color: #666; }
     #web-path .choices {
       position: absolute; z-index: 1;
       left: 0; right: 0; top: calc(100% + 4px);
@@ -704,18 +750,15 @@
     #web-answer li button:hover, #web-answer li button:focus-visible { color: #ffd9a0; outline: none; }
     #web-answer .why { margin-top: 0.3rem; color: #a5a5ad; font-size: 0.88rem; line-height: 1.5; }
     #web-answer .why b { font-weight: 500; color: #bcaaa4; }
-    #web-clear { align-self: flex-start; padding: 0.3rem 0; background: none; border: none; color: #8a8a8a; font: inherit; font-size: 0.9rem; cursor: pointer; }
-    #web-clear:hover, #web-clear:focus-visible { color: #ececec; outline: none; }
     @media (max-width: 700px) {
       #web h2 { font-size: 0.8rem; letter-spacing: 0.08em; }
-      #web .bar.bottom { left: 0.7rem; right: 0.7rem; bottom: 4rem; }
-      #web-close { left: 0.7rem; bottom: 1.1rem; }   /* under the timelapse */
+      #web-player { padding: 0 0.4rem 12px; }
+      #web-player .row { gap: 0; }
+      #web .ctl { min-width: 40px; padding: 0 0.4rem; }
+      #web-year { left: auto; right: 3.4rem; bottom: 22px; transform: none; font-size: 0.85rem; letter-spacing: 0.02em; }
       #web .zoom { right: 0.5rem; }
       #web-zoom { height: min(170px, 24vh); }
       #web:has(#web-path:not([hidden])) .zoom { display: none; }   /* no room; two fingers zoom too */
-      #web .film { width: 100%; flex-wrap: wrap; gap: 0 0.7rem; padding: 0.4rem 1rem 0.2rem 0.4rem; border-radius: 24px; }
-      #web-year { margin-left: auto; }
-      #web-time { order: 1; flex-basis: 100%; margin-left: 0.6rem; }   /* on its own line */
       #web-path { top: 3.8rem; max-height: 58%; }
     }
 
@@ -820,6 +863,7 @@
   <div id="peek" aria-hidden="true"></div>
   <!-- the whole web: every event and link on one drawing (the code is in web.js) -->
   <dialog id="web" aria-labelledby="web-title">
+   <div id="web-stage">
     <canvas tabindex="-1" role="img" aria-label="Every event as a dot, with lines for its links. Time runs upwards. To read about events, use the search on the main page or Find a path."></canvas>
     <div class="bar top">
       <h2 id="web-title">The whole web</h2>
@@ -836,24 +880,40 @@
     <div id="web-side" hidden><div></div></div>
     <div id="web-path" hidden>
       <div class="field"><label for="web-from">From</label>
-        <input id="web-from" autocomplete="off" placeholder="Any event"><ul class="choices" id="web-from-list" hidden></ul></div>
+        <input type="search" id="web-from" autocomplete="off" placeholder="Any event"><ul class="choices" id="web-from-list" hidden></ul></div>
       <div class="field"><label for="web-to">To</label>
-        <input id="web-to" autocomplete="off" placeholder="Another event"><ul class="choices" id="web-to-list" hidden></ul></div>
-      <button id="web-clear">Clear</button>
+        <input type="search" id="web-to" autocomplete="off" placeholder="Another event"><ul class="choices" id="web-to-list" hidden></ul></div>
+      <div id="path-player" hidden>
+        <button class="ctl playing" id="path-play" aria-label="Play the path">
+          <svg class="play" viewBox="0 0 24 24"><path d="M7 4.5 L19.5 12 L7 19.5 Z"/></svg>
+          <svg class="pause" viewBox="0 0 24 24"><path d="M6 4.5 H10 V19.5 H6 Z M14 4.5 H18 V19.5 H14 Z"/></svg>
+        </button>
+        <input type="range" class="timeline" id="path-time" min="0" max="1000" value="1000" aria-label="How far along the path">
+        <button class="ctl web-sound" aria-label="Sound off"><svg class="loud" viewBox="0 0 24 24"><path d="M3.5 9 V15 H7.5 L12.5 19.5 V4.5 L7.5 9 Z"/><path class="wave" d="M15.5 8.8 A4.5 4.5 0 0 1 15.5 15.2 M17.8 6 A8.3 8.3 0 0 1 17.8 18"/><path class="cross" d="M16 9.5 L21 14.5 M21 9.5 L16 14.5"/></svg></button>
+      </div>
       <div id="web-answer" aria-live="polite"></div>
     </div>
-    <div class="bar bottom">
-      <div class="film">
-        <button class="plain round" id="web-play" aria-label="Play the timelapse">
-          <svg class="play" viewBox="0 0 12 12"><path d="M3 1.5 L10.5 6 L3 10.5 Z"/></svg>
-          <svg class="pause" viewBox="0 0 12 12"><path d="M2.5 1.5 H5 V10.5 H2.5 Z M7 1.5 H9.5 V10.5 H7 Z"/></svg>
+    <!-- the play line and its buttons, like on a video -->
+    <div id="web-player">
+      <div class="shade"></div>
+      <input type="range" class="timeline film" id="web-time" min="0" max="1000" value="1000" aria-label="Time, from the oldest event to today">
+      <div class="row">
+        <button class="ctl" id="web-close" title="Back to the page (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="line" d="M20 12 H4.5 M11 5.5 L4.5 12 L11 18.5"/></svg>Go back</button>
+        <button class="ctl playing film" id="web-play" aria-label="Play the timelapse" title="Play or pause (space)">
+          <svg class="play" viewBox="0 0 24 24"><path d="M7 4.5 L19.5 12 L7 19.5 Z"/></svg>
+          <svg class="pause" viewBox="0 0 24 24"><path d="M6 4.5 H10 V19.5 H6 Z M14 4.5 H18 V19.5 H14 Z"/></svg>
         </button>
-        <input type="range" id="web-time" min="0" max="1000" value="1000" aria-label="Time, from the oldest event to today">
-        <span id="web-year">Today</span>
+        <button class="ctl web-sound film" aria-label="Sound off"><svg class="loud" viewBox="0 0 24 24"><path d="M3.5 9 V15 H7.5 L12.5 19.5 V4.5 L7.5 9 Z"/><path class="wave" d="M15.5 8.8 A4.5 4.5 0 0 1 15.5 15.2 M17.8 6 A8.3 8.3 0 0 1 17.8 18"/><path class="cross" d="M16 9.5 L21 14.5 M21 9.5 L16 14.5"/></svg></button>
+        <button class="ctl" id="web-full" aria-label="Full screen" title="Full screen (F)">
+          <svg viewBox="0 0 24 24"><path class="line big" d="M4 9 V4 H9 M15 4 H20 V9 M20 15 V20 H15 M9 20 H4 V15"/><path class="line small" d="M9 4 V9 H4 M20 9 H15 V4 M15 20 V15 H20 M4 15 H9 V20"/></svg>
+        </button>
       </div>
+      <span id="web-hint" hidden></span>
     </div>
-    <button class="plain" id="web-close" title="Back to the page (Esc)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M10.5 6 H1.5 M5 2.5 L1.5 6 L5 9.5"/></svg>Go back</button>
+    <span id="web-year" class="film">Today</span>
+    <div id="web-sign" aria-hidden="true"><svg class="play" viewBox="0 0 24 24"><path d="M7 4.5 L19.5 12 L7 19.5 Z"/></svg><svg class="pause" viewBox="0 0 24 24"><path d="M6 4.5 H10 V19.5 H6 Z M14 4.5 H18 V19.5 H14 Z"/></svg></div>
     <div id="web-label" hidden></div>
+   </div>
   </dialog>
   <dialog id="card" aria-labelledby="card-title">
     <div class="scroll"></div>
@@ -863,8 +923,9 @@
   </dialog>
 
   <!-- all the events: LIBRARY.trunk, LIBRARY.physics, ... and LIBRARY.links -->
-  <script src="data/events.js?v=dcbdc401"></script>
-  <script src="web.js?v=9a80ddfd"></script>
+  <script src="sound.js?v=82b2fed5"></script>
+  <script src="data/events.js?v=4e0f4668"></script>
+  <script src="web.js?v=7eaa088e"></script>
   <script>
   {
     // ============ SPLASH LOGIC ============
