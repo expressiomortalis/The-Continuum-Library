@@ -116,11 +116,30 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     return { zoom, x: -((e.left - e.right) / 2) / zoom, up: H / 2 - ((e.bottom - e.top) / 2) / zoom };
   }
   const CLOSEST = 14;                            // the most it zooms in: 14 times as big as "See all"
+  // How far the camera may go: until an edge of the web reaches the edge of the free part of the screen
+  function limits() {
+    const e = edge(), z = cam.zoom, half = wide / 2;
+    const l = { left: -W / 2 + (half - e.left) / z, right: W / 2 - (half - e.right - beside()) / z,
+                low: (high / 2 - e.bottom) / z, high: H - (high / 2 - Math.max(e.top, under())) / z };
+    if (l.left > l.right) l.left = l.right = (l.left + l.right) / 2;       // all of it fits: keep it in the middle
+    if (l.low > l.high) l.low = l.high = (l.low + l.high) / 2;
+    return l;
+  }
   function keepInside() {
     const least = wide < 700 && !panel.hidden ? 0.4 : 1;                   // on phones the panel leaves little room
     cam.zoom = Math.max(fitZoom * least, Math.min(fitZoom * CLOSEST, cam.zoom));
-    cam.x = Math.max(-W / 2, Math.min(W / 2, cam.x));
-    cam.up = Math.max(0, Math.min(H, cam.up));
+    const l = limits();
+    cam.x = Math.max(l.left, Math.min(l.right, cam.x));
+    cam.up = Math.max(l.low, Math.min(l.high, cam.up));
+  }
+  // Move the camera by this many pixels. "Find a path" may have gone past the limits:
+  // then it can come back, but not go further out.
+  function moveBy(dx, dy) {
+    flight = null;
+    const l = limits();
+    cam.x = Math.max(Math.min(l.left, cam.x), Math.min(Math.max(l.right, cam.x), cam.x + dx / cam.zoom));
+    cam.up = Math.max(Math.min(l.low, cam.up), Math.min(Math.max(l.high, cam.up), cam.up - dy / cam.zoom));
+    draw();
   }
   let flight = null;                             // a camera move that is under way
   function flyTo(goal, time = 800) {
@@ -612,14 +631,10 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     if (moved > 6) hover(null);
     if (fingers.size === 1) {
       if (moved <= 6) return;
-      cam.x -= dx / cam.zoom;
-      cam.up += dy / cam.zoom;
-      keepInside();
-      draw();
+      moveBy(-dx, -dy);
     } else {
       const [a, b] = [...fingers.values()], gap = Math.hypot(a.x - b.x, a.y - b.y);
-      cam.x -= dx / 2 / cam.zoom;
-      cam.up += dy / 2 / cam.zoom;
+      moveBy(-dx / 2, -dy / 2);
       if (pinch) zoomAt((a.x + b.x) / 2, (a.y + b.y) / 2, gap / pinch);
       pinch = gap;
     }
@@ -635,22 +650,15 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   canvas.addEventListener("pointerup", lift);
   canvas.addEventListener("pointercancel", lift);
   canvas.addEventListener("pointerleave", () => { if (!fingers.size) hover(null); });
-  // Scrolling sideways moves the web left and right; up and down zooms.
-  // One gesture does only one of the two, so a slightly crooked swipe doesn't do both.
-  let lastWheel = 0, sideways = false;
+  // Scrolling moves the web, in every direction. Zooming is pinching (or Ctrl + the mouse wheel).
   web.addEventListener("wheel", (event) => {
     if (event.target !== canvas) return;
     event.preventDefault();
     const unit = event.deltaMode === 1 ? 30 : 1;
-    if (event.timeStamp - lastWheel > 160) sideways = !event.ctrlKey && (event.shiftKey || Math.abs(event.deltaX) > Math.abs(event.deltaY));
-    lastWheel = event.timeStamp;
     hover(null);
-    if (sideways) {
-      flight = null;
-      cam.x += (event.deltaX || event.deltaY) * unit / cam.zoom;
-      keepInside();
-      draw();
-    } else zoomAt(event.clientX, event.clientY, Math.exp(-Math.max(-120, Math.min(120, event.deltaY * unit)) * (event.ctrlKey ? 0.012 : 0.0022)));
+    if (event.ctrlKey) zoomAt(event.clientX, event.clientY, Math.exp(-Math.max(-60, Math.min(60, event.deltaY * unit)) * 0.012));
+    else if (event.shiftKey && !event.deltaX) moveBy(event.deltaY * unit, 0);
+    else moveBy(event.deltaX * unit, event.deltaY * unit);
   }, { passive: false });
 
   // Zoom: + and - with a slider between them (at the top = as close as it goes)
@@ -658,10 +666,10 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   function showZoom() {
     zoomBar.value = Math.round((Math.log(Math.max(1, cam.zoom / fitZoom)) / Math.log(CLOSEST)) * 100);
     // the bar at the bottom: how much of the web's width is on the screen, and which part
-    const part = Math.min(1, wide / cam.zoom / (W * 1.1));
-    sideBar.hidden = part > 0.97;
+    const e = edge(), l = limits(), part = Math.min(1, (wide - e.left - e.right - beside()) / (W * cam.zoom));
+    sideBar.hidden = l.right - l.left < 1;
     sideThumb.style.width = part * 100 + "%";
-    sideThumb.style.left = (cam.x / W + 0.5) * (1 - part) * 100 + "%";
+    sideThumb.style.left = Math.max(0, Math.min(1, (cam.x - l.left) / (l.right - l.left || 1))) * (1 - part) * 100 + "%";
   }
   zoomBar.addEventListener("input", () => zoomAt(wide / 2, high / 2, (fitZoom * Math.pow(CLOSEST, zoomBar.value / 100)) / cam.zoom));
   $("web-in").addEventListener("click", () => zoomAt(wide / 2, high / 2, 1.5));
@@ -672,19 +680,15 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     sideBar.setPointerCapture(event.pointerId);
     const box = sideBar.getBoundingClientRect(), thumb = sideThumb.getBoundingClientRect(), free = box.width - thumb.width;
     if (event.clientX < thumb.left || event.clientX > thumb.right) {       // beside the thumb: jump there
-      flight = null;
-      cam.x = ((event.clientX - box.left - thumb.width / 2) / free - 0.5) * W;
-      keepInside();
-      draw();
+      const l = limits();
+      moveBy((l.left + ((event.clientX - box.left - thumb.width / 2) / free) * (l.right - l.left) - cam.x) * cam.zoom, 0);
     }
     grabbed = { x: event.clientX, camera: cam.x, free };
   });
   sideBar.addEventListener("pointermove", (event) => {
     if (!grabbed) return;
-    flight = null;
-    cam.x = grabbed.camera + ((event.clientX - grabbed.x) / grabbed.free) * W;
-    keepInside();
-    draw();
+    const l = limits();
+    moveBy((grabbed.camera + ((event.clientX - grabbed.x) / grabbed.free) * (l.right - l.left) - cam.x) * cam.zoom, 0);
   });
   for (const type of ["pointerup", "pointercancel"]) sideBar.addEventListener(type, () => { grabbed = null; });
 
@@ -702,10 +706,8 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       return;
     }
     if (event.target.closest("input")) return;
-    const step = 90 / cam.zoom;
     const keys = {
-      ArrowLeft: () => { cam.x -= step; }, ArrowRight: () => { cam.x += step; },
-      ArrowUp: () => { cam.up += step; }, ArrowDown: () => { cam.up -= step; },
+      ArrowLeft: () => moveBy(-90, 0), ArrowRight: () => moveBy(90, 0), ArrowUp: () => moveBy(0, -90), ArrowDown: () => moveBy(0, 90),
       "+": () => zoomAt(wide / 2, high / 2, 1.3), "=": () => zoomAt(wide / 2, high / 2, 1.3),
       "-": () => zoomAt(wide / 2, high / 2, 1 / 1.3), 0: () => flyTo(fitView()),
     };
@@ -713,8 +715,6 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     if (!action) return;
     action();
     event.preventDefault();
-    keepInside();
-    draw();
   });
 
   // ---------- 8. OPENING AND CLOSING ----------
