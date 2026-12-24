@@ -1,0 +1,57 @@
+{
+ "images": [
+  {
+   "commons": "Bokol Dora Stone Tool.jpg",
+   "w": 1400,
+   "crop": [
+    0.01,
+    0.02,
+    0.99,
+    0.98
+   ],
+   "caption": "A later stone tool, over 2.58 million years old, from Bokol Dora in Ethiopia (not from Lomekwi)",
+   "credit": "David R. Braun, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "At Nairobi National Museum 2025 083.jpg",
+   "w": 3024,
+   "crop": [
+    0.0,
+    0.03,
+    1.0,
+    0.85
+   ],
+   "caption": "Skull of Kenyanthropus platyops from Lomekwi, about 3.5 million years old: one possible toolmaker",
+   "credit": "Mike Peel, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Kenyanthropus-Lomekwi.jpg",
+   "w": 1190,
+   "crop": [
+    0.075,
+    0.008,
+    0.965,
+    0.515
+   ],
+   "caption": "Map of northern Kenya. The red mark shows Lomekwi, west of Lake Turkana, where the tools were found",
+   "credit": "Chartep, Wikimedia Commons, CC BY-SA 4.0",
+   "calm": true
+  }
+ ],
+ "videos": [
+  {
+   "id": "dUC0hz__7eU",
+   "title": "How the oldest known stone tools were found",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 164
+  },
+  {
+   "id": "FFI50iSPWeI",
+   "title": "When our ancestors first made tools",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 547
+  }
+ ]
+}
