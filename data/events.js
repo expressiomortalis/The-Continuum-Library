@@ -648,7 +648,7 @@ const LIBRARY = {
   {"id": "HIST-5260", "title": "September 11 attacks", "figures": "", "year": "2001", "scale": "CE", "source": "https://www.iwm.org.uk/history/what-were-the-911-terrorist-attacks", "note": "Members of al-Qaeda hijacked four passenger planes in the United States and killed nearly 3,000 people. The United States and its allies then invaded Afghanistan, and many countries passed new anti-terror laws."},
   {"id": "HIST-5290", "title": "Iraq War begins", "figures": "", "year": "2003", "scale": "CE", "source": "https://www.iwm.org.uk/history/iraq-war-the-2003-invasion-of-iraq", "note": "Forces led by the United States invaded Iraq in March and removed Saddam Hussein from power. The main reason given was that Iraq had weapons of mass destruction, but none were found."},
   {"id": "HIST-5320", "title": "Indian Ocean tsunami strikes", "figures": "", "year": "2004", "scale": "CE", "source": "https://www.noaa.gov/jetstream/2004tsu_max", "note": "A magnitude 9.1 earthquake near Sumatra on 26 December sent huge waves across the Indian Ocean, and about 228,000 people died or went missing. Countries in the region later built a shared warning system."},
-  {"id": "HIST-5350", "title": "Arab Spring uprisings begin", "figures": "", "year": "2010", "scale": "CE", "source": "", "note": ""},
+  {"id": "HIST-5350", "title": "Arab Spring uprisings begin", "figures": "", "year": "2010", "scale": "CE", "source": "https://www.nationalgeographic.com/culture/article/arab-spring-cause", "note": "Protests began in Tunisia in December over how police had treated a street seller, and spread to other Arab countries. Leaders fell in Tunisia, Egypt, Libya and Yemen, with mixed results."},
   {"id": "HIST-5380", "title": "COVID-19 declared a pandemic", "figures": "World Health Organization", "year": "2020", "scale": "CE", "source": "https://www.who.int/europe/emergencies/situations/covid-19", "note": "Vaccines were in use before the end of the year."},
   {"id": "HIST-5410", "title": "Russia launches full invasion of Ukraine", "figures": "", "year": "2022", "scale": "CE", "source": "https://www.iwm.org.uk/history/contemporary-conflict/ukraine; https://www.ebsco.com/research-starters/military-history-and-science/2022-russian-invasion-ukraine", "note": "On 24 February, Russia began a full-scale invasion of Ukraine, eight years after taking Crimea. The war has caused very many casualties, forced millions of people from their homes and led to heavy sanctions on Russia."}
 ],
@@ -2856,6 +2856,7 @@ const LIBRARY = {
   {"from": "HIST-4540", "to": "HIST-4930", "why": "The 1947 partition created the eastern part of Pakistan that became Bangladesh."},
   {"from": "HIST-5080", "to": "HIST-5170", "why": "Gorbachev later said the disaster was perhaps the real cause of the collapse."},
   {"from": "HIST-5260", "to": "HIST-5290", "why": "Soon after the attacks, the US president began exploring ways to remove Saddam."},
-  {"from": "HIST-5170", "to": "HIST-5410", "why": "Ukraine became a separate, independent country when the Soviet Union broke up."}
+  {"from": "HIST-5170", "to": "HIST-5410", "why": "Ukraine became a separate, independent country when the Soviet Union broke up."},
+  {"from": "COMP-3670", "to": "HIST-5350", "why": "Social media helped the protests spread quickly."}
 ]
 };
