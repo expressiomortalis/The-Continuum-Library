@@ -519,12 +519,28 @@
     #card .slides figure { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; }
     #card .view { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; border-radius: 8px; overflow: hidden; background: #14141c; }
     #card .view img { display: block; width: 100%; height: 100%; object-fit: contain; }
-    #card .view:fullscreen { border-radius: 0; aspect-ratio: auto; }
-    #card .view.big { position: fixed; inset: 0; z-index: 5; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
-    #card .full { position: absolute; right: 0; bottom: 0; width: 44px; height: 44px; background: none; border: 0; cursor: pointer; }
-    #card .full svg { width: 18px; height: 18px; fill: none; stroke: #c4c4cc; stroke-width: 1.8; filter: drop-shadow(0 0 3px #000); }
-    #card .full:hover svg, #card .full:focus-visible svg { stroke: #ffd9a0; }
-    #card .full:focus-visible { outline: none; }
+    #card .gallery { position: relative; outline: none; }
+    #card .sides { position: absolute; top: 0; left: 0; width: 100%; aspect-ratio: 16 / 9; pointer-events: none; }
+    #card .sides button { position: absolute; width: 44px; height: 44px; padding: 0; background: none; border: 0; cursor: pointer; pointer-events: auto; }
+    #card .sides button[hidden] { display: none; }
+    #card .sides svg { display: block; width: 18px; height: 18px; margin: auto; fill: none; stroke: #e4e4ea; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    #card .sides button:hover svg, #card .sides button:focus-visible svg { stroke: #ffd9a0; }
+    #card .sides button:focus-visible { outline: none; }
+    #card .sides .arrow { left: 0; top: 0; bottom: 0; margin: auto 0; }
+    #card .sides .after { left: auto; right: 0; }
+    #card .sides .arrow svg, #card .sides .full svg { box-sizing: content-box; padding: 7px; border-radius: 50%; background: rgba(12, 12, 18, 0.65); }
+    #card .full { right: 0; bottom: 0; }
+    #card .sides .full svg { border-radius: 9px; }
+    /* full screen (.big: the same on iPhones, which do not offer it) */
+    #card .gallery:fullscreen, #card .gallery.big { display: flex; flex-direction: column; margin: 0; background: #0c0c12; }
+    #card .gallery.big { position: fixed; inset: 0; z-index: 5; }
+    #card .gallery:is(:fullscreen, .big) .slides { flex: 1; min-height: 0; }
+    #card .gallery:is(:fullscreen, .big) figure { display: flex; flex-direction: column; height: 100%; }
+    #card .gallery:is(:fullscreen, .big) .view { flex: 1; min-height: 0; aspect-ratio: auto; border-radius: 0; background: none; }
+    #card .gallery:is(:fullscreen, .big) .play img { object-fit: contain; }
+    #card .gallery:is(:fullscreen, .big) figcaption { padding: 0 1rem; text-align: center; }
+    #card .gallery:is(:fullscreen, .big) .sides { height: 100%; aspect-ratio: auto; }
+    #card .gallery:is(:fullscreen, .big) .nav { min-height: 44px; }
     #card .play { cursor: pointer; }
     #card .play img { object-fit: cover; opacity: 0.75; transition: opacity 0.2s; }
     #card .play:hover img { opacity: 1; }
@@ -532,12 +548,11 @@
     #card .play span { position: absolute; inset: 0; margin: auto; width: 60px; height: 60px; border-radius: 50%; background: rgba(12, 12, 18, 0.8); border: 1px solid #ffd9a0; }
     #card .play span::after { content: ""; position: absolute; left: 24px; top: 18px; border-left: 17px solid #ffd9a0; border-top: 11px solid transparent; border-bottom: 11px solid transparent; }
     #card .nav { display: flex; justify-content: center; align-items: center; }
-    #card .nav button { width: 32px; height: 36px; background: none; border: 0; color: #c4c4cc; font: inherit; font-size: 1.5rem; line-height: 1; cursor: pointer; }
-    #card .nav button:disabled { opacity: 0.25; cursor: default; }
+    #card .nav button { width: 32px; height: 36px; padding: 0; background: none; border: 0; cursor: pointer; }
     #card .nav .spot::before { content: ""; display: block; width: 8px; height: 8px; margin: auto; border-radius: 50%; background: #4a4a58; }
     #card .nav .spot[aria-current="true"]::before { background: #ffd9a0; }
     #card .nav .video::before { width: 10px; height: 11px; border-radius: 0; clip-path: polygon(0 0, 100% 50%, 0 100%); }
-    #card .nav button:not(:disabled):hover, #card .nav button:focus-visible { color: #ffd9a0; outline: none; }
+    #card .nav button:focus-visible { outline: none; }
     #card .nav .spot:focus-visible::before { outline: 1px solid #ffd9a0; outline-offset: 3px; }
     #card figcaption { margin-top: 0.5rem; color: #c4c4cc; font-size: 0.85rem; }
     #card figcaption small { display: block; margin-top: 0.15rem; color: #6a6a6a; font-size: 0.65rem; }
@@ -957,7 +972,7 @@
 
   <!-- all the events: LIBRARY.trunk, LIBRARY.physics, ... and LIBRARY.links -->
   <script src="sound.js?v=9a20b2ec"></script>
-  <script src="data/events.js?v=132705c6"></script>
+  <script src="data/events.js?v=266a44f5"></script>
   <script src="web.js?v=285983b6"></script>
   <script>
   {
@@ -1364,6 +1379,7 @@
       cardBody.append(title);
       if (e.figures) cardBody.append(make("p", "who", e.figures));
       cardBody.append(e.note ? make("p", "note", e.note) : make("p", "note pending", "Details are being added. This event has not been checked against a source yet."));
+      turnSlide = null;
       if (e.media) cardBody.append(gallery(e.media.map(m => m.type === "video" ? film(m) : picture(m))));
       cardBody.append(smallWeb(id));
       cardBody.append(linkList("Going back: what it built on", LIBRARY.links.filter(l => l.to === id), "from", cameFrom));
@@ -1383,48 +1399,93 @@
       cardBody.scrollTop = 0;
     }
 
-    // A card's pictures and videos share one frame: swipe, or use the arrows and dots below it
+    // A card's pictures and videos share one frame: swipe, or use < and >, the dots or the arrow keys
+    let turnSlide = null;            // turns the open card's slides: turnSlide(1) is the next one
+    const FULL_ICON = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 6.5V2h4.5M11.5 2H16v4.5M16 11.5V16h-4.5M6.5 16H2v-4.5"/></svg>';
+    const LEAVE_ICON = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M6.5 2v4.5H2M16 6.5h-4.5V2M11.5 16v-4.5H16M2 11.5h4.5V16"/></svg>';
     function gallery(slides) {
       const box = make("div", "gallery");
       const row = make("div", "slides");
-      row.append(...slides);
-      box.append(row);
-      if (slides.length < 2) return box;
+      const sides = make("div", "sides");         // lies over the frame and holds < and > and the full-screen button
       const nav = make("div", "nav");
-      const arrow = (sign, label, step) => {
-        const b = make("button", "arrow", sign);
+      const many = slides.length > 1;
+      box.tabIndex = -1;
+      row.append(...slides);
+
+      const button = (className, label, action) => {
+        const b = make("button", className);
         b.setAttribute("aria-label", label);
-        b.addEventListener("click", () => go(at + step));
+        b.addEventListener("click", action);
         return b;
       };
-      const dots = slides.map((slide, i) => {
-        const dot = make("button", slide.classList.contains("film") ? "spot video" : "spot");
-        dot.setAttribute("aria-label", (slide.classList.contains("film") ? "Video " : "Picture ") + (i + 1) + " of " + slides.length);
-        dot.addEventListener("click", () => go(i));
-        return dot;
-      });
-      const before = arrow("‹", "Previous", -1), after = arrow("›", "Next", 1);
-      nav.append(before, ...dots, after);
-      box.append(nav);
-      let at = 0;
-      function go(i) { row.scrollTo({ left: i * row.clientWidth, behavior: "smooth" }); }
+      const before = button("arrow", "Previous", () => go(at - 1));
+      const after = button("arrow after", "Next", () => go(at + 1));
+      before.innerHTML = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M12 2.5 5.5 9l6.5 6.5"/></svg>';
+      after.innerHTML = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M6 2.5 12.5 9 6 15.5"/></svg>';
+      const full = button("full", "", toggleFull);
+      const dots = slides.map((slide, i) => slide.classList.contains("film")
+        ? button("spot video", "Video " + (i + 1) + " of " + slides.length, () => go(i))
+        : button("spot", "Picture " + (i + 1) + " of " + slides.length, () => go(i)));
+      if (many) { sides.append(before, after); nav.append(...dots); }
+      sides.append(full);
+      box.append(row, sides, nav);
+
+      let at = 0, width = 0;
+      function go(i) {
+        if (i >= 0 && i < slides.length) row.scrollTo({ left: i * row.clientWidth, behavior: "smooth" });
+      }
       function show(i) {
         at = i;
         dots.forEach((dot, n) => dot.setAttribute("aria-current", n === i));
-        before.disabled = i === 0;
-        after.disabled = i === slides.length - 1;
+        if ((i === 0 && document.activeElement === before) || (i === slides.length - 1 && document.activeElement === after)) box.focus({ preventScroll: true });
+        before.hidden = i === 0;
+        after.hidden = i === slides.length - 1;
         slides.forEach((slide, n) => { slide.inert = n !== i; });
         // swiping away from a video pauses it
         for (const frame of row.querySelectorAll("iframe")) if (!slides[i].contains(frame)) frame.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', "*");
+        showButtons();
       }
+
+      // Full screen takes the whole frame, so that swiping goes on there
+      const isFull = () => document.fullscreenElement === box || box.classList.contains("big");
+      function toggleFull() {
+        if (document.fullscreenElement) document.exitFullscreen();
+        else if (box.classList.contains("big")) box.classList.remove("big");
+        else if (box.requestFullscreen) box.requestFullscreen().catch(() => { box.classList.add("big"); showButtons(); });
+        else box.classList.add("big");      // iPhones only allow full screen for videos: fill the page instead
+        box.focus({ preventScroll: true });
+        showButtons();
+      }
+      function showButtons() {
+        const on = isFull();
+        full.innerHTML = on ? LEAVE_ICON : FULL_ICON;
+        full.setAttribute("aria-label", on ? "Leave full screen" : "Full screen");
+        full.hidden = !on && !!slides[at].querySelector("iframe");      // a playing video has YouTube's own button there
+      }
+      box.addEventListener("fullscreenchange", showButtons);
+      box.addEventListener("filmstart", showButtons);
+
       row.addEventListener("scroll", () => {
-        if (document.fullscreenElement) return;
-        const i = Math.round(row.scrollLeft / row.clientWidth);
-        if (i !== at && i >= 0) show(i);
+        if (row.clientWidth !== width) return;       // the frame is changing size
+        const i = Math.round(row.scrollLeft / width);
+        if (i !== at && slides[i]) show(i);
       });
+      // in a frame of another size, stay on the same slide
+      new ResizeObserver(() => {
+        if (!row.clientWidth || row.clientWidth === width) return;
+        row.scrollTo({ left: at * row.clientWidth, behavior: "instant" });
+        width = row.clientWidth;
+      }).observe(row);
       show(0);
+      turnSlide = (step) => { if (many) go(at + step); };
       return box;
     }
+    document.addEventListener("keydown", (event) => {
+      const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
+      if (!step || !turnSlide || !card.open || event.altKey || event.ctrlKey || event.metaKey) return;
+      event.preventDefault();
+      turnSlide(step);
+    });
 
     // What stands under a picture or video: its caption, and a small credit that links to where it came from
     function captionFor(kind, text, credit, link) {
@@ -1446,15 +1507,7 @@
       img.loading = "lazy";
       img.src = image.file;
       img.alt = image.caption;
-      const full = make("button", "full");
-      full.setAttribute("aria-label", "Full screen");
-      full.innerHTML = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 6.5V2h4.5M11.5 2H16v4.5M16 11.5V16h-4.5M6.5 16H2v-4.5"/></svg>';
-      full.addEventListener("click", () => {
-        if (document.fullscreenElement) document.exitFullscreen();
-        else if (view.requestFullscreen) view.requestFullscreen().catch(() => view.classList.toggle("big"));
-        else view.classList.toggle("big");      // iPhones only allow full screen for videos: fill the page instead
-      });
-      view.append(img, full);
+      view.append(img);
       box.append(view, captionFor("Image", image.caption, image.credit, image.link));
       return box;
     }
@@ -1476,6 +1529,7 @@
         frame.referrerPolicy = "strict-origin-when-cross-origin";
         frame.src = "https://www.youtube-nocookie.com/embed/" + video.id + "?autoplay=1&enablejsapi=1&playsinline=1&rel=0&start=" + video.start + "&end=" + video.end;
         play.replaceWith(frame);
+        frame.dispatchEvent(new Event("filmstart", { bubbles: true }));
       });
       const minutes = Math.round((video.end - video.start) / 60);
       box.append(play, captionFor("Video", video.title + " (" + minutes + " min)", video.credit,
