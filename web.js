@@ -986,6 +986,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     open() {
       if (web.open) return;
       web.showModal();
+      setTimeout(sound.prepare, 700);            // make the tune while the visitor looks around
       canvas.focus({ preventScroll: true });
       measure();
       showTime();

@@ -2,16 +2,14 @@
 // All of it is made by the browser while it plays (Web Audio): no music files, no licences.
 // A slow, soft tune underneath, and a small bell for events as they appear.
 //
-// makeWebSound() gives back { play, pause, bell, mute, muted, onKey, release }.
+// makeWebSound() gives back { prepare, play, pause, bell, mute, muted, onKey, release }.
 
 function makeWebSound() {
   let ctx = null;                        // starts with the first click on play (browsers want that)
-  let out, echo, pads, filter;
+  let out;
   let muted = false;
   let playing = false;
-  let chordTimer = 0, chordIndex = 0;
-  const CHORD_SECONDS = 7;
-  const LOUD = 0.75;
+  const LOUD = 0.8;
   let bellTimes = [];
 
   // The play/pause key of the keyboard (or of headphones) reaches a page only if the browser sees a sound file
@@ -38,75 +36,104 @@ function makeWebSound() {
 
   // Note numbers as on a piano: 60 is the C in the middle, 12 is one octave
   const pitch = (note) => 440 * Math.pow(2, (note - 69) / 12);
-  // The bells use only these five notes, which fit with every chord below
-  const SCALE = [62, 65, 67, 69, 72];                      // D F G A C
-  // Slow, warm chords in F, close together and never low or shrill. They go round and round.
-  const CHORDS = [[53, 60, 64, 69], [52, 60, 64, 67], [50, 60, 65, 69], [53, 58, 62, 69],
-                  [53, 60, 65, 69], [55, 58, 62, 65], [53, 57, 62, 65], [55, 60, 64, 67]];
-  // A few quiet notes over each chord: together they make a slow tune
-  const TUNE = [[72, 69], [67, 72], [69, 65], [74, 69], [72, 77], [74, 70], [69, 72], [67, 64]];
+  const RATE = 24000;                                      // plenty for a tune with nothing shrill in it
+  const TURN = 8;                                          // seconds
+  // Two notes that lie close together beat against each other, and that is heard as a buzz. So the notes that
+  // sound at the same time are always far apart, and there are no half steps anywhere (only F G A C D).
+  // A new low note comes every 8 seconds, and a new pair above it halfway: so there is never a gap.
+  const LOW = [53, 50, 48, 53, 50, 55, 48, 50];
+  const PAIRS = [[65, 69], [62, 67], [67, 72], [65, 72], [62, 69], [62, 67], [65, 69], [69, 74]];
+  // A quiet note or two high over each pair: together they make a slow tune
+  const TUNE = [[81, 77], [79], [84, 79], [77], [81], [79], [84, 81], [77]];
+  const BELLS = [72, 77, 81, 84, 89];                      // C F A C F: they fit over every chord
 
-  function setUp() {
-    ctx = new (window.AudioContext || window.webkitAudioContext)();
-    out = ctx.createGain();
-    out.gain.value = 0;
-    const even = ctx.createDynamicsCompressor();           // keeps many bells at once from getting too loud
-    even.threshold.value = -18;
-    even.ratio.value = 4;
-    out.connect(even).connect(ctx.destination);
-
-    // the echo of a large hall: noise that dies away in four seconds
-    const length = ctx.sampleRate * 4, room = ctx.createBuffer(2, length, ctx.sampleRate);
+  // The echo of a large hall: soft noise that dies away
+  function hall(ctx) {
+    const length = ctx.sampleRate * 3, room = ctx.createBuffer(2, length, ctx.sampleRate);
+    let seed = 7;                                          // chance, but the same for everybody
+    const chance = () => { seed = (seed * 16807) % 2147483647; return (seed / 2147483647) * 2 - 1; };
     for (let side = 0; side < 2; side++) {
       const data = room.getChannelData(side);
-      let last = 0;
+      let a = 0, b = 0;
       for (let i = 0; i < length; i++) {
-        last += ((Math.random() * 2 - 1) - last) * 0.35;   // softer than plain noise
-        data[i] = last * Math.pow(1 - i / length, 3.2);
+        a += (chance() - a) * 0.2;          // twice softened: no hiss in it
+        b += (a - b) * 0.2;
+        data[i] = b * Math.pow(1 - i / length, 3) * Math.min(1, i / (ctx.sampleRate * 0.02));
       }
     }
-    echo = ctx.createConvolver();
+    const echo = ctx.createConvolver();
     echo.buffer = room;
-    const wet = ctx.createGain();
-    wet.gain.value = 0.9;
-    echo.connect(wet).connect(out);
-
-    filter = ctx.createBiquadFilter();                     // takes away everything sharp
-    filter.type = "lowpass";
-    filter.frequency.value = 750;
-    filter.Q.value = 0;
-    pads = ctx.createGain();
-    pads.gain.value = 0.55;
-    filter.connect(pads);
-    pads.connect(out);
-    pads.connect(echo);
+    return echo;
   }
 
-  // One soft tone. Two pure waves, very slightly apart, so it is warm and not flat.
-  function softTone(note, start, rise, stay, fall, loud, to) {
-    for (const detune of [-3, 3]) {
-      const tone = ctx.createOscillator(), level = ctx.createGain(), end = start + rise + stay + fall;
-      tone.type = "sine";
-      tone.frequency.value = pitch(note);
-      tone.detune.value = detune;
-      level.gain.setValueAtTime(0, start);
-      level.gain.linearRampToValueAtTime(loud, start + rise);
-      level.gain.setValueAtTime(loud, start + rise + stay);
-      level.gain.setTargetAtTime(0, start + rise + stay, fall / 4);
-      tone.connect(level).connect(to);
-      tone.start(start);
-      tone.stop(end + 0.5);
+  // One soft tone: a pure wave that swells and dies away
+  function tone(ctx, to, hertz, start, rise, stay, fall, loud) {
+    const wave = ctx.createOscillator(), level = ctx.createGain();
+    wave.frequency.value = hertz;
+    level.gain.setValueAtTime(0, start);
+    const swell = new Float32Array(32).map((_, i) => loud * (0.5 - 0.5 * Math.cos((Math.PI * i) / 31)));   // no corners
+    level.gain.setValueCurveAtTime(swell, start, rise);
+    level.gain.setValueCurveAtTime(swell.slice().reverse(), start + rise + stay, fall);
+    wave.connect(level).connect(to);
+    wave.start(start);
+    wave.stop(start + rise + stay + fall + 0.02);
+  }
+
+  // Makes a piece of sound once, in advance. Playing it later costs almost nothing, so a busy screen can't make it crackle.
+  async function make(seconds, wet, write) {
+    const ctx = new OfflineAudioContext(2, Math.ceil(seconds * RATE), RATE);
+    const sum = ctx.createGain(), room = ctx.createGain();
+    room.gain.value = wet;
+    sum.connect(ctx.destination);
+    sum.connect(hall(ctx)).connect(room).connect(ctx.destination);
+    write(ctx, sum);
+    return ctx.startRendering();
+  }
+
+  // The whole tune goes round and round: what still rings at its end is laid over its beginning.
+  async function makeTune() {
+    const round = LOW.length * TURN, ring = 10;
+    const long = await make(round + ring, 0.15, (ctx, to) => LOW.forEach((low, i) => {
+      const at = i * TURN;
+      tone(ctx, to, pitch(low), at, 2.4, 3, 2.6, 0.075);
+      PAIRS[i].forEach((note, k) => tone(ctx, to, pitch(note), at + TURN / 2 + k * 0.3, 2.4, 2.6, 2.6, k ? 0.034 : 0.042));
+      TUNE[i].forEach((note, k) => tone(ctx, to, pitch(note), at + TURN / 2 + 1.8 + k * 2.6, 0.5, 0, 3.2, 0.013));
+    }));
+    const tune = new AudioBuffer({ numberOfChannels: 2, length: round * RATE, sampleRate: RATE });
+    for (let side = 0; side < 2; side++) {
+      const from = long.getChannelData(side), data = tune.getChannelData(side);
+      data.set(from.subarray(0, data.length));
+      for (let i = 0; i < from.length - data.length; i++) data[i] += from[data.length + i];
     }
+    return tune;
   }
-  function nextChord() {
-    if (!playing) return;
-    const now = ctx.currentTime + 0.05, i = chordIndex++ % CHORDS.length;
-    CHORDS[i].forEach((note, k) => softTone(note, now + k * 0.12, 2.4, CHORD_SECONDS - 3, 5, k === 0 ? 0.05 : 0.04, filter));
-    TUNE[i].forEach((note, k) => softTone(note, now + 1.2 + k * (CHORD_SECONDS / 2), 0.06, 0.05, 3.2, 0.028, pads));
-    chordTimer = setTimeout(nextChord, CHORD_SECONDS * 1000);
+
+  let tune = null, bells = [], making = null;
+  const prepare = () => making ??= Promise.all([
+    makeTune(),
+    ...BELLS.map((note) => make(4.5, 0.35, (ctx, to) => {
+      tone(ctx, to, pitch(note), 0, 0.04, 0, 1.9, 0.05);                  // a soft touch, not a strike
+      tone(ctx, to, pitch(note) * 2, 0, 0.03, 0, 0.7, 0.005);
+    })),
+  ]).then((all) => { [tune, ...bells] = all; });
+
+  function setUp() {
+    // "playback": the browser may take its time, so nothing is ever cut off
+    ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: "playback" });
+    out = ctx.createGain();
+    out.gain.value = 0;
+    out.connect(ctx.destination);
+    prepare().then(() => {
+      const player = ctx.createBufferSource();
+      player.buffer = tune;
+      player.loop = true;
+      player.connect(out);
+      player.start();
+    });
   }
 
   return {
+    prepare,                                               // makes the tune ahead of time, so that play starts at once
     // Starts the tune, or takes it up again where it was. It is the same for the timelapse and for a path,
     // and it plays on when the visitor goes to another tab.
     play() {
@@ -114,8 +141,6 @@ function makeWebSound() {
       ctx.resume();
       playing = true;
       showPlaying(true);
-      clearTimeout(chordTimer);
-      nextChord();
       out.gain.cancelScheduledValues(ctx.currentTime);
       out.gain.setTargetAtTime(muted ? 0 : LOUD, ctx.currentTime, 0.6);
     },
@@ -124,35 +149,27 @@ function makeWebSound() {
       if (!ctx || !playing) return;
       playing = false;
       showPlaying(false);
-      clearTimeout(chordTimer);
       out.gain.cancelScheduledValues(ctx.currentTime);
       out.gain.setTargetAtTime(0, ctx.currentTime + (slowly ? 2 : 0), slowly ? 1.6 : 0.2);
       setTimeout(() => { if (!playing) ctx.suspend(); }, slowly ? 9000 : 900);
     },
-    // place: -1 (left) to 1 (right). high: which note. strong: 0 to 1.
+    // place: -1 (left) to 1 (right). high: which note, 0 to 9. strong: 0 to 1.
     bell(place, high, strong) {
-      if (!ctx || !playing || muted || document.hidden) return;
+      if (!ctx || !playing || muted || !bells.length || document.hidden) return;
       const now = ctx.currentTime;
       bellTimes = bellTimes.filter((t) => t > now - 1);
-      if (bellTimes.length >= 4 || (bellTimes.length && now - bellTimes.at(-1) < 0.14)) return;   // never a clatter
+      if (bellTimes.length >= 3 || (bellTimes.length && now - bellTimes.at(-1) < 0.18)) return;   // never a clatter
       bellTimes.push(now);
-      const step = Math.max(0, Math.min(9, high));                         // two octaves, nothing higher
-      const note = SCALE[step % 5] + 12 * Math.floor(step / 5);
-      const side = ctx.createStereoPanner ? ctx.createStereoPanner() : ctx.createGain();
-      if (side.pan) side.pan.value = Math.max(-0.6, Math.min(0.6, place));
-      side.connect(out);
-      side.connect(echo);
-      const loud = 0.02 + 0.03 * strong, long = 1.8 + strong * 1.2;
-      for (const [times, part, fade] of [[1, 1, 1], [2, 0.16, 0.5]]) {
-        const tone = ctx.createOscillator(), level = ctx.createGain();
-        tone.frequency.value = pitch(note) * times;
-        level.gain.setValueAtTime(0, now);
-        level.gain.linearRampToValueAtTime(loud * part, now + 0.03);       // a soft touch, not a strike
-        level.gain.exponentialRampToValueAtTime(0.0001, now + long * fade);
-        tone.connect(level).connect(side);
-        tone.start(now);
-        tone.stop(now + long * fade + 0.05);
-      }
+      const player = ctx.createBufferSource(), level = ctx.createGain();
+      player.buffer = bells[Math.max(0, Math.min(4, Math.floor(high / 2)))];
+      level.gain.value = 0.3 + 0.5 * strong;
+      player.connect(level);
+      if (ctx.createStereoPanner) {
+        const side = ctx.createStereoPanner();
+        side.pan.value = Math.max(-0.6, Math.min(0.6, place));
+        level.connect(side).connect(out);
+      } else level.connect(out);
+      player.start();
     },
     mute(on) {
       muted = on;
