@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "At Nairobi National Museum 2025 081.jpg",
+   "w": 6048,
+   "caption": "The two ends of the Australopithecus anamensis shin bone (left), beside a complete one. Nairobi National Museum",
+   "credit": "Mike Peel, Wikimedia Commons, CC BY-SA 4.0",
+   "crop": [
+    0.05,
+    0.27,
+    0.95,
+    0.83
+   ]
+  },
+  {
+   "commons": "Test-pit L8 at Laetoli Site S.jpg",
+   "w": 1001,
+   "caption": "Later evidence of upright walking: footprints about 3.66 million years old at Laetoli, Tanzania",
+   "credit": "Fidelis T. Masao and colleagues, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3bFtotU0of4",
+   "title": "When did our ancestors first walk upright?",
+   "credit": "PBS Eons on YouTube",
+   "start": 7,
+   "end": 654
+  },
+  {
+   "id": "xT8Np0gI1dI",
+   "title": "How Lucy, a later relative, walked",
+   "credit": "California Academy of Sciences on YouTube",
+   "start": 0,
+   "end": 119
+  }
+ ]
+}
