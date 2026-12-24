@@ -5,7 +5,7 @@ ids=lambda s:set(re.findall(r'[A-Z]+-\d{4}',s)); d=[]; fw=set(); bw=set()
 for r in R:
     r=[str(x) for x in r]+['']*(20-len(r)); i=r[1]
     if i not in E: d.append((i,'not on the site')); continue
-    k,e=E[i]; note=re.split(r'\n?(?:Built on|Led to) [A-Z]+-\d|\n?Card: ',r[17])[0].strip()
+    k,e=E[i]; note=re.split(r'\n?(?:Built on|Led to) [A-Z]+-\d|\n?(?:Card|Image|Video): ',r[17])[0].strip()
     bad=[n for n,a,b in (('title',e['title'],r[2]),('figures',e['figures'],r[3]),('year',str(e['year'])+e['scale'],r[4]+r[5]),('note',e['note'],note),('source',e['source'],r[11])) if a.strip()!=b.strip()]
     if ('Card: done' in r[17])!=bool(e['note'] and e['source']): bad.append('card')
     if bad: d.append((i,bad))
