@@ -2,7 +2,7 @@
 // All of it is made by the browser while it plays (Web Audio): no music files, no licences.
 // A slow, soft tune underneath, and a small bell for events as they appear.
 //
-// makeWebSound() gives back { play, pause, stop, bell, mute, muted }.
+// makeWebSound() gives back { play, pause, bell, mute, muted, onKey, release }.
 
 function makeWebSound() {
   let ctx = null;                        // starts with the first click on play (browsers want that)
@@ -13,6 +13,28 @@ function makeWebSound() {
   const CHORD_SECONDS = 7;
   const LOUD = 0.75;
   let bellTimes = [];
+
+  // The play/pause key of the keyboard (or of headphones) reaches a page only if the browser sees a sound file
+  // playing, and our tune is not a file. So a silent one, also made here, plays along with it.
+  let silence = null, onKey = null, keyAt = -Infinity;
+  function showPlaying(on) {
+    if (!navigator.mediaSession) return;
+    if (!silence) {
+      if (!on) return;
+      const rate = 8000, bytes = new Uint8Array(44 + rate * 10).fill(128), head = new DataView(bytes.buffer);   // ten seconds
+      const word = (at, text) => [...text].forEach((c, i) => { bytes[at + i] = c.charCodeAt(0); });
+      word(0, "RIFF"); head.setUint32(4, bytes.length - 8, true); word(8, "WAVEfmt "); head.setUint32(16, 16, true);
+      head.setUint16(20, 1, true); head.setUint16(22, 1, true); head.setUint32(24, rate, true); head.setUint32(28, rate, true);
+      head.setUint16(32, 1, true); head.setUint16(34, 8, true); word(36, "data"); head.setUint32(40, bytes.length - 44, true);
+      silence = new Audio(URL.createObjectURL(new Blob([bytes], { type: "audio/wav" })));
+      silence.loop = true;
+      navigator.mediaSession.metadata = new MediaMetadata({ title: "The Continuum Library", artist: "Team SYNAPSE" });
+      for (const want of ["play", "pause"])
+        navigator.mediaSession.setActionHandler(want, () => { keyAt = performance.now(); onKey?.(want); });
+    }
+    if (on) silence.play().catch(() => {}); else silence.pause();
+    navigator.mediaSession.playbackState = on ? "playing" : "paused";
+  }
 
   // Note numbers as on a piano: 60 is the C in the middle, 12 is one octave
   const pitch = (note) => 440 * Math.pow(2, (note - 69) / 12);
@@ -91,6 +113,7 @@ function makeWebSound() {
       if (!ctx) setUp();
       ctx.resume();
       playing = true;
+      showPlaying(true);
       clearTimeout(chordTimer);
       nextChord();
       out.gain.cancelScheduledValues(ctx.currentTime);
@@ -100,6 +123,7 @@ function makeWebSound() {
     pause(slowly = false) {
       if (!ctx || !playing) return;
       playing = false;
+      showPlaying(false);
       clearTimeout(chordTimer);
       out.gain.cancelScheduledValues(ctx.currentTime);
       out.gain.setTargetAtTime(0, ctx.currentTime + (slowly ? 2 : 0), slowly ? 1.6 : 0.2);
@@ -137,6 +161,20 @@ function makeWebSound() {
       out.gain.setTargetAtTime(muted || !playing ? 0 : LOUD, ctx.currentTime, 0.08);
     },
     get muted() { return muted; },
+    // onKey: what to do when the play/pause key is pressed (it is called with "play" or "pause")
+    set onKey(action) { onKey = action; },
+    get keyAt() { return keyAt; },                         // when the key last came in this way
+    // the whole web is closed: the key belongs to the video again
+    release() {
+      if (!silence) return;
+      URL.revokeObjectURL(silence.src);
+      silence.removeAttribute("src");
+      silence.load();
+      silence = null;
+      for (const want of ["play", "pause"]) navigator.mediaSession.setActionHandler(want, null);
+      navigator.mediaSession.metadata = null;
+      navigator.mediaSession.playbackState = "none";
+    },
     get context() { return ctx; },
     get output() { return out; },
   };

@@ -4,7 +4,7 @@
 // The trunk is in the middle, and each branch has its own column. From left to right
 // the branches stand in the same order as they leave the trunk, from bottom to top.
 //
-// index.html calls makeWholeWeb(...) once and gets back { open, close, show }.
+// index.html calls makeWholeWeb(...) once and gets back { open, close, show, playPause, keyAt }.
 
 function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvents }) {
   const web = document.getElementById("web");
@@ -547,6 +547,15 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     sign.classList.toggle("on", playing || !!path?.playing);
     sign.animate([{ opacity: 0.9, transform: "translate(-50%, -50%) scale(1)" }, { opacity: 0, transform: "translate(-50%, -50%) scale(1.5)" }], 650);
   }
+  // The space bar and the play/pause key: the path if one is being found, otherwise the timelapse.
+  // want: "play", "pause", or nothing for the other of the two.
+  function playPause(want = "") {
+    const on = panel.hidden ? playing : !!path?.playing;
+    if (want && (want === "play") === on) return;
+    if (panel.hidden) playFilm(); else playWalk();
+    flash();
+  }
+  sound.onKey = playPause;
   // Sound on or off (there is a button on each play line)
   const soundBtns = web.querySelectorAll(".web-sound");
   for (const button of soundBtns) button.addEventListener("click", () => {
@@ -929,9 +938,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       event.preventDefault();
       document.activeElement.blur();             // or the last button clicked would be pressed again
       canvas.focus({ preventScroll: true });
-      if (event.repeat) return;
-      if (panel.hidden) playFilm(); else playWalk();
-      flash();
+      if (!event.repeat) playPause();
       return;
     }
     if (event.target.closest("input")) return;
@@ -972,6 +979,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     if (document.fullscreenElement) document.exitFullscreen();
     if (!panel.hidden) openPanel(false);
     stopFilm();
+    sound.release();
     hover(null);
   });
 
@@ -985,6 +993,8 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       draw();
     },
     close() { if (web.open) web.close(); },
+    playPause,
+    get keyAt() { return sound.keyAt; },
     // a link was followed on a card: bring that event to the middle
     show(id) {
       const dot = dotById.get(id);

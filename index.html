@@ -923,9 +923,9 @@
   </dialog>
 
   <!-- all the events: LIBRARY.trunk, LIBRARY.physics, ... and LIBRARY.links -->
-  <script src="sound.js?v=af048799"></script>
+  <script src="sound.js?v=8e63ba92"></script>
   <script src="data/events.js?v=e7c792a7"></script>
-  <script src="web.js?v=15980b26"></script>
+  <script src="web.js?v=947e3c69"></script>
   <script>
   {
     // ============ SPLASH LOGIC ============
@@ -1653,6 +1653,7 @@
           },
           onAutoplayBlocked: playAnyway,
           onStateChange: (event) => {
+            videoChanged = performance.now();
             if (event.data === YT.PlayerState.ENDED) climbToTrunk();
             if (event.data !== YT.PlayerState.PLAYING) return;
             hasPlayed = true;
@@ -1745,6 +1746,26 @@
         glideTo(target < homeX() - 5 && x <= homeX() + 5 ? 0 : Math.max(homeX(), target), 500);
       } else window.scrollBy({ top: -way * window.innerHeight * 0.85, behavior: noMotion ? "auto" : "smooth" });
     });
+    // ============ PLAY/PAUSE KEY ============
+    // The play/pause key of the keyboard (or of headphones) works for the video and for the whole web.
+    // Most browsers pass it on by themselves: to YouTube, or to the whole web (see sound.js). They don't
+    // while nothing with sound has played yet. So wait a moment, and act only if nothing has happened.
+    let videoChanged = -Infinity;                                            // when the video last started or stopped
+    const MEDIA_KEYS = { MediaPlayPause: "", MediaPlay: "play", MediaPause: "pause", MediaStop: "pause" };
+    document.addEventListener("keydown", (event) => {
+      const want = MEDIA_KEYS[event.key];
+      if (want === undefined || event.repeat) return;
+      const pressed = performance.now();
+      setTimeout(() => {
+        if (Math.max(videoChanged, wholeWeb.keyAt) > pressed - 300) return;  // it has been done
+        if (webView.open) { wholeWeb.playPause(want); return; }
+        if (root.classList.contains("locked") || document.body.contains(opening) || !ytPlayer?.playVideo) return;
+        const state = ytPlayer.getPlayerState?.(), playing = state === 1 || state === 3;
+        if (playing) { if (want !== "play") ytPlayer.pauseVideo(); }
+        else if (want !== "pause" && !card.open && videoOnScreen()) ytPlayer.playVideo();
+      }, 300);
+    });
+
     // Scrolling away from the video pauses it at that point. Scrolling back to it plays it from there.
     new IntersectionObserver((entries) => {
       const state = ytPlayer?.getPlayerState?.();
