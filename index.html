@@ -383,6 +383,8 @@
     /* --- Only the branches: the trunk's events fade out but keep their places, so nothing moves --- */
     #trunk .event { transition: opacity 0.45s, visibility 0.45s; }
     .folded #trunk .event { opacity: 0; visibility: hidden; }
+    /* the events older than the first branch give up their places too, so the video isn't far below it */
+    .folded #trunk .event.before-branches { display: none; }
 
     /* the rest of the branch, waiting just outside the screen */
     .strip { display: none; position: absolute; bottom: 0; height: 2px; background: #5d4a42; }
@@ -941,10 +943,14 @@
     }
 
     // ============ ONLY THE BRANCHES ============
-    // Hides the trunk's events. Everything else stays exactly where it is.
+    // Hides the trunk's events. The branches stay exactly where they are.
     const foldBtn = document.getElementById("fold");
+    const firstBranch = [...trunkList.querySelectorAll(".branch")].at(-1);   // the lowest one: the oldest
+    for (let li = firstBranch.nextElementSibling; li; li = li.nextElementSibling) li.classList.add("before-branches");
     function foldTrunk(fold) {
+      const below = firstBranch.getBoundingClientRect().bottom < window.innerHeight / 2;
       root.classList.toggle("folded", fold);
+      if (fold && below) firstBranch.scrollIntoView({ block: "center", behavior: "instant" });  // we were among the oldest events
       foldBtn.textContent = fold ? "Show all events" : "Show only the branches";
     }
     foldBtn.addEventListener("click", () => foldTrunk(!root.classList.contains("folded")));
@@ -1361,7 +1367,8 @@
     function climbToTrunk() {
       if (!atVideo()) return;
       if (document.fullscreenElement) document.exitFullscreen();
-      trunkList.lastElementChild.scrollIntoView({
+      const oldest = root.classList.contains("folded") ? firstBranch : trunkList.lastElementChild;
+      oldest.scrollIntoView({
         behavior: noMotion ? "auto" : "smooth", block: "center" });
     }
 
