@@ -242,6 +242,24 @@
       font-size: 1.1rem;
     }
     header .search { grid-column: 3; justify-self: end; }
+    #web-open {
+      grid-column: 1; grid-row: 1;
+      justify-self: start;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-height: 36px;
+      padding: 0 0.4rem;
+      background: none;
+      border: none;
+      color: #a5a5ad;
+      font: inherit;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    #web-open svg { width: 20px; height: 20px; fill: currentColor; stroke: currentColor; stroke-width: 1.2; }
+    #web-open:hover, #web-open:focus-visible { color: #ffd9a0; outline: none; }
 
     /* narrower screens (about 25% smaller than a normal desktop, and phones):
        still ONE line - title moves to the left, search shrinks to just "Search" */
@@ -258,6 +276,11 @@
         letter-spacing: 0.14em;
       }
       header .search { flex-shrink: 0; }
+      /* just the little web, next to the search box */
+      header .logo { order: 1; margin-right: auto; }
+      #web-open { order: 2; min-width: 40px; justify-content: center; }
+      #web-open span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      header .search { order: 3; }
     }
     /* --- Search: box with a magnifying glass, results drop down below --- */
     .search { position: relative; width: fit-content; max-width: 55vw; }
@@ -556,6 +579,127 @@
     #card-close:focus-visible { outline: 1px solid #666; }
     @media (max-width: 600px) { #card .scroll { padding: 1.4rem 1.1rem; } }
 
+    /* --- The whole web: a full-screen drawing (web.js) --- */
+    #web {
+      width: 100vw; height: 100vh; height: 100dvh;
+      max-width: none; max-height: none;
+      background: #0b0b12;
+      color: #e8e8f0;
+      border: none;
+      overflow: hidden;
+    }
+    #web[open] { animation: web-in 0.5s ease-out; }
+    @keyframes web-in { from { opacity: 0; } }
+    #web canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+    #web canvas:active { cursor: grabbing; }
+    #web canvas:focus { outline: none; }
+    #web .bar { position: absolute; display: flex; align-items: center; gap: 0.6rem; }
+    #web .bar.top { top: 0.7rem; left: 1rem; right: 0.7rem; }
+    #web h2 { margin-right: auto; font-family: "Cinzel", Georgia, serif; font-weight: 400; font-size: 1.05rem; letter-spacing: 0.14em; }
+    #web .plain {
+      min-width: 40px; min-height: 40px;
+      padding: 0 0.8rem;
+      display: grid; place-items: center;
+      background: #15151f;
+      border: 1px solid #2a2a35;
+      border-radius: 999px;
+      color: #c4c4cc;
+      font: inherit; font-size: 0.9rem;
+      cursor: pointer;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    #web .plain.round { padding: 0; }
+    #web .plain:hover, #web .plain:focus-visible, #web .plain[aria-expanded="true"] { border-color: #bcaaa4; color: #fff; outline: none; }
+    #web .plain svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+    #web .bar.bottom { left: 1rem; right: 1rem; bottom: 1rem; justify-content: center; }
+    #web .film {
+      display: flex; align-items: center; gap: 0.8rem;
+      width: min(620px, 100%);
+      padding: 0.35rem 1.1rem 0.35rem 0.35rem;
+      background: #12121b;
+      border: 1px solid #2a2a35;
+      border-radius: 999px;
+    }
+    #web-play svg { fill: currentColor; stroke: none; }
+    #web-play .pause, #web-play.on .play { display: none; }
+    #web-play.on .pause { display: block; }
+    #web-time { flex: 1; min-width: 0; height: 30px; accent-color: #bcaaa4; cursor: pointer; }
+    #web-year { min-width: 10.5em; text-align: right; color: #ffd9a0; font-size: 0.95rem; white-space: nowrap; }
+    #web-label {
+      position: absolute;
+      max-width: min(300px, 80vw);
+      padding: 0.5rem 0.8rem;
+      background: #15151f;
+      border: 1px solid #333;
+      border-radius: 10px;
+      font-size: 0.9rem; line-height: 1.4;
+      pointer-events: none;
+    }
+    #web-label strong { display: block; font-weight: 500; }
+    #web small { color: #8a8a8a; font-size: 0.82rem; }
+    /* the path finder */
+    #web-path {
+      position: absolute;
+      top: 4rem; right: 0.7rem;
+      width: min(360px, calc(100vw - 1.4rem));
+      max-height: calc(100% - 10rem);
+      display: flex; flex-direction: column;
+      padding: 1rem;
+      background: #101018;
+      border: 1px solid #333;
+      border-radius: 16px;
+    }
+    #web [hidden] { display: none; }
+    #web-path .field { position: relative; margin-bottom: 0.6rem; }
+    #web-path label { display: block; color: #bcaaa4; font-size: 0.85rem; }
+    #web-path input {
+      width: 100%;
+      padding: 0.5rem 0.8rem;
+      background: #181823;
+      border: 1px solid #2a2a35;
+      border-radius: 10px;
+      color: inherit; font: inherit;
+    }
+    #web-path input:focus { outline: none; border-color: #666; }
+    #web-path .choices {
+      position: absolute; z-index: 1;
+      left: 0; right: 0; top: calc(100% + 4px);
+      max-height: 280px; overflow-y: auto;
+      list-style: none;
+      background: #15151f;
+      border: 1px solid #333;
+      border-radius: 10px;
+    }
+    #web-path .choices button, #web-answer li button {
+      display: block; width: 100%;
+      background: none; border: none;
+      color: inherit; font: inherit; font-size: 0.95rem; line-height: 1.4; text-align: left;
+      cursor: pointer;
+    }
+    #web-path .choices button { padding: 0.5rem 0.8rem; }
+    #web-path .choices button:hover, #web-path .choices button:focus { background: #222232; outline: none; }
+    #web-path .choices small, #web-answer small { display: block; }
+    #web-path .none { padding: 0.6rem 0.8rem; color: #8a8a8a; }
+    #web-answer { overflow-y: auto; overscroll-behavior: contain; }
+    #web-answer .say { color: #c4c4cc; font-size: 0.95rem; }
+    #web-answer ol { list-style: none; margin-top: 0.7rem; }
+    #web-answer li { position: relative; padding: 0 0 0.9rem 1.3rem; }
+    #web-answer li::before { content: ""; position: absolute; left: 0; top: 0.45em; width: 9px; height: 9px; border-radius: 50%; background: var(--dot, #bcaaa4); }
+    #web-answer li:not(:last-child)::after { content: ""; position: absolute; left: 4px; top: 1.4em; bottom: -0.2em; width: 1px; background: #4a4a58; }
+    #web-answer li button:hover, #web-answer li button:focus-visible { color: #ffd9a0; outline: none; }
+    #web-answer .why { margin-top: 0.3rem; color: #a5a5ad; font-size: 0.88rem; line-height: 1.5; }
+    #web-answer .why b { font-weight: 500; color: #bcaaa4; }
+    #web-clear { align-self: flex-start; padding: 0.3rem 0; background: none; border: none; color: #8a8a8a; font: inherit; font-size: 0.9rem; cursor: pointer; }
+    #web-clear:hover, #web-clear:focus-visible { color: #ececec; outline: none; }
+    @media (max-width: 700px) {
+      #web h2 { font-size: 0.8rem; letter-spacing: 0.08em; }
+      #web .zoom { display: none; }                 /* two fingers do this on a phone */
+      #web .film { flex-wrap: wrap; gap: 0 0.7rem; padding: 0.4rem 1rem 0.2rem 0.4rem; border-radius: 24px; }
+      #web-year { margin-left: auto; }
+      #web-time { order: 1; flex-basis: 100%; margin-left: 0.6rem; }   /* on its own line */
+      #web-path { top: 3.8rem; max-height: 58%; }
+    }
+
     /* the event you jumped to from the search lights up for a moment */
     .found .open-card { animation: found 2.6s ease-out; }
     @keyframes found { 0%, 50% { color: #ffd9a0; text-shadow: 0 0 24px rgba(255, 200, 130, 0.7); } }
@@ -602,6 +746,10 @@
 
   <!-- ============ 2. HEADER (hidden while the video fills the screen) ============ -->
   <header>
+    <button id="web-open" title="See every event and link at once">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18 L12 11 L19 16 M12 11 L9 4 M12 11 L18 6"/><circle cx="12" cy="11" r="2.4"/><circle cx="5" cy="18" r="1.8"/><circle cx="19" cy="16" r="1.8"/><circle cx="9" cy="4" r="1.8"/><circle cx="18" cy="6" r="1.8"/></svg>
+      <span>The whole web</span>
+    </button>
     <span class="logo">The Continuum Library</span>
     <!-- search box with magnifying glass; results appear in the list below it -->
     <div class="search" role="search">
@@ -651,6 +799,37 @@
 
   <!-- short preview on hover, and the full event card (both filled in by JavaScript) -->
   <div id="peek" aria-hidden="true"></div>
+  <!-- the whole web: every event and link on one drawing (the code is in web.js) -->
+  <dialog id="web" aria-labelledby="web-title">
+    <canvas tabindex="-1" role="img" aria-label="Every event as a dot, with lines for its links. Time runs upwards. To read about events, use the search on the main page or Find a path."></canvas>
+    <div class="bar top">
+      <h2 id="web-title">The whole web</h2>
+      <button class="plain round zoom" id="web-out" aria-label="Zoom out"><svg viewBox="0 0 12 12"><path d="M1.5 6 H10.5"/></svg></button>
+      <button class="plain round zoom" id="web-in" aria-label="Zoom in"><svg viewBox="0 0 12 12"><path d="M1.5 6 H10.5 M6 1.5 V10.5"/></svg></button>
+      <button class="plain" id="web-all">See all</button>
+      <button class="plain" id="web-path-open" aria-expanded="false" aria-controls="web-path">Find a path</button>
+      <button class="plain round" id="web-close" aria-label="Close"><svg viewBox="0 0 12 12"><path d="M1.5 1.5 L10.5 10.5 M10.5 1.5 L1.5 10.5"/></svg></button>
+    </div>
+    <div id="web-path" hidden>
+      <div class="field"><label for="web-from">From</label>
+        <input id="web-from" autocomplete="off" placeholder="Any event"><ul class="choices" id="web-from-list" hidden></ul></div>
+      <div class="field"><label for="web-to">To</label>
+        <input id="web-to" autocomplete="off" placeholder="Another event"><ul class="choices" id="web-to-list" hidden></ul></div>
+      <button id="web-clear">Clear</button>
+      <div id="web-answer" aria-live="polite"></div>
+    </div>
+    <div class="bar bottom">
+      <div class="film">
+        <button class="plain round" id="web-play" aria-label="Play the timelapse">
+          <svg class="play" viewBox="0 0 12 12"><path d="M3 1.5 L10.5 6 L3 10.5 Z"/></svg>
+          <svg class="pause" viewBox="0 0 12 12"><path d="M2.5 1.5 H5 V10.5 H2.5 Z M7 1.5 H9.5 V10.5 H7 Z"/></svg>
+        </button>
+        <input type="range" id="web-time" min="0" max="1000" value="1000" aria-label="Time, from the oldest event to today">
+        <span id="web-year">Today</span>
+      </div>
+    </div>
+    <div id="web-label" hidden></div>
+  </dialog>
   <dialog id="card" aria-labelledby="card-title">
     <div class="scroll"></div>
     <button id="card-close" aria-label="Close">
@@ -660,6 +839,7 @@
 
   <!-- all the events: LIBRARY.trunk, LIBRARY.physics, ... and LIBRARY.links -->
   <script src="data/events.js"></script>
+  <script src="web.js"></script>
   <script>
   {
     // ============ SPLASH LOGIC ============
@@ -1174,6 +1354,7 @@
       history.pushState({ cameFrom }, "", "#" + id);
       goToEvent(id);
       showCard(id, cameFrom);
+      wholeWeb.show(id);
     }
     const idInAddress = () => {
       const id = window.location.hash.slice(1);
@@ -1182,25 +1363,48 @@
     // the browser's Back and Forward buttons
     window.addEventListener("popstate", (event) => {
       const id = idInAddress();
-      if (id) { goToEvent(id); showCard(id, event.state?.cameFrom); }
-      else if (card.open) { openId = null; card.close(); }
+      if (id) { goToEvent(id); showCard(id, event.state?.cameFrom); return; }
+      if (card.open) { openId = null; card.close(); }
+      if (window.location.hash === "#web") openWeb(); else wholeWeb.close();
     });
     card.addEventListener("close", () => {
       if (openId === null) return;                 // closed by the Back button
       openId = null;
-      history.pushState(null, "", window.location.pathname + window.location.search);
+      history.pushState(null, "", webView.open ? "#web" : window.location.pathname + window.location.search);
     });
     document.getElementById("card-close").addEventListener("click", () => card.close());
     card.addEventListener("click", (event) => { if (event.target === card) card.close(); });  // outside the card
 
-    // Opened from a shared link: skip the opening and go straight to the event
+    // --- The whole web (web.js): opened with the button in the header, address #web ---
+    const webView = document.getElementById("web");
+    const wholeWeb = makeWholeWeb({
+      events: [...eventById.values()].map(e => ({ ...e, when: yearText(e) })),
+      links: LIBRARY.links,
+      branches: Object.entries(branches).map(([id, b]) => ({ id, name: b.name, color: b.color, sign: b.sign })),
+      trunkColor: branchColors.Trunk,
+      openCard, findEvents,
+    });
+    function openWeb() {
+      if (ytPlayer?.pauseVideo) ytPlayer.pauseVideo();
+      wholeWeb.open();
+    }
+    document.getElementById("web-open").addEventListener("click", () => {
+      history.pushState(null, "", "#web");
+      openWeb();
+    });
+    webView.addEventListener("close", () => {
+      if (window.location.hash === "#web") history.pushState(null, "", window.location.pathname + window.location.search);
+    });
+
+    // Opened from a shared link: skip the opening and go straight to the event (or to the whole web)
     const sharedId = idInAddress();
-    if (sharedId) seen = true;
+    const sharedWeb = window.location.hash === "#web";
+    if (sharedId || sharedWeb) seen = true;
 
     // --- Finger, pen or mouse drag ---
     let finger = null;
     document.addEventListener("pointerdown", (event) => {
-      if (event.button !== 0 || finger || card.open || root.classList.contains("locked")) return;
+      if (event.button !== 0 || finger || card.open || webView.open || root.classList.contains("locked")) return;
       if (event.target.closest?.("header, #to-trunk, #fold, #intro")) return;
       cancelAnimationFrame(glide);
       justDragged = false;
@@ -1258,7 +1462,7 @@
     // a branch we ignore it until it goes quiet.
     let lastWheel = 0, waitForQuiet = false;
     window.addEventListener("wheel", (event) => {
-      if (event.ctrlKey || card.open || root.classList.contains("locked")) return;
+      if (event.ctrlKey || card.open || webView.open || root.classList.contains("locked")) return;
       const sideways = Math.abs(event.deltaX) > Math.abs(event.deltaY);
       const quiet = event.timeStamp - lastWheel > 160;
       lastWheel = event.timeStamp;
@@ -1282,7 +1486,7 @@
 
     // --- Keyboard and button ---
     document.addEventListener("keydown", (event) => {
-      if (card.open || root.classList.contains("locked") || event.target.closest("input")) return;
+      if (card.open || webView.open || root.classList.contains("locked") || event.target.closest("input")) return;
       const sign = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
       if (!active) {
         const branch = sign && branchInView(sign);
@@ -1344,7 +1548,7 @@
         ytPlayer = new YT.Player(player, { events: {
           onReady: () => {
             if (autoplay) setTimeout(playAnyway, 1500);
-            else if (videoOnScreen() && !card.open) startPlaying();
+            else if (videoOnScreen() && !card.open && !webView.open) startPlaying();
           },
           onAutoplayBlocked: playAnyway,
           onStateChange: (event) => {
@@ -1417,7 +1621,7 @@
     document.addEventListener("keydown", (event) => {
       if (event.key === "Tab") usingTab = true;
       if (event.key !== " " || event.ctrlKey || event.altKey || event.metaKey) return;
-      if (root.classList.contains("locked") || document.body.contains(opening)) return;
+      if (root.classList.contains("locked") || document.body.contains(opening) || webView.open) return;
       if (event.target.closest("input, textarea")) return;                   // typing a space
       if (usingTab && event.target.closest("button, a, summary")) return;    // pressing the chosen button
 
@@ -1444,7 +1648,7 @@
       const state = ytPlayer?.getPlayerState?.();
       const playing = state === 1 || state === 3;
       if (entries.at(-1).intersectionRatio >= 0.5) {
-        if (state !== undefined && !playing && !card.open) startPlaying();
+        if (state !== undefined && !playing && !card.open && !webView.open) startPlaying();
         return;
       }
       if (playing) ytPlayer.pauseVideo();
@@ -1456,7 +1660,7 @@
     const skipBtn = document.getElementById("skip");
     skipBtn.addEventListener("click", startVideo);
     document.addEventListener("keydown", (event) => {
-      if (event.key !== "Escape" || document.body.contains(splash) || card.open) return;
+      if (event.key !== "Escape" || document.body.contains(splash) || card.open || webView.open) return;
       if (document.body.contains(opening)) { if (!videoStarted) startVideo(); }
       else if (atVideo()) leaveVideo();
     });
@@ -1560,15 +1764,10 @@
     narrowScreen.addEventListener("change", setPlaceholder);
     if (document.fonts) document.fonts.ready.then(fitSearchBox);
 
-    function runSearch() {
-      const words = plain(searchBox.value).split(/\s+/).filter(Boolean);
-      resultsList.innerHTML = "";               // clear old results
-
-      if (words.length === 0) {                       // empty box: hide the list
-        resultsList.hidden = true;
-        return;
-      }
-
+    // The events that match some words, best ones first
+    function findEvents(text) {
+      const words = plain(text).split(/\s+/).filter(Boolean);
+      if (words.length === 0) return [];
       // An event matches when every word is somewhere in it. Better matches come first:
       // 0 = a title word starts with it, 1 = a name, 2 = inside a title word, 3 = year or branch, 6 = its note
       const scored = [];
@@ -1584,8 +1783,16 @@
         if (score >= 0) scored.push({ e, score });
       }
       scored.sort((a, b) => a.score - b.score);           // equal scores stay in time order
-      const matches = scored.slice(0, MAX_RESULTS).map(m => m.e);
+      return scored.slice(0, MAX_RESULTS).map(m => m.e);
+    }
 
+    function runSearch() {
+      resultsList.innerHTML = "";               // clear old results
+      if (!searchBox.value.trim()) {                  // empty box: hide the list
+        resultsList.hidden = true;
+        return;
+      }
+      const matches = findEvents(searchBox.value);
       if (matches.length === 0) {
         const li = document.createElement("li");
         li.className = "none";
@@ -1644,8 +1851,9 @@
       splash.remove();                    // already seen this visit: skip it
       opening.remove();
       goToVideo();
-      loadVideo(!sharedId);               // plays by itself, unless a shared link opened an event
+      loadVideo(!sharedId && !sharedWeb); // plays by itself, unless a shared link opened something else
       if (sharedId) { goToEvent(sharedId); showCard(sharedId, null); }
+      if (sharedWeb) openWeb();
       // the page can still change height while its fonts load: stay lined up with the video (or the event)
       let moved = false;
       for (const type of ["wheel", "touchstart", "pointerdown", "keydown"])
