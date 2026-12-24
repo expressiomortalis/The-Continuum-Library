@@ -338,6 +338,8 @@
     }
     #results a:hover, #results a:focus, #results a.first { background: #222232; outline: none; }
     #results .meta { display: block; font-size: 0.8rem; color: #8a8a8a; }
+    #results .whole-branch a { font-family: "Cinzel", Georgia, serif; letter-spacing: 0.08em; border-bottom: 1px solid #2a2a35; }
+    #results .whole-branch .meta { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; letter-spacing: 0; }
     #results .none { padding: 0.7rem 0.9rem; color: #8a8a8a; } /* "No relevant matches found." */
 
     /* ============ 3. THE PAGE ============ */
@@ -1112,6 +1114,14 @@
       glideTo(homeX());
     }
 
+    // Travel to a branch from anywhere (used by the search)
+    function goToBranch(branch) {
+      cancelAnimationFrame(glide);
+      if (active) { moveTo(0); arrived(); }              // leave the branch we are on
+      branch.li.scrollIntoView({ block: "center", behavior: "instant" });
+      openBranch(branch);
+    }
+
     // Which branch is on screen for a swipe in this direction? (1 = right side, -1 = left side)
     // The nearest one to the middle of the screen
     function branchInView(sign) {
@@ -1807,6 +1817,38 @@
       return scored.slice(0, MAX_RESULTS).map(m => m.e);
     }
 
+    // The branches whose name matches: "geo" finds Geography
+    const otherNames = { Mathematics: "maths" };
+    function findBranches(text) {
+      const words = plain(text).split(/\s+/).filter(Boolean);
+      return Object.values(branches).filter(b => {
+        const name = " " + plain(b.name + " " + (otherNames[b.name] || ""));
+        return words.every(word => name.includes(" " + word));
+      });
+    }
+
+    // One line in the results: a title, a grey line under it, and what a click does
+    function addResult(title, info, address, go) {
+      // built with textContent (never innerHTML) so typed text can't inject code
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = address;
+      a.addEventListener("click", (event) => {
+        event.preventDefault();
+        resultsList.hidden = true;
+        searchBox.blur();
+        go();
+      });
+      a.textContent = title;
+      const meta = document.createElement("span");
+      meta.className = "meta";
+      meta.textContent = info;
+      a.appendChild(meta);
+      li.appendChild(a);
+      resultsList.appendChild(li);
+      return li;
+    }
+
     function runSearch() {
       resultsList.innerHTML = "";               // clear old results
       if (!searchBox.value.trim()) {                  // empty box: hide the list
@@ -1814,32 +1856,18 @@
         return;
       }
       const matches = findEvents(searchBox.value);
-      if (matches.length === 0) {
+      const wholeBranches = findBranches(searchBox.value);
+
+      if (matches.length === 0 && wholeBranches.length === 0) {
         const li = document.createElement("li");
         li.className = "none";
         li.textContent = "No relevant matches found.";
         resultsList.appendChild(li);
-      } else {
-        for (const e of matches) {
-          // built with textContent (never innerHTML) so typed text can't inject code
-          const li = document.createElement("li");
-          const a = document.createElement("a");
-          a.href = "#" + e.id;
-          a.addEventListener("click", (event) => {
-            event.preventDefault();
-            resultsList.hidden = true;
-            searchBox.blur();
-            goToEvent(e.id);
-          });
-          a.textContent = e.title;
-          const meta = document.createElement("span");
-          meta.className = "meta";
-          meta.textContent = e.branch + " · " + e.year + (e.figures ? " · " + e.figures : "");
-          a.appendChild(meta);
-          li.appendChild(a);
-          resultsList.appendChild(li);
-        }
       }
+      for (const b of wholeBranches)                  // branches first, then events
+        addResult(b.name, `Branch · ${b.events.length} events`, "#", () => goToBranch(b)).className = "whole-branch";
+      for (const e of matches)
+        addResult(e.title, e.branch + " · " + e.year + (e.figures ? " · " + e.figures : ""), "#" + e.id, () => goToEvent(e.id));
       resultsList.querySelector("a")?.classList.add("first");   // Enter opens this one
       resultsList.scrollTop = 0;
       resultsList.hidden = false;
