@@ -226,7 +226,6 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       pen.bezierCurveTo(toX(c.x * 0.35), toY(c.joins.up + (turn - c.joins.up) * 0.25), toX(c.x), toY(c.joins.up + (turn - c.joins.up) * 0.3), toX(c.x), toY(turn));
       if (limit > turn) pen.lineTo(toX(c.x), toY(Math.min(limit, c.high)));
       pen.stroke();
-      if (c.low < c.joins.up) { pen.beginPath(); pen.moveTo(toX(c.x), toY(turn)); pen.lineTo(toX(c.x), toY(c.low)); pen.stroke(); }
     }
     pen.restore();
 
