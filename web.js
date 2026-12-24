@@ -96,6 +96,10 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       }
       for (const dot of dots) dot.x += dot.move;
     }
+    for (const dot of dots) {                    // but nobody strays far from home, least of all on the trunk
+      const far = apart * (dot.branch === "Trunk" ? 0.35 : 1.5);
+      dot.x = dot.home + far * Math.tanh((dot.x - dot.home) / far);
+    }
     for (const c of columns) {
       const own = dots.filter((d) => d.branch === c.name);
       c.low = Math.min(own[0].up, c.joins.up);
@@ -106,7 +110,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   // ---------- 3. THE CAMERA ----------
   const cam = { x: 0, up: 0, zoom: 1 };          // the point in the middle of the screen
   let wide = 0, high = 0, fitZoom = 1;
-  const edge = () => (wide < 700 ? { left: 46, right: 62, top: 156, bottom: 168 } : { left: 84, right: 96, top: 150, bottom: 110 });
+  const edge = () => (wide < 700 ? { left: 46, right: 62, top: 156, bottom: 104 } : { left: 84, right: 96, top: 150, bottom: 104 });
   const toX = (x) => (x - cam.x) * cam.zoom + wide / 2;
   const toY = (up) => (cam.up - up) * cam.zoom + high / 2;
 
@@ -176,14 +180,18 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       cam.up = flight.from.up + (flight.goal.up - flight.from.up) * ease;
       if (t >= 1) flight = null;
     }
+    const seconds = Math.min(100, time - lastFrame) / 1000;
     if (playing) {
-      now += (Math.min(100, time - lastFrame) / 1000) * (H / FILM_SECONDS);
-      if (now >= H) { now = Infinity; stopFilm(); }
+      const before = now;
+      now += seconds * (H / FILM_SECONDS);
+      ringFor(before, now);
+      if (now >= H) { now = Infinity; stopFilm(true); }
       showTime();
     }
+    if (path?.playing) walkOn(seconds);
     lastFrame = time;
     paint();
-    if (flight || playing) draw();
+    if (flight || playing || path?.playing) draw();
   }
 
   function paint() {
@@ -201,8 +209,8 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     pen.globalAlpha = bright ? 0.35 : 0.8;
     pen.lineWidth = 2;
     pen.beginPath();
-    pen.moveTo(toX(0), toY(0));
-    pen.lineTo(toX(0), toY(Math.min(limit, H)));
+    pen.moveTo(toX(0), high);                    // from the bottom of the screen to the top (or to now)
+    pen.lineTo(toX(0), film ? toY(limit) : 0);
     pen.stroke();
     pen.lineWidth = 1;
     pen.globalAlpha = bright ? 0.18 : 0.42;
@@ -220,40 +228,10 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     }
     pen.restore();
 
-    // a path that goes through the trunk follows the trunk's and the branches' own lines
-    if (bright?.routes) for (const r of bright.routes) {
-      pen.globalAlpha = 0.95;
-      pen.strokeStyle = GOLD;
-      pen.lineWidth = 1.8;
-      pen.beginPath();
-      if (!r.column) {                           // along the trunk
-        pen.moveTo(toX(r.from.x), toY(r.from.up));
-        pen.lineTo(toX(0), toY(r.from.up));
-        pen.lineTo(toX(0), toY(r.to.up));
-        pen.lineTo(toX(r.to.x), toY(r.to.up));
-      } else if (r.stays) {                      // from one event on a branch to another one on it
-        pen.moveTo(toX(r.from.x), toY(r.from.up));
-        pen.lineTo(toX(r.column.x), toY(r.from.up));
-        pen.lineTo(toX(r.column.x), toY(r.to.up));
-        pen.lineTo(toX(r.to.x), toY(r.to.up));
-      } else {                                   // between a branch and the trunk
-        const c = r.column, dot = r.from === c.joins ? r.to : r.from, start = c.joins.up;
-        const turn = start + Math.min(H * 0.16, (c.high - start) * 0.6);
-        pen.moveTo(toX(c.joins.x), toY(start));
-        pen.lineTo(toX(0), toY(start));
-        if (dot.up > turn) {
-          pen.bezierCurveTo(toX(c.x * 0.35), toY(start + (turn - start) * 0.25), toX(c.x), toY(start + (turn - start) * 0.3), toX(c.x), toY(turn));
-          pen.lineTo(toX(c.x), toY(dot.up));
-          pen.lineTo(toX(dot.x), toY(dot.up));
-        } else pen.bezierCurveTo(toX(dot.x * 0.35), toY(start), toX(dot.x), toY(start), toX(dot.x), toY(dot.up));
-      }
-      pen.stroke();
-    }
-
     // the links
     for (const line of lines) {
       if (line.to.up > limit) continue;
-      const on = bright?.lines.has(line);
+      const on = !path?.way && bright?.lines.has(line);
       const fresh = film ? Math.max(0, 1 - (limit - line.to.up) / (H * 0.03)) : 0;   // new links glow for a moment
       pen.globalAlpha = on ? 0.95 : bright ? 0.05 : 0.2 + fresh * 0.6;
       pen.strokeStyle = on || fresh > 0.02 ? GOLD : "#8f8fa8";
@@ -261,13 +239,15 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       trace(line);
     }
 
+    if (path?.way) paintWay();
+
     // the dots
     const least = wide < 700 ? 1.1 : 1.5;
     for (const dot of dots) {
       if (dot.up > limit) break;                 // the dots are in time order
       const x = toX(dot.x), y = toY(dot.up);
       if (x < -20 || x > wide + 20 || y < -20 || y > high + 20) continue;
-      const on = bright?.dots.has(dot);
+      const on = path?.way ? path.way.findIndex((s) => s.dot === dot) <= path.at + 0.02 && path.dots.has(dot) : bright?.dots.has(dot);
       const fresh = film ? Math.max(0, 1 - (limit - dot.up) / (H * 0.02)) : 0;
       let size = Math.max(least, dot.size * Math.pow(cam.zoom, 0.7));
       if (on) size = Math.max(size, 4);
@@ -283,6 +263,63 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     paintNames(bright, film, limit);
     paintColumns(limit);
     showZoom();
+  }
+
+  // Points along a curve with four control points, like the ones the browser draws
+  function curve(a, b, c, d, points = []) {
+    for (let i = 0; i <= 40; i++) {
+      const t = i / 40, u = 1 - t;
+      points.push([0, 1].map((k) => u * u * u * a[k] + 3 * u * u * t * b[k] + 3 * u * t * t * c[k] + t * t * t * d[k]));
+    }
+    return points;
+  }
+  // The line from one stop of a path to the next one: along a link, or along the trunk and the branches
+  function pointsOf(stop) {
+    if (stop.line) {
+      const { from, to } = stop.line, rise = to.up - from.up;
+      const points = curve([from.x, from.up], [from.x, from.up + rise * 0.45], [to.x, to.up - rise * 0.45], [to.x, to.up]);
+      return from === stop.dot ? points : points.reverse();
+    }
+    const { from, to, column: c, stays } = stop.route;
+    if (!c || stays) {
+      const x = c ? c.x : 0;
+      return [[from.x, from.up], [x, from.up], [x, to.up], [to.x, to.up]];
+    }
+    const dot = from === c.joins ? to : from, start = c.joins.up, turn = start + Math.min(H * 0.16, (c.high - start) * 0.6);
+    const points = [[c.joins.x, start]];
+    if (dot.up > turn) {
+      curve([0, start], [c.x * 0.35, start + (turn - start) * 0.25], [c.x, start + (turn - start) * 0.3], [c.x, turn], points);
+      points.push([c.x, dot.up], [dot.x, dot.up]);
+    } else curve([0, start], [dot.x * 0.35, start], [dot.x, start], [dot.x, dot.up], points);
+    return from === c.joins ? points : points.reverse();
+  }
+  function paintWay() {
+    pen.strokeStyle = pen.fillStyle = GOLD;
+    pen.lineWidth = 2;
+    pen.lineJoin = "round";
+    pen.globalAlpha = 0.95;
+    path.way.forEach((stop, i) => {
+      if (i >= path.at || (!stop.line && !stop.route)) return;
+      const points = pointsOf(stop);
+      const lengths = points.map((p, k) => (k ? Math.hypot(p[0] - points[k - 1][0], p[1] - points[k - 1][1]) : 0));
+      let left = lengths.reduce((a, b) => a + b, 0) * Math.min(1, path.at - i), end = points[0];
+      pen.beginPath();
+      pen.moveTo(toX(points[0][0]), toY(points[0][1]));
+      for (let k = 1; k < points.length && left > 0; k++) {
+        const part = Math.min(1, left / (lengths[k] || 1)), [ax, ay] = points[k - 1], [bx, by] = points[k];
+        end = [ax + (bx - ax) * part, ay + (by - ay) * part];
+        pen.lineTo(toX(end[0]), toY(end[1]));
+        left -= lengths[k];
+      }
+      pen.stroke();
+      if (path.at < i + 1) {                     // the light at the front, while it plays
+        for (const [size, alpha] of [[14, 0.15], [8, 0.3], [4, 1]]) {
+          pen.globalAlpha = alpha;
+          pen.beginPath(); pen.arc(toX(end[0]), toY(end[1]), size, 0, 7); pen.fill();
+        }
+        pen.globalAlpha = 0.95;
+      }
+    });
   }
 
   function trace(line) {                         // a soft curve between two dots
@@ -327,6 +364,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   // Names of events: the best-connected ones first, as many as there is room for
   const byLinks = [...dots].sort((a, b) => b.back.length + b.ahead.length - a.back.length - a.ahead.length || a.step - b.step);
   function paintNames(bright, film, limit) {
+    if (!panel.hidden) return;                   // finding a path: a name shows only under the mouse
     const boxes = [];
     pen.font = "12.5px system-ui, sans-serif";
     pen.textBaseline = "middle";
@@ -348,7 +386,6 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       pen.fillText(text, left, y);
     };
     if (bright) {
-      if (path?.main) write(path.main, true);
       if (hovered && bright.dots.has(hovered)) write(hovered, true);
       for (const dot of bright.dots) if (dot !== hovered && dot.up <= limit) write(dot, true);
       return;
@@ -377,11 +414,17 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     pen.textBaseline = "middle";
     pen.fillStyle = "#0b0b12";
     pen.fillRect(0, 0, wide, e.top - 38);
+    if (now === Infinity) {                      // the trunk goes on to the top of the screen
+      pen.globalAlpha = path || hovered ? 0.35 : 0.8;
+      pen.fillStyle = "#5d4a42";
+      pen.fillRect(toX(0) - 1, 0, 2, e.top - 38);
+      pen.globalAlpha = 1;
+    }
     for (const c of [...columns, { name: "Trunk", x: 0, color: trunkColor, joins: dots[0] }]) {
       const x = toX(c.x);
       if (x < 4 || x > wide - 4 || c.joins.up > limit) continue;
       pen.save();
-      pen.translate(x, e.top - 34);
+      pen.translate(c.name === "Trunk" ? x + (wide < 700 ? 3 : 9) : x, e.top - 34);
       pen.rotate(-Math.PI / 3.4);
       pen.fillStyle = c.color;
       pen.fillText(c.name, 0, 0);
@@ -391,30 +434,52 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   const colorOf = new Map([["Trunk", trunkColor], ...branches.map((b) => [b.name, b.color])]);
 
   // ---------- 5. TIMELAPSE ----------
-  const playBtn = $("web-play"), slider = $("web-time"), yearBox = $("web-year");
+  // It works like a video player: a line along the bottom, and everything else fades out while it plays.
+  const playBtn = $("web-play"), slider = $("web-time"), yearBox = $("web-year"), stage = $("web-stage");
+  const sound = makeWebSound();                  // sound.js
+
+  // The newest event at this height
+  function eventAt(up) {
+    let last = dots[0], a = 0, b = dots.length - 1;
+    while (a <= b) { const mid = (a + b) >> 1; if (dots[mid].up <= up) { last = dots[mid]; a = mid + 1; } else b = mid - 1; }
+    return last;
+  }
+  function fillLine(range) { range.style.setProperty("--played", (range.value / range.max) * 100 + "%"); }
   function showTime() {
     const at = Math.min(now, H);
     slider.value = Math.round((at / H) * 1000);
-    let last = dots[0];                          // the newest event so far
-    let low = 0, up = dots.length - 1;
-    while (low <= up) { const mid = (low + up) >> 1; if (dots[mid].up <= at) { last = dots[mid]; low = mid + 1; } else up = mid - 1; }
-    yearBox.textContent = now === Infinity ? "Today" : last.when;
+    fillLine(slider);
+    yearBox.textContent = now === Infinity ? "Today" : eventAt(at).when;
     slider.setAttribute("aria-valuetext", yearBox.textContent);
   }
-  function stopFilm() {
+  function stopFilm(atEnd = false) {
+    if (playing) sound.pause(atEnd);
     playing = false;
     playBtn.setAttribute("aria-label", "Play the timelapse");
     playBtn.classList.remove("on");
+    wake();
   }
   function playFilm() {
     if (playing) { stopFilm(); draw(); return; }
-    if (now === Infinity) now = 0;               // from the start
-    hovered = null;
+    if (now === Infinity) { now = 0; flyTo(fitView()); }   // from the start, with everything in view
+    hover(null);
     playing = true;
     lastFrame = performance.now();
+    sound.play("film", now / H, FILM_SECONDS);
     playBtn.setAttribute("aria-label", "Pause the timelapse");
     playBtn.classList.add("on");
+    wake();
     draw();
+  }
+  // A bell for each well-connected event that appears. Left and right are where it is on the screen,
+  // and each branch has its own note.
+  function ringFor(from, to) {
+    for (const dot of dots) {
+      if (dot.up > to) break;
+      const count = dot.back.length + dot.ahead.length;
+      if (dot.up <= from || count < (dot.branch === "Trunk" ? 1 : 3)) continue;
+      sound.bell(dot.x / (W / 2), Math.round((dot.home / W + 0.5) * 12), Math.min(1, count / 8));
+    }
   }
   playBtn.addEventListener("click", playFilm);
   slider.addEventListener("input", () => {
@@ -422,6 +487,51 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     now = slider.value >= 1000 ? Infinity : (slider.value / 1000) * H;
     showTime();
     draw();
+  });
+  // Resting the mouse on the line shows the year there
+  const hint = $("web-hint");
+  slider.addEventListener("pointermove", (event) => {
+    if (event.pointerType !== "mouse") return;
+    const box = slider.getBoundingClientRect(), part = Math.max(0, Math.min(1, (event.clientX - box.left) / box.width));
+    hint.hidden = false;
+    hint.textContent = part > 0.998 ? "Today" : eventAt(part * H).when;
+    hint.style.left = Math.max(60, Math.min(wide - 60, event.clientX)) + "px";
+  });
+  slider.addEventListener("pointerleave", () => { hint.hidden = true; });
+
+  // The controls fade out after a moment without the mouse, only while the timelapse plays
+  let restTimer = 0;
+  function wake() {
+    web.classList.remove("watching");
+    clearTimeout(restTimer);
+    if (playing) restTimer = setTimeout(() => web.classList.add("watching"), 2500);
+  }
+  for (const type of ["pointermove", "pointerdown", "keydown"]) web.addEventListener(type, wake, true);
+
+  // A big play or pause sign in the middle for a moment, when it was not the button that was clicked
+  const sign = $("web-sign");
+  function flash() {
+    sign.classList.toggle("on", playing || !!path?.playing);
+    sign.animate([{ opacity: 0.9, transform: "translate(-50%, -50%) scale(1)" }, { opacity: 0, transform: "translate(-50%, -50%) scale(1.5)" }], 650);
+  }
+  // Sound on or off (there is a button on each play line)
+  const soundBtns = web.querySelectorAll(".web-sound");
+  for (const button of soundBtns) button.addEventListener("click", () => {
+    sound.mute(!sound.muted);
+    for (const b of soundBtns) { b.classList.toggle("off", sound.muted); b.setAttribute("aria-label", sound.muted ? "Sound on" : "Sound off"); }
+  });
+  // Full screen
+  const fullBtn = $("web-full");
+  fullBtn.hidden = !document.fullscreenEnabled;
+  function toggleFull() {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else stage.requestFullscreen?.().catch(() => {});
+  }
+  fullBtn.addEventListener("click", toggleFull);
+  document.addEventListener("fullscreenchange", () => {
+    const on = document.fullscreenElement === stage;
+    fullBtn.classList.toggle("on", on);
+    fullBtn.setAttribute("aria-label", on ? "Leave full screen" : "Full screen");
   });
 
   // ---------- 6. PATH FINDER ----------
@@ -485,7 +595,16 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     const hide = () => { list.hidden = true; list.replaceChildren(); };
     const choose = (e) => { chosen[end] = dotById.get(e.id); box.value = e.title; hide(); findPath(end); };
     box.addEventListener("input", () => {
-      chosen[end] = null;
+      if (chosen[end]) {                         // changed after it was chosen: back to the other event alone
+        chosen[end] = null;
+        const other = chosen.from || chosen.to;
+        stopWalk();
+        path = other ? around(other) : null;
+        answer.replaceChildren();
+        pathPlayer.hidden = true;
+        nameButton();
+        draw();
+      }
       list.replaceChildren();
       const found = findEvents(box.value).slice(0, 7);
       for (const e of found) {
@@ -500,7 +619,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       list.hidden = !box.value.trim();
     });
     box.addEventListener("keydown", (event) => {
-      if (event.key === "Enter") { event.preventDefault(); list.querySelector("button")?.click(); if (end === "from" && !chosen.to) $("web-to").focus(); }
+      if (event.key === "Enter") { event.preventDefault(); list.querySelector("button")?.click(); }
       if (event.key === "Escape" && !list.hidden) { event.preventDefault(); event.stopPropagation(); hide(); }
     });
     box.addEventListener("focus", () => box.select());
@@ -508,7 +627,9 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
 
   function findPath(end) {
     answer.replaceChildren();
+    stopWalk();
     path = null;
+    pathPlayer.hidden = true;
     stopFilm();
     now = Infinity;                              // show all of time
     showTime();
@@ -518,7 +639,9 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       if (!dot) { draw(); return; }
       if (from === to) answer.append(make("p", "say", "That is the same event twice. Choose two different ones."));
       path = around(dot);
+      nameButton();
       lookAt([dot], 6);
+      if (from !== to) $(from ? "web-to" : "web-from").focus();
       return;
     }
     const way = findWay(from, to);
@@ -552,7 +675,11 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     });
     answer.append(ol);
     answer.scrollTop = 0;
-    path = { dots: new Set(way.map((s) => s.dot)), lines: new Set(way.map((s) => s.line).filter(Boolean)), routes: way.map((s) => s.route).filter(Boolean) };
+    path = { way, at: steps, playing: false, dots: new Set(way.map((s) => s.dot)), lines: new Set() };
+    pathPlayer.hidden = false;
+    showWalk();
+    nameButton();
+    canvas.focus({ preventScroll: true });       // so the space bar plays it
     lookAt([...path.dots]);                      // zoom out until the whole connection is on the screen
   }
   // An event with everything it is directly linked to
@@ -569,20 +696,78 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
                                                   Math.max(60, below - above) / (Math.max(...ups) - Math.min(...ups) + 1)));
     flyTo({ zoom, x: midX - ((left + right) / 2 - wide / 2) / zoom, up: midUp + ((above + below) / 2 - high / 2) / zoom }, 1000);
   }
-  function openPanel(on) {
-    panel.hidden = !on;
-    pathBtn.setAttribute("aria-expanded", on);
-    if (on) $("web-from").focus();
-    else { path = null; draw(); }
+  // The path's own play line: the way is drawn step by step, with a bell at every event
+  const STEP_SECONDS = 1.5;
+  const pathPlayer = $("path-player"), pathPlay = $("path-play"), pathTime = $("path-time");
+  function showWalk() {
+    const steps = path.way.length - 1;
+    pathTime.value = Math.round((path.at / steps) * 1000);
+    fillLine(pathTime);
+    const here = Math.floor(path.at + 0.02);
+    [...answer.querySelectorAll("li")].forEach((li, i) => {
+      const on = path.at < steps && i === here;
+      if (on && !li.classList.contains("here")) li.scrollIntoView({ block: "nearest", behavior: calm.matches ? "auto" : "smooth" });
+      li.classList.toggle("here", on);
+      li.classList.toggle("later", i > here);
+    });
   }
-  pathBtn.addEventListener("click", () => openPanel(panel.hidden));
-  $("web-clear").addEventListener("click", () => {
+  function stopWalk(atEnd = false) {
+    if (path?.playing) { path.playing = false; sound.pause(atEnd); }
+    pathPlay.classList.remove("on");
+    pathPlay.setAttribute("aria-label", "Play the path");
+  }
+  function ringStop(i) {
+    const dot = path.way[i].dot, last = i === path.way.length - 1;
+    sound.bell(dot.x / (W / 2), 3 + i, 0.8);
+    if (last) { const p = path; setTimeout(() => p === path && sound.bell(0.2, 5 + i, 0.8), 180); setTimeout(() => p === path && sound.bell(-0.2, 8 + i, 1), 380); }
+  }
+  function playWalk() {
+    if (!path?.way) return;
+    if (path.playing) { stopWalk(); draw(); return; }
+    const steps = path.way.length - 1;
+    if (path.at >= steps) { path.at = 0; lookAt([...path.dots]); }
+    path.playing = true;
+    lastFrame = performance.now();
+    sound.play("path");
+    if (path.at === 0) ringStop(0);
+    pathPlay.classList.add("on");
+    pathPlay.setAttribute("aria-label", "Pause the path");
+    draw();
+  }
+  function walkOn(seconds) {
+    const before = Math.floor(path.at), steps = path.way.length - 1;
+    path.at = Math.min(steps, path.at + seconds / STEP_SECONDS);
+    if (Math.floor(path.at) > before) ringStop(Math.floor(path.at));
+    if (path.at >= steps) stopWalk(true);
+    showWalk();
+  }
+  pathPlay.addEventListener("click", playWalk);
+  pathTime.addEventListener("input", () => {
+    stopWalk();
+    path.at = (pathTime.value / 1000) * (path.way.length - 1);
+    showWalk();
+    draw();
+  });
+
+  // The button at the top opens the card, and then clears and closes it again
+  function nameButton() { pathBtn.textContent = panel.hidden ? "Find a path" : chosen.from || chosen.to ? "Clear path" : "Close"; }
+  function openPanel(on) {
+    stopFilm();
+    stopWalk();
+    now = Infinity;
+    showTime();
+    panel.hidden = !on;
+    web.classList.toggle("pathing", on);         // hides the timelapse's play line
+    pathBtn.setAttribute("aria-expanded", on);
     chosen.from = chosen.to = path = null;
     for (const end of ["from", "to"]) { $("web-" + end).value = ""; $("web-" + end + "-list").hidden = true; }
     answer.replaceChildren();
-    flyTo(fitView());
-    $("web-from").focus();
-  });
+    pathPlayer.hidden = true;
+    nameButton();
+    if (on) { $("web-from").focus(); draw(); }
+    else { canvas.focus({ preventScroll: true }); flyTo(fitView()); }
+  }
+  pathBtn.addEventListener("click", () => openPanel(panel.hidden));
 
   // ---------- 7. MOUSE, FINGERS, KEYS ----------
   function dotAt(px, py, reach) {
@@ -621,7 +806,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   canvas.addEventListener("pointermove", (event) => {
     const finger = fingers.get(event.pointerId);
     if (!finger) {
-      if (event.pointerType === "mouse") hover(playing ? null : dotAt(event.clientX, event.clientY, 14), event.clientX, event.clientY);
+      if (event.pointerType === "mouse") hover(playing && web.classList.contains("watching") ? null : dotAt(event.clientX, event.clientY, 14), event.clientX, event.clientY);
       return;
     }
     const dx = event.clientX - finger.x, dy = event.clientY - finger.y;
@@ -644,7 +829,8 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     pinch = 0;
     if (event.type === "pointerup" && moved <= 6 && fingers.size === 0) {
       const dot = dotAt(event.clientX, event.clientY, event.pointerType === "mouse" ? 14 : 24);
-      if (dot) { stopFilm(); openCard(dot.id); }
+      if (dot) { stopFilm(); stopWalk(); openCard(dot.id); }
+      else if (playing) { playFilm(); flash(); }                             // a click beside the dots pauses, as in a video
     }
   };
   canvas.addEventListener("pointerup", lift);
@@ -702,14 +888,16 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       event.preventDefault();
       document.activeElement.blur();             // or the last button clicked would be pressed again
       canvas.focus({ preventScroll: true });
-      if (!event.repeat) playFilm();
+      if (event.repeat) return;
+      if (panel.hidden) playFilm(); else playWalk();
+      flash();
       return;
     }
     if (event.target.closest("input")) return;
     const keys = {
       ArrowLeft: () => moveBy(-90, 0), ArrowRight: () => moveBy(90, 0), ArrowUp: () => moveBy(0, -90), ArrowDown: () => moveBy(0, 90),
       "+": () => zoomAt(wide / 2, high / 2, 1.3), "=": () => zoomAt(wide / 2, high / 2, 1.3),
-      "-": () => zoomAt(wide / 2, high / 2, 1 / 1.3), 0: () => flyTo(fitView()),
+      "-": () => zoomAt(wide / 2, high / 2, 1 / 1.3), 0: () => flyTo(fitView()), f: toggleFull,
     };
     const action = keys[event.key];
     if (!action) return;
@@ -728,17 +916,23 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     const ratio = Math.min(2, window.devicePixelRatio || 1);
     canvas.width = wide * ratio;
     canvas.height = high * ratio;
+    const oldH = H;
     layOut();
     fitZoom = fitView().zoom;
     if (wasFitting) Object.assign(cam, fitView());
     keepInside();
-    if (now !== Infinity) now = (slider.value / 1000) * H;
+    if (now !== Infinity) now = (now / oldH) * H;
     if (path) lookAt([...path.dots]);
     paint();
   }
   new ResizeObserver(measure).observe(canvas);
   $("web-close").addEventListener("click", () => web.close());
-  web.addEventListener("close", () => { stopFilm(); hover(null); });
+  web.addEventListener("close", () => {
+    if (document.fullscreenElement) document.exitFullscreen();
+    if (!panel.hidden) openPanel(false);
+    stopFilm();
+    hover(null);
+  });
 
   return {
     open() {
