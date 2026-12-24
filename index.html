@@ -586,6 +586,7 @@
       max-width: none; max-height: none;
       background: #0b0b12;
       color: #e8e8f0;
+      color-scheme: dark;               /* dark scroll bars */
       border: none;
       overflow: hidden;
     }
@@ -612,10 +613,23 @@
     #web .plain.round { padding: 0; }
     #web .plain:hover, #web .plain:focus-visible, #web .plain[aria-expanded="true"] { border-color: #bcaaa4; color: #fff; outline: none; }
     #web .plain svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
-    #web .bar.bottom { left: 1rem; right: 1rem; bottom: 1rem; justify-content: center; }
+    #web-close { position: absolute; left: 1rem; bottom: 1.7rem; grid-auto-flow: column; gap: 0.5rem; }
+    #web .zoom {
+      position: absolute;
+      right: 0.9rem; top: 50%;
+      transform: translateY(-42%);
+      display: grid; justify-items: center; gap: 0.5rem;
+    }
+    #web-zoom { writing-mode: vertical-lr; direction: rtl; width: 26px; height: min(220px, 30vh); accent-color: #bcaaa4; cursor: pointer; }
+    #web:has(#web-path:not([hidden])) .zoom { right: calc(360px + 1.7rem); }     /* beside the open panel */
+    #web-side { position: absolute; left: 1rem; right: 1rem; bottom: 0; height: 16px; cursor: pointer; touch-action: none; }
+    #web-side div { position: absolute; bottom: 4px; height: 6px; border-radius: 3px; background: #3c3c4a; transition: background 0.2s; }
+    #web-side:hover div { background: #6a6a7c; }
+    html:has(#web[open]) { overflow: hidden; }     /* no scroll bar of the page behind */
+    #web .bar.bottom { left: 1rem; right: 1rem; bottom: 1.25rem; justify-content: center; }
     #web .film {
       display: flex; align-items: center; gap: 0.8rem;
-      width: min(620px, 100%);
+      width: min(620px, 100% - 250px);   /* leaves room for Go back */
       padding: 0.35rem 1.1rem 0.35rem 0.35rem;
       background: #12121b;
       border: 1px solid #2a2a35;
@@ -681,7 +695,7 @@
     #web-path .choices button:hover, #web-path .choices button:focus { background: #222232; outline: none; }
     #web-path .choices small, #web-answer small { display: block; }
     #web-path .none { padding: 0.6rem 0.8rem; color: #8a8a8a; }
-    #web-answer { overflow-y: auto; overscroll-behavior: contain; }
+    #web-answer { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
     #web-answer .say { color: #c4c4cc; font-size: 0.95rem; }
     #web-answer ol { list-style: none; margin-top: 0.7rem; }
     #web-answer li { position: relative; padding: 0 0 0.9rem 1.3rem; }
@@ -694,8 +708,12 @@
     #web-clear:hover, #web-clear:focus-visible { color: #ececec; outline: none; }
     @media (max-width: 700px) {
       #web h2 { font-size: 0.8rem; letter-spacing: 0.08em; }
-      #web .zoom { display: none; }                 /* two fingers do this on a phone */
-      #web .film { flex-wrap: wrap; gap: 0 0.7rem; padding: 0.4rem 1rem 0.2rem 0.4rem; border-radius: 24px; }
+      #web .bar.bottom { left: 0.7rem; right: 0.7rem; bottom: 4rem; }
+      #web-close { left: 0.7rem; bottom: 1.1rem; }   /* under the timelapse */
+      #web .zoom { right: 0.5rem; }
+      #web-zoom { height: min(170px, 24vh); }
+      #web:has(#web-path:not([hidden])) .zoom { display: none; }   /* no room; two fingers zoom too */
+      #web .film { width: 100%; flex-wrap: wrap; gap: 0 0.7rem; padding: 0.4rem 1rem 0.2rem 0.4rem; border-radius: 24px; }
       #web-year { margin-left: auto; }
       #web-time { order: 1; flex-basis: 100%; margin-left: 0.6rem; }   /* on its own line */
       #web-path { top: 3.8rem; max-height: 58%; }
@@ -805,12 +823,17 @@
     <canvas tabindex="-1" role="img" aria-label="Every event as a dot, with lines for its links. Time runs upwards. To read about events, use the search on the main page or Find a path."></canvas>
     <div class="bar top">
       <h2 id="web-title">The whole web</h2>
-      <button class="plain round zoom" id="web-out" aria-label="Zoom out"><svg viewBox="0 0 12 12"><path d="M1.5 6 H10.5"/></svg></button>
-      <button class="plain round zoom" id="web-in" aria-label="Zoom in"><svg viewBox="0 0 12 12"><path d="M1.5 6 H10.5 M6 1.5 V10.5"/></svg></button>
       <button class="plain" id="web-all">See all</button>
       <button class="plain" id="web-path-open" aria-expanded="false" aria-controls="web-path">Find a path</button>
-      <button class="plain round" id="web-close" aria-label="Close"><svg viewBox="0 0 12 12"><path d="M1.5 1.5 L10.5 10.5 M10.5 1.5 L1.5 10.5"/></svg></button>
     </div>
+    <!-- zoom, on the right side of the screen -->
+    <div class="zoom">
+      <button class="plain round" id="web-in" aria-label="Zoom in"><svg viewBox="0 0 12 12"><path d="M1.5 6 H10.5 M6 1.5 V10.5"/></svg></button>
+      <input type="range" id="web-zoom" min="0" max="100" value="0" aria-label="Zoom">
+      <button class="plain round" id="web-out" aria-label="Zoom out"><svg viewBox="0 0 12 12"><path d="M1.5 6 H10.5"/></svg></button>
+    </div>
+    <!-- sideways scroll bar, there only when zoomed in -->
+    <div id="web-side" hidden><div></div></div>
     <div id="web-path" hidden>
       <div class="field"><label for="web-from">From</label>
         <input id="web-from" autocomplete="off" placeholder="Any event"><ul class="choices" id="web-from-list" hidden></ul></div>
@@ -829,6 +852,7 @@
         <span id="web-year">Today</span>
       </div>
     </div>
+    <button class="plain" id="web-close" title="Back to the page (Esc)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M10.5 6 H1.5 M5 2.5 L1.5 6 L5 9.5"/></svg>Go back</button>
     <div id="web-label" hidden></div>
   </dialog>
   <dialog id="card" aria-labelledby="card-title">
