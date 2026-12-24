@@ -380,11 +380,8 @@
     .branch.left > button { margin-left: -1.5rem; }
     .branch > button:hover, .branch > button:focus-visible { border-color: #bcaaa4; outline: none; }
 
-    /* --- Only the branches: the trunk's events fade out but keep their places, so nothing moves --- */
-    #trunk .event { transition: opacity 0.45s, visibility 0.45s; }
-    .folded #trunk .event { opacity: 0; visibility: hidden; }
-    /* the events older than the first branch give up their places too, so the video isn't far below it */
-    .folded #trunk .event.before-branches { display: none; }
+    /* --- Only the branches: the trunk's events are gone, the branches keep their spacing (set by JavaScript) --- */
+    .folded #trunk .event { display: none; }
 
     /* the rest of the branch, waiting just outside the screen */
     .strip { display: none; position: absolute; bottom: 0; height: 2px; background: #5d4a42; }
@@ -943,17 +940,38 @@
     }
 
     // ============ ONLY THE BRANCHES ============
-    // Hides the trunk's events. The branches stay exactly where they are.
+    // Hides the trunk's events. The branches stay as far apart as they really are,
+    // but never more than 1.5 screens. Above the newest branch and below the oldest one
+    // there is as much space as above and below the trunk's events.
     const foldBtn = document.getElementById("fold");
-    const firstBranch = [...trunkList.querySelectorAll(".branch")].at(-1);   // the lowest one: the oldest
-    for (let li = firstBranch.nextElementSibling; li; li = li.nextElementSibling) li.classList.add("before-branches");
+    const branchItems = [...trunkList.querySelectorAll(".branch")];      // newest first
+    const firstBranch = branchItems.at(-1);                              // the oldest: the lowest one
     function foldTrunk(fold) {
-      const below = firstBranch.getBoundingClientRect().bottom < window.innerHeight / 2;
+      if (fold === root.classList.contains("folded")) return;
+      // the branch nearest to the middle of the screen must not jump
+      const middle = window.innerHeight / 2;
+      const levelOf = li => li.getBoundingClientRect().bottom;
+      const near = branchItems.reduce((best, li) => Math.abs(levelOf(li) - middle) < Math.abs(levelOf(best) - middle) ? li : best);
+      const level = levelOf(near);
+      const spaces = branchItems.map((li, i) => i === 0 ? 0 : levelOf(li) - levelOf(branchItems[i - 1]));
+      const heights = branchItems.map(li => li.offsetHeight);
+      branchItems.forEach((li, i) => {
+        li.style.marginTop = !fold ? "" : i === 0 ? "0" : `calc(min(${spaces[i]}px, 150vh) - ${heights[i]}px)`;
+      });
       root.classList.toggle("folded", fold);
-      if (fold && below) firstBranch.scrollIntoView({ block: "center", behavior: "instant" });  // we were among the oldest events
       foldBtn.textContent = fold ? "Show all events" : "Show only the branches";
+      const onScreen = level > 100 && level < window.innerHeight - 80;
+      window.scrollBy({ top: levelOf(near) - (onScreen ? level : middle), behavior: "instant" });
+      page.animate?.([{ opacity: 0 }, { opacity: 1 }], calm.matches ? 0 : 450);
     }
     foldBtn.addEventListener("click", () => foldTrunk(!root.classList.contains("folded")));
+    // turning a phone or resizing the window: measure again
+    let oldWidth = root.clientWidth;
+    window.addEventListener("resize", () => {
+      if (root.clientWidth === oldWidth) return;
+      oldWidth = root.clientWidth;
+      if (root.classList.contains("folded") && !active) { foldTrunk(false); foldTrunk(true); }
+    });
     // the button is there only while the trunk is on screen
     new IntersectionObserver(([entry]) => root.classList.toggle("at-trunk", entry.isIntersecting),
       { rootMargin: "-50% 0px -50% 0px" }).observe(document.getElementById("trunk"));
