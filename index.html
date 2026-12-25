@@ -316,7 +316,8 @@
       background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 2 L10 10 M10 2 L2 10' stroke='%233a3a3a' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
     }
 
-    #results {
+    /* what drops down: a line with the number of results and their order, and the results */
+    #found {
       position: absolute;
       top: calc(100% + 6px);
       right: 0;
@@ -325,11 +326,22 @@
       background: #15151f;
       border: 1px solid #333;
       border-radius: 12px;
-      list-style: none;
-      max-height: 320px;
-      overflow-y: auto;
+      overflow: hidden;
     }
-    #results[hidden] { display: none; }
+    #found[hidden], #found .bar[hidden], #found .hint[hidden] { display: none; }
+    #found .bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 0.8rem;
+      padding: 0.35rem 0.4rem 0.35rem 0.9rem;
+      border-bottom: 1px solid #2a2a35;
+      font-size: 0.8rem; color: #8a8a8a; white-space: nowrap;
+    }
+    #found select {
+      background: #15151f; color: #c8c8d2; font: inherit;
+      border: 1px solid transparent; border-radius: 8px; padding: 0.3rem 0.35rem; cursor: pointer;
+    }
+    #found select:hover, #found select:focus-visible { border-color: #444; outline: none; }
+    #found .hint { padding: 0.5rem 0.9rem 0.2rem; font-size: 0.8rem; color: #a8a8b4; }
+    #results { list-style: none; max-height: 320px; overflow-y: auto; }
     #results a {
       display: block;
       padding: 0.55rem 0.9rem;
@@ -868,7 +880,18 @@
         <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
       </svg>
       <input type="search" id="search" placeholder="Search events" autocomplete="off" aria-label="Search events">
-      <ul id="results" hidden></ul>
+      <div id="found" hidden>
+        <div class="bar">
+          <span id="how-many" role="status"></span>
+          <select id="order" aria-label="Order of the results">
+            <option value="best">Most relevant</option>
+            <option value="oldest">Oldest first</option>
+            <option value="newest">Newest first</option>
+          </select>
+        </div>
+        <p class="hint" id="hint"></p>
+        <ul id="results"></ul>
+      </div>
     </div>
   </header>
 
@@ -999,6 +1022,7 @@
   <script src="branches/media/events.js?v=c25a456a"></script>
   <script src="branches/education/events.js?v=a790e064"></script>
   <script src="branches/links.js?v=53133252"></script>
+  <script src="search.js?v=c29dc380"></script>
   <script src="web.js?v=285983b6"></script>
   <script>
   {
@@ -1853,7 +1877,7 @@
 
     // --- Keyboard and button ---
     document.addEventListener("keydown", (event) => {
-      if (card.open || webView.open || root.classList.contains("locked") || event.target.closest("input")) return;
+      if (card.open || webView.open || root.classList.contains("locked") || event.target.closest("input, select")) return;
       const sign = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
       if (!active) {
         const branch = sign && branchInView(sign);
@@ -2036,7 +2060,7 @@
       if (event.key === "Tab") usingTab = true;
       if (event.key !== " " || event.ctrlKey || event.altKey || event.metaKey) return;
       if (root.classList.contains("locked") || document.body.contains(opening) || webView.open) return;
-      if (event.target.closest("input, textarea")) return;                   // typing a space
+      if (event.target.closest("input, textarea, select")) return;           // typing a space
       if (usingTab && event.target.closest("button, a, summary")) return;    // pressing the chosen button
 
       const state = ytPlayer?.getPlayerState?.();
@@ -2190,18 +2214,27 @@
       return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ø/gi, "o").toLowerCase();
     }
 
-    // Every event, with the words it can be found by
+    // An event's year as one number, to put results in time order
+    function yearNumber(e) {
+      const n = parseFloat(e.year);
+      const ago = { "Thousand years ago": 1e3, "Million years ago": 1e6, "Billion years ago": 1e9 }[e.scale];
+      return ago ? 2000 - n * ago : e.scale === "BCE" ? -n : n;
+    }
+
+    // Every event, with what it can be found by
     const events = [];
     for (const key in branchNames) {
       for (const e of LIBRARY[key]) {
-        events.push({ id: e.id, title: e.title, figures: e.figures, year: yearText(e), branch: branchNames[key],
-                      t: plain(e.title), f: plain(e.figures), rest: plain(yearText(e) + " " + branchNames[key]), note: plain(e.note) });
+        events.push({ id: e.id, title: e.title, figures: e.figures, year: yearText(e), branch: branchNames[key], note: e.note, when: yearNumber(e) });
       }
     }
-    const MAX_RESULTS = 40;
+    const searchEvents = makeSearch(events, plain);   // see search.js
+    const SHOW_AT_ONCE = 40;      // more appear while scrolling down
 
     const searchBox = document.getElementById("search");
     const resultsList = document.getElementById("results");
+    const foundBox = document.getElementById("found");
+    const order = document.getElementById("order");
 
     // Make the search box exactly as wide as its placeholder text (+ icon and padding)
     function fitSearchBox() {
@@ -2223,35 +2256,18 @@
     narrowScreen.addEventListener("change", setPlaceholder);
     if (document.fonts) document.fonts.ready.then(fitSearchBox);
 
-    // The events that match some words, best ones first
-    function findEvents(text) {
-      const words = plain(text).split(/\s+/).filter(Boolean);
-      if (words.length === 0) return [];
-      // An event matches when every word is somewhere in it. Better matches come first:
-      // 0 = a title word starts with it, 1 = a name, 2 = inside a title word, 3 = year or branch, 6 = its note
-      const scored = [];
-      for (const e of events) {
-        let score = 0;
-        for (const word of words) {
-          const s = (" " + e.t).includes(" " + word) ? 0 : (" " + e.f).includes(" " + word) ? 1
-                  : (e.t + " " + e.f).includes(word) ? 2 : (" " + e.rest).includes(" " + word) ? 3
-                  : (" " + e.note).includes(" " + word) ? 6 : -1;
-          if (s < 0) { score = -1; break; }
-          score += s;
-        }
-        if (score >= 0) scored.push({ e, score });
-      }
-      scored.sort((a, b) => a.score - b.score);           // equal scores stay in time order
-      return scored.slice(0, MAX_RESULTS).map(m => m.e);
-    }
+    // The events that match some words, best ones first (also used by the path finder)
+    function findEvents(text) { return searchEvents(text).found; }
 
-    // The branches whose name matches: "geo" finds Geography
-    const otherNames = { Mathematics: "maths" };
+    // The branches whose name matches: "geo" finds Geography, "maths" and "money" work too
+    const otherNames = { Mathematics: "maths", Biology: "life", Computing: "computer computers it", Economics: "money finance business economy",
+      Medicine: "health medical", Astronomy: "space", Religion: "faith religions", Sports: "sport", Politics: "government political", Literature: "books",
+      Language: "languages linguistics", Education: "school", Engineering: "technology", "Earth Science": "geology", Psychology: "mind", Trunk: "" };
     function findBranches(text) {
       const words = plain(text).split(/\s+/).filter(Boolean);
       return Object.values(branches).filter(b => {
-        const name = " " + plain(b.name + " " + (otherNames[b.name] || ""));
-        return words.every(word => name.includes(" " + word));
+        const name = " " + plain(b.name), others = " " + (otherNames[b.name] || "") + " ";
+        return words.length && words.every(word => name.includes(" " + word) || others.includes(" " + word + " "));
       });
     }
 
@@ -2263,7 +2279,7 @@
       a.href = address;
       a.addEventListener("click", (event) => {
         event.preventDefault();
-        resultsList.hidden = true;
+        foundBox.hidden = true;
         searchBox.blur();
         go();
       });
@@ -2277,14 +2293,34 @@
       return li;
     }
 
+    let matches = [], shown = 0;                      // the events found, and how many of them are in the list
+    function showMore() {
+      for (const e of matches.slice(shown, shown + SHOW_AT_ONCE))
+        addResult(e.title, e.branch + " · " + e.year + (e.figures ? " · " + e.figures : ""), "#" + e.id, () => goToEvent(e.id));
+      shown = Math.min(matches.length, shown + SHOW_AT_ONCE);
+    }
+    resultsList.addEventListener("scroll", () => {
+      if (shown < matches.length && resultsList.scrollTop + resultsList.clientHeight > resultsList.scrollHeight - 200) showMore();
+    }, { passive: true });
+
     function runSearch() {
       resultsList.innerHTML = "";               // clear old results
       if (!searchBox.value.trim()) {                  // empty box: hide the list
-        resultsList.hidden = true;
+        foundBox.hidden = true;
         return;
       }
-      const matches = findEvents(searchBox.value);
-      const wholeBranches = findBranches(searchBox.value);
+      const { found, fixed, close } = searchEvents(searchBox.value);
+      const own = findBranches(searchBox.value);
+      const wholeBranches = own.length ? own : fixed ? findBranches(fixed) : [];
+      matches = order.value === "best" ? found : [...found].sort((a, b) => order.value === "oldest" ? a.when - b.when : b.when - a.when);
+      shown = 0;
+
+      const hint = document.getElementById("hint");
+      hint.textContent = fixed && matches.length ? "Showing results for “" + fixed + "”"
+                       : close ? "No exact match. These come close:" : "";
+      hint.hidden = !hint.textContent;
+      document.getElementById("how-many").textContent = matches.length + (matches.length === 1 ? " event" : " events");
+      foundBox.querySelector(".bar").hidden = matches.length === 0;
 
       if (matches.length === 0 && wholeBranches.length === 0) {
         const li = document.createElement("li");
@@ -2294,12 +2330,13 @@
       }
       for (const b of wholeBranches)                  // branches first, then events
         addResult(b.name, `Branch · ${b.events.length} events`, "#", () => goToBranch(b)).className = "whole-branch";
-      for (const e of matches)
-        addResult(e.title, e.branch + " · " + e.year + (e.figures ? " · " + e.figures : ""), "#" + e.id, () => goToEvent(e.id));
+      showMore();
       resultsList.querySelector("a")?.classList.add("first");   // Enter opens this one
+      foundBox.hidden = false;
       resultsList.scrollTop = 0;
-      resultsList.hidden = false;
     }
+    order.addEventListener("change", runSearch);
+    order.addEventListener("keydown", (event) => { if (event.key === "Escape") { foundBox.hidden = true; order.blur(); } });
 
     searchBox.addEventListener("keydown", (event) => {
       if (event.key === "Enter") {
@@ -2307,7 +2344,7 @@
         runSearch();
         resultsList.querySelector("a")?.click();
       }
-      if (event.key === "Escape") { resultsList.hidden = true; searchBox.blur(); }
+      if (event.key === "Escape") { foundBox.hidden = true; searchBox.blur(); }
     });
 
     // search as you type, with a tiny pause so it doesn't run on every keystroke
@@ -2319,7 +2356,7 @@
 
     // clicking anywhere else closes the results
     document.addEventListener("click", (event) => {
-      if (!event.target.closest(".search")) resultsList.hidden = true;
+      if (!event.target.closest(".search")) foundBox.hidden = true;
     });
     searchBox.addEventListener("focus", () => { if (searchBox.value.trim()) runSearch(); });
 
