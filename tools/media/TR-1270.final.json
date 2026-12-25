@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Ovis gmelinii gmelinii 110641513.jpg",
+   "w": 2048,
+   "caption": "A mouflon, the wild sheep that farm sheep come from, in Iran",
+   "credit": "Mohammad Amin Ghaffari, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Bezoar goat with her kids near Noravank.jpg",
+   "w": 4896,
+   "caption": "A bezoar goat with her kids in Armenia. Farm goats come from this wild kind",
+   "credit": "Wowan1978, Wikimedia Commons, CC BY-SA 4.0",
+   "crop": [
+    0.22,
+    0.2,
+    0.72,
+    0.7
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "yMAofKtI9IY",
+   "title": "What ancient DNA says about the first herds of goats",
+   "credit": "Trinity College Dublin on YouTube",
+   "start": 0,
+   "end": 180
+  }
+ ]
+}

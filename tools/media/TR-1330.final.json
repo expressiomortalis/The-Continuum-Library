@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Clay accounting tokens Susa Louvre n1.jpg",
+   "w": 1950,
+   "caption": "Clay tokens from Susa, Iran. These have many shapes and are about 5,000 years old; the first ones were simpler. Louvre",
+   "credit": "Marie-Lan Nguyen, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Clay bullae OIM.jpg",
+   "w": 2075,
+   "caption": "Later, tokens were sealed inside clay balls. The one on the right is broken, so you can see them",
+   "credit": "Daderot and Zunkir, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rAe0eEdHNcw",
+   "title": "How counting led to writing, told by the scholar who studied the tokens",
+   "credit": "Escola Denise Schmandt-Besserat on YouTube",
+   "start": 0,
+   "end": 270
+  }
+ ]
+}

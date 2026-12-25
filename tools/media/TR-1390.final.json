@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "NatCopper.jpg",
+   "w": 1534,
+   "caption": "Native copper is found as metal, not as ore. This piece is about 4 cm wide",
+   "credit": "Jonathan Zander, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Cayönü - Grillplangebäude.jpg",
+   "w": 2592,
+   "caption": "The stone base of a building at Çayönü, where early copper beads and pins were found",
+   "credit": "Krähenstein, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pRhz-yuv1c0",
+   "title": "Tools hammered from native copper in North America",
+   "credit": "Robert S. Peabody Institute of Archaeology on YouTube",
+   "start": 0,
+   "end": 227
+  }
+ ]
+}
