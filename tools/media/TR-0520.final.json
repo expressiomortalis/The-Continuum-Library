@@ -1,3 +1,26 @@
-{"images":[
-{"commons":"Body lice.jpg","w":2430,"caption":"A body louse, much enlarged. It lives in clothing, so its DNA hints at when people began to wear clothes","credit":"Janice Harney Carr, CDC, public domain"}],
-"videos":[{"id":"HI-0Fsxqqfw","title":"How lice show when clothes began","credit":"Florida Museum on YouTube","start":0,"end":184},{"id":"opg6RO9cYnk","title":"When did we stop being naked?","credit":"PBS Eons on YouTube","start":0,"end":647}]}
+{
+ "images": [
+  {
+   "commons": "Body lice.jpg",
+   "w": 2430,
+   "caption": "A body louse, much enlarged. It lives in clothing, so its DNA hints at when people began to wear clothes",
+   "credit": "Janice Harney Carr, CDC, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HI-0Fsxqqfw",
+   "title": "How lice show when clothes began",
+   "credit": "Florida Museum on YouTube",
+   "start": 0,
+   "end": 158
+  },
+  {
+   "id": "opg6RO9cYnk",
+   "title": "When did we stop being naked?",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 538
+  }
+ ]
+}
