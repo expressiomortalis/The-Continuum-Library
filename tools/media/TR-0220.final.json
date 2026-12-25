@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Skull in dmanisi archaeological site.JPG",
+   "w": 3264,
+   "caption": "An early human skull (Skull 5) still in the ground at Dmanisi, Georgia, in 2005",
+   "credit": "Guy Bar-Oz, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Dmanisi fossils D4500 + D2600.jpg",
+   "w": 4608,
+   "caption": "The same skull with its lower jaw. The original fossil, about 1.8 million years old",
+   "credit": "Gerbil, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Dmanisi excavation site (2007).jpg",
+   "w": 2048,
+   "caption": "The dig at Dmanisi in 2007",
+   "credit": "Georgian National Museum, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jvdkwjfRR3c",
+   "title": "At the Dmanisi dig with its lead scientist",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 187
+  },
+  {
+   "id": "j5zG3pHrDR0",
+   "title": "Georgia, home of the earliest humans known outside Africa",
+   "credit": "Georgian National Museum on YouTube",
+   "start": 0,
+   "end": 617
+  }
+ ]
+}
