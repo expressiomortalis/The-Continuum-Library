@@ -13,5 +13,20 @@
    "credit": "NASA Earth Observatory, Wanmei Liang, public domain"
   }
  ],
- "videos": []
+ "videos": [
+  {
+   "id": "OBFNaD-y2oM",
+   "title": "How the first people may have spread across ancient Australia",
+   "credit": "ABC News (Australia) on YouTube",
+   "start": 0,
+   "end": 114
+  },
+  {
+   "id": "2qlTQorAigA",
+   "title": "What DNA says about the first Australians",
+   "credit": "ABC News (Australia) on YouTube",
+   "start": 0,
+   "end": 124
+  }
+ ]
 }
