@@ -342,6 +342,7 @@
     #found select:hover, #found select:focus-visible { border-color: #444; outline: none; }
     #found .hint { padding: 0.5rem 0.9rem 0.2rem; font-size: 0.8rem; color: #a8a8b4; }
     #results { list-style: none; max-height: 320px; overflow-y: auto; }
+    #results .related { margin-top: 0.4rem; padding: 0.7rem 0.9rem 0.25rem; border-top: 1px solid #3a3a48; font-size: 0.8rem; color: #a8a8b4; }
     #results a {
       display: block;
       padding: 0.55rem 0.9rem;
@@ -1022,7 +1023,7 @@
   <script src="branches/media/events.js?v=c25a456a"></script>
   <script src="branches/education/events.js?v=a790e064"></script>
   <script src="branches/links.js?v=53133252"></script>
-  <script src="search.js?v=c29dc380"></script>
+  <script src="search.js?v=52f2ab35"></script>
   <script src="web.js?v=285983b6"></script>
   <script>
   {
@@ -2294,9 +2295,17 @@
     }
 
     let matches = [], shown = 0;                      // the events found, and how many of them are in the list
+    let relatedFrom = 0;                              // from here on they only have related words
     function showMore() {
-      for (const e of matches.slice(shown, shown + SHOW_AT_ONCE))
+      matches.slice(shown, shown + SHOW_AT_ONCE).forEach((e, i) => {
+        if (shown + i === relatedFrom && relatedFrom > 0) {
+          const line = document.createElement("li");
+          line.className = "related";
+          line.textContent = "Related events";
+          resultsList.appendChild(line);
+        }
         addResult(e.title, e.branch + " · " + e.year + (e.figures ? " · " + e.figures : ""), "#" + e.id, () => goToEvent(e.id));
+      });
       shown = Math.min(matches.length, shown + SHOW_AT_ONCE);
     }
     resultsList.addEventListener("scroll", () => {
@@ -2309,10 +2318,12 @@
         foundBox.hidden = true;
         return;
       }
-      const { found, fixed, close } = searchEvents(searchBox.value);
+      const { found, direct, fixed, close } = searchEvents(searchBox.value);
       const own = findBranches(searchBox.value);
       const wholeBranches = own.length ? own : fixed ? findBranches(fixed) : [];
-      matches = order.value === "best" ? found : [...found].sort((a, b) => order.value === "oldest" ? a.when - b.when : b.when - a.when);
+      const inOrder = (some) => order.value === "best" ? some : some.sort((a, b) => order.value === "oldest" ? a.when - b.when : b.when - a.when);
+      relatedFrom = close ? 0 : direct;
+      matches = [...inOrder(found.slice(0, relatedFrom)), ...inOrder(found.slice(relatedFrom))];
       shown = 0;
 
       const hint = document.getElementById("hint");
