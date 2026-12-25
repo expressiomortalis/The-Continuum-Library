@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Cuneiform tablet- administrative account concerning the distribution of barley and emmer MET DP297601.jpg",
+   "w": 9999,
+   "caption": "Early account of barley and wheat from Mesopotamia. The round marks are numbers. Metropolitan Museum of Art",
+   "credit": "Metropolitan Museum of Art, Wikimedia Commons, CC0",
+   "crop": [
+    0.1,
+    0.27,
+    0.9,
+    0.7
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "RR3zzQP3bII",
+   "title": "How numbers were written in clay",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 652
+  }
+ ]
+}

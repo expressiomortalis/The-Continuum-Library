@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Biccherna Tablet - Commission for the Reform of the Calendar (Pope Gregory XIII Presiding).jpg",
+   "w": 9999,
+   "caption": "Pope Gregory XIII at a meeting about the new calendar, painted in Siena",
+   "credit": "Unknown artist, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Inter-grav.jpg",
+   "w": 9999,
+   "caption": "First page of the pope's order for the new calendar, 1582",
+   "credit": "Pope Gregory XIII, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YGEccCwtVMg",
+   "title": "The calendar's long history",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 606
+  }
+ ]
+}

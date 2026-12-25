@@ -1,0 +1,18 @@
+{
+ "images": [
+  {
+   "commons": "wells_g001.png",
+   "w": 9999,
+   "caption": "Remains of early farmers' wells lined with oak, from Germany, over 7,000 years old. The wells in Cyprus are older",
+   "credit": "Tegel and others, 2012, PLOS ONE, CC BY",
+   "crop": [
+    0.2,
+    0.012,
+    0.998,
+    0.325
+   ],
+   "link": "https://doi.org/10.1371/journal.pone.0051374"
+  }
+ ],
+ "videos": []
+}

@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Cylinder seal king Louvre AO6620.jpg",
+   "w": 9999,
+   "caption": "Seal from the Uruk period and its print in clay: a ruler and his helper feed animals. Louvre",
+   "credit": "Marie-Lan Nguyen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cylinder seal cowshed Louvre Klq17.jpg",
+   "w": 9999,
+   "caption": "Seal and print showing cattle and a shed with calves. Louvre",
+   "credit": "Marie-Lan Nguyen, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GpZYCOFAI_4",
+   "title": "A cylinder seal up close",
+   "credit": "The Met on YouTube",
+   "start": 0,
+   "end": 146
+  },
+  {
+   "id": "GqQVnByleBA",
+   "title": "Make your own cylinder seal",
+   "credit": "Detroit Institute of Arts on YouTube",
+   "start": 0,
+   "end": 217
+  }
+ ]
+}
