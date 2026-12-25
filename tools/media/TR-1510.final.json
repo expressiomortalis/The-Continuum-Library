@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Museum of Anatolian Civilizations016.jpg",
+   "w": 9999,
+   "caption": "Pieces of the cloth from Çatalhöyük, now black. Museum of Anatolian Civilizations, Ankara",
+   "credit": "Georges Jansoone, Wikimedia Commons, CC BY 2.5",
+   "crop": [
+    0.2,
+    0.1,
+    1,
+    0.85
+   ]
+  },
+  {
+   "commons": "Vertical loom. Neolithic in Bougon Museum.jpg",
+   "w": 9999,
+   "caption": "A model of a Stone Age loom. The stones at the bottom pull the threads tight. Bougon Museum, France",
+   "credit": "Ismoon, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gDxsg1YW620",
+   "title": "Weaving on a loom with hanging weights, shown the Anglo-Saxon way",
+   "credit": "SCC Archaeology on YouTube",
+   "start": 0,
+   "end": 315
+  }
+ ]
+}

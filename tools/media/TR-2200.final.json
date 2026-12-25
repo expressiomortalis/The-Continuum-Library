@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Great Pyramid of Giza - Pyramid of Khufu.jpg",
+   "w": 9999,
+   "caption": "The Great Pyramid. The people at the bottom left show its size",
+   "credit": "Douwe C. van der Zee, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Great Pyramid (Pyramid of Cheops Khufu), Giza, GG, EGY (40936215363).jpg",
+   "w": 9999,
+   "caption": "Looking up along its rows of stone blocks",
+   "credit": "Warren LeMay, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fJBlEPOj4Fk",
+   "title": "How did they build the Great Pyramid?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 333
+  }
+ ]
+}
