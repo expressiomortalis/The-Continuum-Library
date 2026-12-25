@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Sibudu backed big.png",
+   "w": 3427,
+   "crop": [
+    0,
+    0,
+    1,
+    0.345
+   ],
+   "caption": "Small stone pieces from Sibudu Cave, drawn by archaeologists. Pieces like these may have been the tips of arrows",
+   "credit": "M. Will and N. J. Conard, PLOS One (2020), CC BY 4.0",
+   "link": "https://doi.org/10.1371/journal.pone.0239195"
+  },
+  {
+   "commons": "10.1371.journal.pone.0098359.g002.jpg",
+   "w": 1926,
+   "caption": "The dig at Sibudu, a rock shelter in South Africa",
+   "credit": "M. Ecker, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MK4s72e3MIo",
+   "title": "What was found in Sibudu Cave",
+   "credit": "South African Heritage Resources Agency on YouTube",
+   "start": 20,
+   "end": 421
+  }
+ ]
+}
