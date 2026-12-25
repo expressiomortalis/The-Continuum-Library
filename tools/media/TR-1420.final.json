@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Çatalhöyük, 7400 BC, Konya, Turkey - UNESCO World Heritage Site, 06.jpg",
+   "w": 5120,
+   "caption": "Houses of Çatalhöyük, dug out under a roof that protects them. They stand wall to wall",
+   "credit": "Murat Özsoy, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Çatalhöyük Modellemesi.jpg",
+   "w": 4128,
+   "caption": "A model of the houses, with ladders up to the doors in the roofs",
+   "credit": "Shiftetelli, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Seated Woman of Çatalhöyük on black background.jpg",
+   "w": 2244,
+   "caption": "The Seated Woman of Çatalhöyük, a clay figure with a big cat on each side. Its head is modern",
+   "credit": "Nevit Dilmen, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nnPu-VWMt4w",
+   "title": "Life in Çatalhöyük",
+   "credit": "NBC News Learn on YouTube",
+   "start": 0,
+   "end": 354
+  }
+ ]
+}

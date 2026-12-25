@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Usdaemmer1.jpg",
+   "w": 581,
+   "caption": "Emmer, one of the first wheats that people grew. Its grains stay on the ear until harvest",
+   "credit": "USDA, public domain"
+  },
+  {
+   "commons": "Triticum monococcum MHNT.BOT.2015.2.37.jpg",
+   "w": 5184,
+   "caption": "Einkorn, another of the first wheats",
+   "credit": "Roger Culos, Muséum de Toulouse, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "idqOcL0tUFk",
+   "title": "From einkorn to today's wheat",
+   "credit": "MaxPlanckSociety on YouTube",
+   "start": 0,
+   "end": 154
+  }
+ ]
+}

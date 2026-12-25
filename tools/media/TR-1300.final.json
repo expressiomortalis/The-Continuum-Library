@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tower of Jericho.jpg",
+   "w": 2592,
+   "caption": "The stone tower of Jericho, seen from above",
+   "credit": "Reinhard Dietrich, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Excavated walls of Jericho.jpg",
+   "w": 2748,
+   "caption": "The tower stands deep in a trench. Later layers of the town once covered it",
+   "credit": "Daniel Case, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rje_mL0fK8k",
+   "title": "A visit to the site before it became World Heritage",
+   "credit": "africanews on YouTube",
+   "start": 0,
+   "end": 127
+  }
+ ]
+}
