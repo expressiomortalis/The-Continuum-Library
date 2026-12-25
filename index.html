@@ -1503,9 +1503,23 @@
         width = row.clientWidth;
       }).observe(row);
       show(0);
-      turnSlide = (step) => { if (many) go(at + step); };
+      turnSlide = (step) => {
+        const open = slides[at].querySelector("iframe");
+        if (open) { if (open.yt) seek(open, step * 5); }     // an opened video: 5 seconds back or ahead
+        else if (many) go(at + step);
+      };
       return box;
     }
+    // Move within a card's video. Presses in quick succession add up, though the video is still catching up.
+    function seek(frame, seconds) {
+      const yt = frame.yt, now = performance.now();
+      if (!yt.getCurrentTime) return;                       // controls not loaded yet
+      const from = now - (frame.soughtAt ?? -Infinity) < 700 ? frame.soughtTo : yt.getCurrentTime();
+      frame.soughtTo = Math.max(0, Math.min(from + seconds, (yt.getDuration() || Infinity) - 1));
+      frame.soughtAt = now;
+      yt.seekTo(frame.soughtTo, true);
+    }
+    // The left and right arrow keys turn the slides or, once a video is open, move within it
     document.addEventListener("keydown", (event) => {
       const step = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
       if (!step || !turnSlide || !card.open || event.altKey || event.ctrlKey || event.metaKey) return;
@@ -1574,7 +1588,10 @@
         frame.src = "https://www.youtube-nocookie.com/embed/" + video.id + "?autoplay=1&enablejsapi=1&playsinline=1&rel=0&start=" + video.start + "&end=" + video.end
           + (location.origin.startsWith("http") ? "&origin=" + encodeURIComponent(location.origin) : "");
         play.replaceWith(frame);
-        if (window.YT?.Player) startWithoutCaptions(new YT.Player(frame));
+        if (window.YT?.Player) {
+          frame.yt = new YT.Player(frame);           // lets us steer it
+          startWithoutCaptions(frame.yt);
+        }
         frame.dispatchEvent(new Event("filmstart", { bubbles: true }));
       });
       const minutes = Math.max(1, Math.round((video.end - video.start) / 60));
