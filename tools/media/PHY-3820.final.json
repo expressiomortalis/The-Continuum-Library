@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Super-Kamiokande Detector.jpg",
+   "w": 9999,
+   "caption": "Drawing of the Super-Kamiokande detector, a huge water tank under a mountain in Japan",
+   "credit": "Yoichiro Suzuki, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-LYYglAwQa0",
+   "title": "Inside Japan's giant neutrino detector",
+   "credit": "BBC Earth Science on YouTube",
+   "start": 0,
+   "end": 197
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "JJ Thomson Cathode Ray Tube 1.png",
+   "w": 9999,
+   "caption": "Thomson's drawing of a tube that caught the electric charge carried by the rays",
+   "credit": "JJ Thomson, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "J.J Thomson.jpg",
+   "w": 9999,
+   "caption": "J. J. Thomson in 1915",
+   "credit": "Not Mentioned, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2xKZRpAsWL8",
+   "title": "How cathode rays led to a model of the atom",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 193
+  }
+ ]
+}

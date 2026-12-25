@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Erwin Schrödinger - Narodowe Archiwum Cyfrowe (1-E-939).jpg",
+   "w": 9999,
+   "caption": "Erwin Schrödinger in 1933",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AR23uxZruhE",
+   "title": "The Schrödinger equation in 60 seconds",
+   "credit": "Domain of Science on YouTube",
+   "start": 0,
+   "end": 60
+  }
+ ]
+}

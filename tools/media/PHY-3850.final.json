@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Graphen.jpg",
+   "w": 9999,
+   "caption": "Drawing of graphene, a sheet of carbon only one atom thick",
+   "credit": "AlexanderAlUS, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Andre Geim 10.jpg",
+   "w": 9999,
+   "caption": "Andre Geim in 2018",
+   "credit": "Bengt Oberger, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IesIsKMjB4Y",
+   "title": "Why graphene has not taken over the world yet",
+   "credit": "Verge Science on YouTube",
+   "start": 0,
+   "end": 463
+  }
+ ]
+}

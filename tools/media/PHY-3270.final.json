@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Atomic Clock-Louis Essen.jpg",
+   "w": 9999,
+   "caption": "Louis Essen (right) and Jack Parry with their caesium clock",
+   "credit": "National Physical Laboratory, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8IrbreXO6x8",
+   "title": "How an atomic clock works",
+   "credit": "National Institute of Standards and Technology on YouTube",
+   "start": 0,
+   "end": 184
+  }
+ ]
+}

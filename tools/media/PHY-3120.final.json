@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Pyotr Kapitsa 1930s.jpg",
+   "w": 9999,
+   "caption": "Pyotr Kapitsa in the 1930s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9FudzqfpLLs",
+   "title": "Experiments with superfluid helium",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 253
+  }
+ ]
+}

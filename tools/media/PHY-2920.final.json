@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Sir CV Raman.JPG",
+   "w": 9999,
+   "caption": "C. V. Raman in 1930",
+   "credit": "Nobel Foundation, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PQKD8QwsM_4",
+   "title": "The Raman effect",
+   "credit": "Science is Dope on YouTube",
+   "start": 0,
+   "end": 785
+  }
+ ]
+}

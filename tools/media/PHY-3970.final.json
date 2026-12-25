@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Black hole - Messier 87 crop max res.jpg",
+   "w": 9999,
+   "caption": "The first image of a black hole, in the galaxy M87",
+   "credit": "ESO, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "S_GVbuddri8",
+   "title": "First image of a black hole",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 329
+  }
+ ]
+}

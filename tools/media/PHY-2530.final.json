@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Niels Bohr.jpg",
+   "w": 9999,
+   "caption": "Niels Bohr in 1922",
+   "credit": "AB Lagrelius & Westphal, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GhAn8xZQ-d8",
+   "title": "The Bohr atom",
+   "credit": "Bozeman Science on YouTube",
+   "start": 0,
+   "end": 381
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Magdeburg.jpg",
+   "w": 9999,
+   "caption": "Horses try to pull the empty bowls apart. Drawing by Gaspar Schott, 1672",
+   "credit": "Gaspar Schott, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Magdeburg hemispheres at the Rijksmuseum Boerhaave.jpg",
+   "w": 9999,
+   "caption": "A pair of Magdeburg hemispheres. Rijksmuseum Boerhaave, Leiden",
+   "credit": "Quinet, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9iRkPiaFmVs",
+   "title": "The Magdeburg bowls in action",
+   "credit": "Royal Society of Chemistry on YouTube",
+   "start": 0,
+   "end": 90
+  }
+ ]
+}

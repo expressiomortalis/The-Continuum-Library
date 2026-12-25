@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Copernican heliocentrism diagram-2.jpg",
+   "w": 9999,
+   "caption": "The Sun at the centre, drawn in the book by Copernicus",
+   "credit": "Nicolaus Copernicus, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "khIzr6610cQ",
+   "title": "How we learned that Earth goes around the Sun",
+   "credit": "SciShow Space on YouTube",
+   "start": 0,
+   "end": 280
+  }
+ ]
+}

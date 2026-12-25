@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Satyendra-nath-bose.jpg",
+   "w": 9999,
+   "caption": "Satyendra Nath Bose",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "83vR9omSahs",
+   "title": "Two kinds of particles: fermions and bosons",
+   "credit": "PBS Space Time on YouTube",
+   "start": 0,
+   "end": 952
+  }
+ ]
+}

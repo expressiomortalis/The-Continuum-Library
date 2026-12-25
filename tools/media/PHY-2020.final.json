@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Panthéon Pendule de Foucault2.JPG",
+   "w": 9999,
+   "caption": "Foucault's pendulum in the Panthéon, Paris",
+   "credit": "Rémih, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "65nosFGJ1lo",
+   "title": "The giant swinging ball that shows Earth's spin",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 344
+  }
+ ]
+}

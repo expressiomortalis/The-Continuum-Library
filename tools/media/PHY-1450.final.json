@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hydrodynamica-2.jpg",
+   "w": 9999,
+   "caption": "Bernoulli's book Hydrodynamica, 1738",
+   "credit": "Bernoulli, Daniel, 1700-1782, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Porträt des Daniel Bernoulli - edit1.jpg",
+   "w": 9999,
+   "caption": "Daniel Bernoulli",
+   "credit": "Bammesk (edit), unknown painter, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3b9xCC_vaZQ",
+   "title": "Bernoulli's principle and flight",
+   "credit": "Smithsonian National Air and Space Museum on YouTube",
+   "start": 0,
+   "end": 133
+  }
+ ]
+}

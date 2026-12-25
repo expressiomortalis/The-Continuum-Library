@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "World's first laser out of case.jpg",
+   "w": 9999,
+   "caption": "The first laser on display, with its lamp and its small ruby rod",
+   "credit": "Theodore and Kathleen Maiman, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Theodore Maiman 1960.jpg",
+   "w": 9999,
+   "caption": "Theodore Maiman in 1960",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_3m_PZBKp9s",
+   "title": "The world's first laser",
+   "credit": "Max Planck Institute of Quantum Optics on YouTube",
+   "start": 0,
+   "end": 523
+  }
+ ]
+}

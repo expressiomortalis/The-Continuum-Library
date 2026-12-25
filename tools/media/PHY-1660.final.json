@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Single slit and double slit2.jpg",
+   "w": 9999,
+   "caption": "Light through one slit (top) and two slits (bottom). The dark gaps are where waves cancel out",
+   "credit": "Jordgette, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Iuv6hY6zsd0",
+   "title": "Young's experiment done with sunlight",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 460
+  }
+ ]
+}

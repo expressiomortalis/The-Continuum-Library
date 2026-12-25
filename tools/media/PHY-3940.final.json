@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Northern leg of LIGO interferometer on Hanford Reservation.JPG",
+   "w": 9999,
+   "caption": "One arm of the LIGO detector in the state of Washington. It is 4 km long",
+   "credit": "Umptanum, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qI22gbZmYkQ",
+   "title": "The first observation of gravitational waves",
+   "credit": "LIGO Lab Caltech : MIT on YouTube",
+   "start": 0,
+   "end": 216
+  }
+ ]
+}

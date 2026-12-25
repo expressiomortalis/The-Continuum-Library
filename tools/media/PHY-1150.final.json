@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Kepler astronomia nova.jpg",
+   "w": 9999,
+   "caption": "Kepler's drawing of the path of Mars, from his book of 1609",
+   "credit": "Johannes Kepler, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "JKepler.jpg",
+   "w": 9999,
+   "caption": "Johannes Kepler",
+   "credit": "August Köhler, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wjOOrr2uPuU",
+   "title": "Orbits and Kepler's laws",
+   "credit": "NASA Solar System on YouTube",
+   "start": 0,
+   "end": 415
+  }
+ ]
+}

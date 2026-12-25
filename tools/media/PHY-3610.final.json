@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Alain Aspect (26341660894) (cropped).jpg",
+   "w": 9999,
+   "caption": "Alain Aspect in 2016",
+   "credit": "Ecole polytechnique Université Paris-Saclay, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DbbWx2COU0E",
+   "title": "Entangled particles",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 310
+  }
+ ]
+}

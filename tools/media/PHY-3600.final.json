@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Atomic resolution Au100.JPG",
+   "w": 9999,
+   "caption": "Single atoms on the surface of gold, seen with such a microscope",
+   "credit": "Erwinrossen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Scanning tunneling microscope-MHS 2237-IMG 3819.JPG",
+   "w": 9999,
+   "caption": "One of the first microscopes of this kind. Musée d'histoire des sciences, Geneva",
+   "credit": "Rama, Wikimedia Commons, CC BY-SA 2.0 fr"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oSCX78-8-q0",
+   "title": "A film made by moving atoms",
+   "credit": "IBM on YouTube",
+   "start": 0,
+   "end": 94
+  }
+ ]
+}

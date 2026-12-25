@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Augustin Fresnel.jpg",
+   "w": 9999,
+   "caption": "Augustin-Jean Fresnel",
+   "credit": "E Rosette after a painting by A Tardieu, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Fresnel Lens at Point Arena Lighthouse Museum.jpg",
+   "w": 9999,
+   "caption": "A lighthouse lens of the kind Fresnel invented. Point Arena, California",
+   "credit": "Frank Schulenburg, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8z0l0yjBFmo",
+   "title": "The lens that fixed lighthouses",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 492
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Christian Doppler.jpg",
+   "w": 9999,
+   "caption": "Christian Doppler",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ur3F-JLdq_Q",
+   "title": "The Doppler effect",
+   "credit": "ScienceClic English on YouTube",
+   "start": 0,
+   "end": 174
+  }
+ ]
+}

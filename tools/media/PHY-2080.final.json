@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Zentralfriedhof Vienna - Boltzmann.JPG",
+   "w": 9999,
+   "caption": "Boltzmann's grave in Vienna. His entropy formula is carved at the top",
+   "credit": "Daderot, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KR23aMjIHIY",
+   "title": "Entropy and Maxwell's demon",
+   "credit": "PBS Space Time on YouTube",
+   "start": 0,
+   "end": 841
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Becquerel plate.jpg",
+   "w": 9999,
+   "caption": "The photographic plate that uranium salts darkened, with Becquerel's notes",
+   "credit": "Henri Becquerel, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Paul Nadar - Henri Becquerel.jpg",
+   "w": 9999,
+   "caption": "Henri Becquerel",
+   "credit": "Paul Nadar, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TJgc28csgV0",
+   "title": "Radioactivity: expect the unexpected",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 256
+  }
+ ]
+}

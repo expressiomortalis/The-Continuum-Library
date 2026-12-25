@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Stagg Field reactor.jpg",
+   "w": 9999,
+   "caption": "Drawing of the first reactor, a pile of graphite blocks with uranium. No photograph of its start was taken",
+   "credit": "Melvin A. Miller of the Argonne National Laboratory, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JrOUuzCTnB0",
+   "title": "The day of the first chain reaction",
+   "credit": "The University of Chicago on YouTube",
+   "start": 0,
+   "end": 222
+  }
+ ]
+}

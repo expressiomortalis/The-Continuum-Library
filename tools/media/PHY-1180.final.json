@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Medicean Stars.png",
+   "w": 9999,
+   "caption": "Galileo's notes on Jupiter and its moons, night by night, 1610",
+   "credit": "Galileo Galilei, University of Oklahoma Libraries, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HaFaf7vbgpE",
+   "title": "Jupiter's moons",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 630
+  }
+ ]
+}

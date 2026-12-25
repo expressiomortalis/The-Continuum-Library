@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "NIF target chamber 2.jpg",
+   "w": 9999,
+   "caption": "The target chamber, where laser beams meet",
+   "credit": "Lawrence Livermore National Laboratory, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Nif-shot target-arm-before big.jpg",
+   "w": 9999,
+   "caption": "The arm that holds the tiny target",
+   "credit": "Lawrence Livermore National Laboratory, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "w-5bNFg50KU",
+   "title": "How the experiment worked",
+   "credit": "Guardian News on YouTube",
+   "start": 0,
+   "end": 102
+  }
+ ]
+}

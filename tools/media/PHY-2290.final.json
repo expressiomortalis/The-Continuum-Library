@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Albert Einstein photo 1921.jpg",
+   "w": 9999,
+   "caption": "Albert Einstein in 1921, the year of his Nobel Prize for this work",
+   "credit": "Underwood and Underwood, New York, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "J1yIApZtLos",
+   "title": "Is light a particle or a wave?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 264
+  }
+ ]
+}

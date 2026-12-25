@@ -2,10 +2,10 @@
 import sys,re,html,subprocess,time,urllib.parse
 UA='ContinuumLibrary/1.0 (https://expressiomortalis.github.io/The-Continuum-Library/)'
 def g(u):
-    for t in range(4):
+    for t in range(10):
         r=subprocess.run(['curl','-s','-m','40','-A',UA,'-w','\n%{http_code}',u],capture_output=True).stdout.decode('utf8','replace')
-        if r[-3:]=='200': return r
-        time.sleep(15*(t+1))
+        if r[-3:] in('200','404') and 'currently too busy' not in r: return r
+        time.sleep(12)
     return ''
 if __name__=='__main__':
   for l in open(sys.argv[1]).read().splitlines():
@@ -18,4 +18,4 @@ if __name__=='__main__':
             if n and s:
                 x=[int(v.replace(',','')) for v in s.groups()]
                 if max(x)>=450: o.append(html.unescape(n[1])+f' [{x[0]}x{x[1]}]')
-        print(i.strip(),'~',w.strip(),':',' ;; '.join(o[:7]) or '-',flush=True);time.sleep(1.5)
+        print(i.strip(),'~',w.strip(),':',' ;; '.join(o[:7]) or '-',flush=True);time.sleep(5)

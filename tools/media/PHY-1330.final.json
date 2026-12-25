@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Light through prism.jpg",
+   "w": 9999,
+   "caption": "White light goes into a prism and comes out as colours",
+   "credit": "Hankwang, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Opticks.jpg",
+   "w": 9999,
+   "caption": "Newton's later book on light, 1704",
+   "credit": "Isaac Newton, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fkA-MIFflZM",
+   "title": "Newton and the origins of colour",
+   "credit": "Cambridge University Library on YouTube",
+   "start": 0,
+   "end": 704
+  }
+ ]
+}

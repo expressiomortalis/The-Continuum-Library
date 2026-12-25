@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "2017 TOCAMAC Fusion Chamber N0689.jpg",
+   "w": 9999,
+   "caption": "Inside a tokamak in Switzerland. The hot gas fills the ring",
+   "credit": "Rswilcox, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mZsaaturR6E",
+   "title": "Fusion power explained",
+   "credit": "Kurzgesagt – In a Nutshell on YouTube",
+   "start": 0,
+   "end": 376
+  }
+ ]
+}

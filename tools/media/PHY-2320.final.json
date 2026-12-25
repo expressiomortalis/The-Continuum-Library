@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Einstein patentoffice.jpg",
+   "w": 9999,
+   "caption": "Einstein at the patent office in Bern, where he worked in 1905",
+   "credit": "Lucien Chavan, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "h8GqaAp3cGs",
+   "title": "Einstein's twin paradox",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 376
+  }
+ ]
+}
