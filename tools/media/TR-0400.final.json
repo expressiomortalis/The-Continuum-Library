@@ -1,5 +1,31 @@
-{"images":[
-{"commons":"Jebel Irhoud-1 NMNH.jpg","w":1453,"caption":"A cast of one of the Jebel Irhoud skulls. The face looks like ours, but the braincase is longer and lower","credit":"Jonathan Chen, Wikimedia Commons, CC BY-SA 4.0"},
-{"commons":"Jean-Jacques Hublin at Jebel Irhoud.jpg","w":1868,"caption":"Jean-Jacques Hublin at the site in Morocco, pointing to a crushed skull still in the ground","credit":"Shannon McPherron, MPI EVA Leipzig, CC BY-SA 2.0"},
-{"commons":"Homo sapiens sapiens (Fundort Jebel Irhoud Marokko).jpg","w":2456,"caption":"How one of these people may have looked. A museum reconstruction","credit":"Neanderthal Museum, Mettmann, CC BY-SA 4.0"}],
-"videos":[]}
+{
+ "images": [
+  {
+   "commons": "Jebel Irhoud-1 NMNH.jpg",
+   "w": 1453,
+   "caption": "A cast of one of the Jebel Irhoud skulls. The face looks like ours, but the braincase is longer and lower",
+   "credit": "Jonathan Chen, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Jean-Jacques Hublin at Jebel Irhoud.jpg",
+   "w": 1868,
+   "caption": "Jean-Jacques Hublin at the site in Morocco, pointing to a crushed skull still in the ground",
+   "credit": "Shannon McPherron, MPI EVA Leipzig, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Homo sapiens sapiens (Fundort Jebel Irhoud Marokko).jpg",
+   "w": 2456,
+   "caption": "How one of these people may have looked. A museum reconstruction",
+   "credit": "Neanderthal Museum, Mettmann, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "73NQuGXaM_w",
+   "title": "The Morocco fossils that changed the story of our species",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 207
+  }
+ ]
+}
