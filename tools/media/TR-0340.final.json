@@ -1,17 +1,39 @@
 {
  "images": [
   {
-   "commons": "Shaping marks on the upper surfaces of object 1033 and on the underlying treetrunk.webp",
-   "w": 2125,
-   "caption": "Cut and scrape marks left by stone tools on the logs",
-   "credit": "L. Barham and others, Nature (2023), CC BY 4.0"
+   "commons": "Kalambo Fig3.png",
+   "w": 1951,
+   "crop": [
+    0.47,
+    0.004,
+    0.997,
+    0.993
+   ],
+   "caption": "The two logs where they were found. The upper one has a notch that sits over the lower one",
+   "credit": "L. Barham and others, Nature (2023), CC BY 4.0",
+   "link": "https://www.nature.com/articles/s41586-023-06557-9"
+  },
+  {
+   "commons": "Kalambo Fig2.png",
+   "w": 1056,
+   "caption": "Worked wood from the site. The notched log is marked a. Some of the other pieces are later",
+   "credit": "L. Barham and others, Nature (2023), CC BY 4.0",
+   "link": "https://www.nature.com/articles/s41586-023-06557-9"
   },
   {
    "commons": "235 meters of single drop waterfall, the second largest waterfall in Africa.jpg",
    "w": 3000,
-   "caption": "Kalambo Falls, on the border of Zambia and Tanzania. The logs were found in the riverbank above the falls",
+   "caption": "Kalambo Falls, on the border of Zambia and Tanzania. The logs were found by the river above the falls",
    "credit": "Humphrey Kaburu, Wikimedia Commons, CC BY-SA 4.0"
   }
  ],
- "videos": []
+ "videos": [
+  {
+   "id": "RBnwtHosHEU",
+   "title": "The archaeologist who led the dig explains the find",
+   "credit": "University of Liverpool on YouTube",
+   "start": 0,
+   "end": 96
+  }
+ ]
 }
