@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Serapeum of Alexandria (I).jpg",
+   "w": 9999,
+   "caption": "Ruins of the Serapeum in Alexandria, a temple that held part of the library's books",
+   "credit": "Institute for the Study of the Ancient World, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Egypt, Alexandria, Bibliotheca Alexandrina.jpg",
+   "w": 9999,
+   "caption": "The new library of Alexandria, opened in 2002",
+   "credit": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jvWncVbXfJ0",
+   "title": "What really happened to the Library of Alexandria?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 293
+  }
+ ]
+}

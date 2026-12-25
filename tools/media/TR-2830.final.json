@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Kos Asklepeion.jpg",
+   "w": 9999,
+   "caption": "The healing centre on Kos, the island of Hippocrates. It was built after his time",
+   "credit": "Heiko Gorski, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Engraving; bust of Hippocrates; by Paul Wellcome L0019959.jpg",
+   "w": 9999,
+   "caption": "Hippocrates as an artist imagined him in 1638. No portrait from his life is known",
+   "credit": "Paulus Pontius after Rubens, Wellcome Collection, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QmmHNRpohbw",
+   "title": "A lecture on Hippocrates and natural causes of illness",
+   "credit": "YaleCourses on YouTube",
+   "start": 0,
+   "end": 2892
+  }
+ ]
+}

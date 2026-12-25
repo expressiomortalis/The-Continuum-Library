@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "P. Oxy. I 29.jpg",
+   "w": 9999,
+   "caption": "One of the oldest pieces of Euclid's Elements, on papyrus from Egypt. You can see a drawing of a divided line and square",
+   "credit": "Papyrus Oxyrhynchus 29, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WqzK3UAXaHs",
+   "title": "Euclid, the father of geometry",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 503
+  }
+ ]
+}

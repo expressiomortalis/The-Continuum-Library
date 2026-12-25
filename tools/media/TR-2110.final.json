@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Abusir papyrus - Pharaoh exhibit - Cleveland Museum of Art (27910051062).jpg",
+   "w": 9999,
+   "caption": "A papyrus from Abusir, among the oldest with writing (about 2400 BCE). It lists duties and goods of a temple",
+   "credit": "Tim Evanson, Wikimedia Commons, CC BY-SA 2.0",
+   "crop": [
+    0,
+    0.1,
+    1,
+    0.98
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "swWCI7Qn5oU",
+   "title": "What papyrus is and how it is made",
+   "credit": "The Fitzwilliam Museum on YouTube",
+   "start": 0,
+   "end": 197
+  }
+ ]
+}

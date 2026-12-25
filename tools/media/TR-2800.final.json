@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pnyx speaker's platform (Βήμα) in Athens, Greece.jpg",
+   "w": 9999,
+   "caption": "The speakers' steps on the Pnyx hill in Athens, where citizens met to vote",
+   "credit": "philip.mallis, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Ostraka against Themistocles, 482 BC, Agora Museum Athens, 080635.jpg",
+   "w": 9999,
+   "caption": "Pieces of pots used for a vote in 482 BCE. Each has a name of a man to send away: Themistocles",
+   "credit": "Zde, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0fivQUlC7-8",
+   "title": "What democracy really meant in Athens",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 291
+  }
+ ]
+}

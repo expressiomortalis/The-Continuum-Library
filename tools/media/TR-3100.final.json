@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "Cellarius ptolemaic system.jpg",
+   "w": 9999,
+   "caption": "Ptolemy's heavens, with the Earth in the middle. A map printed in 1660",
+   "credit": "Andreas Cellarius, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ptolemaeus, Almagest --- Brugge, Openbare Bibliotheek, Ms. 519 f. 074r.jpg",
+   "w": 9999,
+   "caption": "A page of the Almagest, copied by hand in the 13th century",
+   "credit": "Madeleine Slierstaart, Wikimedia Commons, CC BY-SA 3.0",
+   "crop": [
+    0,
+    0.08,
+    0.88,
+    0.92
+   ]
+  }
+ ],
+ "videos": []
+}

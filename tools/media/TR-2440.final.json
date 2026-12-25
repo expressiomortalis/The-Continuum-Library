@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Serabit sphinx (EA41748).png",
+   "w": 9999,
+   "caption": "A small sphinx from Serabit el-Khadim with early letters on its side and base. British Museum",
+   "credit": "Onceinawhile, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RXjlJwAkxmk",
+   "title": "The birthplace of the alphabet",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 196
+  },
+  {
+   "id": "nq14aQOX1LY",
+   "title": "Where the first alphabet was born",
+   "credit": "NOVA PBS on YouTube",
+   "start": 0,
+   "end": 185
+  }
+ ]
+}

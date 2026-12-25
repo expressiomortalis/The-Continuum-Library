@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Bodleian MS. Huntington 214 roll332 frame36.jpg",
+   "w": 9999,
+   "caption": "Two pages of al-Khwarizmi's algebra. The squares show how two equations are solved. Bodleian Library, Oxford",
+   "credit": "al-Khwarizmi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oRkNaF0QvnI",
+   "title": "How his name gave us the word algorithm",
+   "credit": "BBC Ideas on YouTube",
+   "start": 0,
+   "end": 189
+  }
+ ]
+}
