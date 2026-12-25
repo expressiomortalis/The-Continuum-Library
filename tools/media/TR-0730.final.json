@@ -1,0 +1,45 @@
+{
+ "images": [
+  {
+   "commons": "Leang3.png",
+   "w": 1410,
+   "crop": [
+    0.155,
+    0.008,
+    0.885,
+    0.452
+   ],
+   "caption": "The painting at Leang Karampuang. Its colours were made stronger by computer, because the paint has faded",
+   "credit": "A. A. Oktaviana and others, Nature (2024), CC BY 4.0",
+   "link": "https://doi.org/10.1038/s41586-024-07541-7"
+  },
+  {
+   "commons": "Leang3.png",
+   "w": 1410,
+   "crop": [
+    0.51,
+    0.545,
+    0.95,
+    0.71
+   ],
+   "caption": "The same scene traced: a large pig with three human-like figures (H1 to H3)",
+   "credit": "A. A. Oktaviana and others, Nature (2024), CC BY 4.0",
+   "link": "https://doi.org/10.1038/s41586-024-07541-7"
+  },
+  {
+   "commons": "Karampuang, a cave which has world's oldest cave painting.jpg",
+   "w": 3840,
+   "caption": "Leang Karampuang, the cave in Sulawesi, Indonesia, that holds the painting",
+   "credit": "Anhar Karim, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "b-wAYtBxn7E",
+   "title": "An earlier find in Sulawesi: a pig painted at least 45,500 years ago",
+   "credit": "Griffith University on YouTube",
+   "start": 0,
+   "end": 146
+  }
+ ]
+}
