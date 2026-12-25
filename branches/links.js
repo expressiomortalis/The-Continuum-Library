@@ -2149,5 +2149,21 @@ LIBRARY["links"] = [
   {"from": "ARCH-1480", "to": "GEO-1720", "why": "Lambton's surveyors used the temple's high tower as a measuring point for their instrument.", "broad": true, "source": "https://storytrails.in/people/william-lambton-the-soldier-who-mapped-india/"},
   {"from": "MEDIA-1120", "to": "LIT-1930", "why": "Austen sold the book's copyright, a right authors could own under this law, for £110.", "broad": true, "source": "https://janeaustensworld.com/2023/06/26/jane-austens-publishing-journey/"},
   {"from": "MUS-1780", "to": "MUS-2140", "why": "Rock and roll bands added the saxophone to their sound.", "broad": true, "source": "https://ebsco.com/research-starters/music/saxophone"},
-  {"from": "REL-1360", "to": "EDU-1150", "why": "Charlemagne feared that poor Latin would stop monks understanding the Scriptures.", "broad": true, "source": "https://www.newadvent.org/cathen/03349c.htm"}
+  {"from": "REL-1360", "to": "EDU-1150", "why": "Charlemagne feared that poor Latin would stop monks understanding the Scriptures.", "broad": true, "source": "https://www.newadvent.org/cathen/03349c.htm"},
+  {"from": "TR-0280", "to": "TR-0475", "why": "The grass was laid on ash, and old beds were burned to clean the cave.", "broad": true, "source": "https://doi.org/10.1126/science.abc7239"},
+  {"from": "TR-0775", "to": "TR-1510", "why": "Twisted fibres are the basis of thread, and so of woven cloth.", "broad": true, "source": "https://doi.org/10.1038/s41598-020-61839-w"},
+  {"from": "TR-1120", "to": "TR-1165", "why": "The Natufians, among the first people to settle, made this beer.", "source": "https://news.stanford.edu/stories/2018/09/crafting-beer-lead-cereal-cultivation"},
+  {"from": "TR-1280", "to": "TR-1490", "why": "Milk was used most where people kept many cattle.", "source": "https://doi.org/10.1038/nature07180"},
+  {"from": "TR-1060", "to": "TR-1490", "why": "The milk fat soaked into clay pots, which people used to hold and heat milk.", "broad": true, "source": "https://doi.org/10.1038/nature07180"},
+  {"from": "TR-1490", "to": "TR-1622", "why": "Cheese is made by straining the solid part out of milk.", "source": "https://doi.org/10.1038/nature11698"},
+  {"from": "TR-1280", "to": "TR-1660", "why": "Pulling a plough took a strong animal, such as an ox.", "source": "https://www.nature.com/articles/s41599-024-02837-5"},
+  {"from": "TR-1525", "to": "TR-3040", "why": "Chinese silk gave the trade routes their name and was one of their main goods.", "broad": true, "source": "https://ebsco.com/research-starters/history/silk-road-opens"},
+  {"from": "TR-1615", "to": "ENG-1540", "why": "The machine cleaned cotton, a plant people had spun since the Stone Age.", "broad": true, "source": "https://www.harappa.com/content/first-evidence-cotton-neolithic-mehrgarh-pakistan"},
+  {"from": "TR-1855", "to": "HIST-3520", "why": "The potato from the Andes had become the main food of poor families in Ireland.", "broad": true, "source": "https://www.smithsonianmag.com/history/how-the-potato-changed-the-world-108470605/?page=3"},
+  {"from": "TR-1825", "to": "TR-1990", "why": "Clerks rolled their seals over early clay tablets to confirm them.", "broad": true, "source": "https://www.metmuseum.org/art/collection/search/326721"},
+  {"from": "TR-1930", "to": "TR-2065", "why": "Written number signs made it possible to add up amounts on clay.", "source": "https://cdli.earth/articles/cdlj/2005-1"},
+  {"from": "TR-2095", "to": "TR-2200", "why": "Builders of the pyramids measured in royal cubits.", "source": "https://rap.udl.cat/export/sites/Arqueologia/ca/.galleries/Documents/RAP_35.7.pdf"},
+  {"from": "TR-1450", "to": "TR-2515", "why": "Rice fields and stored grain drew wild jungle birds close to people.", "source": "https://doi.org/10.1073/pnas.2121978119"},
+  {"from": "TR-2290", "to": "TR-3055", "why": "Caesar followed the Egyptian year of 365 days, based on the Sun.", "source": "https://www.history.com/this-day-in-history/january-1/new-years-day"},
+  {"from": "TR-3055", "to": "TR-3340", "why": "The new calendar corrected Caesar's rule for leap years.", "source": "https://ebsco.com/research-starters/history/gregorian-calendar"}
 ];
