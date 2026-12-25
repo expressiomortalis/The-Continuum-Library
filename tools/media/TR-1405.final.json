@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "African Wildcat (Felis lybica) (51659798835).jpg",
+   "w": 9999,
+   "caption": "African wildcat, the wild ancestor of house cats",
+   "credit": "Bernard Dupont, Wikimedia Commons, CC BY-SA 2.0",
+   "crop": [
+    0.3,
+    0.15,
+    1,
+    1
+   ]
+  },
+  {
+   "commons": "Early interactions between humans and cats.jpg",
+   "w": 9999,
+   "caption": "Where kinds of wildcat live. House cats come from the green group, F. silvestris lybica. Number 2 marks Cyprus",
+   "credit": "Fiona Marshall and Lorraine Hu, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CYPJzQppANo",
+   "title": "How we domesticated cats",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 492
+  }
+ ]
+}

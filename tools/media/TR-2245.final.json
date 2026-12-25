@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Egyptian - \"Malqata Kateriskos\" Vessel - Walters 4732.jpg",
+   "w": 9999,
+   "caption": "Glass vase from Egypt, about 1,000 years after the first beads. Walters Art Museum",
+   "credit": "Walters Art Museum, Wikimedia Commons, public domain",
+   "crop": [
+    0.2,
+    0.3,
+    0.78,
+    1
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "iBZb2bkn4KU",
+   "title": "How early glass vases were made",
+   "credit": "Getty Museum on YouTube",
+   "start": 0,
+   "end": 127
+  }
+ ]
+}
