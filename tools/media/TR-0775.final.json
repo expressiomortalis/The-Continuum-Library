@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "cord_Fig4.jpg",
+   "w": 9999,
+   "caption": "The string seen through an electron microscope. It is about 6 mm long",
+   "credit": "B. L. Hardy and others, 2020, Scientific Reports, CC BY 4.0",
+   "crop": [
+    0,
+    0,
+    0.59,
+    1
+   ],
+   "link": "https://doi.org/10.1038/s41598-020-61839-w"
+  },
+  {
+   "commons": "cord_Fig2.jpg",
+   "w": 9999,
+   "caption": "The stone tool it was stuck to. The small box marks the string",
+   "credit": "M.-H. Moncel, in Hardy and others, 2020, Scientific Reports, CC BY 4.0",
+   "link": "https://doi.org/10.1038/s41598-020-61839-w"
+  }
+ ],
+ "videos": []
+}
