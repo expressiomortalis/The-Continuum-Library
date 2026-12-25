@@ -1,0 +1,37 @@
+{
+ "images": [
+  {
+   "commons": "Faon aux oiseaux Mas-d'Azil ArtsEtPrehistoire.jpg",
+   "w": 4966,
+   "crop": [
+    0.2,
+    0,
+    0.95,
+    1
+   ],
+   "caption": "A spear-thrower from Mas-d'Azil cave, France, carved with a young animal and birds. It is some thousands of years younger than the first ones",
+   "credit": "Marie-Lan Nguyen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mammoth Spear Thrower.jpg",
+   "w": 1024,
+   "caption": "The end of another one, shaped like a mammoth. It is about 12,500 years old, from Montastruc, France",
+   "credit": "Sara Branch, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Poised to launch a dart from an atlatl.jpg",
+   "w": 2592,
+   "caption": "How it works: the stick makes the arm longer, so the spear flies faster",
+   "credit": "Richard Keatinge, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NHgUMUk3YwY",
+   "title": "How to throw a spear with a spear-thrower",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 79
+  }
+ ]
+}
