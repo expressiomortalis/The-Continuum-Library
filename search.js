@@ -407,13 +407,14 @@ function makeSearch(events, simplify) {
   }
 
   // ---- The search itself ----
-  // Gives { found: events, best first; fixed: the corrected text, if a word was misspelt; close: true if only part of the words fit }
+  // Gives { found: events, best first; direct: how many of them have the words themselves (they come first,
+  // the others only have related words); fixed: the corrected text, if a word was misspelt; close: true if only part of the words fit }
   return function search(text) {
     if (!entries) prepare();
     let words = wordsOf(text);
     const telling = words.filter((w) => !SMALL_WORDS.has(w));
     if (telling.length) words = telling;
-    if (!words.length) return { found: [], fixed: "", close: false, words };
+    if (!words.length) return { found: [], direct: 0, fixed: "", close: false };
 
     let fixed = false;
     words = words.map((word) => {
@@ -439,11 +440,12 @@ function makeSearch(events, simplify) {
     function look(notesToo, needed) {
       const scored = [];
       for (const it of entries) {
-        let score = 0, fitting = 0;
+        let score = 0, fitting = 0, direct = true;      // direct: found by the words themselves, not by related ones
         for (const { own, others, helps } of pieces) {
           let best = Infinity, sum = 0;
           for (const word of own) { const s = fits(word, it); if (s < 0) { sum = -1; break; } sum += s; }
           if (sum >= 0) best = sum / own.length;
+          else if (!helps) direct = false;
           for (const phrase of others) {
             if (best <= 4) break;
             const s = phraseFits(phrase, it, notesToo);
@@ -452,7 +454,7 @@ function makeSearch(events, simplify) {
           if (helps) score += best < Infinity ? best / 10 : 0.7;
           else if (best < Infinity) { score += best; fitting++; }
         }
-        if (fitting >= needed) scored.push({ e: it.e, score: score / fitting + (needy - fitting) * 20 });
+        if (fitting >= needed) scored.push({ e: it.e, direct, score: score / fitting + (needy - fitting) * 20 });
       }
       return scored;
     }
@@ -462,7 +464,7 @@ function makeSearch(events, simplify) {
       scored = look(false, Math.ceil(needy / 2));
       close = scored.length > 0;
     }
-    scored.sort((a, b) => a.score - b.score);            // equal scores stay in time order
-    return { found: scored.map((s) => s.e), fixed: fixed ? words.join(" ") : "", close, words };
+    scored.sort((a, b) => b.direct - a.direct || a.score - b.score);   // equal scores stay in time order
+    return { found: scored.map((s) => s.e), direct: scored.filter((s) => s.direct).length, fixed: fixed ? words.join(" ") : "", close };
   };
 }
