@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Pyrit 01.jpg",
+   "w": 6000,
+   "caption": "Pyrite, a mineral that throws sparks when struck with flint. Two small pieces were found by the old hearths at Barnham. This one is from elsewhere",
+   "credit": "Uoaei1, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Swanscombe occipital 01.jpg",
+   "w": 1818,
+   "caption": "A copy of the back of the Swanscombe skull, found in Kent, England. It is about as old as the Barnham fires, whose makers were probably early Neanderthals too",
+   "credit": "Gerbil, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BUokWM_nceo",
+   "title": "The find at Barnham in short",
+   "credit": "New Scientist on YouTube",
+   "start": 0,
+   "end": 96
+  },
+  {
+   "id": "_-ZuS0m1Oso",
+   "title": "How the fire at Barnham was discovered",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 973
+  }
+ ]
+}
