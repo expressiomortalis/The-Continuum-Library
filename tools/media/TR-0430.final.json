@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Production of points & spearheads from a flint stone core, Levallois technique, Mousterian Culture, Tabun Cave, 250,000-50,000 BP.jpg",
+   "w": 6000,
+   "crop": [
+    0.52,
+    0.3,
+    0.86,
+    0.79
+   ],
+   "caption": "A prepared core and a point struck from one, from Tabun Cave, Israel. Between 250,000 and 50,000 years old. Israel Museum",
+   "credit": "Gary Todd, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Lithic core Levalois MHNT PRE 2004.0.86.fond.jpg",
+   "w": 8632,
+   "caption": "A Levallois core seen from three sides",
+   "credit": "Didier Descouens, Muséum de Toulouse, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "59SXzl0uF7s",
+   "title": "Watch a Neanderthal-style flint tool being made",
+   "credit": "Natural History Museum on YouTube",
+   "start": 0,
+   "end": 87
+  },
+  {
+   "id": "tA91YHaNTpc",
+   "title": "The Levallois way of making tools, shown step by step",
+   "credit": "AncientCraftUK, Dr James Dilley, on YouTube",
+   "start": 0,
+   "end": 610
+  }
+ ]
+}
