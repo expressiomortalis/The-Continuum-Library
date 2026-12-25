@@ -1,0 +1,33 @@
+{
+ "images": [
+  {
+   "commons": "Ohalo g004b.jpg",
+   "w": 1772,
+   "caption": "A flint blade from Ohalo II (A). The shine on its edge, seen under a microscope (B), came from cutting cereals",
+   "credit": "A. Snir and others, PLOS One (2015), CC BY 4.0",
+   "link": "https://doi.org/10.1371/journal.pone.0131422"
+  },
+  {
+   "commons": "Ohalo g002.png",
+   "w": 1751,
+   "crop": [
+    0,
+    0.505,
+    1,
+    1
+   ],
+   "caption": "Wild barley growing today, one of the cereals that people gathered at Ohalo II",
+   "credit": "A. Snir and others, PLOS One (2015), CC BY 4.0",
+   "link": "https://doi.org/10.1371/journal.pone.0131422"
+  }
+ ],
+ "videos": [
+  {
+   "id": "S__vWinUSHo",
+   "title": "An archaeologist explains the dig at Ohalo II",
+   "credit": "University of Haifa on YouTube",
+   "start": 5,
+   "end": 358
+  }
+ ]
+}
