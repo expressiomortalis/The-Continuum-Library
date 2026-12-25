@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Andreas Cunaeus discovering the Leyden jar.png",
+   "w": 9999,
+   "caption": "A student in Leiden holds an early jar near an electric machine",
+   "credit": "Laplante, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HqAQLEq4hA8",
+   "title": "How a Leyden jar works",
+   "credit": "Tracing Back Science on YouTube",
+   "start": 0,
+   "end": 288
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Bunsen-Kirchhoff.jpg",
+   "w": 9999,
+   "caption": "Kirchhoff (left) and his colleague Robert Bunsen",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vuCJP_5KOlI",
+   "title": "Kirchhoff's rules",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 638
+  }
+ ]
+}

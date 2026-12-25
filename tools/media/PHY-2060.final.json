@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Boltzmann2 (signature cropped out).jpg",
+   "w": 9999,
+   "caption": "Ludwig Boltzmann in 1902",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WOEvvHbc240",
+   "title": "How moving molecules make a gas",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 549
+  }
+ ]
+}

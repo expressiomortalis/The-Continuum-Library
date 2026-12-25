@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Galileo Galilei, Discorsi e Dimostrazioni Matematiche Intorno a Due Nuove Scienze, 1638 (1400x1400).png",
+   "w": 9999,
+   "caption": "Title page of Galileo's book, 1638",
+   "credit": "Galileo Galilei, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "E43-CfukEgs",
+   "title": "Dropping a ball and feathers with no air",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 282
+  }
+ ]
+}

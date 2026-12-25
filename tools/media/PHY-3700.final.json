@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Meissner effect p1390048.jpg",
+   "w": 9999,
+   "caption": "A magnet floats above a high-temperature superconductor",
+   "credit": "Mai-Linh Doan, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zPqEEZa2Gis",
+   "title": "A superconductor floats along a twisted track",
+   "credit": "The Royal Institution on YouTube",
+   "start": 0,
+   "end": 450
+  }
+ ]
+}

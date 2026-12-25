@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Klaus von Klitzing 2015.jpg",
+   "w": 9999,
+   "caption": "Klaus von Klitzing in 2015",
+   "credit": "Pontifical Academy of Sciences, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SpZqmZPtj9I",
+   "title": "The quantum Hall effect",
+   "credit": "Institute for Quantum Computing on YouTube",
+   "start": 0,
+   "end": 444
+  }
+ ]
+}

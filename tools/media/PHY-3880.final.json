@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "View inside detector at the CMS cavern LHC CERN.jpg",
+   "w": 9999,
+   "caption": "Inside one of the giant detectors of the collider",
+   "credit": "Tighef, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bTHzB4h0po4",
+   "title": "How does the Large Hadron Collider work?",
+   "credit": "Science Channel on YouTube",
+   "start": 0,
+   "end": 145
+  }
+ ]
+}

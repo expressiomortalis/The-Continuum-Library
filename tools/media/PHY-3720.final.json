@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Blue light emitting diodes over a proto-board.jpg",
+   "w": 9999,
+   "caption": "Blue LEDs",
+   "credit": "Gussisaurio, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AF8d72mA41M",
+   "title": "Why the blue LED was almost impossible",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 2025
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Kreisförmiger Resonator mit Messingspirale von H. Herz.jpg",
+   "w": 9999,
+   "caption": "One of Hertz's receivers. Tiny sparks jumped across a gap in the ring",
+   "credit": "Deutsches Museum, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jWbwDTPju-M",
+   "title": "The photoelectric effect",
+   "credit": "Perimeter Institute on YouTube",
+   "start": 0,
+   "end": 331
+  }
+ ]
+}

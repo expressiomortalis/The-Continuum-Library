@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nuclear Fission Experimental Apparatus 1938 - Deutsches Museum - Munich.jpg",
+   "w": 9999,
+   "caption": "Instruments of the kind used in the discovery. Deutsches Museum, Munich",
+   "credit": "J Brew, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Hahn and Meitner in 1912.jpg",
+   "w": 9999,
+   "caption": "Otto Hahn and Lise Meitner in their laboratory, 1912",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "O2pyRDQgVjk",
+   "title": "The first time we split a heavy atom",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 401
+  }
+ ]
+}

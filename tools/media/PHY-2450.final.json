@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "CTRwilsonCloudChamberCavendishLab2013-08-29-17-09-40.jpg",
+   "w": 9999,
+   "caption": "Wilson's own cloud chamber. Cavendish Laboratory, Cambridge",
+   "credit": "Rolf Kickuth, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fWxfliNAI3U",
+   "title": "Building a cloud chamber",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 221
+  }
+ ]
+}

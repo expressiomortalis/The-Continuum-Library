@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "First Metre, Paris.jpg",
+   "w": 9999,
+   "caption": "A public metre set in a wall in Paris, so that people could check their rulers",
+   "credit": "Ken Eckert, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7bUVjJWA6Vw",
+   "title": "Why the metric system matters",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 308
+  }
+ ]
+}

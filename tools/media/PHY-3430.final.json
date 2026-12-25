@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Nobel Prize 24 2013 (cropped).jpg",
+   "w": 9999,
+   "caption": "Peter Higgs in 2013",
+   "credit": "Bengt Nyman, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "joTKd5j3mzk",
+   "title": "The Higgs field",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 199
+  }
+ ]
+}

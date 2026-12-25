@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Richard Feynman undated.png",
+   "w": 9999,
+   "caption": "Richard Feynman",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "X-FEU4mQWtE",
+   "title": "Quantum electrodynamics",
+   "credit": "ScienceClic English on YouTube",
+   "start": 0,
+   "end": 933
+  }
+ ]
+}

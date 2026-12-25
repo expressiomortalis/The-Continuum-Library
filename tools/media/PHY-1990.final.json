@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Rudolf Clausius 01.jpg",
+   "w": 9999,
+   "caption": "Rudolf Clausius",
+   "credit": "Theo Schafgans, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YM-uykVfq_E",
+   "title": "What is entropy?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 320
+  }
+ ]
+}

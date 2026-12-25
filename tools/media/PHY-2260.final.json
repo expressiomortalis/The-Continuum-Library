@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Max Planck (1858-1947).jpg",
+   "w": 9999,
+   "caption": "Max Planck, about 1930",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tQSbms5MDvY",
+   "title": "Planck and the origin of quantum mechanics",
+   "credit": "PBS Space Time on YouTube",
+   "start": 0,
+   "end": 916
+  }
+ ]
+}

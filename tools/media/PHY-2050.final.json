@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "James-Clerk-Maxwell-1831-1879.jpg",
+   "w": 9999,
+   "caption": "James Clerk Maxwell",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "b2cVLHozb9k",
+   "title": "The life and work of Maxwell",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 303
+  }
+ ]
+}

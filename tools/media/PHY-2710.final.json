@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Solvay conference 1927.jpg",
+   "w": 9999,
+   "caption": "Many founders of quantum physics met in Brussels in 1927. De Broglie sits in the middle row",
+   "credit": "Benjamin Couprie, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Hk3fgjHNQ2Q",
+   "title": "Particles and waves",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 292
+  }
+ ]
+}

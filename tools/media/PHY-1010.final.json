@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Archimedes lever (Small).jpg",
+   "w": 9999,
+   "caption": "A joke about the lever: with a long enough one, Archimedes could move the Earth. Engraving, 1824",
+   "credit": "Mechanics Magazine, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YlYEi0PgG1g",
+   "title": "The mighty mathematics of the lever",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 286
+  }
+ ]
+}

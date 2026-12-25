@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Horn Antenna-in Holmdel, New Jersey - restoration1.jpg",
+   "w": 9999,
+   "caption": "The horn-shaped antenna that picked up the afterglow",
+   "credit": "NASA, restored by Bammesk, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cosmic Microwave Background (CMB).jpeg",
+   "w": 9999,
+   "caption": "A modern map of the afterglow over the whole sky",
+   "credit": "ESA and the Planck Collaboration, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2bnL_ztPo6s",
+   "title": "Robert Wilson on hearing the Big Bang",
+   "credit": "World Science Festival on YouTube",
+   "start": 0,
+   "end": 206
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Induction experiment.png",
+   "w": 9999,
+   "caption": "Faraday's experiment: moving the small coil makes a current in the large one",
+   "credit": "J. Lambert, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "M Faraday Th Phillips oil 1842.jpg",
+   "w": 9999,
+   "caption": "Michael Faraday in 1842",
+   "credit": "Thomas Phillips, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lvB9hZf0hRU",
+   "title": "Faraday's experiments",
+   "credit": "The Royal Institution on YouTube",
+   "start": 0,
+   "end": 451
+  }
+ ]
+}

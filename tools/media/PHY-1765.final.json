@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Sturgeon electromagnet.png",
+   "w": 9999,
+   "caption": "Sturgeon's electromagnet: a bent iron bar with wire around it",
+   "credit": "William Sturgeon, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cxELqN7wjS0",
+   "title": "How does an electromagnet work?",
+   "credit": "Science Buddies on YouTube",
+   "start": 0,
+   "end": 176
+  }
+ ]
+}

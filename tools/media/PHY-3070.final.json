@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Erwin Schrodinger at U Vienna.JPG",
+   "w": 9999,
+   "caption": "Bust of Schrödinger with his equation. University of Vienna",
+   "credit": "Daderot, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UjaAxUO6-Uw",
+   "title": "Schrödinger's cat",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 278
+  }
+ ]
+}

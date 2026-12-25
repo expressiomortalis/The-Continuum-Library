@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Sadi Carnot.jpeg",
+   "w": 9999,
+   "caption": "Sadi Carnot at the age of 17",
+   "credit": "Louis-Léopold Boilly, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2B81W6nNds0",
+   "title": "Why we cannot build a perfect engine",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 775
+  }
+ ]
+}

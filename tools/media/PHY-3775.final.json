@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Anton Zeilinger, 2019 (49085194786) (cropped).jpg",
+   "w": 9999,
+   "caption": "Anton Zeilinger in 2019",
+   "credit": "CEU / Daniel Vegel, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rqmIVeheTVU",
+   "title": "Quantum entanglement explained",
+   "credit": "Perimeter Institute on YouTube",
+   "start": 0,
+   "end": 293
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Candidate Higgs Events in ATLAS and CMS.png",
+   "w": 9999,
+   "caption": "Two collisions in which a Higgs boson may have been made",
+   "credit": "CERN for the ATLAS and CMS Collaborations, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IElHgJG5Fe4",
+   "title": "The basics of the Higgs boson",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 390
+  },
+  {
+   "id": "m-dNqCbRc_Y",
+   "title": "The day of the announcement",
+   "credit": "CERN on YouTube",
+   "start": 0,
+   "end": 70
+  }
+ ]
+}

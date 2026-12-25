@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Newton's Principia title page.png",
+   "w": 9999,
+   "caption": "Title page of the first edition, 1687",
+   "credit": "The original uploader was Zhaladshar at English Wikisource ., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Portrait of Sir Isaac Newton, 1689.jpg",
+   "w": 9999,
+   "caption": "Isaac Newton in 1689",
+   "credit": "Godfrey Kneller, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JGO_zDWmkvk",
+   "title": "Newton's three laws, with a bicycle",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 213
+  }
+ ]
+}

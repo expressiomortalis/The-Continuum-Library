@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Trinity shot color.jpg",
+   "w": 9999,
+   "caption": "The first test, on 16 July 1945. This is one of very few colour photographs",
+   "credit": "Jack W. Aeby, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_7fKlk441dQ",
+   "title": "The Trinity test",
+   "credit": "AtomicHeritage on YouTube",
+   "start": 0,
+   "end": 121
+  }
+ ]
+}

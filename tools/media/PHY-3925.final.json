@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "IceCube Neutrino Observatory in 2023 02.jpg",
+   "w": 9999,
+   "caption": "The IceCube laboratory at the South Pole. The detector lies deep in the ice below",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Francis Halzen in 2026 2 (cropped).jpg",
+   "w": 9999,
+   "caption": "Francis Halzen in 2026",
+   "credit": "Marlene Landu, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cd95cLvIEV4",
+   "title": "The IceCube observatory explained",
+   "credit": "Stockholm University on YouTube",
+   "start": 0,
+   "end": 227
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Georg Simon Ohm (1789-1854).jpg",
+   "w": 9999,
+   "caption": "Georg Simon Ohm",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FuIn1L3qeqI",
+   "title": "Ohm's law",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 738
+  }
+ ]
+}

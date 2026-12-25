@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg",
+   "w": 9999,
+   "caption": "X-ray of the hand of Röntgen's wife with her ring, December 1895",
+   "credit": "Wilhelm Röntgen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Wilhelm Conrad Röntgen (1888-1900), 88374 p.jpg",
+   "w": 9999,
+   "caption": "Wilhelm Röntgen",
+   "credit": "Erwin Hanfstaengl, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gsV7SJDDCY4",
+   "title": "How X-rays see through your skin",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 282
+  }
+ ]
+}

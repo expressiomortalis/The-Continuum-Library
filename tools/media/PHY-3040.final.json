@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "PositronDiscovery.jpg",
+   "w": 9999,
+   "caption": "Anderson's photograph. The curved line is the track of a positron",
+   "credit": "Carl D. Anderson, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Carl David Anderson.jpg",
+   "w": 9999,
+   "caption": "Carl Anderson",
+   "credit": "Smithsonian Institution, Wikimedia Commons, No restrictions"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Y-W-w8yNiKU",
+   "title": "Why does antimatter exist?",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 2123
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Bose Einstein condensate.png",
+   "w": 9999,
+   "caption": "Cooling rubidium atoms: at the end most of them share the same lowest state (the tall peak)",
+   "credit": "NIST/JILA/CU-Boulder, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "W6aL9YyRx1A",
+   "title": "What is the coldest thing in the world?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 266
+  }
+ ]
+}

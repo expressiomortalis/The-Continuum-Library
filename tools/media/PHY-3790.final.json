@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "G299-Remnants-SuperNova-Type1a-20150218.jpg",
+   "w": 9999,
+   "caption": "What is left of an exploded star. Such stars were used to measure distances",
+   "credit": "NASA/CXC/U.Texas, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Saul Perlmutter 375e309 by Christopher Michel 8202024 01.jpg",
+   "w": 9999,
+   "caption": "Saul Perlmutter in 2024",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nnWrUBqiGBc",
+   "title": "Dark energy explained",
+   "credit": "Perimeter Institute on YouTube",
+   "start": 0,
+   "end": 391
+  }
+ ]
+}

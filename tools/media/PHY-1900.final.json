@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Helmholtz 1848.jpg",
+   "w": 9999,
+   "caption": "Hermann von Helmholtz in 1848",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dmcevC55K3s",
+   "title": "Where does energy come from?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 232
+  }
+ ]
+}
