@@ -1538,6 +1538,24 @@
       return box;
     }
 
+    // Videos start without captions, even for visitors whose YouTube usually shows them.
+    // YouTube has no setting for this, so we switch them off in the first seconds.
+    // After that the CC button on the video works as always.
+    function startWithoutCaptions(yt) {
+      let since = 0;                                 // when the video first started playing
+      const off = () => {
+        try { yt.setOption?.("captions", "track", {}); yt.unloadModule?.("captions"); } catch { /* no captions here */ }
+      };
+      yt.addEventListener("onStateChange", (event) => {
+        if (event.data !== 1 || since) return;
+        since = performance.now();
+        off();
+      });
+      yt.addEventListener("onApiChange", () => {     // YouTube has just loaded the captions
+        if (!since || performance.now() - since < 3000) off();
+      });
+    }
+
     // A video: a still with a play button. Nothing plays until the visitor presses it.
     function film(video) {
       const box = make("figure", "film");
@@ -1553,8 +1571,10 @@
         frame.allowFullscreen = true;
         frame.title = video.title;
         frame.referrerPolicy = "strict-origin-when-cross-origin";
-        frame.src = "https://www.youtube-nocookie.com/embed/" + video.id + "?autoplay=1&enablejsapi=1&playsinline=1&rel=0&start=" + video.start + "&end=" + video.end;
+        frame.src = "https://www.youtube-nocookie.com/embed/" + video.id + "?autoplay=1&enablejsapi=1&playsinline=1&rel=0&start=" + video.start + "&end=" + video.end
+          + (location.origin.startsWith("http") ? "&origin=" + encodeURIComponent(location.origin) : "");
         play.replaceWith(frame);
+        if (window.YT?.Player) startWithoutCaptions(new YT.Player(frame));
         frame.dispatchEvent(new Event("filmstart", { bubbles: true }));
       });
       const minutes = Math.max(1, Math.round((video.end - video.start) / 60));
@@ -1890,6 +1910,7 @@
             else if (!videoOnScreen()) ytPlayer.pauseVideo();                   // it started too late
           },
         } });
+        startWithoutCaptions(ytPlayer);
       };
       const api = document.createElement("script");
       api.src = "https://www.youtube.com/iframe_api";
