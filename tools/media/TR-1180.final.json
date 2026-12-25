@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Excavated stone enclosure with T-shaped pillars, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024.jpg",
+   "w": 3888,
+   "caption": "One of the stone rings at Göbekli Tepe, with T-shaped pillars",
+   "credit": "Middle East Minorities, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Göbekli Tepe Pilar Arm and Fox.JPG",
+   "w": 1944,
+   "caption": "A pillar with a fox carved on its side. The wooden frame holds it up",
+   "credit": "Guérin Nicolas, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "n-phVB-EmR8",
+   "title": "Is this the oldest temple in the world?",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 182
+  },
+  {
+   "id": "heV7CebZKw8",
+   "title": "How Göbekli Tepe may have been built",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 116
+  }
+ ]
+}
