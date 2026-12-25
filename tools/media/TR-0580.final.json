@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Zungenbein Homo neanderthalensis Kebara a.jpg",
+   "w": 3000,
+   "caption": "A copy of a Neanderthal hyoid, the small throat bone that helps us speak. It is about 60,000 years old, from Kebara Cave, Israel, and looks much like ours",
+   "credit": "Thilo Parg, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Male-Homo-sapiens-and-Pan-troglodytes-hyoid-bones.jpg",
+   "w": 700,
+   "caption": "The hyoid bone of a modern human (A) and of a chimpanzee (B)",
+   "credit": "R. D’Anastasio and others, PLOS One (2013), CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4Nbgj7Rsbkc",
+   "title": "Why scientists think humans started speaking",
+   "credit": "BBC World Service on YouTube",
+   "start": 0,
+   "end": 318
+  },
+  {
+   "id": "eCW0zyDGuXc",
+   "title": "When we first talked",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 720
+  }
+ ]
+}
