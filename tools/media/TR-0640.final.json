@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Blombos ret1.jpg",
+   "w": 750,
+   "caption": "Pieces of ochre from Blombos Cave, each seen from several sides. People here also used some of them to sharpen stone tools",
+   "credit": "E. L. Velázquez and others, Science Advances (2025), CC BY 4.0",
+   "link": "https://doi.org/10.1126/sciadv.ads2797"
+  },
+  {
+   "commons": "Blombos.jpg",
+   "w": 800,
+   "caption": "Blombos Cave in South Africa, where the paint-making tools were found",
+   "credit": "Vincent Mourre / Inrap, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "z3MjKL0doqc",
+   "title": "A 100,000 year old ochre workshop at Blombos Cave",
+   "credit": "SABC on YouTube",
+   "start": 0,
+   "end": 207
+  }
+ ]
+}
