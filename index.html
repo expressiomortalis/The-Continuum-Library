@@ -1969,6 +1969,50 @@
     // ============ SPACE BAR ============
     // Video playing: pause it. Video on screen: play it. Otherwise: move towards the present
     // (up the trunk, or further along a branch). Shift + space goes the other way.
+    // A short press moves almost a whole screen. Holding the bar moves slowly and evenly, at a pace
+    // to read by: it sets off gently, and glides to a stop when the bar is let go.
+    const HOLD_AFTER = 200;                          // milliseconds: a shorter press is a short press
+    const TRUNK_PACE = 260, BRANCH_PACE = 180;       // pixels a second: a bit over a second for each event
+    let pressed = null;                              // a press that may still become a hold
+    let hold = null;                                 // the slow movement, while it lasts
+    function jump(way) {
+      if (active) {
+        const target = x + way * root.clientWidth * 0.8;
+        glideTo(target < homeX() - 5 && x <= homeX() + 5 ? 0 : Math.max(homeX(), target), 500);
+      } else window.scrollBy({ top: -way * window.innerHeight * 0.85, behavior: noMotion ? "auto" : "smooth" });
+    }
+    function startHold(way) {
+      cancelAnimationFrame(glide);
+      const mine = hold = { way, letGo: false };
+      let speed = 0, last = performance.now(), at = active ? x : window.scrollY;
+      requestAnimationFrame(function frame(now) {
+        if (hold !== mine) return;
+        if (card.open || webView.open) { hold = null; return; }
+        const passed = Math.min(50, Math.max(0, now - last));
+        last = now;
+        const goal = mine.letGo ? 0 : active ? BRANCH_PACE : TRUNK_PACE;
+        speed += (goal - speed) * (1 - Math.exp(-passed / (mine.letGo ? 110 : 200)));
+        if (mine.letGo && speed < 6) { hold = null; return; }
+        const step = mine.way * speed * passed / 1000;
+        if (active) moveTo(Math.max(homeX(), x + step));
+        else {
+          if (Math.abs(window.scrollY - at) > 2) at = window.scrollY;        // the wheel moved the page too
+          at = Math.max(0, Math.min(root.scrollHeight - window.innerHeight, at - step));
+          window.scrollTo({ top: at, behavior: "instant" });
+        }
+        requestAnimationFrame(frame);
+      });
+    }
+    function letSpaceGo(asJump) {
+      if (pressed) {
+        clearTimeout(pressed.timer);
+        if (asJump) jump(pressed.way);
+        pressed = null;
+      }
+      if (hold) hold.letGo = true;
+    }
+    document.addEventListener("keyup", (event) => { if (event.key === " ") letSpaceGo(true); });
+    window.addEventListener("blur", () => letSpaceGo(false));
     let usingTab = false;         // is the visitor moving between buttons with the Tab key?
     document.addEventListener("pointerdown", () => { usingTab = false; }, true);
     document.addEventListener("keydown", (event) => {
@@ -1990,11 +2034,11 @@
         if (playing) ytPlayer.pauseVideo(); else ytPlayer.playVideo();
         return;
       }
+      if (event.repeat) return;                                              // held down: startHold does the moving
       const way = event.shiftKey ? -1 : 1;
-      if (active) {
-        const target = x + way * root.clientWidth * 0.8;
-        glideTo(target < homeX() - 5 && x <= homeX() + 5 ? 0 : Math.max(homeX(), target), 500);
-      } else window.scrollBy({ top: -way * window.innerHeight * 0.85, behavior: noMotion ? "auto" : "smooth" });
+      hold = null;
+      if (pressed) clearTimeout(pressed.timer);
+      pressed = { way, timer: setTimeout(() => { pressed = null; startHold(way); }, HOLD_AFTER) };
     });
     // ============ PLAY/PAUSE KEY ============
     // The play/pause key of the keyboard (or of headphones) works for the video and for the whole web.
