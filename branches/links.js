@@ -2189,5 +2189,6 @@ LIBRARY["links"] = [
   {"from": "PHY-2090", "to": "PHY-3590", "why": "Klitzing found that the Hall effect goes up in exact steps.", "source": "https://www.nobelprize.org/prizes/physics/1985/klitzing/facts/"},
   {"from": "PHY-3370", "to": "PHY-3710", "why": "The tweezers hold things with a sharp laser beam.", "source": "https://www.nobelprize.org/prizes/physics/2018/ashkin/facts/"},
   {"from": "PHY-1525", "to": "PHY-3980", "why": "The kilogram, first set by the metric system, got a new definition.", "broad": true, "source": "https://www.nist.gov/si-redefinition"},
-  {"from": "PHY-1765", "to": "COMP-1270", "why": "An electromagnet at the far end of the wire moved the marker that wrote the message.", "source": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/morse-telegraph-1844/"}
+  {"from": "PHY-1765", "to": "COMP-1270", "why": "An electromagnet at the far end of the wire moved the marker that wrote the message.", "source": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/morse-telegraph-1844/"},
+  {"from": "PHY-3280", "to": "PHY-3925", "why": "The detector looks for the same ghostly particles, but from far away in space.", "broad": true, "source": "https://icecube.wisc.edu/science/"}
 ];
