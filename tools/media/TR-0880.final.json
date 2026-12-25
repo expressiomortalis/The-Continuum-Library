@@ -10,7 +10,13 @@
    "commons": "The manufacture of Magdalenian bone needles. Wellcome M0011152.jpg",
    "w": 3697,
    "caption": "How such needles were made: splinters were cut from a bone, then smoothed and pierced",
-   "credit": "Wellcome Images, CC BY 4.0"
+   "credit": "Wellcome Images, CC BY 4.0",
+   "crop": [
+    0,
+    0,
+    1,
+    0.44
+   ]
   },
   {
    "commons": "Map of Upper Paleolithic eyed needles.tif",
