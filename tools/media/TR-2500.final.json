@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "P1050763 Louvre code Hammurabi face rwk.JPG",
+   "w": 9999,
+   "caption": "The stone pillar with the laws of Hammurabi, more than two metres tall. Louvre",
+   "credit": "Mbzt, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Code of Hammurabi-Sb 8-IMG 7753-gradient.jpg",
+   "w": 9999,
+   "caption": "At the top, Hammurabi stands before Shamash, the god of the sun and of justice",
+   "credit": "Rama, Wikimedia Commons, CC BY-SA 3.0 fr",
+   "crop": [
+    0.35,
+    0.05,
+    0.65,
+    0.33
+   ]
+  }
+ ],
+ "videos": []
+}

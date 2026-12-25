@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Great bath view Mohenjodaro.JPG",
+   "w": 9999,
+   "caption": "The Great Bath at Mohenjo-daro, a pool of tightly fitted bricks",
+   "credit": "Saqib Qayyum, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Drainage System - Archaeological Museum, Harappa.jpg",
+   "w": 9999,
+   "caption": "A drain running through the ruins of Harappa",
+   "credit": "Haseeb Ur Rehman malik, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Monejodaro well - panoramio.jpg",
+   "w": 9999,
+   "caption": "A brick well at Mohenjo-daro",
+   "credit": "Najamuddin Shahwani, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QUng-iHhSzU",
+   "title": "Mohenjo-daro in three minutes",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 195
+  }
+ ]
+}

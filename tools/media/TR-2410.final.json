@@ -1,0 +1,17 @@
+{
+ "images": [
+  {
+   "commons": "YBC-7289-OBV-labeled.jpg",
+   "w": 9999,
+   "caption": "A Babylonian tablet with its numbers marked. 1, 24, 51, 10 in base 60 is the square root of 2, almost exact",
+   "credit": "Yale Peabody Museum and Theodor Langhorne Franklin, Wikimedia Commons, CC0",
+   "crop": [
+    0.3,
+    0.02,
+    1,
+    0.98
+   ]
+  }
+ ],
+ "videos": []
+}

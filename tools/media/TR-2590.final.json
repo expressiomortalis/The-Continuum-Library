@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "Shadow Clock MET DP-12500-011.jpg",
+   "w": 9999,
+   "caption": "A small marble shadow clock from Thebes, Egypt, made much later (306–30 BCE). The Met",
+   "credit": "The Metropolitan Museum of Art, Wikimedia Commons, CC0",
+   "crop": [
+    0.1,
+    0.1,
+    0.85,
+    0.9
+   ]
+  },
+  {
+   "commons": "Intérieur-clepsydre-borchardt.jpg",
+   "w": 9999,
+   "caption": "Drawing of the inside of a water clock from Karnak, Egypt. The rows of dots mark the hours for each month",
+   "credit": "Ludwig Borchardt, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": []
+}

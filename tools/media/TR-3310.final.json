@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Printer in 1568-ce.png",
+   "w": 9999,
+   "caption": "A print shop in 1568. One man inks the letters, the other takes off a printed sheet",
+   "credit": "Jost Amman, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Gutenberg Bible, on display at the Library of Congress.jpg",
+   "w": 9999,
+   "caption": "A Gutenberg Bible, one of the first big books printed with metal type. Library of Congress",
+   "credit": "Digicana, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "D7OK3FOM5gU",
+   "title": "How Gutenberg's press works",
+   "credit": "Tennessee Bible Museum on YouTube",
+   "start": 0,
+   "end": 323
+  }
+ ]
+}

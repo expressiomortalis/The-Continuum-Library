@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Summer Solstice Sunrise over Stonehenge 2005.jpg",
+   "w": 9999,
+   "caption": "Sunrise at Stonehenge on the longest day of the year",
+   "credit": "Andrew Dunn, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Stonehenge from the air - Philip Henry Sharpe (Royal Engineers) - 1906.jpg",
+   "w": 9999,
+   "caption": "Stonehenge from a balloon in 1906",
+   "credit": "Philip Henry Sharpe, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iy0CfYd1hWg",
+   "title": "How Stonehenge was built, in drawings",
+   "credit": "English Heritage on YouTube",
+   "start": 0,
+   "end": 105
+  },
+  {
+   "id": "Fx-KrvuiafE",
+   "title": "Stonehenge and the sky",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 390
+  }
+ ]
+}

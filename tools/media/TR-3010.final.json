@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Eratosthenes.png",
+   "w": 9999,
+   "caption": "The idea in one picture: at noon a pole in Syene has no shadow, but a pole in Alexandria has one",
+   "credit": "Lookang, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ONJ5QlWIrF8",
+   "title": "How to measure the Earth with shadows",
+   "credit": "Smithsonian National Air and Space Museum on YouTube",
+   "start": 0,
+   "end": 258
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Zhang Qian.jpg",
+   "w": 9999,
+   "caption": "Zhang Qian (kneeling, left) leaves the emperor for the west. A cave painting at Mogao, China, made about 700 years later",
+   "credit": "Unknown painter, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Silk Road banner.JPG",
+   "w": 9999,
+   "caption": "A map of the main routes, from China on the right to the Mediterranean on the left",
+   "credit": "Kelvin Case, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vn3e37VWc0k",
+   "title": "How the Silk Road joined the ancient world",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 320
+  }
+ ]
+}

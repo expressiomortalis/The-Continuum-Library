@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Disk of Enheduanna (2).jpg",
+   "w": 9999,
+   "caption": "A stone disk from Ur, about 4,300 years old. The tall figure with the hat is Enheduanna",
+   "credit": "Mefman00, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9_4UVlubKxk",
+   "title": "Enheduanna and the women of Mesopotamia",
+   "credit": "The Morgan Library & Museum on YouTube",
+   "start": 0,
+   "end": 264
+  },
+  {
+   "id": "XhNw1BhV6sw",
+   "title": "The princess who was sent away",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 296
+  }
+ ]
+}
