@@ -1,17 +1,32 @@
 {
  "images": [
   {
-   "commons": "Ishango Bone.jpg",
-   "w": 1200,
-   "caption": "x",
-   "credit": "x"
+   "commons": "Ishango bone.jpg",
+   "w": 1800,
+   "crop": [
+    0.33,
+    0.03,
+    0.63,
+    0.55
+   ],
+   "caption": "The Ishango bone. Rows of short cuts, set in groups, run along it",
+   "credit": "JhowieNitnek, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "commons": "IshangoAllColumns.svg",
    "w": 1300,
-   "caption": "x",
-   "credit": "x"
+   "back": "#f4efe4",
+   "caption": "A drawing of the cuts, row by row",
+   "credit": "Crickxson, Wikimedia Commons, CC BY-SA 4.0"
   }
  ],
- "videos": []
+ "videos": [
+  {
+   "id": "cZH0YnFpjwU",
+   "title": "A brief history of writing numbers, from simple marks to our digits",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 308
+  }
+ ]
 }
