@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "At Nairobi National Museum 2025 091.jpg",
+   "w": 6048,
+   "caption": "A Homo erectus skull from Kenya, known as KNM-ER 3733, on show in Nairobi. It is older than the Wonderwerk fires, but people of this kind probably used the cave",
+   "credit": "Mike Peel, Wikimedia Commons, CC BY-SA 4.0",
+   "crop": [
+    0.0,
+    0.31,
+    1.0,
+    0.79
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "8TZJZ2anztU",
+   "title": "Inside Wonderwerk Cave, where the old ash was found",
+   "credit": "SABC News on YouTube",
+   "start": 0,
+   "end": 124
+  },
+  {
+   "id": "lGH4MK9O2J0",
+   "title": "When did our ancestors tame fire?",
+   "credit": "PBS Eons on YouTube",
+   "start": 24,
+   "end": 729
+  }
+ ]
+}
