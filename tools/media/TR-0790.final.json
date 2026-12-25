@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ishango bone.jpg",
+   "w": 1800,
+   "caption": "The Ishango bone from Central Africa. It is younger than the Lebombo bone, about 20,000 years old, and its groups of notches may also be a count",
+   "credit": "JhowieNitnek, Wikimedia Commons, CC BY-SA 4.0",
+   "crop": [
+    0.12,
+    0.03,
+    0.86,
+    0.6
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "0rxAYSXJ41Y",
+   "title": "Much later, notched sticks were still used to keep accounts",
+   "credit": "The National Archives UK on YouTube",
+   "start": 0,
+   "end": 346
+  }
+ ]
+}

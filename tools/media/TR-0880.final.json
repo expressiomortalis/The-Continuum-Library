@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Aiguille os 246.1 Global.jpg",
+   "w": 8000,
+   "caption": "A bone needle from a cave in France, seen from several sides. It is 59 mm long and much younger than the first ones from Siberia",
+   "credit": "Didier Descouens, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "The manufacture of Magdalenian bone needles. Wellcome M0011152.jpg",
+   "w": 3697,
+   "caption": "How such needles were made: splinters were cut from a bone, then smoothed and pierced",
+   "credit": "Wellcome Images, CC BY 4.0"
+  },
+  {
+   "commons": "Map of Upper Paleolithic eyed needles.tif",
+   "w": 1771,
+   "caption": "Places in Asia where needles 45,000 to 25,000 years old were found",
+   "credit": "C. Sommer and A. W. Kandel (ROCEEH), CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "O37-lm0nm28",
+   "title": "How to make a Stone Age bone needle",
+   "credit": "EXARC on YouTube",
+   "start": 0,
+   "end": 265
+  }
+ ]
+}
