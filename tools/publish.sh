@@ -2,8 +2,8 @@
 # publish.sh "message": stamp the script files with their version, commit, push, wait until live
 cd /home/claude/site || exit 1
 git fetch -q; [ "$(git rev-list HEAD..origin/main --count)" = 0 ] || git pull -q --rebase --autostash || { echo "another chat changed the same lines: look first"; exit 1; }
-for f in web.js sound.js branches/links.js branches/*/events.js; do node --check "$f" || exit 1; done
-for f in web.js sound.js branches/links.js branches/*/events.js; do
+for f in web.js sound.js search.js branches/links.js branches/*/events.js; do node --check "$f" || exit 1; done
+for f in web.js sound.js search.js branches/links.js branches/*/events.js; do
   v=$(sha1sum "$f" | cut -c1-8)
   sed -i -E "s#(<script src=\"$f)(\?v=[0-9a-f]+)?\"#\1?v=$v\"#" index.html
 done
