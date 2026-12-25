@@ -1,0 +1,287 @@
+I|PHY-0970|Amber Bernstein many stones.jpg|Amber stones. Amber is hard, old tree resin
+V|PHY-0970|yc2-363MIQs|The science of static electricity|TED-Ed|3:39
+I|PHY-1000|Domenico-Fetti Archimedes 1620.jpg|Archimedes, as a painter imagined him in 1620
+V|PHY-1000|0v86Yk14rf8|The real story behind Archimedes' Eureka!|TED-Ed|4:42
+I|PHY-1010|Archimedes lever (Small).jpg|A joke about the lever: with a long enough one, Archimedes could move the Earth. Engraving, 1824
+V|PHY-1010|YlYEi0PgG1g|The mighty mathematics of the lever|TED-Ed|4:46
+I|PHY-1030|Ibn Sahl manuscript.jpg|Page from Ibn Sahl's book, with his drawing of bent light at the top
+I|PHY-1060|Oresme.jpg|Nicole Oresme in his study, from one of his own books
+I|PHY-1060|Nicolas d'Oresme – De latitudinibus formarum, 1486 – BEIC 164981.jpg|Early graphs in a printed copy of his work, 1486
+I|PHY-1090|Copernican heliocentrism diagram-2.jpg|The Sun at the centre, drawn in the book by Copernicus
+V|PHY-1090|khIzr6610cQ|How we learned that Earth goes around the Sun|SciShow Space|4:40
+I|PHY-1120|Gilbert De Magnete Illo044.jpg|Drawing from Gilbert's book on magnets, 1600
+I|PHY-1120|William Gilbert 45626i.jpg|William Gilbert
+I|PHY-1150|Kepler astronomia nova.jpg|Kepler's drawing of the path of Mars, from his book of 1609
+I|PHY-1150|JKepler.jpg|Johannes Kepler
+V|PHY-1150|wjOOrr2uPuU|Orbits and Kepler's laws|NASA Solar System|6:55
+I|PHY-1180|Medicean Stars.png|Galileo's notes on Jupiter and its moons, night by night, 1610
+V|PHY-1180|HaFaf7vbgpE|Jupiter's moons|CrashCourse|10:30
+I|PHY-1210|Harmonices Mundi 0001-lg.jpg|First page of Kepler's book Harmonices Mundi, 1619
+I|PHY-1240|Light dispersion of a mercury-vapor lamp with a flint glass prism IPNr°0125.jpg|Light bends when it enters and leaves glass, here a prism
+V|PHY-1240|y55tzg_jW9I|How Snell's law works|Khan Academy|14:24
+I|PHY-1270|Galileo Galilei, Discorsi e Dimostrazioni Matematiche Intorno a Due Nuove Scienze, 1638 (1400x1400).png|Title page of Galileo's book, 1638
+V|PHY-1270|E43-CfukEgs|Dropping a ball and feathers with no air|BBC|4:42
+I|PHY-1300|The discovery of the barometer; Torricelli experimenting in Wellcome V0018147.jpg|Torricelli with his tube of mercury, drawn much later
+V|PHY-1300|EkDhlzA-lwI|The history of the barometer|TED-Ed|4:46
+I|PHY-1310|Magdeburg.jpg|Horses try to pull the empty bowls apart. Drawing by Gaspar Schott, 1672
+I|PHY-1310|Magdeburg hemispheres at the Rijksmuseum Boerhaave.jpg|A pair of Magdeburg hemispheres. Rijksmuseum Boerhaave, Leiden
+V|PHY-1310|9iRkPiaFmVs|The Magdeburg bowls in action|Royal Society of Chemistry|1:30
+I|PHY-1330|Light through prism.jpg|White light goes into a prism and comes out as colours
+I|PHY-1330|Opticks.jpg|Newton's later book on light, 1704
+V|PHY-1330|fkA-MIFflZM|Newton and the origins of colour|Cambridge University Library|11:44
+I|PHY-1360|Ole Rømer at work.jpg|Ole Rømer at his telescope
+I|PHY-1360|Illustration from 1676 article on Ole Rømer's measurement of the speed of light.jpg|Drawing from the report of 1676, with Jupiter and its moon Io
+I|PHY-1365|Balancier avec ressort spiral.png|Balance wheel of a watch with its spiral spring, the kind of part Hooke worked on
+V|PHY-1365|ZzwuHS9ldbY|Springs and Hooke's law|Khan Academy|10:06
+I|PHY-1390|Newton's Principia title page.png|Title page of the first edition, 1687
+I|PHY-1390|Portrait of Sir Isaac Newton, 1689.jpg|Isaac Newton in 1689
+V|PHY-1390|JGO_zDWmkvk|Newton's three laws, with a bicycle|TED-Ed|3:33
+I|PHY-1420|Caspar Netscher - Christiaan Huygens, the astronomer, 1671.jpg|Christiaan Huygens in 1671
+I|PHY-1450|Hydrodynamica-2.jpg|Bernoulli's book Hydrodynamica, 1738
+I|PHY-1450|Porträt des Daniel Bernoulli - edit1.jpg|Daniel Bernoulli
+V|PHY-1450|3b9xCC_vaZQ|Bernoulli's principle and flight|Smithsonian National Air and Space Museum|2:13
+I|PHY-1460|Headshot of Anders Celsius.jpg|Anders Celsius
+I|PHY-1460|Melting ice thermometer.jpg|Melting ice stays at 0 degrees on today's scale
+V|PHY-1460|rjht4oAByCI|Celsius made his thermometer upside down|Veritasium|8:12
+I|PHY-1465|Andreas Cunaeus discovering the Leyden jar.png|A student in Leiden holds an early jar near an electric machine
+V|PHY-1465|HqAQLEq4hA8|How a Leyden jar works|Tracing Back Science|4:48
+I|PHY-1480|Benjamin West, English (born America) - Benjamin Franklin Drawing Electricity from the Sky - Google Art Project.jpg|Franklin and his kite, in a painting made about 60 years later. In fact he worked in a shed
+V|PHY-1480|f0oc4gUCOQI|The true story of Franklin and his kite|Be Smart|9:26
+I|PHY-1490|Joseph Black b1728.jpg|Joseph Black
+V|PHY-1490|zf-E9mgPnCc|Latent heat shown in an experiment|Mr. White Science|5:26
+I|PHY-1510|Balance de Charles Augustin de Coulomb.png|Coulomb's balance: a thin wire twists when charges push each other
+I|PHY-1525|First Metre, Paris.jpg|A public metre set in a wall in Paris, so that people could check their rulers
+V|PHY-1525|7bUVjJWA6Vw|Why the metric system matters|TED-Ed|5:08
+I|PHY-1540|Cavendish Experiment.png|Cavendish's apparatus: large lead balls pull on small ones
+I|PHY-1570|Sir Benjamin Thompson, Count von Rumford by Moritz Kellerhoven.jpg|Benjamin Thompson, Count Rumford, in 1792
+V|PHY-1570|b-5Jdte8T8Q|Who was Count Rumford?|New Hampshire PBS|1:51
+I|PHY-1600|VoltaBattery.JPG|A Volta battery. Discs of two metals are stacked with wet cloth between them
+I|PHY-1630|William Herschel01.jpg|William Herschel in 1785
+I|PHY-1630|Infrared portrait comparison.jpg|The same person in visible light and in infrared
+I|PHY-1660|Single slit and double slit2.jpg|Light through one slit (top) and two slits (bottom). The dark gaps are where waves cancel out
+V|PHY-1660|Iuv6hY6zsd0|Young's experiment done with sunlight|Veritasium|7:40
+I|PHY-1690|Augustin Fresnel.jpg|Augustin-Jean Fresnel
+I|PHY-1690|Fresnel Lens at Point Arena Lighthouse Museum.jpg|A lighthouse lens of the kind Fresnel invented. Point Arena, California
+V|PHY-1690|8z0l0yjBFmo|The lens that fixed lighthouses|Vox|8:12
+I|PHY-1720|C.A. Jensen - Portrait of the Physicist Hans Christian Ørsted - KMS8176 - Statens Museum for Kunst.jpg|Hans Christian Ørsted. Statens Museum for Kunst, Copenhagen
+I|PHY-1750|Sadi Carnot.jpeg|Sadi Carnot at the age of 17
+V|PHY-1750|2B81W6nNds0|Why we cannot build a perfect engine|CrashCourse|12:55
+I|PHY-1765|Sturgeon electromagnet.png|Sturgeon's electromagnet: a bent iron bar with wire around it
+V|PHY-1765|cxELqN7wjS0|How does an electromagnet work?|Science Buddies|2:56
+I|PHY-1780|Ampere Andre 1825.jpg|André-Marie Ampère in 1825
+V|PHY-1780|5fqwJyt4Lus|Ampère's law|CrashCourse|8:45
+I|PHY-1810|Georg Simon Ohm (1789-1854).jpg|Georg Simon Ohm
+V|PHY-1810|FuIn1L3qeqI|Ohm's law|Khan Academy|12:18
+I|PHY-1815|Robert Brown (botanist).jpg|Robert Brown
+V|PHY-1815|PzssJDZn9xI|Brownian motion on film|Institute of Physics|1:01
+I|PHY-1840|Induction experiment.png|Faraday's experiment: moving the small coil makes a current in the large one
+I|PHY-1840|M Faraday Th Phillips oil 1842.jpg|Michael Faraday in 1842
+V|PHY-1840|lvB9hZf0hRU|Faraday's experiments|The Royal Institution|7:31
+I|PHY-1870|Christian Doppler.jpg|Christian Doppler
+V|PHY-1870|Ur3F-JLdq_Q|The Doppler effect|ScienceClic English|2:54
+I|PHY-1880|Bunsen-Kirchhoff.jpg|Kirchhoff (left) and his colleague Robert Bunsen
+V|PHY-1880|vuCJP_5KOlI|Kirchhoff's rules|CrashCourse|10:38
+I|PHY-1885|Vortex-street-1.jpg|Clouds show how air swirls behind an island in the Pacific Ocean
+V|PHY-1885|ERBVFcutl3M|The Navier–Stokes equations|Numberphile|21:03
+I|PHY-1890|Joule's Apparatus (Harper's Scan).png|Joule's experiment: the falling weight (right) turns a paddle in the water
+I|PHY-1890|Joule James sitting.jpg|James Prescott Joule
+I|PHY-1900|Helmholtz 1848.jpg|Hermann von Helmholtz in 1848
+V|PHY-1900|dmcevC55K3s|Where does energy come from?|TED-Ed|3:52
+I|PHY-1930|Sir William Thomson, Baron Kelvin by T. & R. Annan & Sons.jpg|William Thomson, who later became Lord Kelvin
+V|PHY-1930|_cO0pQZvp0s|How do we find absolute zero?|BBC Earth Science|4:08
+I|PHY-1960|Armand Hippolyte Louis Fizeau by Eugène Pirou - Original.jpg|Hippolyte Fizeau in 1883
+I|PHY-1990|Rudolf Clausius 01.jpg|Rudolf Clausius
+V|PHY-1990|YM-uykVfq_E|What is entropy?|TED-Ed|5:20
+I|PHY-2020|Panthéon Pendule de Foucault2.JPG|Foucault's pendulum in the Panthéon, Paris
+V|PHY-2020|65nosFGJ1lo|The giant swinging ball that shows Earth's spin|SciShow|5:44
+I|PHY-2050|James-Clerk-Maxwell-1831-1879.jpg|James Clerk Maxwell
+V|PHY-2050|b2cVLHozb9k|The life and work of Maxwell|SciShow|5:03
+I|PHY-2060|Boltzmann2 (signature cropped out).jpg|Ludwig Boltzmann in 1902
+V|PHY-2060|WOEvvHbc240|How moving molecules make a gas|CrashCourse|9:09
+I|PHY-2080|Zentralfriedhof Vienna - Boltzmann.JPG|Boltzmann's grave in Vienna. His entropy formula is carved at the top
+V|PHY-2080|KR23aMjIHIY|Entropy and Maxwell's demon|PBS Space Time|14:01
+I|PHY-2095|Piezoelectric balance presented by Pierre Curie to Lord Kelvin, Hunterian Museum, Glasgow.jpg|Crystal instrument that Pierre Curie gave to Lord Kelvin. Hunterian Museum, Glasgow
+V|PHY-2095|YEJ2qryXcIQ|How to squeeze electricity out of crystals|TED-Ed|4:56
+I|PHY-2100|Reynolds fluid turbulence experiment 1883.jpg|Reynolds's experiment, drawn in his paper of 1883
+I|PHY-2100|Flows from Reynolds 1883 paper.jpg|What he saw: smooth flow (top) and swirling flow (below)
+V|PHY-2100|wtIhVwPruwY|The Reynolds number|Numberphile|16:58
+I|PHY-2110|Michelson morley experiment 1887.jpg|The apparatus of Michelson and Morley, resting on a heavy stone
+V|PHY-2110|RGp3FZSi900|The greatest failed experiment|SciShow Space|4:02
+I|PHY-2120|Kreisförmiger Resonator mit Messingspirale von H. Herz.jpg|One of Hertz's receivers. Tiny sparks jumped across a gap in the ring
+V|PHY-2120|jWbwDTPju-M|The photoelectric effect|Perimeter Institute|5:31
+I|PHY-2140|Hertz first oscillator.png|Drawing of Hertz's first radio transmitter
+I|PHY-2140|HEINRICH HERTZ.JPG|Heinrich Hertz
+I|PHY-2170|First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg|X-ray of the hand of Röntgen's wife with her ring, December 1895
+I|PHY-2170|Wilhelm Conrad Röntgen (1888-1900), 88374 p.jpg|Wilhelm Röntgen
+V|PHY-2170|gsV7SJDDCY4|How X-rays see through your skin|TED-Ed|4:42
+I|PHY-2200|Becquerel plate.jpg|The photographic plate that uranium salts darkened, with Becquerel's notes
+I|PHY-2200|Paul Nadar - Henri Becquerel.jpg|Henri Becquerel
+V|PHY-2200|TJgc28csgV0|Radioactivity: expect the unexpected|TED-Ed|4:16
+I|PHY-2210|ZeemanEffectIllus.png|Rings of green light from mercury. A magnet splits the lines into several
+V|PHY-2210|OzkcB1lkgGU|Controlling light with magnets|Applied Science|12:03
+I|PHY-2230|JJ Thomson Cathode Ray Tube 1.png|Thomson's drawing of a tube that caught the electric charge carried by the rays
+I|PHY-2230|J.J Thomson.jpg|J. J. Thomson in 1915
+V|PHY-2230|2xKZRpAsWL8|How cathode rays led to a model of the atom|Veritasium|3:13
+I|PHY-2260|Max Planck (1858-1947).jpg|Max Planck, about 1930
+V|PHY-2260|tQSbms5MDvY|Planck and the origin of quantum mechanics|PBS Space Time|15:16
+V|PHY-2290|J1yIApZtLos|Is light a particle or a wave?|TED-Ed|4:24
+I|PHY-2290|Albert Einstein photo 1921.jpg|Albert Einstein in 1921, the year of his Nobel Prize for this work
+I|PHY-2320|Einstein patentoffice.jpg|Einstein at the patent office in Bern, where he worked in 1905
+V|PHY-2320|h8GqaAp3cGs|Einstein's twin paradox|TED-Ed|6:16
+I|PHY-2325|USS Enterprise (CVAN-65), USS Long Beach (CGN-9) and USS Bainbridge (DLGN-25) underway in the Mediterranean Sea during Operation Sea Orbit, in 1964.jpg|Sailors spell out the equation on a nuclear-powered ship in 1964
+V|PHY-2325|gkTVlYDB21g|The physics behind E = mc²|TED-Ed|5:26
+I|PHY-2350|Jean Perrin 1926.jpg|Jean Perrin in 1926
+I|PHY-2350|Brownian motion gamboge.jpg|Tiny grains of paint in water, with more near the bottom, as Perrin counted them
+I|PHY-2360|Kamerlingh portret.jpg|Heike Kamerlingh Onnes in 1913
+V|PHY-2360|SftqaFmvvLc|Why helium matters|BBC Earth Science|9:54
+I|PHY-2380|Millikan's setup for the oil drop experiment.jpg|Millikan's apparatus for the oil drop experiment
+I|PHY-2410|Stickstoff gekühlter Supraleiter schwebt über Dauermagneten 2009-06-21.jpg|A cold superconductor floats above magnets
+V|PHY-2410|l6Sw7yWpQEA|A simple demonstration of superconductivity|The Royal Institution|2:24
+I|PHY-2440|Geiger1908.jpg|Geiger's drawing of an early test with alpha particles, 1908
+V|PHY-2440|XBqHkraf8iE|The gold foil experiment|BackstageScience|4:06
+I|PHY-2450|CTRwilsonCloudChamberCavendishLab2013-08-29-17-09-40.jpg|Wilson's own cloud chamber. Cavendish Laboratory, Cambridge
+V|PHY-2450|fWxfliNAI3U|Building a cloud chamber|BBC|3:41
+I|PHY-2470|Hessballon.jpg|Victor Hess after one of his balloon flights, 1912
+I|PHY-2500|Interferenz-Erscheinungen bei Röntgenstrahlen Tafel II Fig. 5.jpg|Spots made by X-rays that passed through a crystal, 1912
+V|PHY-2500|z-ZnLtFgGwY|The Braggs and X-rays in crystals|The Royal Institution|8:56
+I|PHY-2530|Niels Bohr.jpg|Niels Bohr in 1922
+V|PHY-2530|GhAn8xZQ-d8|The Bohr atom|Bozeman Science|6:21
+I|PHY-2560|Lensshoe hubble.jpg|Gravity bends light, as the theory says: a distant blue galaxy looks like a ring around a nearer one|.5,.35,.92,.82
+V|PHY-2560|lY3XV_GGV0M|How to think about gravity|TED-Ed|4:44
+I|PHY-2590|Eclipse instruments at Sobral.jpg|The telescopes used at Sobral in Brazil during the eclipse
+V|PHY-2590|HLxvq_M4218|The eclipse photo that made Einstein famous|Vox|6:25
+I|PHY-2620|Sir Ernest Rutherford LCCN2014716719 - restoration1.jpg|Ernest Rutherford in the 1920s
+V|PHY-2620|wzALbzTdnc8|The discovery of the atomic nucleus|Science and Technology Facilities Council|3:28
+I|PHY-2650|SternGerlach2.jpg|Plaque in Frankfurt, on the building where the experiment was done in 1922
+V|PHY-2650|y7tEacBelmk|The first quantum spin detector|The Science Asylum|9:12
+I|PHY-2680|Arthur Compton 1927.jpg|Arthur Compton in 1927
+I|PHY-2710|Solvay conference 1927.jpg|Many founders of quantum physics met in Brussels in 1927. De Broglie sits in the middle row
+V|PHY-2710|Hk3fgjHNQ2Q|Particles and waves|TED-Ed|4:52
+I|PHY-2740|Satyendra-nath-bose.jpg|Satyendra Nath Bose
+V|PHY-2740|83vR9omSahs|Two kinds of particles: fermions and bosons|PBS Space Time|15:52
+I|PHY-2770|Wolfgang Pauli.jpg|Wolfgang Pauli
+I|PHY-2800|Werner Heisenberg Portrait (3x4 cropped).jpg|Werner Heisenberg in 1933
+I|PHY-2830|Erwin Schrödinger - Narodowe Archiwum Cyfrowe (1-E-939).jpg|Erwin Schrödinger in 1933
+V|PHY-2830|AR23uxZruhE|The Schrödinger equation in 60 seconds|Domain of Science|1:00
+V|PHY-2860|TQKELOE9eY4|What is the uncertainty principle?|TED-Ed|4:44
+I|PHY-2860|Group conversion at Copenhagen Conference in 1937 (cropped).jpg|Heisenberg (right) and Niels Bohr (middle) in Copenhagen, 1937
+I|PHY-2890|Paul Dirac, 1933.jpg|Paul Dirac in 1933
+V|PHY-2890|hYkaahzFWfo|Antimatter and Dirac's equation|PBS Space Time|16:12
+I|PHY-2920|Sir CV Raman.JPG|C. V. Raman in 1930
+V|PHY-2920|PQKD8QwsM_4|The Raman effect|Science is Dope|13:05
+I|PHY-2950|100inchHooker.jpg|The large telescope on Mount Wilson, California, that Hubble used
+I|PHY-2950|Studio portrait photograph of Edwin Powell Hubble (cropped).JPG|Edwin Hubble
+V|PHY-2950|vsL-JNCjAK0|Hubble's great discovery|Science Channel|2:19
+I|PHY-2980|4-inch-cyclotron.jpg|The first cyclotron was small enough to hold in one hand
+I|PHY-2980|Berkeley 60-inch cyclotron.jpg|A much larger one in Berkeley, 1939
+I|PHY-3010|James Chadwick.jpg|James Chadwick, about 1945
+I|PHY-3040|PositronDiscovery.jpg|Anderson's photograph. The curved line is the track of a positron
+I|PHY-3040|Carl David Anderson.jpg|Carl Anderson
+V|PHY-3040|Y-W-w8yNiKU|Why does antimatter exist?|Veritasium|35:23
+I|PHY-3060|Ragazzi di via Panisperna cropped.jpg|Enrico Fermi (right) and his group in Rome
+I|PHY-3070|Erwin Schrodinger at U Vienna.JPG|Bust of Schrödinger with his equation. University of Vienna
+V|PHY-3070|UjaAxUO6-Uw|Schrödinger's cat|TED-Ed|4:38
+I|PHY-3100|Yukawa.jpg|Hideki Yukawa in 1949
+I|PHY-3120|Pyotr Kapitsa 1930s.jpg|Pyotr Kapitsa in the 1930s
+V|PHY-3120|9FudzqfpLLs|Experiments with superfluid helium|BBC|4:13
+I|PHY-3130|Nuclear Fission Experimental Apparatus 1938 - Deutsches Museum - Munich.jpg|Instruments of the kind used in the discovery. Deutsches Museum, Munich
+I|PHY-3130|Hahn and Meitner in 1912.jpg|Otto Hahn and Lise Meitner in their laboratory, 1912
+V|PHY-3130|O2pyRDQgVjk|The first time we split a heavy atom|SciShow|6:41
+I|PHY-3160|Stagg Field reactor.jpg|Drawing of the first reactor, a pile of graphite blocks with uranium. No photograph of its start was taken
+V|PHY-3160|JrOUuzCTnB0|The day of the first chain reaction|The University of Chicago|3:42
+I|PHY-3190|Trinity shot color.jpg|The first test, on 16 July 1945. This is one of very few colour photographs
+V|PHY-3190|_7fKlk441dQ|The Trinity test|AtomicHeritage|2:01
+I|PHY-3205|Felix Bloch 1950s.jpg|Felix Bloch in the 1950s
+I|PHY-3205|MRI-Philips.JPG|A hospital MRI scanner uses the same effect
+I|PHY-3220|Replica-of-first-transistor.jpg|Copy of the first transistor
+I|PHY-3220|Bardeen Shockley Brattain 1948.JPG|Bardeen (left), Shockley and Brattain in 1948
+I|PHY-3235|C.F.Powell - Bench & Plaque.jpg|Bench in Italy that remembers Cecil Powell
+I|PHY-3245|Holomouse2.jpg|Two photographs of the same hologram, taken from different sides
+V|PHY-3245|V1N4P1pMejY|How holograms are made|Getty Museum|3:56
+I|PHY-3250|Richard Feynman undated.png|Richard Feynman
+V|PHY-3250|X-FEU4mQWtE|Quantum electrodynamics|ScienceClic English|15:33
+I|PHY-3265|Charles Townes and first maser.jpg|Charles Townes with the first maser
+I|PHY-3268|Photocopy of photograph (original print located in LBNL Photo Lab Collection). Photographer unknown. October 6, 1955. BEV-938. ANTI-PROTON SET-UP WITH WORK GROUP; E. SEGRE, C. HAER CAL,1-BERK,4-34.tif|The team with its apparatus in Berkeley, October 1955
+I|PHY-3270|Atomic Clock-Louis Essen.jpg|Louis Essen (right) and Jack Parry with their caesium clock
+V|PHY-3270|8IrbreXO6x8|How an atomic clock works|National Institute of Standards and Technology|3:04
+I|PHY-3280|Poltergeist Team 1953.jpg|The team that searched for the neutrino, in 1953
+I|PHY-3310|Chien-shiung Wu (1912-1997) C.jpg|Chien-Shiung Wu in her laboratory, about 1963
+V|PHY-3310|v2fXJ3_TlYc|The small experiment that changed physics|SciShow|6:00
+I|PHY-3350|2017 TOCAMAC Fusion Chamber N0689.jpg|Inside a tokamak in Switzerland. The hot gas fills the ring
+V|PHY-3350|mZsaaturR6E|Fusion power explained|Kurzgesagt – In a Nutshell|6:16
+I|PHY-3370|World's first laser out of case.jpg|The first laser on display, with its lamp and its small ruby rod
+I|PHY-3370|Theodore Maiman 1960.jpg|Theodore Maiman in 1960
+V|PHY-3370|_3m_PZBKp9s|The world's first laser|Max Planck Institute of Quantum Optics|8:43
+I|PHY-3385|NISTvoltChip.jpg|Part of a chip with many Josephson junctions, made to measure voltage exactly
+I|PHY-3400|MurrayGellMannJI1.jpg|Murray Gell-Mann
+V|PHY-3400|j-993mWNcHk|How quarks saved particle physics|SciShow|6:34
+I|PHY-3430|Nobel Prize 24 2013 (cropped).jpg|Peter Higgs in 2013
+V|PHY-3430|joTKd5j3mzk|The Higgs field|TED-Ed|3:19
+I|PHY-3460|John bell 2 (cropped).png|John Bell in 1982
+V|PHY-3460|ZuvK-od647c|Spooky action at a distance|Veritasium|9:16
+I|PHY-3490|James-cronin.jpg|James Cronin in 2010
+V|PHY-3490|6ZuMjNh3WuY|Why is there more matter than antimatter?|The Royal Institution|7:09
+I|PHY-3520|Horn Antenna-in Holmdel, New Jersey - restoration1.jpg|The horn-shaped antenna that picked up the afterglow
+I|PHY-3520|Cosmic Microwave Background (CMB).jpeg|A modern map of the afterglow over the whole sky
+V|PHY-3520|2bnL_ztPo6s|Robert Wilson on hearing the Big Bang|World Science Festival|3:26
+I|PHY-3550|Abdus Salam 1987.jpg|Abdus Salam in 1987
+V|PHY-3550|qKVpknSKgE0|How two forces became one|PBS Space Time|15:44
+I|PHY-3565|FrankStockholm2004.jpg|Frank Wilczek in Stockholm for the Nobel Prize, 2004
+V|PHY-3565|oA3Sbm2PIGI|Quarks and the strong force|ScienceClic English|9:54
+I|PHY-3580|Stephen Hawking.StarChild.jpg|Stephen Hawking
+V|PHY-3580|r5Pcqkhmp_0|Hawking's black hole paradox|TED-Ed|5:38
+I|PHY-3585|Samuel C. C. Ting 1976 (cropped).jpg|Samuel Ting in 1976
+I|PHY-3590|Klaus von Klitzing 2015.jpg|Klaus von Klitzing in 2015
+V|PHY-3590|SpZqmZPtj9I|The quantum Hall effect|Institute for Quantum Computing|7:24
+I|PHY-3600|Atomic resolution Au100.JPG|Single atoms on the surface of gold, seen with such a microscope
+I|PHY-3600|Scanning tunneling microscope-MHS 2237-IMG 3819.JPG|One of the first microscopes of this kind. Musée d'histoire des sciences, Geneva
+V|PHY-3600|oSCX78-8-q0|A film made by moving atoms|IBM|1:34
+I|PHY-3610|Alain Aspect (26341660894) (cropped).jpg|Alain Aspect in 2016
+V|PHY-3610|DbbWx2COU0E|Entangled particles|TED-Ed|5:10
+I|PHY-3640|CERN-20060225-24.jpg|The Gargamelle bubble chamber at CERN. In 1973 it showed the first signs of the Z particle
+V|PHY-3670|Da-2h2B4faU|String theory explained|Kurzgesagt – In a Nutshell|8:00
+I|PHY-3670|Calabi yau.jpg|Drawing of a shape that hidden extra dimensions might have
+I|PHY-3685|John M. Martinis, American physicst and 2025 Nobel laurate in physics.jpg|John Martinis in 2025
+V|PHY-3685|oPwd5bNMo0Q|Quantum tunnelling|Science ABC|3:25
+I|PHY-3700|Meissner effect p1390048.jpg|A magnet floats above a high-temperature superconductor
+V|PHY-3700|zPqEEZa2Gis|A superconductor floats along a twisted track|The Royal Institution|7:30
+I|PHY-3710|Silica Nanosphere in Optical Tweezer.jpg|Laser light holds a tiny glass ball in the air
+V|PHY-3710|7p0YKDfT-uA|What are optical tweezers?|ScienceSketches|2:00
+I|PHY-3715|Albert Fert large.jpg|Albert Fert in 2008
+I|PHY-3720|Blue light emitting diodes over a proto-board.jpg|Blue LEDs
+V|PHY-3720|AF8d72mA41M|Why the blue LED was almost impossible|Veritasium|33:45
+I|PHY-3730|Bose Einstein condensate.png|Cooling rubidium atoms: at the end most of them share the same lowest state (the tall peak)
+V|PHY-3730|W6aL9YyRx1A|What is the coldest thing in the world?|TED-Ed|4:26
+I|PHY-3760|Fermilab.jpg|Fermilab near Chicago. The top quark was found with the ring at the back
+V|PHY-3760|nsR7nZNKqoo|The top quark|CERN|2:52
+I|PHY-3775|Anton Zeilinger, 2019 (49085194786) (cropped).jpg|Anton Zeilinger in 2019
+V|PHY-3775|rqmIVeheTVU|Quantum entanglement explained|Perimeter Institute|4:53
+I|PHY-3790|G299-Remnants-SuperNova-Type1a-20150218.jpg|What is left of an exploded star. Such stars were used to measure distances
+I|PHY-3790|Saul Perlmutter 375e309 by Christopher Michel 8202024 01.jpg|Saul Perlmutter in 2024
+V|PHY-3790|nnWrUBqiGBc|Dark energy explained|Perimeter Institute|6:31
+I|PHY-3820|Super-Kamiokande Detector.jpg|Drawing of the Super-Kamiokande detector, a huge water tank under a mountain in Japan
+V|PHY-3820|-LYYglAwQa0|Inside Japan's giant neutrino detector|BBC Earth Science|3:17
+I|PHY-3835|Photograph of Professor Pierre Agostini at Swinburne University Sarawak Campus, sitting on his designated audience seat.jpg|Pierre Agostini in 2026
+V|PHY-3835|5e83QRGoRCo|Why attosecond physics won the Nobel Prize|PBS Space Time|12:31
+I|PHY-3850|Graphen.jpg|Drawing of graphene, a sheet of carbon only one atom thick
+I|PHY-3850|Andre Geim 10.jpg|Andre Geim in 2018
+V|PHY-3850|IesIsKMjB4Y|Why graphene has not taken over the world yet|Verge Science|7:43
+I|PHY-3880|View inside detector at the CMS cavern LHC CERN.jpg|Inside one of the giant detectors of the collider
+V|PHY-3880|bTHzB4h0po4|How does the Large Hadron Collider work?|Science Channel|2:25
+I|PHY-3910|Candidate Higgs Events in ATLAS and CMS.png|Two collisions in which a Higgs boson may have been made
+V|PHY-3910|IElHgJG5Fe4|The basics of the Higgs boson|TED-Ed|6:30
+V|PHY-3910|m-dNqCbRc_Y|The day of the announcement|CERN|1:10
+I|PHY-3940|Northern leg of LIGO interferometer on Hanford Reservation.JPG|One arm of the LIGO detector in the state of Washington. It is 4 km long
+V|PHY-3940|qI22gbZmYkQ|The first observation of gravitational waves|LIGO Lab Caltech : MIT|3:36
+I|PHY-3970|Black hole - Messier 87 crop max res.jpg|The first image of a black hole, in the galaxy M87
+V|PHY-3970|S_GVbuddri8|First image of a black hole|Veritasium|5:29
+I|PHY-3980|Prototype kilogram replica.JPG|Copy of the old metal kilogram under glass covers
+V|PHY-3980|c_e1wITe_ig|The new kilogram|Veritasium|9:58
+I|PHY-4000|NIF target chamber 2.jpg|The target chamber, where laser beams meet
+I|PHY-4000|Nif-shot target-arm-before big.jpg|The arm that holds the tiny target
+V|PHY-4000|w-5bNFg50KU|How the experiment worked|Guardian News|1:42
+V|PHY-3340|681nX33wfLI|Superconductivity in simple words|Science ABC|4:53
+I|PHY-3925|IceCube Neutrino Observatory in 2023 02.jpg|The IceCube laboratory at the South Pole. The detector lies deep in the ice below
+I|PHY-3925|Francis Halzen in 2026 2 (cropped).jpg|Francis Halzen in 2026
+V|PHY-3925|cd95cLvIEV4|The IceCube observatory explained|Stockholm University|3:47
+V|PHY-2090|jdgU49ne4gA|Sensors that use the Hall effect|Ludic Science|6:51
