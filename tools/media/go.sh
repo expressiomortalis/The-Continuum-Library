@@ -1,5 +1,6 @@
 #!/bin/bash
 # go.sh ID : publish the site, write the CSV for Draft and push it. Prints the commit and the rows for the sheet.
+(cd /home/claude/data/r2 && python3 write_site.py >/dev/null)
 /home/claude/data/publish.sh "Pictures and videos: $1" 14 | tail -1
 cd /home/claude/data/r2 && python3 sync_csv.py >/dev/null
 python3 - $1 <<'P'
