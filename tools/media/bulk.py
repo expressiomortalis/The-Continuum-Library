@@ -1,0 +1,21 @@
+# bulk.py : works through queue.txt (one Commons file name per line), one picture at a time.
+# Wikimedia asks for thumbnails in its listed sizes (1920, 1280, 960, 500), not originals: so it takes the largest listed size that is smaller than the picture.
+import subprocess,time,urllib.parse,os
+UA='ContinuumLibrary/1.0 (https://expressiomortalis.github.io/The-Continuum-Library/)';M='/home/claude/data/r2/media/'
+S=[1920,1280,960,500];at={};tries={};idle=0
+while idle<720:
+    Q=[l.strip() for l in open(M+'queue.txt') if l.strip()]
+    todo=[q for q in dict.fromkeys(Q) if not os.path.exists(M+'raw/'+q.replace(' ','_').replace('/','_')) and tries.get(q,0)<12]
+    if not todo: idle+=1;time.sleep(5);continue
+    idle=0
+    for q in todo[:8]:
+        n=q.replace(' ','_');out=M+'raw/'+n.replace('/','_')
+        w=S[at.get(q,0)%4]
+        u='https://commons.wikimedia.org/wiki/Special:FilePath/'+urllib.parse.quote(n)+f'?width={w}'
+        c=subprocess.run(['curl','-sS','-L','-m','60','-A',UA,'-o',out+'.part','-w','%{http_code} %{content_type}',u],capture_output=True,text=True).stdout
+        ok=c.startswith('200 image');print(w,q,c,flush=True)
+        if ok: os.rename(out+'.part',out)
+        else:
+            if os.path.exists(out+'.part'): os.remove(out+'.part')
+            tries[q]=tries.get(q,0)+1;at[q]=at.get(q,0)+1
+        time.sleep(2 if ok else 5)

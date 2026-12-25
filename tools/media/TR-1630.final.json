@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Malachite Macro 43.jpg",
+   "w": 9999,
+   "caption": "Malachite, a green copper ore",
+   "credit": "Jon Zander, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Copper axes with modern replicas, National Museum of Serbia 04 2413-2423 (09).jpg",
+   "w": 9999,
+   "caption": "A copper tool from Pločnik, Serbia, made around the same time (5000–4500 BCE). National Museum of Serbia",
+   "credit": "CryolophosaurusEllioti, Wikimedia Commons, CC BY 4.0",
+   "crop": [
+    0.1,
+    0.2,
+    0.9,
+    0.85
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "NaJ1W2oGhME",
+   "title": "Smelting copper the old way, as an experiment",
+   "credit": "Biblical Archaeology Society on YouTube",
+   "start": 0,
+   "end": 418
+  }
+ ]
+}

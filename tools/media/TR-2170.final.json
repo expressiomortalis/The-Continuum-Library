@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "Poids cubiques harappéens - BM.jpg",
+   "w": 9999,
+   "caption": "Stone weights from Mohenjo-daro, from large to very small. British Museum",
+   "credit": "Zunkir, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Cubical weights Mohenjodaro Ashmolean.jpg",
+   "w": 9999,
+   "caption": "Three more weights from Mohenjo-daro, in the Ashmolean Museum",
+   "credit": "Zunkir, Wikimedia Commons, CC BY-SA 4.0",
+   "crop": [
+    0.08,
+    0.2,
+    1,
+    1
+   ]
+  }
+ ],
+ "videos": []
+}

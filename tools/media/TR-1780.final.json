@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sweet track.jpg",
+   "w": 9999,
+   "caption": "A piece of the real Sweet Track: planks held up by crossed poles. Shown at the British Museum",
+   "credit": "Bob Harvey, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Reconstruction of the Sweet Track.jpg",
+   "w": 9999,
+   "caption": "A computer picture of the track crossing the marsh",
+   "credit": "Henry Rothwell, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "z1dWX2BVJ6Q",
+   "title": "Building part of the Sweet Track again",
+   "credit": "South West Heritage Trust on YouTube",
+   "start": 0,
+   "end": 222
+  }
+ ]
+}

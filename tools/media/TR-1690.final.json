@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Goseck.Panorama.Kreisgrabenanlage.außen.jpg",
+   "w": 9999,
+   "caption": "The Goseck circle today, rebuilt with new wooden posts",
+   "credit": "Bautsch, Wikimedia Commons, CC0",
+   "crop": [
+    0.12,
+    0.1,
+    0.95,
+    1
+   ]
+  },
+  {
+   "commons": "Goseck, Kreisgrabenanlage, Palisaden-1.jpg",
+   "w": 9999,
+   "caption": "Between the two rings of posts",
+   "credit": "Dguendel, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dVXePUs8ETI",
+   "title": "The Goseck circle from the air",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 77
+  }
+ ]
+}

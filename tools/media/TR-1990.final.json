@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Proto cuneiform tablet OIM A02516.jpg",
+   "w": 9999,
+   "caption": "An early tablet with numbers and picture signs, about 3100 BCE. You can see signs like ears of barley",
+   "credit": "Daderot and Zunkir, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Cuneiform tablet- administrative account of barley distribution with cylinder seal impression of a male figure, hunting dogs, and boars MET DP297594.jpg",
+   "w": 9999,
+   "caption": "A clay record of barley being handed out, from about the same time. The Met",
+   "credit": "The Metropolitan Museum of Art, Wikimedia Commons, CC0",
+   "crop": [
+    0.2,
+    0.15,
+    0.9,
+    0.95
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "HbZ2asfyHcA",
+   "title": "How cuneiform was written on clay",
+   "credit": "Getty Museum on YouTube",
+   "start": 0,
+   "end": 143
+  }
+ ]
+}

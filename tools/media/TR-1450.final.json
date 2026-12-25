@@ -1,0 +1,37 @@
+{
+ "images": [
+  {
+   "commons": "Shangshan.jpg",
+   "w": 9999,
+   "caption": "A museum scene of early people harvesting rice. Shangshan Archaeological Site Museum, China",
+   "credit": "Liu Chenning, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Pottery sherd decorated with rice motif, Hemudu Site.jpg",
+   "w": 9999,
+   "caption": "A piece of a pot with a pattern like rice plants, from Hemudu, China, about 7,000 years old",
+   "credit": "Siyuwj, Wikimedia Commons, CC BY-SA 3.0",
+   "crop": [
+    0,
+    0.15,
+    1,
+    0.95
+   ]
+  },
+  {
+   "commons": "Neolithic bone spade, Hemudu Culture, Zhejiang, 1974.jpg",
+   "w": 9999,
+   "caption": "A spade made from an animal bone, found at Hemudu. Such tools worked the soil of early rice fields",
+   "credit": "Gary Lee Todd, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8DR8-rxz4eE",
+   "title": "How rice became a main food",
+   "credit": "PBS Food on YouTube",
+   "start": 0,
+   "end": 485
+  }
+ ]
+}
