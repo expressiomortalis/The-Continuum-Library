@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Hohle fels - venus©urmu 2014 - foto hannes wiedmann.jpg",
+   "w": 5184,
+   "caption": "The Venus of Hohle Fels, carved from mammoth ivory. It is only about 6 cm tall",
+   "credit": "Hannes Wiedmann, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Loewenmensch2.jpg",
+   "w": 1812,
+   "caption": "The Lion Man from the Hohlenstein-Stadel cave, part human and part lion",
+   "credit": "Thilo Parg, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Hohle Fels Pferdekopf 1.jpg",
+   "w": 4000,
+   "caption": "The head of a horse, from Hohle Fels. It is less than 4 cm long",
+   "credit": "Thilo Parg, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mJWUPBQpX1c",
+   "title": "The 40,000 year old Lion Man",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 296
+  }
+ ]
+}

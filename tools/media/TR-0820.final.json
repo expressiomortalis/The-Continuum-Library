@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hohle fels - gänsegeierflöte©urmu 2019 - foto hannes wiedmann.jpg",
+   "w": 3100,
+   "caption": "A flute made from the wing bone of a vulture, from Hohle Fels cave. It is about 40,000 years old",
+   "credit": "Hannes Wiedmann, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Hohler Fels.jpg",
+   "w": 2000,
+   "caption": "The Hohle Fels rock in Germany. The cave lies inside it",
+   "credit": "Dr. Eugen Lehle, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "obTQG1i4A78",
+   "title": "A copy of an Ice Age vulture bone flute being played",
+   "credit": "Albin Paulus on YouTube",
+   "start": 0,
+   "end": 117
+  }
+ ]
+}
