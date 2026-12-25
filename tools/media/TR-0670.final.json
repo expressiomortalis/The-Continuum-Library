@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Blombo.jpg",
+   "w": 331,
+   "caption": "A piece of ochre from Blombos Cave with a crossed pattern cut into it, more than 70,000 years old",
+   "credit": "Chris S. Henshilwood, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Blombos Cave - deposit layers.jpg",
+   "w": 1280,
+   "caption": "Layers of earth inside Blombos Cave. Each one built up at a different time",
+   "credit": "Kari Janne Stenersen, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "t4Pvh9_jttk",
+   "title": "Thinking in symbols: the finds from Blombos Cave",
+   "credit": "American Museum of Natural History on YouTube",
+   "start": 0,
+   "end": 416
+  }
+ ]
+}
