@@ -852,7 +852,7 @@
 
   <!-- ============ 1b. OPENING SENTENCE (typed after Proceed) ============ -->
   <!-- the words are in "parts" in the JavaScript below -->
-  <div id="opening"><p></p><button id="skip" title="Skip to the video (Esc)" hidden>Skip</button></div>
+  <div id="opening"><p></p><button id="skip" title="Skip to the video (Enter or Esc)" hidden>Skip</button></div>
 
   <!-- ============ 2. HEADER (hidden while the video fills the screen) ============ -->
   <header>
@@ -2029,13 +2029,17 @@
     for (const type of ["focus", "blur"]) window.addEventListener(type, () => setTimeout(checkVisitor, 0));
     setInterval(checkVisitor, 400);   // after a click on the video, YouTube has the focus and we get no events
 
-    // Skip button on the sentence (or the Esc key): go straight to the video
+    // Skip button on the sentence (or the Enter or Esc key): go straight to the video
     const skipBtn = document.getElementById("skip");
     skipBtn.addEventListener("click", startVideo);
     document.addEventListener("keydown", (event) => {
-      if (event.key !== "Escape" || document.body.contains(splash) || card.open || webView.open) return;
-      if (document.body.contains(opening)) { if (!videoStarted) startVideo(); }
-      else if (atVideo()) leaveVideo();
+      if (event.key !== "Escape" && event.key !== "Enter") return;
+      if (document.body.contains(splash) || card.open || webView.open) return;
+      if (document.body.contains(opening)) {
+        if (event.repeat) return;                  // Enter still held down from "Proceed"
+        event.preventDefault();
+        if (!videoStarted) startVideo();
+      } else if (event.key === "Escape" && atVideo()) leaveVideo();
     });
 
     function playOpening(index = 0) {
