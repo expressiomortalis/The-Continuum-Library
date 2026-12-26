@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Altair 8800 at the Computer History Museum, cropped.jpg",
+   "w": 9999,
+   "caption": "An Altair 8800",
+   "credit": "Todd Dailey, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Altair Computer Ad May 1975.jpg",
+   "w": 9999,
+   "caption": "An advert from May 1975",
+   "credit": "MITS staff, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cwEmnfy2BhI",
+   "title": "The Computer That Changed Everything (Altair 8800)",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 295
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Stock horses in corral.png",
+   "w": 9999,
+   "caption": "A photo of horses",
+   "credit": "Atsme, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Stock horses in corral composite.png",
+   "w": 9999,
+   "caption": "The same horses placed in another photo",
+   "credit": "Atsme, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9n5kGFAyPzM",
+   "title": "The Beginning of Photoshop",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 83
+  }
+ ]
+}

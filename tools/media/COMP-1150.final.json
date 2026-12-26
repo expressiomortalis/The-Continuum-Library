@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "A Jacquard loom showing information punchcards, National Museum of Scotland.jpg",
+   "w": 9999,
+   "caption": "A Jacquard loom with its chain of cards",
+   "credit": "Stephencdickson, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "A la mémoire de J.M. Jacquard.jpg",
+   "w": 9999,
+   "caption": "Portrait of Jacquard, woven on such a loom",
+   "credit": "Michel-Marie Carquillat, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "K6NgMNvK52A",
+   "title": "How was it Made? Jacquard weaving",
+   "credit": "Victoria and Albert Museum on YouTube",
+   "start": 0,
+   "end": 204
+  }
+ ]
+}

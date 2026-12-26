@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Memex at Das Netz exhibition of Deutsches Technikmuseum.jpg",
+   "w": 9999,
+   "caption": "A model of the memex desk",
+   "credit": "Bunyk, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Vannevar Bush portrait.jpg",
+   "w": 9999,
+   "caption": "Vannevar Bush",
+   "credit": "OEM Defense, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hUHsmnWmI3k",
+   "title": "Navigating Knowledge: Hypertext Pioneers",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 337
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Z3 Deutsches Museum b.jpg",
+   "w": 9999,
+   "caption": "Copy of the Z3 in Munich",
+   "credit": "Venusianer, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Konrad Zuse (1992).jpg",
+   "w": 9999,
+   "caption": "Konrad Zuse in 1992",
+   "credit": "Wolfgang Hunscher, Dortmund, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aUXnhVrT4CI",
+   "title": "Die Z3 von Konrad Zuse (in German)",
+   "credit": "Deutsches Museum on YouTube",
+   "start": 0,
+   "end": 312
+  }
+ ]
+}

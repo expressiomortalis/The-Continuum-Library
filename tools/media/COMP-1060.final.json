@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pascaline-CnAM 823-1-IMG 1506-black.jpg",
+   "w": 9999,
+   "caption": "A Pascaline kept in Paris",
+   "credit": "Rama, Wikimedia Commons, CC BY-SA 2.0 fr"
+  },
+  {
+   "commons": "Pascaline - top view and mechanism.jpg",
+   "w": 9999,
+   "caption": "The machine from above and its inside",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "O5nskjZ_GoI",
+   "title": "Early Computing: Crash Course Computer Science #1",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 713
+  }
+ ]
+}

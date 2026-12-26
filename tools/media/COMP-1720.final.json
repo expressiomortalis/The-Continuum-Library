@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Commodore Grace M. Hopper, USN (covered) head and shoulders crop.jpg",
+   "w": 9999,
+   "caption": "Grace Hopper in 1984",
+   "credit": "James S. Davis, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RU1u-js7db8",
+   "title": "The First Programming Languages: Crash Course Computer Science #11",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 712
+  }
+ ]
+}

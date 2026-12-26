@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Magnavox-Odyssey-Console-Set.jpg",
+   "w": 9999,
+   "caption": "The Magnavox Odyssey",
+   "credit": "Evan-Amos, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "BrownBox.jpg",
+   "w": 9999,
+   "caption": "Baer's trial model, the Brown Box",
+   "credit": "George Hotelling, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-I73oK9q-jk",
+   "title": "This Man Invented the World's First Video Game Console",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 301
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Abraham Lempel.JPG",
+   "w": 9999,
+   "caption": "Abraham Lempel in 2007",
+   "credit": "Staelin, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Jacob Ziv.jpeg",
+   "w": 9999,
+   "caption": "Jacob Ziv",
+   "credit": "חישוביות, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "goOa3DGezUA",
+   "title": "Elegant Compression in Text (The LZ 77 Method)",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 523
+  }
+ ]
+}

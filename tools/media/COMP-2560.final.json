@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "10Base5transcievers.jpg",
+   "w": 9999,
+   "caption": "Boxes that joined computers to early Ethernet cable",
+   "credit": "Robert Harker, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "With Bob Metcalfe (cropped).jpg",
+   "w": 9999,
+   "caption": "Robert Metcalfe in 2004",
+   "credit": "Andreu Veà, WiWiW.org, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "m_agCPNGOzU",
+   "title": "Bob Metcalfe on the First Ethernet LAN",
+   "credit": "IEEE Computer Society on YouTube",
+   "start": 0,
+   "end": 1014
+  }
+ ]
+}

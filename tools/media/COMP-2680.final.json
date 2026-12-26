@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bill Gates and Paul Allen Business Cards.jpg",
+   "w": 9999,
+   "caption": "Early business cards of the founders",
+   "credit": "KingTheD, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Altair BASIC Paper Tape.jpg",
+   "w": 9999,
+   "caption": "Their first product, BASIC on paper tape",
+   "credit": "Michael Holley, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4IM0SvIiMI4",
+   "title": "Paul Allen on Gates, Microsoft",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 855
+  }
+ ]
+}

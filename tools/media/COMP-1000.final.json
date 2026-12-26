@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Antikythera Fragment A (Front).webp",
+   "w": 9999,
+   "caption": "The largest piece of the mechanism, front",
+   "credit": "Logg Tandy, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Antikythera Fragment A (Back).webp",
+   "w": 9999,
+   "caption": "The same piece from behind",
+   "credit": "Logg Tandy, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XNEHP6qFeCs",
+   "title": "The machine that changed our understanding of human history",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 379
+  }
+ ]
+}

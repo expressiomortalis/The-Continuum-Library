@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "John McCarthy Stanford.jpg",
+   "w": 9999,
+   "caption": "John McCarthy in 2006",
+   "credit": "null0, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3FX2wmJ1fAQ",
+   "title": "Early AI: The 1956 Dartmouth Conference",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 93
+  }
+ ]
+}

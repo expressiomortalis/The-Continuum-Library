@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Morris Worm.jpg",
+   "w": 9999,
+   "caption": "A disk with the worm's code",
+   "credit": "Go Card USA, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2QwMv0_Rkec",
+   "title": "The First Internet Worm (Morris Worm)",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 861
+  }
+ ]
+}

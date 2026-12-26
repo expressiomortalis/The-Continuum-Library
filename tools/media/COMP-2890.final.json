@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Toru Iwatani, creator of Pac-Man, at GDC 2011.jpg",
+   "w": 9999,
+   "caption": "Toru Iwatani in 2011",
+   "credit": "Official GDC, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rvp9E8GWPLw",
+   "title": "The true story behind Pac-Man and his ghosts",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 198
+  }
+ ]
+}

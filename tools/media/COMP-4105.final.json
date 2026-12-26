@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "CrowdStrike BSOD at LGA.jpg",
+   "w": 9999,
+   "caption": "Blue error screens at an airport in New York",
+   "credit": "Smishra1, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Ngurah Rai Microsoft Outage 2024.jpg",
+   "w": 9999,
+   "caption": "People wait at the airport in Bali",
+   "credit": "Juxlos, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NUmfDGS2anU",
+   "title": "CrowdStrike IT outage: How and why it happened",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 315
+  }
+ ]
+}

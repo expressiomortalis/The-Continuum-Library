@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Prof.Cook.jpg",
+   "w": 9999,
+   "caption": "Stephen Cook in 2008",
+   "credit": "Jiří Janíček, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "LeonidLevin2010.jpg",
+   "w": 9999,
+   "caption": "Leonid Levin in 2010",
+   "credit": "Sergio01, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dJUEkjxylBw",
+   "title": "P vs NP on TV",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 349
+  }
+ ]
+}

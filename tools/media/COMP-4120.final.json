@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Hartmut Neven.png",
+   "w": 9999,
+   "caption": "Hartmut Neven, who leads the team",
+   "credit": "Quantum Computing Guy, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BrtT2P-LyW0",
+   "title": "Google's quantum computer makes breakthrough",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 179
+  }
+ ]
+}

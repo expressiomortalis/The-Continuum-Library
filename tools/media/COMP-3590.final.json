@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "VisionTek GeForce 256.jpg",
+   "w": 9999,
+   "caption": "A GeForce 256 card",
+   "credit": "Hyins, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "KL NVIDIA Geforce 256.jpg",
+   "w": 9999,
+   "caption": "The chip itself",
+   "credit": "Konstantin Lanzet, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_cyVDoyI6NE",
+   "title": "CPU vs GPU (What's the Difference?)",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 399
+  }
+ ]
+}

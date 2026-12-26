@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "First Computer Bug, 1947.jpg",
+   "w": 9999,
+   "caption": "The moth taped into the logbook",
+   "credit": "Naval Surface Warfare Center, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qli2juiEBUE",
+   "title": "Grace Hopper Pioneers Computer Programming",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 73
+  }
+ ]
+}

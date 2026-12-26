@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "NIST AML building.jpg",
+   "w": 9999,
+   "caption": "A laboratory building at NIST",
+   "credit": "Gail Porter, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "NIST sign Gaithersburg MD 2026-10-21 10-03-45.jpg",
+   "w": 9999,
+   "caption": "The entrance of NIST",
+   "credit": "G. Edward Johnson, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uE_Y1C4QPU8",
+   "title": "Post-Quantum Cryptography: the Good, the Bad, and the Powerful",
+   "credit": "NIST on YouTube",
+   "start": 0,
+   "end": 170
+  }
+ ]
+}

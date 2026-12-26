@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "IBMWatson.jpg",
+   "w": 9999,
+   "caption": "Visitors look at Watson",
+   "credit": "Raysonho, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "P18EdAKuC1U",
+   "title": "Watson and the Jeopardy! Challenge",
+   "credit": "IBM Research on YouTube",
+   "start": 0,
+   "end": 226
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pdp7-oslo-2005.jpeg",
+   "w": 9999,
+   "caption": "A PDP-7, the kind of computer used for the first Unix",
+   "credit": "Toresbe, Wikimedia Commons, CC SA 1.0"
+  },
+  {
+   "commons": "Dennis Ritchie 2011.jpg",
+   "w": 9999,
+   "caption": "Dennis Ritchie in 2011",
+   "credit": "Denise Panyik-Dale, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vT_J6xc-Az0",
+   "title": "UNIX Special: Profs Kernighan & Brailsford",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 1696
+  }
+ ]
+}

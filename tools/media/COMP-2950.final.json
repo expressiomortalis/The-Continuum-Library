@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Feynman-richard p.jpg",
+   "w": 9999,
+   "caption": "Richard Feynman as a young man",
+   "credit": "Los Alamos National Laboratory, Wikimedia Commons, free use with credit"
+  }
+ ],
+ "videos": [
+  {
+   "id": "g_IaVepNDT4",
+   "title": "How Does a Quantum Computer Work?",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 407
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gilles Brassard (2019).jpg",
+   "w": 9999,
+   "caption": "Gilles Brassard in 2019",
+   "credit": "Lëa-Kim Châteauneuf, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Dr. Charles Bennett IBM Fellow.jpg",
+   "w": 9999,
+   "caption": "Charles Bennett",
+   "credit": "IBM Research, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PZFp_JTERRk",
+   "title": "Secure Communication in a Quantum World: BB84",
+   "credit": "Yale University on YouTube",
+   "start": 0,
+   "end": 4023
+  }
+ ]
+}

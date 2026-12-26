@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ajedrecista primero1.JPG",
+   "w": 9999,
+   "caption": "The first chess machine",
+   "credit": "MdeVicente, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "El Ajedrecista de Leonardo Torres Quevedo 02.jpg",
+   "w": 9999,
+   "caption": "The second machine",
+   "credit": "Olea, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "D51VYOTrNWU",
+   "title": "Leonardo Torres Quevedo, the inventor of our time",
+   "credit": "TEDx Talks on YouTube",
+   "start": 0,
+   "end": 1082
+  }
+ ]
+}

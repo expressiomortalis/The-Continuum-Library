@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Colossus.jpg",
+   "w": 9999,
+   "caption": "Two women at work on a Colossus",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Frontal view of the reconstructed Colossus at The National Museum of Computing, Bletchley Park.jpg",
+   "w": 9999,
+   "caption": "The rebuilt Colossus at Bletchley Park",
+   "credit": "TedColes, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9HH-asvLAj4",
+   "title": "Colossus & Bletchley Park",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 522
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Bug de l'an 2000.jpg",
+   "w": 9999,
+   "caption": "A sign in France shows 1900 instead of 2000",
+   "credit": "Bug de l'an 2000, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ddzbxJasID4",
+   "title": "The Y2K Scare",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 139
+  }
+ ]
+}

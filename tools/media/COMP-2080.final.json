@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "US ASCII Control Character Symbols.png",
+   "w": 9999,
+   "caption": "Signs for the control codes",
+   "credit": "US Government, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Teletype-IMG 7287.jpg",
+   "w": 9999,
+   "caption": "A Teletype that used ASCII",
+   "credit": "Rama & Musée Bolo, Wikimedia Commons, CC BY-SA 2.0 fr"
+  }
+ ],
+ "videos": [
+  {
+   "id": "I-pQH_krD0M",
+   "title": "ASCII and Unicode Character Sets",
+   "credit": "Computer Science Lessons on YouTube",
+   "start": 0,
+   "end": 769
+  }
+ ]
+}

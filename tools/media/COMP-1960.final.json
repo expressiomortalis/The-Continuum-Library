@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Edsger Wybe Dijkstra.jpg",
+   "w": 9999,
+   "caption": "Edsger Dijkstra in 2002",
+   "credit": "Hamilton Richards, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GazC3A4OQTE",
+   "title": "Dijkstra's Algorithm",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 643
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "KL CoreMemory.jpg",
+   "w": 9999,
+   "caption": "Tiny rings threaded on wires",
+   "credit": "Konstantin Lanzet, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Project Whirlwind - core memory, circa 1951 - detail 1.JPG",
+   "w": 9999,
+   "caption": "Early core memory made for Whirlwind",
+   "credit": "Daderot, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TQCr9RV7twk",
+   "title": "Memory & Storage: Crash Course Computer Science #19",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 737
+  }
+ ]
+}

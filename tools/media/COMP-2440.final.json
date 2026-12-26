@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Intel C4004.jpg",
+   "w": 9999,
+   "caption": "The Intel 4004",
+   "credit": "Thomas Nguyen, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Busicom 141 PF 1.jpg",
+   "w": 9999,
+   "caption": "The desk calculator it was made for",
+   "credit": "Christian Bassow, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4XxYtJnMeVw",
+   "title": "Intel 4004 50th Anniversary Celebration",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 5348
+  }
+ ]
+}

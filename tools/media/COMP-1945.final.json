@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tennis For Two on a DuMont Lab Oscilloscope Type 304-A.jpg",
+   "w": 9999,
+   "caption": "The game, rebuilt on an old screen",
+   "credit": "Brookhaven National Laboratory (BNL), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tennis For Two in 1959.jpg",
+   "w": 9999,
+   "caption": "The machine in 1959",
+   "credit": "Brookhaven National Laboratory, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6QSHZ20MQfE",
+   "title": "When Games Went Click: The Story of Tennis for Two",
+   "credit": "Stony Brook University on YouTube",
+   "start": 0,
+   "end": 1078
+  }
+ ]
+}

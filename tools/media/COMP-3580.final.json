@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Google page brin.jpg",
+   "w": 9999,
+   "caption": "Larry Page and Sergey Brin",
+   "credit": "Ehud Kenan, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Googleplex HQ (cropped).jpg",
+   "w": 9999,
+   "caption": "Google's main office",
+   "credit": "Asoundd, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2FSE3TNFkJQ",
+   "title": "The genesis of Google",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1351
+  }
+ ]
+}

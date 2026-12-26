@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "IBM 305 RAMAC system (1).jpg",
+   "w": 9999,
+   "caption": "The RAMAC system",
+   "credit": "Norsk Teknisk Museum, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "RAMAC 305 disk.JPG",
+   "w": 9999,
+   "caption": "One of its disks",
+   "credit": "Deep silence, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oyWsdS1h-TM",
+   "title": "IBM 305 RAMAC and 650 RAMAC",
+   "credit": "Computer History Archives Project on YouTube",
+   "start": 0,
+   "end": 561
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Univac I at Census Bureau with two operators.jpg",
+   "w": 9999,
+   "caption": "A UNIVAC I and its operators",
+   "credit": "U.S. Census Bureau employees, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "UNIVAC-I-BRL61-0977.jpg",
+   "w": 9999,
+   "caption": "A UNIVAC I room",
+   "credit": "US Army, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Om4C0aAA7Zs",
+   "title": "How the first computer predicted the 1952 election",
+   "credit": "CBS Mornings on YouTube",
+   "start": 0,
+   "end": 120
+  }
+ ]
+}

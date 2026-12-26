@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Fei-Fei Li at AI for Good 2017.jpg",
+   "w": 9999,
+   "caption": "Fei-Fei Li in 2017",
+   "credit": "ITU Pictures, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "40riCqvRoMs",
+   "title": "How we teach computers to understand pictures",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1083
+  }
+ ]
+}

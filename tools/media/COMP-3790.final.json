@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "IPhone First Generation 8GB (3677961514).jpg",
+   "w": 9999,
+   "caption": "The first iPhone",
+   "credit": "Carl Berkeley, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "First iPhone Macworld 2007 DSCF1286.agr.jpg",
+   "w": 9999,
+   "caption": "It was first shown behind glass, 2007",
+   "credit": "ArnoldReinhold, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "P2SraxoofFQ",
+   "title": "From the archives: Apple releases first iPhone in 2007",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 140
+  }
+ ]
+}

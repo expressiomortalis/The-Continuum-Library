@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Arpanet in the 1970s.png",
+   "w": 9999,
+   "caption": "ARPANET in the 1970s",
+   "credit": "Semaforo GMS, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AEaKrq3SpW8",
+   "title": "The Internet: Crash Course Computer Science #29",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 718
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Paul Baran.jpg",
+   "w": 9999,
+   "caption": "Paul Baran in 2003",
+   "credit": "Andreu Veà, WiWiW.org, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aD_yi5VjF78",
+   "title": "Packet, routers, and reliability",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 386
+  }
+ ]
+}

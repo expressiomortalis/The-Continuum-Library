@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lee Se-Dol - 2016 (cropped).jpg",
+   "w": 9999,
+   "caption": "Lee Sedol in 2016",
+   "credit": "LG Electronics, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "AlphaGo computer rack.jpg",
+   "w": 9999,
+   "caption": "Computers used by AlphaGo",
+   "credit": "Immigrant laborer, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "l7ngy56GY6k",
+   "title": "AlphaGo beats Lee Sedol",
+   "credit": "SciNews on YouTube",
+   "start": 0,
+   "end": 85
+  }
+ ]
+}

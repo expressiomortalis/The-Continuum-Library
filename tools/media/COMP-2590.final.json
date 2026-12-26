@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Xero Alto Computer.jpg",
+   "w": 9999,
+   "caption": "A Xerox Alto with its tall screen",
+   "credit": "Bc4040, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Alan Kay and the prototype of the Dynabook (3009206205).jpg",
+   "w": 9999,
+   "caption": "Alan Kay with a model of his dream computer, the Dynabook",
+   "credit": "Marcin Wichary, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "q_Na1SJXSBg",
+   "title": "Yesterday's Computer of Tomorrow: The Xerox Alto",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 950
+  }
+ ]
+}

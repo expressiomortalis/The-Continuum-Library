@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bust of Satoshi Nakamoto in Budapest.jpg",
+   "w": 9999,
+   "caption": "A statue for Satoshi Nakamoto, whose face nobody knows",
+   "credit": "Fekist, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Argo Blockchain Mirabel Facility.jpg",
+   "w": 9999,
+   "caption": "A hall of machines that make bitcoins",
+   "credit": "MikeBogosian, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "s4g1XFU8Gto",
+   "title": "Bitcoin explained and made simple",
+   "credit": "The Guardian on YouTube",
+   "start": 0,
+   "end": 205
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Manchester Baby Replica.webp",
+   "w": 9999,
+   "caption": "The copy of the Baby in Manchester",
+   "credit": "Logg Tandy, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Manchester Baby Replica (Output CRT).webp",
+   "w": 9999,
+   "caption": "Dots on its round screen show what is in memory",
+   "credit": "Logg Tandy, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "golNhUyRLcQ",
+   "title": "Dai Edwards: The first stored program computer",
+   "credit": "British Library on YouTube",
+   "start": 0,
+   "end": 313
+  }
+ ]
+}

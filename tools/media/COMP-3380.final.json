@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Masahiro Hara honored by French artist qargo.jpg",
+   "w": 9999,
+   "caption": "Masahiro Hara with a work of art in his honour",
+   "credit": "Qargo, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Japan-qr-code-billboard.jpg",
+   "w": 9999,
+   "caption": "A QR code on a big sign in Japan",
+   "credit": "Nicolas1981, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "w5ebcowAJD8",
+   "title": "How do QR codes actually work?",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 2113
+  }
+ ]
+}
