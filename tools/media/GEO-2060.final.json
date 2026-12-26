@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "USS Nautilus SSN-571 -underway.jpg",
+   "w": 9999,
+   "caption": "The submarine Nautilus",
+   "credit": "USN official photo # 199068, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "GWBridgeUSSNautilus.agr.jpg",
+   "w": 9999,
+   "caption": "The Nautilus passing a bridge in New York",
+   "credit": "ArnoldReinhold, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YHfx8iT_1Qs",
+   "title": "Historic Voyage Of The Nautilus (1958)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 138
+  }
+ ]
+}

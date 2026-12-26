@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Claudius Ptolemy- The World.jpg",
+   "w": 9999,
+   "caption": "The world on a map drawn from Ptolemy",
+   "credit": "Ptolemy Jacobus Angelus , translator, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ptolemy 1476 with armillary sphere model.jpg",
+   "w": 9999,
+   "caption": "Ptolemy, painted in 1476",
+   "credit": "Justus of Ghent, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MXvSzcfO8tM",
+   "title": "The World of Ptolemy and the Birth of the Cartographic Atlas",
+   "credit": "Library of Congress on YouTube",
+   "start": 0,
+   "end": 3611
+  }
+ ]
+}

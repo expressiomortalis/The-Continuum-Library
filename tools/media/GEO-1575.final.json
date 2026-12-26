@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Francis-drake-galleon-southwark-london-uk.jpg",
+   "w": 9999,
+   "caption": "A modern copy of Drake's ship, the Golden Hinde",
+   "credit": "Jose L. Marin, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Gheeraerts Francis Drake 1591.jpg",
+   "w": 9999,
+   "caption": "Francis Drake, painted in 1591",
+   "credit": "Marcus Gheeraerts, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WiwEwSdKh0c",
+   "title": "Francis Drake Sails Around the World",
+   "credit": "Epic History on YouTube",
+   "start": 0,
+   "end": 729
+  }
+ ]
+}

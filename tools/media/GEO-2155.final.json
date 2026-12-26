@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hokule'aSailing2009.jpg",
+   "w": 9999,
+   "caption": "The canoe Hōkūleʻa in 2009",
+   "credit": "HongKongHuey, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Mau-star-compass.png",
+   "w": 9999,
+   "caption": "A star compass made of shells, as Mau Piailug taught it",
+   "credit": "Newportm, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "m8bDCaPhOek",
+   "title": "How did Polynesian wayfinders navigate the Pacific Ocean?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 332
+  }
+ ]
+}

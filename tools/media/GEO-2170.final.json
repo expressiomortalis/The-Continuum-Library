@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Paisaje en Punta Pitt, isla de San Cristóbal, islas Galápagos, Ecuador, 2015-07-24, DD 75.JPG",
+   "w": 9999,
+   "caption": "The Galápagos Islands, first on the list",
+   "credit": "Diego Delso, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Taj Mahal, Agra, UP, India.jpg",
+   "w": 9999,
+   "caption": "The Taj Mahal, added in 1983",
+   "credit": "Yann, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "O4RI7_PfI_0",
+   "title": "UNESCO's World Heritage Sites: Protecting the world's treasures",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 388
+  }
+ ]
+}

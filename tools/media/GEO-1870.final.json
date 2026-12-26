@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "JH Speke.jpg",
+   "w": 9999,
+   "caption": "John Hanning Speke",
+   "credit": "Southwell Brothers, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Speke-Grant-1864.jpg",
+   "w": 9999,
+   "caption": "Speke and Grant with the king of Buganda; an old drawing",
+   "credit": "Josiah Wood Whymper, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Q_ecAtQQxM0",
+   "title": "What Is The Source Of The River Nile?",
+   "credit": "IFLScience on YouTube",
+   "start": 0,
+   "end": 187
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Equal Earth projection SW.jpg",
+   "w": 9999,
+   "caption": "The Equal Earth map",
+   "credit": "Strebe, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Mercator projection Square.JPG",
+   "w": 9999,
+   "caption": "The Mercator map, where the north looks too big",
+   "credit": "Strebe, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uQ0DLSaIuUc",
+   "title": "UN votes to adopt new world map to reflect Africa's true size",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 453
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Captainjamescookportrait.jpg",
+   "w": 9999,
+   "caption": "Captain James Cook",
+   "credit": "Nathaniel Dance-Holland, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cook'sFirstVoyage54.png",
+   "w": 9999,
+   "caption": "The route of Cook's first voyage",
+   "credit": "AlexiusHoratius, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZpIyHGODIEo",
+   "title": "What is the impact and legacy of Cook's voyages?",
+   "credit": "British Library on YouTube",
+   "start": 0,
+   "end": 159
+  }
+ ]
+}

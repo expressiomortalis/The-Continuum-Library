@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Quebec City Rue St-Louis 2010.jpg",
+   "w": 9999,
+   "caption": "A street in Old Quebec",
+   "credit": "Chensiyuan, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Champlain 1613 Port de la heue.jpg",
+   "w": 9999,
+   "caption": "A harbour drawn by Champlain, printed in 1613",
+   "credit": "Samuel de Champlain, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5dCNzOtGL-M",
+   "title": "Who Was Samuel de Champlain?",
+   "credit": "PBS LearningMedia on YouTube",
+   "start": 0,
+   "end": 253
+  }
+ ]
+}

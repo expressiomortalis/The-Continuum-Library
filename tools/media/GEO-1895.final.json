@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nikolay Przhevalsky.jpg",
+   "w": 9999,
+   "caption": "Nikolay Przhevalsky",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Przewalskis horse 02.jpg",
+   "w": 9999,
+   "caption": "A Przewalski's horse",
+   "credit": "Claudia Feh, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Xj5nH5JtJAQ",
+   "title": "The return of Mongolia's \"wild\" horses",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 293
+  }
+ ]
+}

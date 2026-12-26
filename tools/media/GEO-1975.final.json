@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Mawson main base.jpg",
+   "w": 9999,
+   "caption": "Mawson's main base, with penguins",
+   "credit": "Frank Hurley, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Antarctica wind Mawson Hurley.jpg",
+   "w": 9999,
+   "caption": "Leaning into the Antarctic wind to cut ice",
+   "credit": "Frank Hurley, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Douglas Mawson 1914 1.jpeg",
+   "w": 9999,
+   "caption": "Douglas Mawson in 1914",
+   "credit": "Thompson, J., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FGKOs5gbabg",
+   "title": "Mawson's landmark Antarctic expedition 100 years on",
+   "credit": "ABC News (Australia) on YouTube",
+   "start": 0,
+   "end": 353
+  }
+ ]
+}

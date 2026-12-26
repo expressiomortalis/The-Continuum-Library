@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Caravane Marco Polo.jpg",
+   "w": 9999,
+   "caption": "A caravan on the Silk Road, from the Catalan Atlas",
+   "credit": "Abraham Cresques, Atlas catalan, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Marco Polo Mosaic from Palazzo Tursi.jpg",
+   "w": 9999,
+   "caption": "Marco Polo, in a mosaic",
+   "credit": "Salviati, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vn3e37VWc0k",
+   "title": "The Silk Road: Connecting the ancient world through trade",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 320
+  }
+ ]
+}

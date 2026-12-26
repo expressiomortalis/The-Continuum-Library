@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tourists taking pictures at Prime Meridian monument, Greenwich Observatory, London.jpg",
+   "w": 9999,
+   "caption": "Visitors at the prime meridian in Greenwich",
+   "credit": "Daniel Case, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Greenwich observatory laser.jpg",
+   "w": 9999,
+   "caption": "A laser marks the prime meridian at night",
+   "credit": "en:User:Markhamilton, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DmvHZ4omB2A",
+   "title": "Why The Prime Meridian Isn't At 0º",
+   "credit": "Tom Scott on YouTube",
+   "start": 0,
+   "end": 194
+  }
+ ]
+}

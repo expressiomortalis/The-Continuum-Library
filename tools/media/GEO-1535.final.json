@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Grand Canyon from air.JPG",
+   "w": 9999,
+   "caption": "The Grand Canyon from an aeroplane",
+   "credit": "Runner1928, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "La conquista del Colorado.jpg",
+   "w": 9999,
+   "caption": "Spanish soldiers at the Grand Canyon; a modern painting",
+   "credit": "Augusto Ferrer-Dalmau Nieto, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dGGWu_noS3w",
+   "title": "A Brief History of Grand Canyon National Park",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 280
+  }
+ ]
+}

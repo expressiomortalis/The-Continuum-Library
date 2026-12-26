@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jeanne Barret.jpg",
+   "w": 9999,
+   "caption": "Jeanne Baret in sailor's clothes; an old picture",
+   "credit": "Old engraving, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ducreux - Louis Antoine de Bougainville.jpg",
+   "w": 9999,
+   "caption": "Louis-Antoine de Bougainville",
+   "credit": "Joseph Ducreux, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "60GAfOakQHA",
+   "title": "The contributions of female explorers",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 266
+  }
+ ]
+}

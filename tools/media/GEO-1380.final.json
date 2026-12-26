@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mediterranean chart fourteenth century2.jpg",
+   "w": 9999,
+   "caption": "A sea chart from the 1300s",
+   "credit": "anonymous, probably Genoan, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jorge Aguiar 1492 MR.jpg",
+   "w": 9999,
+   "caption": "A Portuguese sea chart from 1492",
+   "credit": "Jorge de Aguiar, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Eb3N2tU9CgA",
+   "title": "Portolan Charts",
+   "credit": "Beinecke Library at Yale on YouTube",
+   "start": 0,
+   "end": 64
+  }
+ ]
+}

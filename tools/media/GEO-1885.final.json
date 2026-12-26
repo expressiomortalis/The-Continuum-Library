@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nicholas Chevalier - Memorandum of the Start of the Exploring Expedition, 1860.jpg",
+   "w": 9999,
+   "caption": "The expedition leaves Melbourne, painted in 1860",
+   "credit": "Nicholas Chevalier, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "William Strutt - The Burial of Burke, 1911.jpg",
+   "w": 9999,
+   "caption": "The burial of Burke, painted in 1911",
+   "credit": "William Strutt, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WdHicP5p8EA",
+   "title": "150th anniversary of Burke and Wills",
+   "credit": "ABC News (Australia) on YouTube",
+   "start": 0,
+   "end": 384
+  }
+ ]
+}

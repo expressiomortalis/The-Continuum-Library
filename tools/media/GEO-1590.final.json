@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Last Voyage Of Henry Hudson.jpg",
+   "w": 9999,
+   "caption": "Henry Hudson set adrift; a painting from 1881",
+   "credit": "John Collier, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hudson Bay 2008-07-21 by Aqua.jpg",
+   "w": 9999,
+   "caption": "Hudson Bay from space",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "grWQwf58a9U",
+   "title": "Henry Hudson: Searching for the Northwest Passage - Fast Facts",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 191
+  }
+ ]
+}

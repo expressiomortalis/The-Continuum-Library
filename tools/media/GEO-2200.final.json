@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Steve Coast - OSM im Rheinland (0604) (cropped).jpg",
+   "w": 9999,
+   "caption": "Steve Coast, who started OpenStreetMap",
+   "credit": "Raimond Spekking, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Guagua ESSC-OSMPH Training field survey.jpg",
+   "w": 9999,
+   "caption": "Volunteers collect map details in the Philippines",
+   "credit": "Eugene Alvin Villar ( seav ), Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UspVdwByRto",
+   "title": "Solving the missing map problem with OpenStreetMap",
+   "credit": "TEDx Talks on YouTube",
+   "start": 0,
+   "end": 1176
+  }
+ ]
+}

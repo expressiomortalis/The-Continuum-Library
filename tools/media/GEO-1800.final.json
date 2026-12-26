@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "François Etienne Musin (1820-1888) - HMS 'Erebus' in the Ice, 1846 - BHC3325 - Royal Museums Greenwich.jpg",
+   "w": 9999,
+   "caption": "HMS Erebus in the ice; a painting",
+   "credit": "François Etienne Musin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "John Franklin 1845.JPG",
+   "w": 9999,
+   "caption": "John Franklin in 1845",
+   "credit": "Richard Beard, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QjTe-PqoKC0",
+   "title": "Shipwreck in Far North sheds new light on Franklin Expedition mystery",
+   "credit": "CBC News: The National on YouTube",
+   "start": 0,
+   "end": 131
+  }
+ ]
+}

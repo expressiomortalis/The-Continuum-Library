@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "S.A. Algulhas II.jpg",
+   "w": 9999,
+   "caption": "The ship Agulhas II, which carried the search team",
+   "credit": "Witstinkhout, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Endurance under full sail Frank Hurley State Library NSW a090012h.jpg",
+   "w": 9999,
+   "caption": "The Endurance under full sail",
+   "credit": "Frank Hurley, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Syg1IxOvbqU",
+   "title": "Underwater robots find Shackleton's Endurance shipwreck",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 118
+  }
+ ]
+}

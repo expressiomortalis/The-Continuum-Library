@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "NaoVictoria.JPG",
+   "w": 9999,
+   "caption": "A modern copy of the ship Victoria",
+   "credit": "Magallanes1, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Ferdinand Magellan.jpg",
+   "w": 9999,
+   "caption": "Ferdinand Magellan",
+   "credit": "Old portrait, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pFdiX8mj0Es",
+   "title": "How Magellan circumnavigated the globe",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 353
+  }
+ ]
+}

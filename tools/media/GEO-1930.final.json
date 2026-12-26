@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Matthew Henson 1910.jpg",
+   "w": 9999,
+   "caption": "Matthew Henson",
+   "credit": "Library of Congress, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Robert Peary self-portrait, 1909.jpg",
+   "w": 9999,
+   "caption": "Robert Peary in 1909",
+   "credit": "Robert Peary, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HNJCl3EtTtE",
+   "title": "Who Was the First Person to Reach the North Pole?",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 170
+  }
+ ]
+}

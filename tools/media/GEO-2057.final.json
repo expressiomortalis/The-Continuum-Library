@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tractors in Antarctica (1957).JPG",
+   "w": 9999,
+   "caption": "Expedition tractors in Antarctica, 1957",
+   "credit": "Cliff Dickey, US Navy, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sir Vivian Fuchs, 1958 (cropped).jpg",
+   "w": 9999,
+   "caption": "Vivian Fuchs in 1958",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "N_SoBGtpT3Q",
+   "title": "Trans-Antarctic Explorers Arrive In Wellington (1958)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 251
+  }
+ ]
+}

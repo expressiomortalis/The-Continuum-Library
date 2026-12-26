@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Humboldt and Bonplant in the Jungle.jpg",
+   "w": 9999,
+   "caption": "Humboldt and Bonpland in the Amazon; a later painting",
+   "credit": "Eduard Ender, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chimborazo, aspecto norte, Ecuador. (26354503702).jpg",
+   "w": 9999,
+   "caption": "Chimborazo in Ecuador",
+   "credit": "Dick Culbert, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EzakQuKqBeQ",
+   "title": "Who is Alexander von Humboldt?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 262
+  }
+ ]
+}

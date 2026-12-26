@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 04.jpg",
+   "w": 9999,
+   "caption": "Victoria Falls from the air",
+   "credit": "Diego Delso, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "David Livingstone by Thomas Annan.jpg",
+   "w": 9999,
+   "caption": "David Livingstone",
+   "credit": "Thomas Annan, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LeYAP29-NZE",
+   "title": "Mosi-oa-Tunya / Victoria Falls",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 187
+  }
+ ]
+}

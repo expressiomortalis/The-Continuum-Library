@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mercator 1569 composite.jpg",
+   "w": 9999,
+   "caption": "Mercator's world map of 1569",
+   "credit": "Gerardus Mercator, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Gerardus Mercator 3.jpg",
+   "w": 9999,
+   "caption": "Gerardus Mercator",
+   "credit": "Frans Hogenberg, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "kIID5FDi2JQ",
+   "title": "Why all world maps are wrong",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 360
+  }
+ ]
+}

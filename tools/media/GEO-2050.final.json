@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edmund Hillary and Tenzing Norgay.jpg",
+   "w": 9999,
+   "caption": "Edmund Hillary and Tenzing Norgay",
+   "credit": "Jamling Tenzing Norgay, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Statue of Tenzing Norgay at Himalayan Mountaineering Institute.jpg",
+   "w": 9999,
+   "caption": "Statue of Tenzing Norgay in Darjeeling",
+   "credit": "Colin Ashe, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "X4egTHmDYho",
+   "title": "Edmund Hillary and Tenzing Norgay climb Everest",
+   "credit": "The Guardian on YouTube",
+   "start": 0,
+   "end": 101
+  }
+ ]
+}

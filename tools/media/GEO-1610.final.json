@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lasalle au Mississippi.jpg",
+   "w": 9999,
+   "caption": "La Salle at the Mississippi; a later picture",
+   "credit": "Jean-Adolphe Bocquin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Efmo View from Fire Point.jpg",
+   "w": 9999,
+   "caption": "The Mississippi River",
+   "credit": "NPS photo, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "B_NjhbRnXak",
+   "title": "Who Was René-Robert Cavelier de La Salle?",
+   "credit": "PBS LearningMedia on YouTube",
+   "start": 0,
+   "end": 273
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hereford-Karte.jpg",
+   "w": 9999,
+   "caption": "The Hereford world map",
+   "credit": "Hereford Cathedral, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hereford Cathedral Exterior from NW, Herefordshire, UK - Diliff.jpg",
+   "w": 9999,
+   "caption": "Hereford Cathedral, where the map is kept",
+   "credit": "Diliff, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ndijfk-ayuI",
+   "title": "The Hereford Mappa Mundi c.1300 - The Beauty of Maps",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 240
+  }
+ ]
+}

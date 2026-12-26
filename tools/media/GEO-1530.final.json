@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jacques Cartier 1851-1852.jpg",
+   "w": 9999,
+   "caption": "Jacques Cartier, in a later painting",
+   "credit": "Théophile Hamel, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Carte espagnole fleuve Saint Laurent.jpg",
+   "w": 9999,
+   "caption": "An old map of the Saint Lawrence River",
+   "credit": "Anónimo, siglo XVI, España, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Vy0GjZH0EuY",
+   "title": "Jacques Cartier: French Explorer That Named Canada - Fast Facts",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 185
+  }
+ ]
+}

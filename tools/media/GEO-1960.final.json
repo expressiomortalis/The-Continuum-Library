@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aan de Zuidpool - p1913-160.jpg",
+   "w": 9999,
+   "caption": "Amundsen's team at the South Pole",
+   "credit": "Olav Bjaaland, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Amundsen in fur skins.jpg",
+   "w": 9999,
+   "caption": "Roald Amundsen in fur clothes",
+   "credit": "Library of Congress, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ts3LIirgDbU",
+   "title": "The dangerous race for the South Pole",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 288
+  }
+ ]
+}

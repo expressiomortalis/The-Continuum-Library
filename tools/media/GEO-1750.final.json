@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Detail Lewis & Clark at Three Forks.jpg",
+   "w": 9999,
+   "caption": "Lewis, Clark and Sacagawea; a later painting",
+   "credit": "Edgar Samuel Paxson, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Fort Clatsop replica 2007.jpg",
+   "w": 9999,
+   "caption": "A rebuilt Fort Clatsop, their winter home",
+   "credit": "Glenn Scofield Williams, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "sN3G88dPk4c",
+   "title": "Without This Woman's Help, Lewis and Clark Were Goners",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 228
+  }
+ ]
+}

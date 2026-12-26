@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Junko Tabei 85 (3to4).jpg",
+   "w": 9999,
+   "caption": "Junko Tabei in 1985",
+   "credit": "Jaan Künnap, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg",
+   "w": 9999,
+   "caption": "Mount Everest",
+   "credit": "Luca Galuzzi, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vmttzy1-MAI",
+   "title": "Junko Tabei, first woman to climb Everest, dead at 77",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 58
+  }
+ ]
+}

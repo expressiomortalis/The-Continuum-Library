@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Theatrum Orbis Terrarum, by Abraham Ortelius, World, 1572.jpg",
+   "w": 9999,
+   "caption": "A world map from Ortelius's atlas",
+   "credit": "Abraham Ortelius, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Abraham Ortelius by Peter Paul Rubens.jpg",
+   "w": 9999,
+   "caption": "Abraham Ortelius",
+   "credit": "Peter Paul Rubens, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "L_c6D-EcSkw",
+   "title": "Conserving the Ortelius Atlas",
+   "credit": "University of Michigan Library on YouTube",
+   "start": 0,
+   "end": 182
+  }
+ ]
+}

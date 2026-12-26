@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Underground sign at Westminster.jpg",
+   "w": 9999,
+   "caption": "An Underground sign in London",
+   "credit": "Edwin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Beck Plaque.jpg",
+   "w": 9999,
+   "caption": "A plaque for Harry Beck",
+   "credit": "Nick Cooper, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iBErp8qvWZg",
+   "title": "The genius of the London Tube Map",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 195
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "2014 NASA Earth Observatory image of Pearl River Delta.jpg",
+   "w": 9999,
+   "caption": "Cities around the Pearl River in China, from space",
+   "credit": "Adam Voiland, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lower Manhattan from Governors Island September 2016 panorama 1.jpg",
+   "w": 9999,
+   "caption": "New York, part of the first megalopolis",
+   "credit": "King of Hearts, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JDS_BqDeZ4k",
+   "title": "Urbanisation and the rise of the megacity",
+   "credit": "The Economist on YouTube",
+   "start": 0,
+   "end": 65
+  }
+ ]
+}

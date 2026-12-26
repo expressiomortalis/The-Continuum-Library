@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hammerfest, fuglenes, memoriale per l'arco geodetico di struve, misurato a partire da qui, colonna 02.jpg",
+   "w": 9999,
+   "caption": "The northern end of the arc, in Hammerfest, Norway",
+   "credit": "Francesco Bini, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Tartu asv2022-04 img06 Old Observatory.jpg",
+   "w": 9999,
+   "caption": "The observatory in Tartu, Estonia, where Struve worked",
+   "credit": "A.Savin, Wikimedia Commons, FAL"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ilTV5EsZjTA",
+   "title": "Struve Geodetic Arc - UNESCO World Heritage Site",
+   "credit": "World Heritage Journey on YouTube",
+   "start": 0,
+   "end": 163
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Wallace-line1.jpg",
+   "w": 9999,
+   "caption": "The islands, on a map with Wallace's line",
+   "credit": "Alfred Russel Wallace, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Alfred-Russel-Wallace-c1895.jpg",
+   "w": 9999,
+   "caption": "Alfred Russel Wallace",
+   "credit": "London Stereoscopic Company, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QTK_bC00ilg",
+   "title": "The Invisible Barrier Keeping Two Worlds Apart",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 565
+  }
+ ]
+}
