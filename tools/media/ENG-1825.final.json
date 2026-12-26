@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Открытие Суэцкого канала, 1869.jpg",
+   "w": 9999,
+   "caption": "The opening of the canal, 1869",
+   "credit": "Сканирование: Владимир Васильев, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ferdinand de Lesseps by Nadar.jpg",
+   "w": 9999,
+   "caption": "Ferdinand de Lesseps, who led the project",
+   "credit": "Nadar, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "i9p-a8YJO-o",
+   "title": "How the Suez Canal changed the world",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 322
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "GPS-0012 San Diego Air & Space Museum.jpg",
+   "w": 9999,
+   "caption": "A test GPS satellite in a museum",
+   "credit": "Blervis, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RSA3feQ9gKk",
+   "title": "How does GPS work?",
+   "credit": "NASA Space Place on YouTube",
+   "start": 0,
+   "end": 164
+  }
+ ]
+}

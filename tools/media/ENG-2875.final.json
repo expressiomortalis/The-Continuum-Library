@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Waymo Chrysler Pacifica in Los Altos, 2017.jpg",
+   "w": 9999,
+   "caption": "One of Waymo's cars, 2017",
+   "credit": "Dllu, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "34Yh4Os_rek",
+   "title": "Inside self-driving Waymo ride",
+   "credit": "CBS Evening News on YouTube",
+   "start": 0,
+   "end": 149
+  }
+ ]
+}

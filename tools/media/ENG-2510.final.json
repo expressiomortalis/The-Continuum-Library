@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "USS Nautilus SSN-571 -underway.jpg",
+   "w": 9999,
+   "caption": "The Nautilus",
+   "credit": "USN official photo # 199068, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hyman Rickover inspecting USS Nautilus.jpg",
+   "w": 9999,
+   "caption": "Hyman Rickover, who led the building of the ship",
+   "credit": "US Navy, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "H-1tXpNVFeg",
+   "title": "First Nuclear Submarine: USS Nautilus & Its Secret Mission",
+   "credit": "The Best Film Archives on YouTube",
+   "start": 0,
+   "end": 852
+  }
+ ]
+}

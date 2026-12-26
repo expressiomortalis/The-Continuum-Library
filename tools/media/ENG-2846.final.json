@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "ThreeGorgesDam-China2009.jpg",
+   "w": 9999,
+   "caption": "The dam in 2009",
+   "credit": "Le Grand Portage / Rehman, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dcZ0BXJYlUA",
+   "title": "Building the world's largest (and most controversial) power plant",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 338
+  }
+ ]
+}

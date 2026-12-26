@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Hugh specs.jpg",
+   "w": 9999,
+   "caption": "The oldest known picture of eyeglasses, Treviso, 1352",
+   "credit": "Tommaso da Modena, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "G1KGUP2iKbE",
+   "title": "The story behind your glasses",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 257
+  }
+ ]
+}

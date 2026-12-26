@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Landing of the Atlantic Cable of 1866, Heart's Content, Newfoundland.jpg",
+   "w": 9999,
+   "caption": "The cable reaches land in Newfoundland, 1866",
+   "credit": "Robert Charles Dudley, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "CyrusField4.jpg",
+   "w": 9999,
+   "caption": "Cyrus Field",
+   "credit": "Napoleon Sarony, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_r5jMbtqCbQ",
+   "title": "Constructing the First Underwater Telegraph",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 464
+  }
+ ]
+}

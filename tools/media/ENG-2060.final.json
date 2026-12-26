@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Otto Lilienthal gliding experiment ppmsca.02546.jpg",
+   "w": 9999,
+   "caption": "Lilienthal in the air",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Otto-lilienthal.jpg",
+   "w": 9999,
+   "caption": "Otto Lilienthal",
+   "credit": "Photographer: A. Regis, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "woPNmugUnSk",
+   "title": "How Otto Lilienthal Glided Like a Bird",
+   "credit": "Smithsonian National Air and Space Museum on YouTube",
+   "start": 0,
+   "end": 89
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Blue light emitting diodes over a proto-board.jpg",
+   "w": 9999,
+   "caption": "Blue LEDs",
+   "credit": "Gussisaurio, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Isamu Akasaki 201111.jpg",
+   "w": 9999,
+   "caption": "Isamu Akasaki",
+   "credit": "MEXT, Japan, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Hiroshi Amano 20141211.jpg",
+   "w": 9999,
+   "caption": "Hiroshi Amano",
+   "credit": "MEXT, Japan, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AF8d72mA41M",
+   "title": "Why It Was Almost Impossible to Make the Blue LED",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 2025
+  }
+ ]
+}

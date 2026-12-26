@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Salisbury Cathedral, medieval clock.JPG",
+   "w": 9999,
+   "caption": "The old clock of Salisbury Cathedral, England, probably from 1386",
+   "credit": "Rwendland, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Verge escapement Giovanni di Dondi.jpg",
+   "w": 9999,
+   "caption": "A clock wheel and weights in a drawing of the 14th century",
+   "credit": "Giovanni de Dondi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BBHvAzkXaKc",
+   "title": "Oldest Clock Chimes Again (1956)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 83
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Cotton gin EWM 2007.jpg",
+   "w": 9999,
+   "caption": "A cotton gin in a museum",
+   "credit": "Tom Murphy VII, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cotton gin harpers.jpg",
+   "w": 9999,
+   "caption": "Enslaved people work with an early gin, in a picture of 1869",
+   "credit": "William L. Sheppard, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qyvxFCMShNQ",
+   "title": "Eli Whitney: Father of American Technology",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 228
+  }
+ ]
+}

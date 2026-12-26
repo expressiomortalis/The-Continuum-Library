@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sts088-703-019e.jpg",
+   "w": 9999,
+   "caption": "The first two parts of the station, December 1998",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The station pictured from the SpaceX Crew Dragon 5.jpg",
+   "w": 9999,
+   "caption": "The whole station in 2021",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7dkBcbfWV44",
+   "title": "Zarya - the first module of the International Space Station",
+   "credit": "SciNews on YouTube",
+   "start": 0,
+   "end": 141
+  }
+ ]
+}

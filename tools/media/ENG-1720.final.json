@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Elias Howe sewing machine.png",
+   "w": 9999,
+   "caption": "Howe's sewing machine",
+   "credit": "Frank Puterbaugh Bachman, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Elias Howe portrait.jpg",
+   "w": 9999,
+   "caption": "Elias Howe",
+   "credit": "Southworth & Hawes, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RQYuyHNLPTQ",
+   "title": "Sewing machines are so much cooler than I thought",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 1123
+  }
+ ]
+}

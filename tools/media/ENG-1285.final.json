@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "DaVinci Crossbow.JPG",
+   "w": 9999,
+   "caption": "His drawing of a giant crossbow",
+   "credit": "Leonardo da Vinci, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Francesco Melzi - Portrait of Leonardo (colour correction).png",
+   "w": 9999,
+   "caption": "Leonardo, drawn by his pupil Melzi",
+   "credit": "Francesco Melzi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GRqCChNvseg",
+   "title": "Thousands of Pages of Inventions, Ideas and Flying Machines",
+   "credit": "PBS on YouTube",
+   "start": 0,
+   "end": 495
+  }
+ ]
+}

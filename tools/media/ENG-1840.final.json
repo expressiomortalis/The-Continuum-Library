@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alexander Graham Bell 1895 NPG 77 363.jpg",
+   "w": 9999,
+   "caption": "Alexander Graham Bell, 1895",
+   "credit": "National Portrait Gallery, USA, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Bell System 1877.jpg",
+   "w": 9999,
+   "caption": "A model of an early Bell telephone",
+   "credit": "(c) 2006 Zubro, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qf97H6cV5QQ",
+   "title": "Alexander Graham Bell's voice",
+   "credit": "National Museum of American History on YouTube",
+   "start": 0,
+   "end": 43
+  }
+ ]
+}

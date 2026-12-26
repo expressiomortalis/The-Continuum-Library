@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "The silent highwayman.jpg",
+   "w": 9999,
+   "caption": "Death rows on the dirty Thames, a cartoon of 1858",
+   "credit": "Punch Magazine, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "London Sewage system being built in 1860.jpg",
+   "w": 9999,
+   "caption": "The sewers are built",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Joseph Bazalgette by Lock & Whitfield.jpg",
+   "w": 9999,
+   "caption": "Joseph Bazalgette",
+   "credit": "Lock & Whitfield, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5k8AnhNkN04",
+   "title": "Bazalgette: Saviour of the Great Stink",
+   "credit": "Institution of Civil Engineers on YouTube",
+   "start": 0,
+   "end": 314
+  }
+ ]
+}

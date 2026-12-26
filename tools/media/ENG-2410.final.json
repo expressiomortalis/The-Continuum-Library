@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bell X-1 46-062 (in flight).jpg",
+   "w": 9999,
+   "caption": "The X-1 in the air",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chuck Yeager.jpg",
+   "w": 9999,
+   "caption": "Chuck Yeager with the plane",
+   "credit": "U.S. Air Force photo, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fJV12u81glo",
+   "title": "The Moment Chuck Yeager Flew His Plane Past the Sound Barrier",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 242
+  }
+ ]
+}

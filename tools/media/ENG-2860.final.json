@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Falcon 9 first stage at LZ-1(two).jpg",
+   "w": 9999,
+   "caption": "The rocket after its landing",
+   "credit": "SpaceX Photos, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "ORBCOMM-2 (23282658734).jpg",
+   "w": 9999,
+   "caption": "The rocket lands, 21 December 2015",
+   "credit": "SpaceX Photos, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CDXEJMvEl8o",
+   "title": "SpaceX Falcon 9 first stage landing December 2015",
+   "credit": "SciNews on YouTube",
+   "start": 0,
+   "end": 72
+  }
+ ]
+}

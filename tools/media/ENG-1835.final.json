@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Glidden wire the Winner2.jpg",
+   "w": 9999,
+   "caption": "A piece of Glidden's wire",
+   "credit": "A. McMurray ( A mcmurray ), Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Joseph Farwell Glidden (1813–1906).png",
+   "w": 9999,
+   "caption": "Joseph Glidden",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pf_URWGR7GU",
+   "title": "Barbed Wire",
+   "credit": "National Cowboy & Western Heritage Museum on YouTube",
+   "start": 0,
+   "end": 219
+  }
+ ]
+}

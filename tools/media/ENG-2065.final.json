@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Westinghouse Generators at Niagara Falls.jpg",
+   "w": 9999,
+   "caption": "The generators at Niagara",
+   "credit": "Westinghouse Company, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "George Westinghouse 1884.png",
+   "w": 9999,
+   "caption": "George Westinghouse, 1884",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vt-LM5HEo2I",
+   "title": "Nikola Tesla Harnessed the Power of Niagara Falls",
+   "credit": "Science Channel on YouTube",
+   "start": 0,
+   "end": 181
+  }
+ ]
+}

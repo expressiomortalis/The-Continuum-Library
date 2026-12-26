@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Panama Canal under construction, 1907.jpg",
+   "w": 9999,
+   "caption": "Building the canal, 1907",
+   "credit": "H.C. White Co., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Culebra Cut.jpg",
+   "w": 9999,
+   "caption": "The deepest cut of the canal today",
+   "credit": "David Brossard, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zCx7_VzR1Ho",
+   "title": "How the Panama Canal Was Built",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 612
+  }
+ ]
+}

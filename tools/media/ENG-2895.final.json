@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sodium-ion battery (size 18650).jpg",
+   "w": 9999,
+   "caption": "Small sodium-ion cells",
+   "credit": "Vladimir022009, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "CATL Arnstadt 2crop 2020-04.jpg",
+   "w": 9999,
+   "caption": "A factory of the battery maker CATL in Germany",
+   "credit": "Giorno2, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-vobMl5ldOs",
+   "title": "How salt and sand could replace lithium batteries",
+   "credit": "DW Planet A on YouTube",
+   "start": 0,
+   "end": 594
+  }
+ ]
+}

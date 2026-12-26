@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edison Carbon Bulb.jpg",
+   "w": 9999,
+   "caption": "An early bulb by Edison",
+   "credit": "Terren, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Joseph Wilson Swan 2.jpg",
+   "w": 9999,
+   "caption": "Joseph Swan",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-Q4rQDN6Z4s",
+   "title": "Ask History: Who Really Invented the Light Bulb?",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 116
+  }
+ ]
+}

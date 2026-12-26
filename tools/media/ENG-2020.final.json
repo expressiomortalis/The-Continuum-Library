@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tesla's induction motor.jpg",
+   "w": 9999,
+   "caption": "An early Tesla motor",
+   "credit": "Ctac, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Tesla circa 1890.jpeg",
+   "w": 9999,
+   "caption": "Nikola Tesla, about 1890",
+   "credit": "Napoleon Sarony, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hZxD1hwntqY",
+   "title": "This Invention Got Nikola Tesla Inducted Into the Hall of Fame",
+   "credit": "Jeremy Fielding on YouTube",
+   "start": 0,
+   "end": 681
+  }
+ ]
+}

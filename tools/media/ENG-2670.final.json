@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "British Airways Concorde G-BOAC 03.jpg",
+   "w": 9999,
+   "caption": "Concorde",
+   "credit": "Eduard Marmet, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "ConcordeCockpitSinsheim.jpg",
+   "w": 9999,
+   "caption": "The cockpit",
+   "credit": "Christian Kath, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "a_wuykzfFzE",
+   "title": "This plane could cross the Atlantic in 3.5 hours. Why did it fail?",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 623
+  }
+ ]
+}

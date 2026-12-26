@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Newcomen6325.png",
+   "w": 9999,
+   "caption": "How Newcomen's engine worked",
+   "credit": "Newton Henry Black, Harvey Nathaniel Davis, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Elsecar Newcomen engine.jpg",
+   "w": 9999,
+   "caption": "An engine of this kind at Elsecar, England",
+   "credit": "Chris Allen, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wPcSQ1IS_hs",
+   "title": "The power of atmospheric pressure",
+   "credit": "New England Wireless & Steam Museum on YouTube",
+   "start": 0,
+   "end": 496
+  }
+ ]
+}

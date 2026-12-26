@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Deepwater Horizon offshore drilling unit on fire 2010.jpg",
+   "w": 9999,
+   "caption": "Ships fight the fire, April 2010",
+   "credit": "US Coast Guard, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Oil Stained Beaches.jpg",
+   "w": 9999,
+   "caption": "Oil on a beach, 2010",
+   "credit": "Geoff Livingston, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "T37AiTqo-Ag",
+   "title": "Remembering Deepwater Horizon",
+   "credit": "The National Academies of Sciences, Engineering, and Medicine on YouTube",
+   "start": 0,
+   "end": 289
+  }
+ ]
+}

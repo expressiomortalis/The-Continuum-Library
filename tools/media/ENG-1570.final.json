@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Richard Trevithick portrait.jpg",
+   "w": 9999,
+   "caption": "Richard Trevithick, 1816",
+   "credit": "John Linnell, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Coalbrookdale loco.jpg",
+   "w": 9999,
+   "caption": "A drawing of an early Trevithick locomotive",
+   "credit": "Science Museum, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5yh_wWfnSRY",
+   "title": "Richard Trevithick's 1804 Penydarren Locomotive",
+   "credit": "National Waterfront Museum Swansea on YouTube",
+   "start": 0,
+   "end": 241
+  }
+ ]
+}

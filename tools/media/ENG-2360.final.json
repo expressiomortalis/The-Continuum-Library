@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Opening day of the Tacoma Narrows Bridge, Tacoma, Washington.jpg",
+   "w": 9999,
+   "caption": "The opening day, 1 July 1940",
+   "credit": "University of Washington Libraries, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Galloping Gertie fragment 01.jpg",
+   "w": 9999,
+   "caption": "A piece of the broken bridge",
+   "credit": "Joe Mabel, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XggxeuFDaDU",
+   "title": "Tacoma Bridge Collapse: The Wobbliest Bridge in the World?",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 73
+  }
+ ]
+}

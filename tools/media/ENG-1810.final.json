@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "First U.S. oil rig with Edwin Drake, crop.jpg",
+   "w": 9999,
+   "caption": "Edwin Drake (right) in front of his well",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Drake Well, June 2012.jpg",
+   "w": 9999,
+   "caption": "A copy of the well house today",
+   "credit": "Niagara, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jBKEnZRWm1E",
+   "title": "Drake Well Museum: Drilling the well",
+   "credit": "Pennsylvania Historical and Museum Commission on YouTube",
+   "start": 0,
+   "end": 269
+  }
+ ]
+}

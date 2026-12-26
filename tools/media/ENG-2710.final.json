@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Space Shuttle Columbia launching.jpg",
+   "w": 9999,
+   "caption": "The first launch, 12 April 1981",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sts-1 crew.jpg",
+   "w": 9999,
+   "caption": "John Young and Robert Crippen, the first crew",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9zu6gReRV98",
+   "title": "STS-1: The First Space Shuttle Mission",
+   "credit": "NASA Armstrong Flight Research Center on YouTube",
+   "start": 0,
+   "end": 163
+  }
+ ]
+}

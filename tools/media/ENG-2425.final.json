@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "1955 Toyopet Crown 03.jpg",
+   "w": 9999,
+   "caption": "A Toyota car of 1955",
+   "credit": "Mytho88, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Toyota Loom Mass Production Bertel Schmitt.jpg",
+   "w": 9999,
+   "caption": "The Toyota family began with weaving machines, here in a museum",
+   "credit": "BsBsBs, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZdHGTCXcJQU",
+   "title": "Introduction to Lean Manufacturing",
+   "credit": "Gemba Academy on YouTube",
+   "start": 0,
+   "end": 575
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Samuel Morse.jpg",
+   "w": 9999,
+   "caption": "Samuel Morse",
+   "credit": "Mathew Benjamin Brady, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Morse Telegraph 1837.jpg",
+   "w": 9999,
+   "caption": "An old Morse telegraph",
+   "credit": "(c) 2006 Zubro, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_HOLzShLPoQ",
+   "title": "The Telegraph (Breakthrough)",
+   "credit": "PBS on YouTube",
+   "start": 0,
+   "end": 217
+  }
+ ]
+}

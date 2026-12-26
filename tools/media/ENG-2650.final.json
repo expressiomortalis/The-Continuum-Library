@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "2007Computex e21Forum-MartinCooper.jpg",
+   "w": 9999,
+   "caption": "Martin Cooper with the phone, 2007",
+   "credit": "Rico Shen, Wikimedia Commons, CC BY-SA 2.5 tw"
+  },
+  {
+   "commons": "DynaTAC8000X.jpg",
+   "w": 9999,
+   "caption": "The first mobile phone of this kind in the shops",
+   "credit": "Redrum0486, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "weg0qTB63BQ",
+   "title": "Cell phone inventor Marty Cooper on making his first public call",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 110
+  }
+ ]
+}

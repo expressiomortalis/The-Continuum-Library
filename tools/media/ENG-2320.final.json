@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Whittle.1946.arp.600pix.jpg",
+   "w": 9999,
+   "caption": "Frank Whittle gives a talk, 1946",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hans von Ohain test engine engine-with Max Hahn.jpg",
+   "w": 9999,
+   "caption": "The mechanic Max Hahn with von Ohain's first engine",
+   "credit": "National Air and Space Museum, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Heinkel He 178 050602-F-1234P-002.jpg",
+   "w": 9999,
+   "caption": "The first plane that flew with a jet engine, 1939",
+   "credit": "Heinkel, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LZglVV36bJU",
+   "title": "Inventing the Jet Engine Came With a Few Disasters",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 176
+  }
+ ]
+}

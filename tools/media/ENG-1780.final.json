@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bessemer converter.jpg",
+   "w": 9999,
+   "caption": "Bessemer's steel vessel, whole and cut open",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Henry Bessemer 1890s2.jpg",
+   "w": 9999,
+   "caption": "Henry Bessemer",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qJ3aTpKMmfQ",
+   "title": "Steel Making by Bessemer Convertor at Workington",
+   "credit": "Industrial Heritage on YouTube",
+   "start": 0,
+   "end": 753
+  }
+ ]
+}

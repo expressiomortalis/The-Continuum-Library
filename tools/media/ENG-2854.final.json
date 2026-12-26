@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Appearance of Fukushima I Nuclear Power Plant Unit 3 after the explosion 20110315.jpg",
+   "w": 9999,
+   "caption": "One of the reactors after an explosion, 15 March 2011",
+   "credit": "Agency for Natural Resources and Energy, Japan, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Fukushima I NPP 1975.jpg",
+   "w": 9999,
+   "caption": "The power station in 1975",
+   "credit": "National Land Image Information, MLIT Japan, Wikimedia Commons, free use with credit"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Lxg38I0P7z4",
+   "title": "Ten years later, here's what Fukushima's damaged reactors look like",
+   "credit": "Science Magazine on YouTube",
+   "start": 0,
+   "end": 264
+  }
+ ]
+}

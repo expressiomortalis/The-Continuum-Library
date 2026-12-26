@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "Waterframe.jpg",
+   "w": 9999,
+   "caption": "A water frame",
+   "credit": "Markus Schweiß, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Cromford mill one 1995.jpg",
+   "w": 9999,
+   "caption": "The first mill at Cromford",
+   "credit": "chevin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sir Richard Arkwright by Mather Brown 1790.jpeg",
+   "w": 9999,
+   "caption": "Richard Arkwright, 1790",
+   "credit": "Mather Brown, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": []
+}

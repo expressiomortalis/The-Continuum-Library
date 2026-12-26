@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nick Holonyak Jr.jpg",
+   "w": 9999,
+   "caption": "Nick Holonyak",
+   "credit": "Anonymous Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "RBG-LED.jpg",
+   "w": 9999,
+   "caption": "Red, green and blue LEDs",
+   "credit": "PiccoloNamek, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Xq_4_onZ5dI",
+   "title": "Nick Holonyak, Jr., 2004 Lemelson-MIT Prize Winner",
+   "credit": "The Lemelson Foundation on YouTube",
+   "start": 0,
+   "end": 246
+  }
+ ]
+}

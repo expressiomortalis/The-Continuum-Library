@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "First Zeppelin ascent.jpg",
+   "w": 9999,
+   "caption": "The first Zeppelin rises over Lake Constance, 2 July 1900",
+   "credit": "Peter Scherer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bildnis Ferdinand von Zeppelin.png",
+   "w": 9999,
+   "caption": "Ferdinand von Zeppelin",
+   "credit": "Nicola Perscheid, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uZqqWSUirls",
+   "title": "First World War tech: Zeppelins",
+   "credit": "Simple History on YouTube",
+   "start": 0,
+   "end": 167
+  }
+ ]
+}

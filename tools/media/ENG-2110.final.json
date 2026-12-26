@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Marconi at newfoundland.jpg",
+   "w": 9999,
+   "caption": "Marconi in Newfoundland, December 1901",
+   "credit": "James M. Vey, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Guglielmo Marconi.jpg",
+   "w": 9999,
+   "caption": "Guglielmo Marconi",
+   "credit": "Pach Brothers, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hYSTAuKWLAc",
+   "title": "The Machines That Built America: Tesla & Marconi Race to Wireless Tech",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 601
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pont-canal de l'Orb004.JPG",
+   "w": 9999,
+   "caption": "A bridge, built later, takes the canal over the Orb River",
+   "credit": "Tournasol7, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Pierre-Paul Riquet (1604-1680).jpg",
+   "w": 9999,
+   "caption": "Pierre-Paul Riquet",
+   "credit": "Anonymous Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qZXAxO9lX8s",
+   "title": "Canal du Midi (UNESCO/NHK)",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 167
+  }
+ ]
+}

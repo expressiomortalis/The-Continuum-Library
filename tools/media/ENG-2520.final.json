@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Seatbelt.jpg",
+   "w": 9999,
+   "caption": "A belt of this kind",
+   "credit": "Gerdbrendel, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Volvo P 12104 4-Door Sedan 1959.jpg",
+   "w": 9999,
+   "caption": "A Volvo of 1959",
+   "credit": "Lars-Göran Lindgren Sweden, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "G_o6r4HUhJw",
+   "title": "The invention of the seat belt - Witness History",
+   "credit": "BBC World Service on YouTube",
+   "start": 0,
+   "end": 836
+  }
+ ]
+}

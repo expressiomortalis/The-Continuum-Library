@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Constructing the Metropolitan Railway.jpg",
+   "w": 9999,
+   "caption": "The first line is built, about 1861",
+   "credit": "Percy William Justyne, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Metropolitan Underground Railway stations.jpg",
+   "w": 9999,
+   "caption": "The stations of the line in an old newspaper",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "e5aMcCl4Wc0",
+   "title": "Evolution of the Underground map from the Metropolitan Railway",
+   "credit": "London Transport Museum on YouTube",
+   "start": 0,
+   "end": 291
+  }
+ ]
+}

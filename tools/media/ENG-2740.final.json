@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Schematic representation of Stereolithography.png",
+   "w": 9999,
+   "caption": "How a laser hardens the liquid, layer by layer",
+   "credit": "Paolo Cignoni, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "SLA produced part.JPG",
+   "w": 9999,
+   "caption": "A part made in this way",
+   "credit": "Wizard191, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "e0rYO5YI7kA",
+   "title": "CNN Explains: 3-D printing",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 137
+  }
+ ]
+}

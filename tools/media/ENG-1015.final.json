@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dujiang Weir.jpg",
+   "w": 9999,
+   "caption": "The works split the river near Dujiangyan",
+   "credit": "星星, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Li Bing Statue 2.JPG",
+   "w": 9999,
+   "caption": "A statue of Li Bing",
+   "credit": "Mutt, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "arfV94Y9tkE",
+   "title": "See an Ancient Wonder of China that Transforms a River",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 140
+  }
+ ]
+}

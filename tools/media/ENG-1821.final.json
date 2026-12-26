@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sholes typewriter.jpg",
+   "w": 9999,
+   "caption": "An early typewriter by Sholes",
+   "credit": "George Iles, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sholes-Glidden 1874.jpg",
+   "w": 9999,
+   "caption": "The first typewriter on sale, 1874",
+   "credit": "Dr. Bernd Gross, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "c8f6us-Sjlo",
+   "title": "How QWERTY conquered keyboards",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 348
+  }
+ ]
+}

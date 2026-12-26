@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Igor Sikorsky 300.jpg",
+   "w": 9999,
+   "caption": "Sikorsky flies his helicopter",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SEAy2Yx_dY4",
+   "title": "Sikorsky VS-300 demo, 1943",
+   "credit": "Vertical Flight Society on YouTube",
+   "start": 0,
+   "end": 220
+  }
+ ]
+}

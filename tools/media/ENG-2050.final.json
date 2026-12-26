@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dunlop first pneumatic bicycle tyre.JPG",
+   "w": 9999,
+   "caption": "Dunlop's first bicycle tyre",
+   "credit": "Geni, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "John Boyd Dunlop.jpg",
+   "w": 9999,
+   "caption": "John Boyd Dunlop",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Qgy_0zWZDJw",
+   "title": "Mr Dunlop - Pneumatic Tyres (1914-1918)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 50
+  }
+ ]
+}

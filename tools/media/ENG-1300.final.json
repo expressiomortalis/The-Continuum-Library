@@ -1,0 +1,17 @@
+{
+ "images": [
+  {
+   "commons": "Lipperhey portrait.jpg",
+   "w": 9999,
+   "caption": "Hans Lipperhey",
+   "credit": "Pierre Borel, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Galileantelescope.png",
+   "w": 9999,
+   "caption": "How the first telescopes bent light",
+   "credit": "Tamasflex, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": []
+}

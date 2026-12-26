@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ford assembly line - 1913 (restored).jpg",
+   "w": 9999,
+   "caption": "Workers on Ford's assembly line, 1913",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1908 Ford Model T.jpg",
+   "w": 9999,
+   "caption": "The Ford Model T",
+   "credit": "User Rmhermen on en.wikipedia, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fvBYsGRJ7x4",
+   "title": "How Henry Ford Invented the Model T",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 3154
+  }
+ ]
+}

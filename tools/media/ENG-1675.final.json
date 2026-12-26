@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Rainhill Trials in the Illustrated London News.jpg",
+   "w": 9999,
+   "caption": "The engines of the contest in an old newspaper",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Robert Stephenson by Maull & Polybank, 1856 (crop).jpg",
+   "w": 9999,
+   "caption": "Robert Stephenson, 1856",
+   "credit": "Maull & Polybank, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Replica Rocket and coach.jpg",
+   "w": 9999,
+   "caption": "A copy of the Rocket pulls a coach",
+   "credit": "jimd2007, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2lMaouy1RwI",
+   "title": "Stephenson's Rocket: How did this Steam Pioneer Change the World?",
+   "credit": "National Railway Museum on YouTube",
+   "start": 0,
+   "end": 765
+  }
+ ]
+}

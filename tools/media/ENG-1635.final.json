@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "A Peep at the Gas Lights in Pall Mall Rowlandson 1809.jpg",
+   "w": 9999,
+   "caption": "People stare at the first gas lamps in Pall Mall, a cartoon of 1809",
+   "credit": "Thomas Rowlandson, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "William Murdoch (1754-1839).jpg",
+   "w": 9999,
+   "caption": "William Murdock",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MZFBJqas0G0",
+   "title": "The enduring glow of London's historic gas lamps",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 327
+  }
+ ]
+}

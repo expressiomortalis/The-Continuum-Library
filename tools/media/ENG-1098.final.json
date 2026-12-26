@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sui Yangdi Tang.jpg",
+   "w": 9999,
+   "caption": "Emperor Yang, painted in the 7th century",
+   "credit": "Yan Liben, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Wanning Bridge 1.jpg",
+   "w": 9999,
+   "caption": "The later north end of the canal in Beijing",
+   "credit": "EditQ, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-O19SeNqauA",
+   "title": "The Grand Canal - UNESCO World Heritage Site",
+   "credit": "World Heritage Journey on YouTube",
+   "start": 0,
+   "end": 207
+  }
+ ]
+}

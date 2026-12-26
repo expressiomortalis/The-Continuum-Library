@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "NASA’s X-59 in Flight Above the Mojave Desert (AFRC2025-0168-038) (cropped).jpg",
+   "w": 9999,
+   "caption": "The X-59 over California",
+   "credit": "NASA/Lori Losey, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EdeKVMANcSs",
+   "title": "NASA's X-59 Completes Historic First Supersonic Flight",
+   "credit": "NASA Armstrong Flight Research Center on YouTube",
+   "start": 0,
+   "end": 104
+  }
+ ]
+}

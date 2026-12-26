@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Malcolm McLean at railing, Port Newark, 1957 (7312751706).jpg",
+   "w": 9999,
+   "caption": "Malcom McLean, who had the idea, 1957",
+   "credit": "Maersk Line, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Line3174 - Shipping Containers at the terminal at Port Elizabeth, New Jersey - NOAA.jpg",
+   "w": 9999,
+   "caption": "Containers in a port in New Jersey",
+   "credit": "Albert E. Theberge / NOAA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Gn7IoT_WSRA",
+   "title": "How containerization shaped the modern world",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 287
+  }
+ ]
+}

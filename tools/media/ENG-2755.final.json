@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Challenger flight 51-l crew.jpg",
+   "w": 9999,
+   "caption": "The seven people of the crew",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "STS-51-L - Space Shuttle Challenger on the Crawler-Transporter.jpg",
+   "w": 9999,
+   "caption": "Challenger on its way to the launch pad",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tiE_3I5lriM",
+   "title": "On this day: Challenger disaster shocks the country",
+   "credit": "CBS Evening News on YouTube",
+   "start": 0,
+   "end": 69
+  }
+ ]
+}
