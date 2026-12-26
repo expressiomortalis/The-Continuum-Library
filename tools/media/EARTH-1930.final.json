@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "CharlesRichter.jpg",
+   "w": 9999,
+   "caption": "Charles Richter, about 1970",
+   "credit": "en:Caltech photograph, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "How-the-Richter-Magnitude-Scale-is-determined.jpg",
+   "w": 9999,
+   "caption": "How the magnitude is read from a seismograph's line",
+   "credit": "Benjamin J. Burger, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Wood-Anderson seismograph recorder, with synchronous AC motor that drives its drum at a constant speed of 1 mm per second. -TuesdayTrivia (34675162556).jpg",
+   "w": 9999,
+   "caption": "The kind of recorder that Richter's scale was made for",
+   "credit": "Bureau of Reclamation, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HL3KGK5eqaw",
+   "title": "What Happened to the Richter Scale?",
+   "credit": "IRIS Earthquake Science on YouTube",
+   "start": 0,
+   "end": 340
+  }
+ ]
+}

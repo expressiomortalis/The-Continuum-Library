@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Beijing Ancient Observatory 20090715-19 (cropped).jpg",
+   "w": 9999,
+   "caption": "Bust of Shen Kuo at the Beijing Ancient Observatory",
+   "credit": "Hans A. Rosbach, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "夢溪筆談.jpg",
+   "w": 9999,
+   "caption": "Pages from his book, Dream Pool Essays",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "F6Su3rBxea8",
+   "title": "Medieval China: Crash Course History of Science #8",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 755
+  }
+ ]
+}

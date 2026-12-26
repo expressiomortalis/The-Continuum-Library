@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bernard Brunhes (1867-1910).jpg",
+   "w": 9999,
+   "caption": "Bernard Brunhes",
+   "credit": "Photographe inconnu (mais photographie libre de droits car antérieure, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Geomagnetic late cenozoic.png",
+   "w": 9999,
+   "caption": "When Earth's magnetism pointed as today (black) and the other way (white)",
+   "credit": "USGS, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4WILyDlmln8",
+   "title": "What Makes Earth's Magnetic Field Change Direction?",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 370
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Dickinsonia costata.jpg",
+   "w": 9999,
+   "caption": "Dickinsonia, one of the flat Ediacaran creatures",
+   "credit": "Ghedoghedo, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Ediacaran ecosystem diorama NMNH.jpg",
+   "w": 9999,
+   "caption": "Museum model of life on the sea floor at that time",
+   "credit": "Ryan Schwark, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Spriggina floundersi 454.jpg",
+   "w": 9999,
+   "caption": "Spriggina, named after Sprigg",
+   "credit": "Ghedoghedo, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ipkBmbi6k5c",
+   "title": "These Fossils Were Supposed To Be Impossible",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 637
+  }
+ ]
+}

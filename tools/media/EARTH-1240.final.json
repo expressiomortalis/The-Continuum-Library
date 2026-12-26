@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Francis Beaufort (cropped).jpg",
+   "w": 9999,
+   "caption": "Francis Beaufort",
+   "credit": "Stephen Pearce, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Beaufort wind scale.png",
+   "w": 9999,
+   "caption": "The Beaufort scale from 0 to 12",
+   "credit": "Ldecola, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0wphHAChj6k",
+   "title": "Everyday Science: Beaufort Scale",
+   "credit": "Colorado State University on YouTube",
+   "start": 0,
+   "end": 70
+  }
+ ]
+}

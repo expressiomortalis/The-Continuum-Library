@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "LWA with Walt.JPG",
+   "w": 9999,
+   "caption": "Luis and Walter Alvarez at the rock layer, 1981",
+   "credit": "U S Government, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "KT boundary 054.jpg",
+   "w": 9999,
+   "caption": "The thin layer between the time of dinosaurs and ours",
+   "credit": "Original uploader was Glenlarson at en.wikipedia, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rYxdts1cjq0",
+   "title": "Were dinosaurs wiped out by an asteroid? The Alvarezes in 1981",
+   "credit": "GBH Archives on YouTube",
+   "start": 0,
+   "end": 133
+  }
+ ]
+}

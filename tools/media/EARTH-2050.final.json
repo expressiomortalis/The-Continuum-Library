@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jule Gregory Charney.png",
+   "w": 9999,
+   "caption": "Jule Charney",
+   "credit": "MIT Musem, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Classic shot of the ENIAC.jpg",
+   "w": 9999,
+   "caption": "ENIAC, the computer that made the forecast",
+   "credit": "Unidentified U.S. Army photographer, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "k4oGI_dNaPc",
+   "title": "ENIAC: The First Computer",
+   "credit": "University of Pennsylvania on YouTube",
+   "start": 0,
+   "end": 135
+  }
+ ]
+}

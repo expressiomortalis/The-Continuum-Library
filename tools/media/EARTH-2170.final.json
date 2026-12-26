@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "TIROS-1-Earth.png",
+   "w": 9999,
+   "caption": "One of the first pictures from TIROS-1, 1 April 1960",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "TIROS 1 Launch1.jpg",
+   "w": 9999,
+   "caption": "The launch",
+   "credit": "NOAA Satellite and Information Service, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "TIROS I image Spac0102-repair.jpg",
+   "w": 9999,
+   "caption": "A storm over the South Atlantic seen by TIROS-1",
+   "credit": "NOAA Photo Library, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eagb0ljjI7I",
+   "title": "TIROS-1: The Forecast Revolution Begins",
+   "credit": "NASA Video on YouTube",
+   "start": 0,
+   "end": 232
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ozone cfc trends.png",
+   "w": 9999,
+   "caption": "Amounts of the harmful gases in the air: most stopped growing",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "NASA and NOAA Announce Ozone Hole is a Double Record Breaker.png",
+   "w": 9999,
+   "caption": "The hole at its largest, 2006",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5wVJeq4mLL0",
+   "title": "Whatever happened to the hole in the ozone layer?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 313
+  }
+ ]
+}

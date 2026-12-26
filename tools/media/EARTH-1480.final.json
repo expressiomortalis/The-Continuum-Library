@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Louis Agassiz H6.jpg",
+   "w": 9999,
+   "caption": "Louis Agassiz",
+   "credit": "William Shaw Warren Description American photographer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Agassiz, Louis – Nouvelles études et expériences sur les glaciers actuels, 1847 – BEIC 12025435.jpg",
+   "w": 9999,
+   "caption": "Title page of his later book on glaciers",
+   "credit": "Louis Agassiz, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Yeager-Rock-Erractic-PB110039.JPG",
+   "w": 9999,
+   "caption": "Yeager Rock, USA: ice carried this boulder here",
+   "credit": "No machine-readable author provided. Williamborg assumed (based on cop, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "I7-GBa4D7NA",
+   "title": "What are glacial erratics?",
+   "credit": "Oxford Academic on YouTube",
+   "start": 0,
+   "end": 72
+  }
+ ]
+}

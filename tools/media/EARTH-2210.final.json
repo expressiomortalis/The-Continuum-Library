@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Valdivia after earthquake, 1960.jpg",
+   "w": 9999,
+   "caption": "Houses in Valdivia after the earthquake",
+   "credit": "Pierre St. Amand, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1960-Chilean-tsunami-Hilo-HI-USGS.jpg",
+   "w": 9999,
+   "caption": "Hilo, Hawaii, after the waves arrived",
+   "credit": "U.S. Geological Survey, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NmVUjzVmpJc",
+   "title": "May 25, 1960: Tsunami devastation in Hawaii",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 660
+  }
+ ]
+}

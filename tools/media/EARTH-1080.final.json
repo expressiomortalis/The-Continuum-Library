@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "De re metallica title page 1556.jpg",
+   "w": 9999,
+   "caption": "Title page of the book, printed after his death",
+   "credit": "Georgius Agricola, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "De re metallica - water wheel (125711501).jpg",
+   "w": 9999,
+   "caption": "Picture from the book: a water wheel at a mine",
+   "credit": "Georg Agricola, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Leitnagel Hund (Mining cart).png",
+   "w": 9999,
+   "caption": "Picture from the book: a mining cart",
+   "credit": "en:Georg Agricola, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-Yp8eeSc5-c",
+   "title": "De Re Metallica",
+   "credit": "National Coal Mining Museum for England on YouTube",
+   "start": 0,
+   "end": 186
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Vinci - Hammer 2A.jpg",
+   "w": 9999,
+   "caption": "A page from the Codex Leicester, Leonardo's notebook about water and rocks",
+   "credit": "Leonardo da Vinci, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Francesco Melzi - Portrait of Leonardo (colour correction).png",
+   "w": 9999,
+   "caption": "Leonardo da Vinci, drawn by his pupil Melzi",
+   "credit": "Francesco Melzi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "M3E2ZJ_XuQk",
+   "title": "Leonardo da Vinci's observations of natural phenomena",
+   "credit": "British Library on YouTube",
+   "start": 0,
+   "end": 153
+  }
+ ]
+}

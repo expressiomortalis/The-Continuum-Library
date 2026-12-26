@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Charles Lyell00.jpg",
+   "w": 9999,
+   "caption": "Charles Lyell",
+   "credit": "George J. Stodart, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lyell Principles frontispiece.jpg",
+   "w": 9999,
+   "caption": "Picture in his book: a cut through the rock below a volcano",
+   "credit": "Charles Lyell, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "D6Ek0k9nPC0",
+   "title": "Father of Modern Geology: Charles Lyell",
+   "credit": "Earth Science Classroom on YouTube",
+   "start": 0,
+   "end": 205
+  }
+ ]
+}

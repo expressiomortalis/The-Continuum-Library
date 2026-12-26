@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "RobertFitzroy sm.jpg",
+   "w": 9999,
+   "caption": "Robert FitzRoy",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "StateLibQld 1 186783 Royal Charter (ship).jpg",
+   "w": 9999,
+   "caption": "The ship Royal Charter was lost in a storm in 1859, which led to storm warnings",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NcNfo_crZhg",
+   "title": "Robert FitzRoy's Bold Plan to Warn Ships of Storms",
+   "credit": "History Science Today on YouTube",
+   "start": 0,
+   "end": 336
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aristotle Altemps Inv8575.jpg",
+   "w": 9999,
+   "caption": "Aristotle, a Roman copy of a Greek bust",
+   "credit": "Jastrow, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tomus sextus operum Aristotelis Stagiritae V00235 00000004.tif",
+   "w": 9999,
+   "caption": "A printed book of Aristotle's works with the Meteorology",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oaDkph9yQBs",
+   "title": "Earth's Water Cycle",
+   "credit": "NASA Goddard on YouTube",
+   "start": 0,
+   "end": 353
+  }
+ ]
+}

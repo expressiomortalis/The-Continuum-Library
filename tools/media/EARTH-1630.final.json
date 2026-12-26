@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Prof John Milne, 1913.jpg",
+   "w": 9999,
+   "caption": "John Milne",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Milne Horizontal Pendulum Seismograph.jpg",
+   "w": 9999,
+   "caption": "A later seismograph by Milne, in a museum",
+   "credit": "Momotarou2012, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "James A Ewing 1855-1835.jpg",
+   "w": 9999,
+   "caption": "James Alfred Ewing",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tbrxy04Zi9Q",
+   "title": "How Does a Seismometer Work?",
+   "credit": "University of California Television (UCTV) on YouTube",
+   "start": 0,
+   "end": 155
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "AtmosphericModelSchematic.png",
+   "w": 9999,
+   "caption": "Computers still divide the air into boxes, as Richardson did",
+   "credit": "NOAA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Artist’s conception of Lewis Richardson’s forecast factory.jpg",
+   "w": 9999,
+   "caption": "Richardson dreamed of a hall full of people working out the weather",
+   "credit": "Author Jonathan Lawhead Illustrator Francois Schuiten, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GOjbPqWfka0",
+   "title": "Lewis Fry Richardson and his Forecast Factory",
+   "credit": "Met Office on YouTube",
+   "start": 0,
+   "end": 208
+  }
+ ]
+}

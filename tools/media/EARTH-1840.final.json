@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alfred Wegener ca.1924-30.jpg",
+   "w": 9999,
+   "caption": "Alfred Wegener",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Alfred Wegener - Pangaea.jpg",
+   "w": 9999,
+   "caption": "Wegener's map of the continents joined together",
+   "credit": "Von Alfred Wegener erstellte Karte, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nbU809Cyrao",
+   "title": "Alfred Wegener: Great Minds",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 295
+  }
+ ]
+}

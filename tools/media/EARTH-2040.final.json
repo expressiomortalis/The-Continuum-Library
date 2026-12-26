@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tinker AFB tornado damage 2.jpg",
+   "w": 9999,
+   "caption": "Damaged planes at the air base, March 1948",
+   "credit": "US Government Employee, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "A tornado near Anadarko, Oklahoma, on May 3, 1999.jpg",
+   "w": 9999,
+   "caption": "A tornado in Oklahoma, 1999",
+   "credit": "Daphne Zaras, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lmWh9jV_1ac",
+   "title": "How do tornadoes form?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 252
+  }
+ ]
+}

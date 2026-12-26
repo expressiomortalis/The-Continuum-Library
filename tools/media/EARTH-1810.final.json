@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mohorovicic - pametni deska Klementinum.jpg",
+   "w": 9999,
+   "caption": "A plaque in Prague, where he studied",
+   "credit": "Jiří Janíček, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Refraction of P-wave.PNG",
+   "w": 9999,
+   "caption": "Waves travel faster below the boundary and bend there",
+   "credit": "Brews ohare, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "omZj4GboJ00",
+   "title": "What is the Moho? How was it Discovered?",
+   "credit": "IRIS Earthquake Science on YouTube",
+   "start": 0,
+   "end": 562
+  }
+ ]
+}

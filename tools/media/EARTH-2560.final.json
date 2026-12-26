@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "DomeCSummerCamp.jpg",
+   "w": 9999,
+   "caption": "The camp at Dome C",
+   "credit": "StephenHudson, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "CSIRO ScienceImage 518 Air Bubbles Trapped in Ice.jpg",
+   "w": 9999,
+   "caption": "A thin slice of Antarctic ice with tiny bubbles of old air",
+   "credit": "CSIRO, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VjTsj-fi-p0",
+   "title": "What do Antarctic ice cores tell us about climate change?",
+   "credit": "Natural History Museum on YouTube",
+   "start": 0,
+   "end": 156
+  }
+ ]
+}

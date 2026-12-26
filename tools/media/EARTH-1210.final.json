@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Lib howard 1803-11 2.jpg",
+   "w": 9999,
+   "caption": "A cloud study by Howard",
+   "credit": "Howard, Luke, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cumulus clouds in fair weather.jpeg",
+   "w": 9999,
+   "caption": "Cumulus clouds",
+   "credit": "Michael Jastremski, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Cirrus-fibratus.jpg",
+   "w": 9999,
+   "caption": "Cirrus clouds",
+   "credit": "A szu, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UuW1jhxCgx0",
+   "title": "How did clouds get their names?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 307
+  }
+ ]
+}

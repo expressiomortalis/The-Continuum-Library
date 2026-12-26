@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Arrhenius2.jpg",
+   "w": 9999,
+   "caption": "Svante Arrhenius, 1909",
+   "credit": "Meisenbach Riffarth & Co., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FSBydPkLEII",
+   "title": "How Carbon Dioxide Warms Planet Earth",
+   "credit": "NOVA PBS Official on YouTube",
+   "start": 0,
+   "end": 153
+  }
+ ]
+}

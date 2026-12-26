@@ -1,0 +1,37 @@
+{
+ "images": [
+  {
+   "commons": "SH-60B helicopter flies over Sendai.jpg",
+   "w": 9999,
+   "caption": "The flooded coast near Sendai, seen from a helicopter",
+   "credit": "U.S. Navy photo, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Fukushima I by Digital Globe.jpg",
+   "w": 9999,
+   "caption": "The damaged Fukushima nuclear plant",
+   "credit": "Digital Globe, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "A seismogram of 2011 Tōhoku earthquake and tsunami.jpg",
+   "w": 9999,
+   "caption": "The earthquake on a seismograph",
+   "credit": "Z22, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "US Navy 110315-N-5503T-307 An aerial view of damage to Otsuchi, Japan, after a 9.0 magnitude earthquake and subsequent tsunami devastated the area in northern Japan.jpg",
+   "w": 9999,
+   "caption": "The town of Otsuchi after the waves",
+   "credit": "U.S. Navy photo by Mass Communication Specialist 3rd Class Alexander T, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oWzdgBNfhQU",
+   "title": "Rare Video: Japan Tsunami",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 215
+  }
+ ]
+}

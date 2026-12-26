@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "James Lovelock, 2005 (cropped).jpg",
+   "w": 9999,
+   "caption": "James Lovelock, 2005",
+   "credit": "Bruno Comby Description French writer, ingénieurs et cadres techniques, Wikimedia Commons, CC BY-SA 1.0"
+  },
+  {
+   "commons": "Lynn Margulis.jpg",
+   "w": 9999,
+   "caption": "Lynn Margulis, 2005",
+   "credit": "Jpedreira, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "The Blue Marble, AS17-148-22727.jpg",
+   "w": 9999,
+   "caption": "Earth seen from Apollo 17",
+   "credit": "Harrison Schmitt / Apollo 17, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "K0FSqRkXGTc",
+   "title": "Writing Gaia: The Letters of Lovelock and Margulis",
+   "credit": "Library of Congress on YouTube",
+   "start": 0,
+   "end": 2601
+  }
+ ]
+}

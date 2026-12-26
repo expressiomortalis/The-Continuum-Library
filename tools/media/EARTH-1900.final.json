@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Vilhelm Bjerknes Bust 01.jpg",
+   "w": 9999,
+   "caption": "Vilhelm Bjerknes",
+   "credit": "Unknown author, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Jacob bjerknes headshot.jpg",
+   "w": 9999,
+   "caption": "His son Jacob Bjerknes, much later",
+   "credit": "Hedvig Bjerknes, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Unusually well defined warm front.jpg",
+   "w": 9999,
+   "caption": "The edge of a weather front in the sky",
+   "credit": "The Great Cloudwatcher, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dwIQds-4I7I",
+   "title": "What are weather fronts and how do they affect our weather?",
+   "credit": "Met Office on YouTube",
+   "start": 0,
+   "end": 243
+  }
+ ]
+}

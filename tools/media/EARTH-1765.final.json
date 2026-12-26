@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Tunguska Ereignis-1.jpg",
+   "w": 9999,
+   "caption": "Trees knocked down by the blast, photographed about 20 years later",
+   "credit": "Leonid Kulik, the expedition to the Tunguska event, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Kulik Leonid Alekseevich.jpg",
+   "w": 9999,
+   "caption": "Leonid Kulik",
+   "credit": "Евгений Леонидович Кринов, a member of the expedition to the site of t, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Osharovo settlement on the Podkamennaya Tunguska River.jpg",
+   "w": 9999,
+   "caption": "The Podkamennaya Tunguska river",
+   "credit": "ShavPS, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tI8PrRDwOSw",
+   "title": "The Tunguska Event: Analysis of the 1908 Siberian Explosion",
+   "credit": "History and Science on YouTube",
+   "start": 0,
+   "end": 754
+  }
+ ]
+}

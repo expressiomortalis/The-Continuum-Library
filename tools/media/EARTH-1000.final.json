@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "EastHanSeismograph.JPG",
+   "w": 9999,
+   "caption": "A modern model of Zhang Heng's earthquake detector",
+   "credit": "en:user: Kowloonese, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "20251004 Tomb of Zhang Heng 03.jpg",
+   "w": 9999,
+   "caption": "Statue of Zhang Heng at his tomb in Nanyang, China",
+   "credit": "Windmemories, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_d2-FDPMZRc",
+   "title": "The First Seismoscope (3D Animation)",
+   "credit": "ScienceWorld on YouTube",
+   "start": 0,
+   "end": 212
+  }
+ ]
+}

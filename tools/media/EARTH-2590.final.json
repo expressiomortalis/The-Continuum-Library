@@ -1,0 +1,37 @@
+{
+ "images": [
+  {
+   "commons": "ISS-66 Atmospheric plume from 2022 Hunga Tonga eruption (1).jpg",
+   "w": 9999,
+   "caption": "Ash from the eruption, seen from the space station",
+   "credit": "NASA Earth Observatory, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hunga Tonga–Hunga Haʻapai on Sentinel-2 L2A 20 December 2021 (cropped).jpg",
+   "w": 9999,
+   "caption": "The volcano island before",
+   "credit": "Contains modified Copernicus Sentinel data 2021, Wikimedia Commons, CC BY-SA 3.0 igo"
+  },
+  {
+   "commons": "Hunga Tonga–Hunga Haʻapai on Sentinel-2 L2A 21 February 2022 (cropped).jpg",
+   "w": 9999,
+   "caption": "What was left of it afterwards",
+   "credit": "Contains modified Copernicus Sentinel data 2022, Wikimedia Commons, CC BY-SA 3.0 igo"
+  },
+  {
+   "commons": "NZDF over Nomuka Tonga January 2022.jpg",
+   "w": 9999,
+   "caption": "The island of Nomuka covered in ash",
+   "credit": "NZ Defence Force, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RmTqphI0ods",
+   "title": "Volcanic eruption in Tonga reshaped Pacific seafloor",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 134
+  }
+ ]
+}

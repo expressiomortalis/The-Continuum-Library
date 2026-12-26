@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Morgan, W. Jason.jpg",
+   "w": 9999,
+   "caption": "Jason Morgan receives a medal",
+   "credit": "National Science Foundation, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Quake epicenters 1963-98.png",
+   "w": 9999,
+   "caption": "Earthquakes show the edges of the plates",
+   "credit": "NASA, DTAM project team, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Global plate motion 2008-04-17.jpg",
+   "w": 9999,
+   "caption": "How plates move, measured from space",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7CPv0NSIG2M",
+   "title": "The Plate Tectonics Revolution",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 658
+  }
+ ]
+}

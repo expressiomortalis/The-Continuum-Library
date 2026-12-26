@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hrvoje Tkalčić (born 1970) in the video 'Evidence for the solid inner core'.png",
+   "w": 9999,
+   "caption": "Hrvoje Tkalčić",
+   "credit": "meriSTEM Education, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Seismometer-iceland.JPG",
+   "w": 9999,
+   "caption": "A seismometer: many such instruments caught the waves",
+   "credit": "Heidi Soosalu, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Cuivnfvx8uw",
+   "title": "Three minutes to the centre of the Earth",
+   "credit": "BBC Ideas on YouTube",
+   "start": 0,
+   "end": 220
+  }
+ ]
+}

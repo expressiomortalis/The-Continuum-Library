@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lucy (Frankfurt am Main).jpg",
+   "w": 9999,
+   "caption": "Copy of Lucy's bones",
+   "credit": "Gerbil, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Donald Johanson (1).jpg",
+   "w": 9999,
+   "caption": "Donald Johanson",
+   "credit": "by courtesy of Don Johanson personally, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jvp2nMN0mKE",
+   "title": "Donald Johanson: Unearthing Lucy changed my life",
+   "credit": "New Scientist on YouTube",
+   "start": 0,
+   "end": 455
+  }
+ ]
+}

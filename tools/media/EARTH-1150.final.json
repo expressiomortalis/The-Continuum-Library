@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "1755 Lisbon earthquake.jpg",
+   "w": 9999,
+   "caption": "Lisbon during the earthquake, an old print",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ex-voto a Nossa Senhora da Estrela (2.ª metade séc. XVIII) - João Glama Ströberle, atrib. (Museu de Lisboa, MC.PIN.0269).png",
+   "w": 9999,
+   "caption": "A painting of thanks for a child saved from the ruins",
+   "credit": "Attributed to João Glama Ströberle, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lisbon 1755 tsunami travel times.jpg",
+   "w": 9999,
+   "caption": "How the giant waves spread across the Atlantic, worked out by scientists",
+   "credit": "NOAA's National Geophysical Data Center (NGDC), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IVLGo_SgRfs",
+   "title": "The earthquake that changed history",
+   "credit": "BBC Global on YouTube",
+   "start": 0,
+   "end": 424
+  }
+ ]
+}

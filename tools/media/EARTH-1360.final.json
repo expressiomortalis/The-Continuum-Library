@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Stieler, Joseph Karl - Alexander von Humboldt - 1843.jpg",
+   "w": 9999,
+   "caption": "Alexander von Humboldt, 1843",
+   "credit": "Joseph Karl Stieler, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Woodbridge isothermal chart.jpg",
+   "w": 9999,
+   "caption": "A chart of 1823 drawn from Humboldt's lines",
+   "credit": "William Channing Woodbridge (Cartographer), Alexander von Humboldt (Au, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EzakQuKqBeQ",
+   "title": "Who is Alexander von Humboldt?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 262
+  }
+ ]
+}
