@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Rosa Parks, November 1956 (cropped).jpg",
+   "w": 9999,
+   "caption": "Rosa Parks, 1956",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Rosa Parks Bus.jpg",
+   "w": 9999,
+   "caption": "The bus, now in a museum",
+   "credit": "Rmhermen, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tLfbmepDd4c",
+   "title": "The hidden life of Rosa Parks",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 300
+  }
+ ]
+}

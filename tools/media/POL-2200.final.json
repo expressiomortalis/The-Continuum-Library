@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Weddinginholland.jpg",
+   "w": 9999,
+   "caption": "A wedding in the Netherlands",
+   "credit": "Jeffpw project, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Job Cohen, 2010.jpg",
+   "w": 9999,
+   "caption": "Job Cohen, who married the first couples as mayor of Amsterdam",
+   "credit": "Partij van de Arbeid, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MB-T-Inhe4A",
+   "title": "First gay wedding in the Netherlands giving same rights as heterosexual couples",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 191
+  }
+ ]
+}

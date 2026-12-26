@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "COP21 participants - 30 Nov 2015 (23430273715).jpg",
+   "w": 9999,
+   "caption": "Leaders at the Paris meeting, 2015",
+   "credit": "Presidencia de la República Mexicana, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "-1heart1tree - Tour Eiffel à -Paris - Eiffel Tower - COP 21 (22779585433).jpg",
+   "w": 9999,
+   "caption": "The Eiffel Tower during the meeting",
+   "credit": "Yann Caradec, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wq3ImIovZ3c",
+   "title": "What's in the Paris Climate Agreement?",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 133
+  }
+ ]
+}

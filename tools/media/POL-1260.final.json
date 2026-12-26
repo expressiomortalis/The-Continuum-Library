@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William Murray, 1st Earl of Mansfield by John Singleton Copley.jpg",
+   "w": 9999,
+   "caption": "Lord Mansfield, the judge",
+   "credit": "John Singleton Copley, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Granville Sharp (Hoare memoire).jpg",
+   "w": 9999,
+   "caption": "Granville Sharp, who helped Somerset",
+   "credit": "G. Dance, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aEqjzPciFuc",
+   "title": "Somerset v. Stewart: Dawn of Abolitionism",
+   "credit": "American Battlefield Trust on YouTube",
+   "start": 0,
+   "end": 164
+  }
+ ]
+}

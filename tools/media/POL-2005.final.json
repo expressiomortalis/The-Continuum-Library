@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "CBP Border Patrol agent reads the Miranda rights.jpg",
+   "w": 9999,
+   "caption": "An officer reads the rights to a man",
+   "credit": "Gerald L. Nino, CBP, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "sTW3dvuDmBE",
+   "title": "The rights you might not realize you have",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 330
+  }
+ ]
+}

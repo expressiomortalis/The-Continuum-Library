@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Peter Benenson.jpg",
+   "w": 9999,
+   "caption": "Peter Benenson",
+   "credit": "Olga Berrios, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nDgIVseTkuE",
+   "title": "What are the universal human rights?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 287
+  }
+ ]
+}

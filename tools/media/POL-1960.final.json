@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Stevan Kragujevic, Tito, Naser, Nehru, Dolazak na Brione.jpg",
+   "w": 9999,
+   "caption": "Nasser, Nehru and Tito (left to right), 1956",
+   "credit": "Stevan Kragujević, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Konferencija Pokreta nesvrstanih 1961. godine.jpg",
+   "w": 9999,
+   "caption": "The first meeting, Belgrade, 1961",
+   "credit": "Unknown author, Wikimedia Commons, CC BY-SA 3.0 rs"
+  }
+ ],
+ "videos": [
+  {
+   "id": "emqx-To-Ang",
+   "title": "Non aligned movement: where countries take no sides",
+   "credit": "BBC News Africa on YouTube",
+   "start": 0,
+   "end": 180
+  }
+ ]
+}

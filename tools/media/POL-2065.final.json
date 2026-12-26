@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bundesarchiv Bild 183-P0801-026, Helsinki, KSZE-Konferenz, Schlussakte.jpg",
+   "w": 9999,
+   "caption": "Leaders at the signing, Helsinki, 1975",
+   "credit": "Bundesarchiv, Horst Sturm, Wikimedia Commons, CC BY-SA 3.0 de"
+  },
+  {
+   "commons": "Henry Kissinger, Leonid Brezhnev, President Gerald Ford, and Andrei Gromyko.jpg",
+   "w": 9999,
+   "caption": "Kissinger, Brezhnev, Ford and Gromyko in Helsinki, 1975",
+   "credit": "David Hume Kennerly, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "igc1fgrXgjQ",
+   "title": "Helsinki Accords Signed, 1975",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 395
+  }
+ ]
+}

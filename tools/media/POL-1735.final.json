@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "UNITED NATIONS - PREAMBLE TO THE CHARTER OF THE UNITED NATIONS - NARA - 515901.jpg",
+   "w": 9999,
+   "caption": "The first words of the UN Charter on a poster",
+   "credit": "US National Archives, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "UN HQ NYC.jpg",
+   "w": 9999,
+   "caption": "The UN's main office in New York",
+   "credit": "LPulecio-WMF, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "U3cGnbCEb-w",
+   "title": "Shaping The Future: U.N. Charter Becomes Reality (1945)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 166
+  }
+ ]
+}

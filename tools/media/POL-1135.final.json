@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Magna Carta (British Library Cotton MS Augustus II.106).jpg",
+   "w": 9999,
+   "caption": "One of the four copies of 1215 that are left",
+   "credit": "British Library, uploaded by Earthsound, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "King John from De Rege Johanne.jpg",
+   "w": 9999,
+   "caption": "King John hunting deer",
+   "credit": "See description, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7xo4tUMdAMw",
+   "title": "What is Magna Carta?",
+   "credit": "British Library on YouTube",
+   "start": 0,
+   "end": 213
+  }
+ ]
+}

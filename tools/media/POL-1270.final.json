@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Scene at the Signing of the Constitution of the United States.jpg",
+   "w": 9999,
+   "caption": "The signing, painted in 1940",
+   "credit": "Howard Chandler Christy, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+   "w": 9999,
+   "caption": "The first page",
+   "credit": "US National Archives, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uihNc_tdGbk",
+   "title": "The making of the American Constitution",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 238
+  }
+ ]
+}

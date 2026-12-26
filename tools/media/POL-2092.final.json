@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Maritime Zones under International Law.png",
+   "w": 9999,
+   "caption": "Which rights reach how far from the coast",
+   "credit": "US State Department, NOAA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tommy Koh, 2018 (3x4 crop).JPG",
+   "w": 9999,
+   "caption": "Tommy Koh of Singapore, who led the last talks, in 2018",
+   "credit": "Prime Minister's Office, India, Wikimedia Commons, GODL-India"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EVzS3x_LYKM",
+   "title": "UNCLOS Explained: Understanding the Law of the Sea",
+   "credit": "U.S. Naval Institute on YouTube",
+   "start": 0,
+   "end": 231
+  }
+ ]
+}

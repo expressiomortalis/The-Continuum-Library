@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Massachusetts 1889 election - Australian Secret Ballot.jpg",
+   "w": 9999,
+   "caption": "A voting paper in the Australian style, USA, 1889",
+   "credit": "Unknown author, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Wooden ballot box - Smithsonian.jpg",
+   "w": 9999,
+   "caption": "An old ballot box",
+   "credit": "National Museum of American History, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bWwR2CUNudA",
+   "title": "Defining Moments: Secret ballot",
+   "credit": "National Museum of Australia on YouTube",
+   "start": 0,
+   "end": 343
+  }
+ ]
+}

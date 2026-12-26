@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John Marshall by Henry Inman, 1832.jpg",
+   "w": 9999,
+   "caption": "John Marshall, the chief judge",
+   "credit": "Henry Inman, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "William Marbury.jpg",
+   "w": 9999,
+   "caption": "William Marbury, who went to court",
+   "credit": "James Peale, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hOvsZyqRfCo",
+   "title": "Marbury vs. Madison: What Was the Case About?",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 218
+  }
+ ]
+}

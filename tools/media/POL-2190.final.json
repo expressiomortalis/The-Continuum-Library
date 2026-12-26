@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Navi Pillay June 2014.jpg",
+   "w": 9999,
+   "caption": "Navi Pillay, 2014",
+   "credit": "US Mission Geneva, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "ICTR in Kigali.jpg",
+   "w": 9999,
+   "caption": "The court's office in Kigali",
+   "credit": "Inisheer, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wHruWClgpFg",
+   "title": "Rwanda was first to prosecute mass rape as war crime",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 482
+  },
+  {
+   "id": "n_6r6HlPeL4",
+   "title": "Navi Pillay wins Nobel Peace Prize 2026",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Friedenspalast Den Haag (100MP).jpg",
+   "w": 9999,
+   "caption": "The Peace Palace in The Hague, home of the court",
+   "credit": "Thomas Wolf, www.foto-tw.de, Wikimedia Commons, CC BY-SA 3.0 de"
+  },
+  {
+   "commons": "Devastation after Cyclone Pam 14 March 2015.jpg",
+   "w": 9999,
+   "caption": "Vanuatu after a great storm, 2015",
+   "credit": "Graham Crumb/ Imagicity.com, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VL6dyfGoA_I",
+   "title": "AP explains ICJ's upcoming opinion",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 68
+  }
+ ]
+}

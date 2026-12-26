@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Henry II Illumination.jpg",
+   "w": 9999,
+   "caption": "Henry II",
+   "credit": "Gerald of Wales, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Water-ordeal.jpg",
+   "w": 9999,
+   "caption": "A test in water, from an old book",
+   "credit": "Diebold Schilling the Younger, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qVoYFYxGJPg",
+   "title": "What happened to trial by jury?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 252
+  }
+ ]
+}

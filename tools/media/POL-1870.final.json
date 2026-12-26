@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "George Edward Chalmer Hayes, Thurgood Marshall, and James Nabrit in 1954 winning Brown case.jpg",
+   "w": 9999,
+   "caption": "Hayes, Marshall and Nabrit after winning, 1954",
+   "credit": "Anonymous Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Earl Warren.jpg",
+   "w": 9999,
+   "caption": "Earl Warren, the chief judge",
+   "credit": "Harris & Ewing photography firm, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1siiQelPHbQ",
+   "title": "Brown v. Board of Education",
+   "credit": "Bill of Rights Institute on YouTube",
+   "start": 0,
+   "end": 248
+  }
+ ]
+}

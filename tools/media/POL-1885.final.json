@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Plenary session during the Bandung Conference.png",
+   "w": 9999,
+   "caption": "The meeting, April 1955",
+   "credit": "Foreign Ministry of Indonesia, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Conference Hall Gedung Merdeka.jpg",
+   "w": 9999,
+   "caption": "The hall today, a museum",
+   "credit": "sbamueller, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xpDU-Ib8VaA",
+   "title": "What happens when countries stand up to the superpowers? Bandung 1955",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 752
+  }
+ ]
+}

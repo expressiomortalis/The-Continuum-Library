@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Charles Montesquieu.jpg",
+   "w": 9999,
+   "caption": "Montesquieu",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Montesquieu, De l'Esprit des loix (1st ed, 1748, vol 1, title page).jpg",
+   "w": 9999,
+   "caption": "Title page of the first edition, 1748",
+   "credit": "Smuconlaw ., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0bf3CwYCxXw",
+   "title": "Separation of Powers and Checks and Balances",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 511
+  }
+ ]
+}

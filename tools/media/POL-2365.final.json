@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Barbados Independence Republic Night (51717663162).jpg",
+   "w": 9999,
+   "caption": "The night of the change, November 2021",
+   "credit": "PMO Barbados, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sandra Mason in 2024.jpg",
+   "w": 9999,
+   "caption": "Sandra Mason, the first president",
+   "credit": "Aréat, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oWdrdnyLmV8",
+   "title": "Barbados becomes republic removing Queen Elizabeth II as head of state",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 353
+  }
+ ]
+}

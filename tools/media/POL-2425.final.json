@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Péter Magyar at EC, May 2026.jpg",
+   "w": 9999,
+   "caption": "Péter Magyar, May 2026",
+   "credit": "© European Union, 2026, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Hungarian Parliament Building from across the Danube, 2025-01-11.jpg",
+   "w": 9999,
+   "caption": "The parliament in Budapest",
+   "credit": "Kilyann Le Hen, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "O7bdGrjWQiE",
+   "title": "Hungary's PM Viktor Orbán concedes election to challenger Péter Magyar",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 201
+  }
+ ]
+}
