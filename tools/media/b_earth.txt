@@ -1,0 +1,292 @@
+I|EARTH-0970|Aristotle Altemps Inv8575.jpg|Aristotle, a Roman copy of a Greek bust
+I|EARTH-0970|Tomus sextus operum Aristotelis Stagiritae V00235 00000004.tif|A printed book of Aristotle's works with the Meteorology
+V|EARTH-0970|oaDkph9yQBs|Earth's Water Cycle|NASA Goddard|5:53
+I|EARTH-1000|EastHanSeismograph.JPG|A modern model of Zhang Heng's earthquake detector
+I|EARTH-1000|20251004 Tomb of Zhang Heng 03.jpg|Statue of Zhang Heng at his tomb in Nanyang, China
+V|EARTH-1000|_d2-FDPMZRc|The First Seismoscope (3D Animation)|ScienceWorld|3:32
+I|EARTH-1030|Avicenna Bust, left profile (cropped).jpg|Ibn Sina, a modern portrait
+V|EARTH-1030|D8s_qxWcN9I|The 1,000-year Legacy of Ibn Sina|Dr. Roy Casagranda and Museum of The Future|1:03:06
+I|EARTH-1060|Beijing Ancient Observatory 20090715-19 (cropped).jpg|Bust of Shen Kuo at the Beijing Ancient Observatory
+I|EARTH-1060|夢溪筆談.jpg|Pages from his book, Dream Pool Essays
+V|EARTH-1060|F6Su3rBxea8|Medieval China: Crash Course History of Science #8|CrashCourse|12:35
+I|EARTH-1070|Vinci - Hammer 2A.jpg|A page from the Codex Leicester, Leonardo's notebook about water and rocks
+I|EARTH-1070|Francesco Melzi - Portrait of Leonardo (colour correction).png|Leonardo da Vinci, drawn by his pupil Melzi
+V|EARTH-1070|M3E2ZJ_XuQk|Leonardo da Vinci's observations of natural phenomena|British Library|2:33
+I|EARTH-1080|De re metallica title page 1556.jpg|Title page of the book, printed after his death
+I|EARTH-1080|De re metallica - water wheel (125711501).jpg|Picture from the book: a water wheel at a mine
+I|EARTH-1080|Leitnagel Hund (Mining cart).png|Picture from the book: a mining cart
+V|EARTH-1080|-Yp8eeSc5-c|De Re Metallica|National Coal Mining Museum for England|3:06
+I|EARTH-1090|Portrait of Nicolas Stenonus.jpg|Nicolas Steno
+I|EARTH-1090|Steno De Solido Dissertationis Prodromus 1669.jpg|Title page of his book of 1669
+I|EARTH-1090|IsfjordenSuperposition.jpg|Rock layers on Svalbard: the lowest are the oldest
+V|EARTH-1090|If4I3aF1PRg|The most groundbreaking scientist you've never heard of|TED-Ed|4:33
+I|EARTH-1100|Source Seine.jpg|The place where the river Seine begins
+I|EARTH-1100|Bassin Seine.png|The land whose rain feeds the Seine
+I|EARTH-1100|USGS WaterCycle English ONLINE 20221013.png|The water cycle as it is known today
+V|EARTH-1100|al-do-HGuIk|Water Cycle: How the Hydrologic Cycle Works|National Science Foundation News|6:47
+I|EARTH-1110|Edmond Halley's map of the trade winds, 1686.jpg|Halley's map of the winds, 1686
+I|EARTH-1110|Edmund Halley.jpg|Edmond Halley, about 1690
+V|EARTH-1110|HDsUMqYuUm8|All about Global Winds|MooMooMath and Science|4:43
+I|EARTH-1120|NASA depiction of earth global atmospheric circulation.jpg|How air moves around the Earth: the Hadley cells are next to the equator
+I|EARTH-1120|IntertropicalConvergenceZone-EO.jpg|Clouds near the equator, where the trade winds meet and air rises
+V|EARTH-1120|xqM83_og1Fc|What is global circulation? Part Two: The three cells|Met Office|3:35
+I|EARTH-1150|1755 Lisbon earthquake.jpg|Lisbon during the earthquake, an old print
+I|EARTH-1150|Ex-voto a Nossa Senhora da Estrela (2.ª metade séc. XVIII) - João Glama Ströberle, atrib. (Museu de Lisboa, MC.PIN.0269).png|A painting of thanks for a child saved from the ruins
+I|EARTH-1150|Lisbon 1755 tsunami travel times.jpg|How the giant waves spread across the Atlantic, worked out by scientists
+V|EARTH-1150|IVLGo_SgRfs|The earthquake that changed history|BBC Global|7:04
+I|EARTH-1165|Franklin-Folger Gulf Stream chart, London, 1769 version, LOC.jpg|The chart by Franklin and Folger, printed in London
+I|EARTH-1165|Gulfstream.jpg|Warm water, red, flows north and cools, blue
+V|EARTH-1165|3g0ZpYAzvh0|Benjamin Franklin and the Gulf Stream|Murtugudde Climate Academy|6:51
+I|EARTH-1180|Sir Henry Raeburn - James Hutton, 1726 - 1797. Geologist - PG 2686 - National Galleries of Scotland.jpg|James Hutton, painted by Raeburn
+I|EARTH-1180|Hutton's unconformity at Siccar Point, Scotland.jpg|Siccar Point: sloping red rock lies on older, upright layers
+I|EARTH-1180|Huttons Unconformity at Sicar Point by James Hall (1788).jpg|Siccar Point, drawn in 1788 by James Hall
+V|EARTH-1180|esqxYO5vsEI|The man who discovered the 'abyss of time'|BBC News|13:00
+I|EARTH-1210|Lib howard 1803-11 2.jpg|A cloud study by Howard
+I|EARTH-1210|Cumulus clouds in fair weather.jpeg|Cumulus clouds
+I|EARTH-1210|Cirrus-fibratus.jpg|Cirrus clouds
+V|EARTH-1210|UuW1jhxCgx0|How did clouds get their names?|TED-Ed|5:07
+I|EARTH-1240|Francis Beaufort (cropped).jpg|Francis Beaufort
+I|EARTH-1240|Beaufort wind scale.png|The Beaufort scale from 0 to 12
+V|EARTH-1240|0wphHAChj6k|Everyday Science: Beaufort Scale|Colorado State University|1:10
+I|EARTH-1270|Mary Anning painting.jpg|Mary Anning with her dog Tray
+I|EARTH-1270|AnningIchthyosaurSkull.jpg|The skull that the Annings found, drawn in 1814
+I|EARTH-1270|Blue lias cliffs at Lyme Regis.jpg|The cliffs at Lyme Regis
+V|EARTH-1270|BEbgTpdwRgI|The true story of Mary Anning|BBC Ideas|3:40
+I|EARTH-1300|Friedrich Mohs.jpg|Friedrich Mohs, 1832
+I|EARTH-1300|Mohssche-haerteskala hg.jpg|A box with the minerals of the scale
+V|EARTH-1300|xZUgWzRpA-4|The Mohs Scale of Hardness Explained|MooMooMath and Science|2:21
+I|EARTH-1330|William Smith (geologist).jpg|William Smith, 1837
+I|EARTH-1330|Smith fossils2.jpg|Fossils that Smith used to tell rock layers apart
+V|EARTH-1330|lnr4dQg9jIk|The Magna Carta of scientific maps|Cambridge University|4:02
+I|EARTH-1330|Geological map - William Smith, 1815 - BL.jpg|Smith's map of England, Wales and part of Scotland, 1815
+I|EARTH-1340|Mount Tambora Volcano, Sumbawa Island, Indonesia.jpg|The crater of Tambora, seen from space
+I|EARTH-1340|1816 summer.png|How much colder than normal the summer of 1816 was in Europe
+I|EARTH-1340|Chichester Canal (1828).jpg|Chichester Canal by Turner: ash in the air may have made such yellow skies
+V|EARTH-1340|lkv1pDmN7JY|Why the Year 1816 Was the Year Without Summer|Weird History|11:34
+I|EARTH-1360|Stieler, Joseph Karl - Alexander von Humboldt - 1843.jpg|Alexander von Humboldt, 1843
+V|EARTH-1360|EzakQuKqBeQ|Who is Alexander von Humboldt?|TED-Ed|4:22
+I|EARTH-1360|Woodbridge isothermal chart.jpg|A chart of 1823 drawn from Humboldt's lines
+I|EARTH-1390|Fourier2 - restoration1.jpg|Joseph Fourier
+V|EARTH-1390|SN5-DnOHQmE|What Is the Greenhouse Effect?|NASA Space Place|2:30
+I|EARTH-1420|Charles Lyell00.jpg|Charles Lyell
+I|EARTH-1420|Lyell Principles frontispiece.jpg|Picture in his book: a cut through the rock below a volcano
+V|EARTH-1420|D6Ek0k9nPC0|Father of Modern Geology: Charles Lyell|Earth Science Classroom|3:25
+I|EARTH-1450|Gaspard-Gustave de Coriolis.jpg|Gaspard-Gustave de Coriolis
+I|EARTH-1450|Northern vs Southern hemisphere tropical cyclones.jpg|Storms turn in opposite directions north and south of the equator
+V|EARTH-1450|mPsLanVS1Q8|Coriolis Effect|National Geographic|2:58
+I|EARTH-1480|Louis Agassiz H6.jpg|Louis Agassiz
+I|EARTH-1480|Agassiz, Louis – Nouvelles études et expériences sur les glaciers actuels, 1847 – BEIC 12025435.jpg|Title page of his later book on glaciers
+I|EARTH-1480|Yeager-Rock-Erractic-PB110039.JPG|Yeager Rock, USA: ice carried this boulder here
+V|EARTH-1480|I7-GBa4D7NA|What are glacial erratics?|Oxford Academic|1:12
+I|EARTH-1510|Richard Owen original.jpg|Richard Owen
+I|EARTH-1510|Dinosaur coining of the word in 1841.jpg|The printed page where the name Dinosauria appears
+I|EARTH-1510|Mantellodon in Crystal Palace Park.jpg|Old dinosaur statues in London show how people pictured them then
+V|EARTH-1510|QWItLyDzMyE|The Scientifically Inaccurate Dinosaurs That Must Stay That Way|Tom Scott|2:02
+I|EARTH-1540|18560823 Eunice Newton Foote - greenhouse effect.png|Her results in print, 1856
+V|EARTH-1540|Ztmo_SCNEII|Get to Know: Eunice Newton Foote|Science Museum of Virginia|6:30
+I|EARTH-1570|RobertFitzroy sm.jpg|Robert FitzRoy
+I|EARTH-1570|StateLibQld 1 186783 Royal Charter (ship).jpg|The ship Royal Charter was lost in a storm in 1859, which led to storm warnings
+V|EARTH-1570|NcNfo_crZhg|Robert FitzRoy's Bold Plan to Warn Ships of Storms|History Science Today|5:36
+I|EARTH-1600|HMS Challenger (1858).jpg|HMS Challenger, 1872
+I|EARTH-1600|Track of H.M.S. Challenger Dec.r 1872 to May 1876 - UvA-BC OTM HB-KZL 62 04 07.jpg|The ship's route, on a map of sea water made from its measurements
+I|EARTH-1600|FMIB 36374 Sir Wyville Thomson (cropped).jpeg|Charles Wyville Thomson
+V|EARTH-1600|3SzGGiti2go|HMS Challenger Laboratory|National Maritime Museum Cornwall|2:45
+I|EARTH-1630|Prof John Milne, 1913.jpg|John Milne
+I|EARTH-1630|Milne Horizontal Pendulum Seismograph.jpg|A later seismograph by Milne, in a museum
+I|EARTH-1630|James A Ewing 1855-1835.jpg|James Alfred Ewing
+V|EARTH-1630|tbrxy04Zi9Q|How Does a Seismometer Work?|University of California Television (UCTV)|2:35
+I|EARTH-1660|Krakatoa eruption lithograph.jpg|The eruption, printed in 1888
+I|EARTH-1660|COLLECTIE TROPENMUSEUM Groot brok koraal uit zee dat bij Anjer op land is geworpen na de uitbarsting van de Krakatau in 1883. TMnr 60005541.jpg|A huge block of coral that the waves threw onto land
+I|EARTH-1660|Houghton 71-1250 - Krakatoa, twilight and afterglow.jpg|Strange red evening skies seen in England afterwards
+V|EARTH-1660|MrEIT66oPqU|Krakatoa: The Great Volcanic Eruption|Naked Science|1:25:35
+I|EARTH-1690|Arrhenius2.jpg|Svante Arrhenius, 1909
+V|EARTH-1690|FSBydPkLEII|How Carbon Dioxide Warms Planet Earth|NOVA PBS Official|2:33
+I|EARTH-1700|Léon Teisserenc de Bort.jpg|Léon Teisserenc de Bort
+I|EARTH-1700|Assmann Berson.jpg|Richard Assmann, left, with his colleague Berson
+I|EARTH-1700|ISS-46 Soyuz TMA-17M reentry.jpg|Layers of the air seen from space
+V|EARTH-1700|IWJclb0_5-8|Layers of the atmosphere|MooMooMath and Science|4:47
+I|EARTH-1705|Tyrannosaurus Rex Holotype.jpg|The bones found by Brown in 1902, now in Pittsburgh, USA
+I|EARTH-1705|Tyrannosaurus skeleton.jpg|An early drawing of the whole skeleton
+I|EARTH-1705|FMNH SUE Trex.jpg|Sue, one of the most complete T. rex skeletons
+V|EARTH-1705|SDpVAZEefHY|Barnum Brown: The Man Who Discovered Tyrannosaurus rex|American Museum of Natural History|3:53
+I|EARTH-1720|Transmission of Eathquake Waves Oldham 1906 Figure 3 14.png|Oldham's drawing of waves passing through the Earth, 1906
+I|EARTH-1720|Earth cutaway.png|The inside of the Earth as known today
+V|EARTH-1720|7eeqzRUg4DU|Seismic Shadow Zones|IRIS Earthquake Science|2:01
+I|EARTH-1720|Earthquake wave shadow zone.png|The core bends the waves, so some places feel none
+I|EARTH-1730|Bernard Brunhes (1867-1910).jpg|Bernard Brunhes
+V|EARTH-1730|4WILyDlmln8|What Makes Earth's Magnetic Field Change Direction?|SciShow|6:10
+I|EARTH-1730|Geomagnetic late cenozoic.png|When Earth's magnetism pointed as today (black) and the other way (white)
+I|EARTH-1750|Bertram Boltwood in the lab 1917 at Yale 1917.jpg|Bertram Boltwood in his laboratory, 1917
+I|EARTH-1750|Pitchblende schlema-alberoda.JPG|Pitchblende, a rock with much uranium
+V|EARTH-1750|GwgxCQL2FLc|Methods of Dating the Earth Part 2: Absolute Dating|Professor Dave Explains|9:39
+I|EARTH-1765|Tunguska Ereignis-1.jpg|Trees knocked down by the blast, photographed about 20 years later
+I|EARTH-1765|Kulik Leonid Alekseevich.jpg|Leonid Kulik
+I|EARTH-1765|Osharovo settlement on the Podkamennaya Tunguska River.jpg|The Podkamennaya Tunguska river
+V|EARTH-1765|tI8PrRDwOSw|The Tunguska Event: Analysis of the 1908 Siberian Explosion|History and Science|12:34
+I|EARTH-1780|Charles Doolittle Walcott (1850-1927), Sidney Stevens Walcott (1892-1977), and Helen Breese Walcott (1894-1965).jpg|Walcott and his children digging for fossils
+I|EARTH-1780|Ottoia tricuspida ROM 63057.jpg|Ottoia, a soft worm kept in the Burgess Shale
+I|EARTH-1780|WalcottQuarry080509.jpg|The place where Walcott dug
+V|EARTH-1780|p9GUv6IltjQ|In search of 500-million-year-old fossils of marine life|CBC British Columbia|6:26
+V|EARTH-1810|omZj4GboJ00|What is the Moho? How was it Discovered?|IRIS Earthquake Science|9:22
+I|EARTH-1810|Mohorovicic - pametni deska Klementinum.jpg|A plaque in Prague, where he studied
+I|EARTH-1810|Refraction of P-wave.PNG|Waves travel faster below the boundary and bend there
+I|EARTH-1820|Post-and-Grant-Avenue-Look.jpg|San Francisco after the earthquake and fire of 1906
+I|EARTH-1820|Aerial-SanAndreas-CarrizoPlain.jpg|The San Andreas Fault from the air
+I|EARTH-1820|HarryFieldingReid 1933.jpg|Harry Fielding Reid
+V|EARTH-1820|wUwpHGNRGOY|Elastic Rebound Demonstration|IRIS Earthquake Science|1:09
+I|EARTH-1840|Alfred Wegener ca.1924-30.jpg|Alfred Wegener
+I|EARTH-1840|Alfred Wegener - Pangaea.jpg|Wegener's map of the continents joined together
+V|EARTH-1840|nbU809Cyrao|Alfred Wegener: Great Minds|SciShow|4:55
+I|EARTH-1870|Charles Fabry.jpg|Charles Fabry
+V|EARTH-1870|aU6pxSNDPhs|Climate 101: Ozone Depletion|National Geographic|3:26
+I|EARTH-1870|Hole in the Ozone Layer Over Antarctica - GPN-2002-000117.jpg|The ozone layer over Antarctica, thin in the middle, seen from space
+I|EARTH-1900|Vilhelm Bjerknes Bust 01.jpg|Vilhelm Bjerknes
+I|EARTH-1900|Jacob bjerknes headshot.jpg|His son Jacob Bjerknes, much later
+I|EARTH-1900|Unusually well defined warm front.jpg|The edge of a weather front in the sky
+V|EARTH-1900|dwIQds-4I7I|What are weather fronts and how do they affect our weather?|Met Office|4:03
+I|EARTH-1910|AtmosphericModelSchematic.png|Computers still divide the air into boxes, as Richardson did
+V|EARTH-1910|GOjbPqWfka0|Lewis Fry Richardson and his Forecast Factory|Met Office|3:28
+I|EARTH-1910|Artist’s conception of Lewis Richardson’s forecast factory.jpg|Richardson dreamed of a hall full of people working out the weather
+V|EARTH-1920|f8GK2oEN-uI|Plates moving due to convection in mantle|Khan Academy|6:03
+I|EARTH-1920|Arthur holmes blue plaque.jpg|A sign that remembers Arthur Holmes
+I|EARTH-1930|CharlesRichter.jpg|Charles Richter, about 1970
+I|EARTH-1930|How-the-Richter-Magnitude-Scale-is-determined.jpg|How the magnitude is read from a seismograph's line
+V|EARTH-1930|HL3KGK5eqaw|What Happened to the Richter Scale?|IRIS Earthquake Science|5:40
+I|EARTH-1930|Wood-Anderson seismograph recorder, with synchronous AC motor that drives its drum at a constant speed of 1 mm per second. -TuesdayTrivia (34675162556).jpg|The kind of recorder that Richter's scale was made for
+I|EARTH-1960|Inge Lehman.jpg|Inge Lehmann, 1932
+I|EARTH-1960|Earth Inner Core.png|The inner core lies in the middle of the Earth
+V|EARTH-1960|_ATY-OR6sI0|How Inge Lehmann Discovered Earth's Inner Core in 1936|Earth Science|4:57
+I|EARTH-1990|Stevenson screen exterior.JPG|A weather station box: such places gave Callendar his numbers
+V|EARTH-1990|gnw3Ly7c-zM|Three pioneers who predicted climate change|BBC Ideas|4:48
+I|EARTH-2020|Milutin Milanković.jpg|Milutin Milanković as a young man
+I|EARTH-2020|MilankovitchCyclesOrbitandCores.png|The slow changes in orbit and tilt, with climate records from ice and mud
+V|EARTH-2020|qKY7AN3tB_s|How Earth's Climate Cycles Work|NOVA PBS Official|5:07
+I|EARTH-2035|Dickinsonia costata.jpg|Dickinsonia, one of the flat Ediacaran creatures
+I|EARTH-2035|Ediacaran ecosystem diorama NMNH.jpg|Museum model of life on the sea floor at that time
+V|EARTH-2035|ipkBmbi6k5c|These Fossils Were Supposed To Be Impossible|PBS Eons|10:37
+I|EARTH-2035|Spriggina floundersi 454.jpg|Spriggina, named after Sprigg
+I|EARTH-2040|Tinker AFB tornado damage 2.jpg|Damaged planes at the air base, March 1948
+I|EARTH-2040|A tornado near Anadarko, Oklahoma, on May 3, 1999.jpg|A tornado in Oklahoma, 1999
+V|EARTH-2040|lmWh9jV_1ac|How do tornadoes form?|TED-Ed|4:12
+I|EARTH-2050|Jule Gregory Charney.png|Jule Charney
+I|EARTH-2050|Classic shot of the ENIAC.jpg|ENIAC, the computer that made the forecast
+V|EARTH-2050|k4oGI_dNaPc|ENIAC: The First Computer|University of Pennsylvania|2:15
+I|EARTH-2080|Don Blomquist and Marie Tharp at drafting table.jpg|Marie Tharp and Don Blomquist at a drawing table
+I|EARTH-2080|Atlantic bathymetry.jpg|The ridge along the middle of the Atlantic floor
+V|EARTH-2080|-mOjsn5UrWM|The Scientist Who Mapped the Seafloor: Marie Tharp|SciShow|5:19
+I|EARTH-2080|Bruce Heezen and Marie Tharp working with fathometer record.jpg|Heezen and Tharp with depth records from a ship
+I|EARTH-2080|(Manuscript painting of Heezen-Tharp World ocean floor map by Berann).jpg|Their later map of the whole sea floor, painted by Berann
+I|EARTH-2110|Canyon-diablo-meteorite.jpg|A piece of the Canyon Diablo meteorite, which Patterson used
+I|EARTH-2110|Holsinger Meteorite.jpg|The largest piece found of the same meteorite
+V|EARTH-2110|LXEFQH5UXHQ|How Do We Know How Old the Earth Is?|SciShow|14:39
+I|EARTH-2140|Charles David Keeling 2001.jpg|Keeling receives a medal, 2001
+I|EARTH-2140|NOAA Mauna Loa Observatory in Hawaii.png|The Mauna Loa station in Hawaii
+V|EARTH-2140|0Z8g-smE2sk|Keeling's Curve: The Story of CO2|American Museum of Natural History|3:38
+I|EARTH-2170|TIROS-1-Earth.png|One of the first pictures from TIROS-1, 1 April 1960
+I|EARTH-2170|TIROS 1 Launch1.jpg|The launch
+I|EARTH-2170|TIROS I image Spac0102-repair.jpg|A storm over the South Atlantic seen by TIROS-1
+V|EARTH-2170|eagb0ljjI7I|TIROS-1: The Forecast Revolution Begins|NASA Video|3:52
+I|EARTH-2200|Bathyscaphe Trieste.jpg|The Trieste, the vessel that went down
+I|EARTH-2200|Bathyscaphe Trieste Piccard-Walsh.jpg|Walsh and Piccard inside the Trieste
+I|EARTH-2200|Bathyscaphe Trieste with USS Lewis (DE-535) over the Marianas Trench, 23 January 1960 (NH 96797).jpg|Just before the dive, 23 January 1960
+V|EARTH-2200|JX3UiFnOCK0|What Really Happened at 10,916 Meters Deep?|Depth History|8:09
+I|EARTH-2210|Valdivia after earthquake, 1960.jpg|Houses in Valdivia after the earthquake
+I|EARTH-2210|1960-Chilean-tsunami-Hilo-HI-USGS.jpg|Hilo, Hawaii, after the waves arrived
+V|EARTH-2210|NmVUjzVmpJc|May 25, 1960: Tsunami devastation in Hawaii|CBS News|11:00
+I|EARTH-2230|Robert S Dietz 1961.jpg|Robert Dietz, 1961
+I|EARTH-2230|MIT 12.007 Geobiology, Spring 2007 - Atlantic Seafloor Spreading.jpg|The Atlantic 80 million years ago, left, and today
+V|EARTH-2230|qZxAwgWd-go|Hess & The Discovery Of Seafloor Spreading|Earth Science Classroom|10:39
+I|EARTH-2230|Earth seafloor crust age 1996 - 2.png|Age of the sea floor: red is youngest, along the ridges
+V|EARTH-2260|oTrnz4Yy5m8|The Development of Plate Tectonics|Professor Dave Explains|9:15
+I|EARTH-2260|Oceanic.Stripe.Magnetic.Anomalies.Scheme.svg|New rock forms in the middle and keeps the magnetism of its time
+I|EARTH-2275|Camp Century trench construction.png|Building the tunnels of Camp Century
+I|EARTH-2275|Icecore 4.jpg|A piece of an ice core
+V|EARTH-2275|0xIwzhE_pho|The Nuclear City Lost Under Ice: Camp Century|SciShow|5:22
+I|EARTH-2275|CRREL engineers capture an ice core in Greenland - USACE-p15141coll5-654.jpeg|US Army engineers with an ice core in Greenland
+I|EARTH-2290|Crafoord Prize EM1B0732 (42329290061).jpg|Syukuro Manabe, 2018
+I|EARTH-2290|Global Climate Model.png|How a climate model divides the world
+V|EARTH-2290|Z44rGqrnXYA|Syukuro Manabe: 2015 Benjamin Franklin Medal|The Franklin Institute|5:15
+I|EARTH-2320|Morgan, W. Jason.jpg|Jason Morgan receives a medal
+I|EARTH-2320|Quake epicenters 1963-98.png|Earthquakes show the edges of the plates
+I|EARTH-2320|Global plate motion 2008-04-17.jpg|How plates move, measured from space
+V|EARTH-2320|7CPv0NSIG2M|The Plate Tectonics Revolution|CrashCourse|10:58
+I|EARTH-2330|GlomarChallengerBW.JPG|The drilling ship Glomar Challenger
+V|EARTH-2330|MqsoOiGbFJ8|That Very Special Ship (SS Glomar Challenger)|Ship History|26:47
+I|EARTH-2330|Bohrkrone Glomar Challenger Basel 27102013.jpg|A drill bit from the Glomar Challenger
+I|EARTH-2340|Gilbert Walker.jpg|Gilbert Walker, who found the seesaw of air pressure
+I|EARTH-2340|Jacob bjerknes headshot.jpg|Jacob Bjerknes, 1968
+I|EARTH-2340|NOAA Nino.jpg|What El Niño does to weather around the world
+V|EARTH-2340|d6s0T0m3F8s|El Niño 101|National Geographic|2:51
+I|EARTH-2345|Fujita in 1977.png|Ted Fujita, 1977
+I|EARTH-2345|F2 tornado damage example.jpg|Damage of strength F2
+I|EARTH-2345|F5 tornado damage example.jpg|Damage of strength F5
+V|EARTH-2345|R9AMc51X3A4|What is the Enhanced Fujita Scale?|Met Office|2:16
+I|EARTH-2350|James Lovelock, 2005 (cropped).jpg|James Lovelock, 2005
+I|EARTH-2350|Lynn Margulis.jpg|Lynn Margulis, 2005
+I|EARTH-2350|The Blue Marble, AS17-148-22727.jpg|Earth seen from Apollo 17
+V|EARTH-2350|K0FSqRkXGTc|Writing Gaia: The Letters of Lovelock and Margulis|Library of Congress|43:21
+I|EARTH-2380|Lucy (Frankfurt am Main).jpg|Copy of Lucy's bones
+I|EARTH-2380|Donald Johanson (1).jpg|Donald Johanson
+V|EARTH-2380|jvp2nMN0mKE|Donald Johanson: Unearthing Lucy changed my life|New Scientist|7:35
+I|EARTH-2390|Wally Broecker, c. 2010.jpg|Wallace Broecker, about 2010
+I|EARTH-2390|Thermohaline Circulation 2.png|Broecker also described ocean currents that move like one long belt
+V|EARTH-2390|T-hqUz4asJQ|Wallace Broecker, 2008 Laureate|The Franklin Institute|6:25
+I|EARTH-2400|Living planktonic foraminifera.png|Tiny sea creatures whose shells keep the record
+V|EARTH-2400|_R0_oxgGObQ|How to determine climate history from cores of deep sea sediment|British Library|6:39
+I|EARTH-2400|Ocean core sediments on the Polarstern.jpg|Mud cores from the sea floor on a research ship
+I|EARTH-2410|LWA with Walt.JPG|Luis and Walter Alvarez at the rock layer, 1981
+I|EARTH-2410|KT boundary 054.jpg|The thin layer between the time of dinosaurs and ours
+V|EARTH-2410|rYxdts1cjq0|Were dinosaurs wiped out by an asteroid? The Alvarezes in 1981|GBH Archives|2:13
+I|EARTH-2420|MSH80 bulge on north side 04-27-80.jpg|The swelling on the north side, 27 April 1980
+I|EARTH-2420|MSH80 eruption mount st helens 05-18-80-dramatic-edit.jpg|The eruption, 18 May 1980
+I|EARTH-2420|Mount St. Helens, one day before the devastating eruption.jpg|The mountain one day before
+I|EARTH-2420|MSH82 st helens plume from harrys ridge 05-19-82.jpg|The open side of the mountain, 1982
+V|EARTH-2420|AYla6q3is6w|Footage of the 1980 Mount St. Helens Eruption|Smithsonian Channel|3:48
+I|EARTH-2440|Min ozone.jpg|The lowest ozone measured each year
+V|EARTH-2440|7QGD-KiqKdE|Discovery of the ozone hole|Natural History Museum|2:38
+I|EARTH-2440|Jonathan Shanklin.jpg|Jonathan Shanklin
+I|EARTH-2440|Ozone Hole, 1987 (50700749751).jpg|The hole two years later, measured from space
+I|EARTH-2455|Ozone cfc trends.png|Amounts of the harmful gases in the air: most stopped growing
+V|EARTH-2455|5wVJeq4mLL0|Whatever happened to the hole in the ozone layer?|TED-Ed|5:13
+I|EARTH-2455|NASA and NOAA Announce Ozone Hole is a Double Record Breaker.png|The hole at its largest, 2006
+I|EARTH-2470|IPCC adoption of the Summary for Policymakers of the Special Report on Global Warming of 1.5°C.jpg|The panel accepts a report, 2018
+V|EARTH-2470|HC_PI1rNVQ0|Why do we trust the IPCC?|Global Change Institute|5:47
+I|EARTH-2470|The Minister of Environment & Forests, Shri A. Raja inaugurating the 22nd Plenary Session of Intergovernmental Panel on Climate Change (IPCC) on November 9, 2004.jpg|A meeting of the panel in New Delhi, 2004
+I|EARTH-2500|Yucatan chix crater.jpg|The edge of the crater, a faint line on this map from radar
+I|EARTH-2500|Chicxulub Free-Air Gravity anomaly.png|The hidden crater shown by tiny differences in gravity
+I|EARTH-2500|Cenote 2.jpg|A water-filled sinkhole: many lie along the crater's edge
+V|EARTH-2500|TJY5vWXZHgI|How We Figured Out an Asteroid Killed the Dinosaurs|PBS Eons|12:40
+I|EARTH-2510|Pinatubo Ausbruch 1991.jpg|The eruption on 12 June 1991
+I|EARTH-2510|Pinatubo 1991 (before).jpg|Pinatubo before the eruption
+I|EARTH-2510|Mt Pinatubo trekking - panoramio (5).jpg|A lake fills the crater today
+V|EARTH-2510|2t5hB7t0iyA|How Volcanic Eruptions Can Cool Earth?|India Science|5:25
+I|EARTH-2520|Elatina Fm diamictite.JPG|Rock left by glaciers in Australia
+V|EARTH-2520|YKuoPBbh58Y|Snowball Earth: How the Universe Works|Science Channel|3:49
+I|EARTH-2525|Argo floats in Feb. 2018 colour coded by country.png|Where the floats were in February 2018
+V|EARTH-2525|hUlHWQndPdM|Argo Program: "Silent sentinels"|UNESCO|3:40
+I|EARTH-2525|Argo float Aranda.jpg|An Argo float on the research ship Aranda
+I|EARTH-2530|Jack Hills, Western Australia (Landsat 5 TM, 2009-07-14, detail).jpg|The Jack Hills in Australia, seen from space
+I|EARTH-2530|Zirkon 372.jpg|A zircon grain under an electron microscope
+V|EARTH-2530|L76mti4OVC0|How the Oldest Rocks on Earth Changed History|SciShow|5:27
+I|EARTH-2540|Larsen B Collapse.jpg|The ice shelf breaks up, 2002
+V|EARTH-2540|H2a3Oemo1e4|Antarctica's Larsen B Ice Shelf: The Final Act|NASA Jet Propulsion Laboratory|1:00
+I|EARTH-2560|DomeCSummerCamp.jpg|The camp at Dome C
+I|EARTH-2560|CSIRO ScienceImage 518 Air Bubbles Trapped in Ice.jpg|A thin slice of Antarctic ice with tiny bubbles of old air
+V|EARTH-2560|VjTsj-fi-p0|What do Antarctic ice cores tell us about climate change?|Natural History Museum|2:36
+I|EARTH-2575|SH-60B helicopter flies over Sendai.jpg|The flooded coast near Sendai, seen from a helicopter
+I|EARTH-2575|Fukushima I by Digital Globe.jpg|The damaged Fukushima nuclear plant
+I|EARTH-2575|A seismogram of 2011 Tōhoku earthquake and tsunami.jpg|The earthquake on a seismograph
+V|EARTH-2575|oWzdgBNfhQU|Rare Video: Japan Tsunami|National Geographic|3:35
+I|EARTH-2575|US Navy 110315-N-5503T-307 An aerial view of damage to Otsuchi, Japan, after a 9.0 magnitude earthquake and subsequent tsunami devastated the area in northern Japan.jpg|The town of Otsuchi after the waves
+I|EARTH-2590|ISS-66 Atmospheric plume from 2022 Hunga Tonga eruption (1).jpg|Ash from the eruption, seen from the space station
+I|EARTH-2590|Hunga Tonga–Hunga Haʻapai on Sentinel-2 L2A 20 December 2021 (cropped).jpg|The volcano island before
+I|EARTH-2590|Hunga Tonga–Hunga Haʻapai on Sentinel-2 L2A 21 February 2022 (cropped).jpg|What was left of it afterwards
+V|EARTH-2590|RmTqphI0ods|Volcanic eruption in Tonga reshaped Pacific seafloor|BBC News|2:14
+I|EARTH-2590|NZDF over Nomuka Tonga January 2022.jpg|The island of Nomuka covered in ash
+I|EARTH-2605|Hrvoje Tkalčić (born 1970) in the video 'Evidence for the solid inner core'.png|Hrvoje Tkalčić
+V|EARTH-2605|Cuivnfvx8uw|Three minutes to the centre of the Earth|BBC Ideas|3:40
+I|EARTH-2605|Seismometer-iceland.JPG|A seismometer: many such instruments caught the waves
+I|EARTH-2620|1940-2024 Global surface temperature - stacked - Copernicus.jpg|Each month of 2024, the red line on top, compared with years since 1940
+V|EARTH-2620|FawSxPJsloQ|Why is 1.5 degrees such a big deal?|TED|1:07
+I|EARTH-2635|Signs of El Niño in 2026 (SVS5683 - ssha cb 1003 02200).jpg|High, warm water in the Pacific in October 2026, top, and a year before
+V|EARTH-2635|fEXXLeAcRWU|Effects of Super El Niño being felt across the world|BBC News|6:15
