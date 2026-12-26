@@ -1,0 +1,223 @@
+I|EDU-0970|Ancient sparta theater.jpg|Ruins of ancient Sparta, Greece
+V|EDU-0970|HkfUVlJsnyM|Spartan Warriors began training at this age|Simple History|8:50
+I|EDU-0985|Dharmarajika stupa,Taxila.jpg|Ruins of a Buddhist monument at Taxila, Pakistan
+I|EDU-0985|SirkapJainTemple.JPG|Walls of the ancient city of Sirkap, part of Taxila
+I|EDU-1000|Confuciustombqufu.jpg|The tomb of Confucius in Qufu, China
+I|EDU-1000|曲阜孔廟大成殿.jpg|The great hall of the Temple of Confucius in Qufu
+V|EDU-1000|wFt_VGG0kJU|Who was Confucius?|TED-Ed|4:30
+I|EDU-1010|Isocrates pushkin.jpg|Isocrates
+I|EDU-1030|Athens Aristotle's Lyceum.jpg|Remains of the Lyceum in Athens
+I|EDU-1030|Spangenberg - Schule des Aristoteles.jpg|How a painter of the 1880s imagined Aristotle's school
+I|EDU-1060|漢武帝.jpg|Emperor Wu of Han, a later drawing
+I|EDU-1090|Quintilian, Institutio oratoria ed. Burman (Leiden 1720), frontispiece.jpg|Quintilian teaches, a picture from an edition of 1720
+I|EDU-1120|Temple No.- 3, Nalanda Archaeological Site.jpg|Remains of a temple at Nalanda
+I|EDU-1120|Nalanda clay seal of Kumaragupta III.jpg|A clay seal found at Nalanda
+V|EDU-1120|aG5WeudruRw|How the world's oldest university was lost for 800 years|BBC Global|7:48
+I|EDU-1150|Raban-Maur Alcuin Otgar.jpg|Alcuin (middle) with a pupil, in a book from the 9th century
+I|EDU-1150|Minuscule caroline.jpg|The clear handwriting that spread with these schools
+I|EDU-1180|University of Al Qaraouiyine.jpg|The courtyard of al-Qarawiyyin
+I|EDU-1180|29610-Fez (28134041211) (qarawiyyin crop).jpg|The green roofs of al-Qarawiyyin in the old city of Fez
+V|EDU-1180|fsbBC1dgUbo|Morocco revamps world's oldest university|Al Jazeera English|2:26
+I|EDU-1210|Al-Azhar (inside) 2006.jpg|The courtyard of al-Azhar
+I|EDU-1210|Mosquée Al-Azhar.jpg|Minarets of al-Azhar
+I|EDU-1225|Nizam Al-Mulk.png|A modern bust of Nizam al-Mulk
+I|EDU-1225|المدرسة المستنصرية في بغداد.jpg|A slightly younger college in Baghdad, the Mustansiriya
+I|EDU-1240|Universität Bologna Deutsche Nation.jpg|German students in Bologna, a picture from 1497
+I|EDU-1240|Laurentius de Voltolina Vorlesung vor Studenten - Min 1233 - Kupferstichkabinett Berlin.jpg|A lesson in Bologna in the 14th century; not all listen
+I|EDU-1270|Mob Quad from Chapel Tower.jpg|Mob Quad in Merton College, one of the oldest parts of Oxford
+I|EDU-1270|ChristChurchOxfordEngraving1742.jpg|Christ Church, an Oxford college, 1742
+I|EDU-1275|The end of Buddhist Monks, A.D. 1193 (cropped).jpg|How an artist of the 20th century imagined the raid
+I|EDU-1275|Nalanda, Buddhist university 04.jpg|The ruins of Nalanda today
+V|EDU-1275|7gwpJHRuxOM|How the world's oldest university was lost for 800 years|BBC News India|8:02
+I|EDU-1280|Meeting of doctors at the university of Paris.jpg|Teachers of the University of Paris meet, 16th century
+V|EDU-1280|IrzFesxLonc|Medieval Universities|Serious Science|7:38
+I|EDU-1285|Cambridge Peterhouse OldCourt.JPG|Old Court of Peterhouse, the oldest college in Cambridge
+I|EDU-1290|Tam tự kinh thích nghiã 三字經釋義.png|An edition of the book from Vietnam
+I|EDU-1300|Giusto di gand e pedro berruguete, vittorino da feltre.jpg|Vittorino da Feltre
+I|EDU-1312|Calmecac glyph (Codex Mendoza 61r).jpg|The school for nobles, drawn in an Aztec book of the 1540s
+I|EDU-1312|Codex Mendoza (cropped).jpg|Pages of the Codex Mendoza, an Aztec picture book about daily life and taxes
+I|EDU-1315|2007 Sankore Mosque Timbuktu 02.jpg|The Sankoré mosque in Timbuktu, Mali
+I|EDU-1315|Timbuktu-manuscripts-astronomy-mathematics.jpg|Pages on astronomy and mathematics from Timbuktu
+V|EDU-1315|d-s7fhgCI5g|Preserving the priceless manuscripts of Timbuktu|PBS NewsHour|7:07
+I|EDU-1330|Iglesia y Convento Dominicos CCSD 07 2018 0518.jpg|The church of the Dominicans in Santo Domingo, where the college was
+I|EDU-1330|Portrait of Pope Paul III Farnese (by Titian) - National Museum of Capodimonte.jpg|Pope Paul III, painted by Titian
+I|EDU-1350|A Westerly View of the Colledges in Cambridge New England by Paul Revere.jpeg|Harvard in 1767
+I|EDU-1350|John Harvard statue.jpg|Statue of John Harvard, who gave the college his books
+I|EDU-1360|Jan Amos Comenius (Komensky) (1592-1670). Tsjechisch humanist en pedagoog. Als voorganger van de Moravische of Boheemse Broedergemeente verdreven en sedert 1656 gevestigd te Amsterdam Rijksmuseum SK-A-2161.jpeg|John Amos Comenius
+I|EDU-1365|Orbispictus.JPG|A copy of the book
+V|EDU-1365|OeZiECYAZWI|The contents of Comenius' Orbis Pictus Latin Language Textbook|Universitas Scholarium|7:41
+I|EDU-1375|Godfrey Kneller - Portrait of John Locke (Hermitage).jpg|John Locke, 1697
+I|EDU-1390|EmileTitle.jpeg|Title page of Émile, 1762
+I|EDU-1390|Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - adjusted.jpg|Jean-Jacques Rousseau
+I|EDU-1420|Friedrich der Große (1781 or 1786) - Google Art Project.jpg|Frederick the Great in old age
+I|EDU-1420|Schulmuseum Reckahn 085.jpg|A Prussian village school of the 18th century in Reckahn, now a museum
+I|EDU-1450|Statue de Valentin Haüy.jpg|Statue of Valentin Haüy with a blind pupil in Paris
+I|EDU-1450|Paris institut national des jeunes aveugles.jpg|The later building of the school in Paris
+I|EDU-1470|Joseph Lancaster by John Hazlitt.jpg|Joseph Lancaster
+I|EDU-1470|British School (4967589423).jpg|Remains of a school of this kind in Birmingham, opened in 1809
+V|EDU-1470|8cOXq9PRsME|Joseph Lancaster's Educational Revolution|British Schools Museum|4:43
+I|EDU-1480|Pestalozzi with the orphans in Stans.jpg|Pestalozzi with children without parents in Stans, a painting of 1879
+I|EDU-1480|Pestalozzi-Denkmal in Yverdon-les-Bains VD (2026).jpg|His monument in Yverdon, Switzerland
+I|EDU-1510|Berlin Universitaet um 1850.jpg|The university about 1850
+I|EDU-1510|Wilhelm von Humboldt Denkmal - Humboldt Universität zu Berlin.jpg|Statue of Wilhelm von Humboldt in front of the university
+I|EDU-1525|Portrait of Emma Willard.jpg|Emma Willard
+I|EDU-1525|Troy Female Seminary, 1822.jpg|Her school in Troy, 1822
+V|EDU-1525|CYQbdf6lZqI|This Place in History: Emma Willard in Middlebury|Vermont Historical Society|2:47
+I|EDU-1540|Thomas Babington Macaulay2.jpg|Thomas Babington Macaulay
+I|EDU-1540|Bentinck william.png|Lord William Bentinck
+I|EDU-1550|10MaryPatterson1862.jpeg|Mary Jane Patterson, 1862, one of the first Black women in the USA with a college degree
+I|EDU-1550|OberlinArchSmall.jpg|Oberlin College in 1909
+I|EDU-1570|Southworth and Hawes - Horace Mann (Zeno Fotografie) (cropped).jpg|Horace Mann
+V|EDU-1570|R6LplmYyOJE|Horace Mann|Boston History|3:42
+I|EDU-1600|Frederick-Froebel-Bardeen.jpeg|Friedrich Fröbel
+I|EDU-1600|Friedrich Fröbel- Construction kit- 1782-1852- SINA Facsimil-dhub.jpg|Building blocks of the kind that he designed
+V|EDU-1600|or2Tx88FxO4|Introducing Froebel's Occupations|Froebel Trust|5:34
+I|EDU-1615|N-f-s-grundtvig-portræt.jpg|N. F. S. Grundtvig
+I|EDU-1615|The Grundtvig Folk High School (4815245143).jpg|A folk high school in Denmark, early 20th century
+I|EDU-1630|Statues of Jyotirao Phule and Savitribai Phule, Aurangabad (1).jpg|Statues of Jyotirao and Savitribai Phule
+I|EDU-1630|Savitribai Phule 1998 stamp of India.jpg|Savitribai Phule on an Indian stamp of 1998
+I|EDU-1660|The Calcutta University by Francis Frith.jpg|The University of Calcutta in the 19th century
+I|EDU-1660|Mumbai, India, University of Mumbai.jpg|The University of Mumbai with its clock tower
+I|EDU-1670|Justin Smith Morrill - Brady-Handy.jpg|Justin Morrill, who proposed the law
+I|EDU-1670|Morrill Hall, Cornell University, west facade.jpg|A hall named after him at Cornell University
+V|EDU-1670|5Vh5Bim3Enw|The Legacy and the Promise: 150 Years of Land-Grant Universities|Penn State Outreach|3:03
+I|EDU-1680|Girton College, Cambridge, England, 1890s.jpg|Girton College in the 1890s
+I|EDU-1680|Girton college A grade room.jpg|A student room at Girton
+V|EDU-1680|oOqODntKLDQ|Women at Cambridge: Women's struggle for education|Cambridge University|6:00
+I|EDU-1690|View of Former Kaichi School, Kaichi Matsumoto City 2026.jpg|The Kaichi School in Matsumoto, built in 1876
+I|EDU-1690|Bungaku-Bandai no-Takara-Terakoya-School-by-Issunshi-Hanasato.png|A girls' class before the reform, drawn in the 1840s
+I|EDU-1695|Syed Ahmad Khan 1907.jpg|Sayyid Ahmad Khan
+I|EDU-1695|Strachey hall - 2026AMU Campus, Aligarh 07.jpg|Strachey Hall in Aligarh
+V|EDU-1695|88f6GTpbBik|How Sir Syed Ahmad Khan founded Aligarh Muslim University (in Hindi)|BBC News Hindi|17:16
+I|EDU-1698|Carlisle pupils.jpg|Pupils in front of the school at Carlisle
+I|EDU-1698|Tom Torlino Navajo before and after circa 1882.jpg|Tom Torlino, a Navajo, when he arrived and three years later
+V|EDU-1698|icqSBkFJNGU|The History of America's Indian Boarding Schools: Ep 12 of Crash Course Native American History|CrashCourse|11:03
+I|EDU-1702|Jules Ferry Nadar.jpg|Jules Ferry
+I|EDU-1710|Helen Keller with Anne Sullivan in July 1888.jpg|Helen Keller and Anne Sullivan, July 1888
+I|EDU-1710|Helen Keller Birthplace House in Tuscumbia, Alabama.jpg|The house in Alabama where Helen Keller was born
+V|EDU-1710|mcOvFAYyMpE|How Exactly Did Anne Sullivan Teach Helen Keller To Communicate?|Weird History|11:39
+I|EDU-1720|John Dewey in 1902.jpg|John Dewey, 1902
+I|EDU-1720|University of Chicago Laboratory Schools exterior.jpg|The school in Chicago today
+V|EDU-1720|Z3o42Xplnq0|This Place in History: Philosopher and Educator John Dewey of Burlington|Vermont Historical Society|3:03
+I|EDU-1750|Shantiniketan Bari of Rabindranath Tagore.jpg|The Tagore family's house in Santiniketan
+I|EDU-1750|Santiniketan Prayer Hall.jpg|The prayer hall in Santiniketan
+V|EDU-1750|_HRI55SpnJs|Rabindranath Tagore's Home Santiniketan To Be On UNESCO's World Heritage List|CNN-News18|4:07
+I|EDU-1760|1076964 II Star RHODES HOUSE, SOUTH PARKS ROAD Oxford 20250617 0004.jpg|Rhodes House in Oxford
+I|EDU-1760|Cecil John Rhodes (Cropped).jpg|Cecil Rhodes
+V|EDU-1760|5FgyxYkaVH0|40th Anniversary of Rhodes Women|Rhodes Trust|2:16
+I|EDU-1780|Maria Montessori1913.jpg|Maria Montessori, 1913
+I|EDU-1780|Montessori Classroom.jpg|A Montessori classroom today
+V|EDU-1780|0Ev6h3vs2zI|What If We All Thought Like Maria Montessori?|TEDx Talks|15:17
+I|EDU-1785|Brownsea Island Stone Scout Camp 5.JPG|Stone on Brownsea Island in memory of the first camp
+I|EDU-1785|Bpcampsite.jpg|The place of the first camp
+I|EDU-1785|General Baden-Powell, Bain news service portrait.jpg|Robert Baden-Powell
+V|EDU-1785|HWPZkK5YL2k|Artifact of the Week: Brownsea Island|National Scouting Museum|14:19
+I|EDU-1800|Waldorfschule-Klassenraum.jpg|A classroom in a Waldorf school
+I|EDU-1800|Steiner um 1905.jpg|Rudolf Steiner, about 1905
+I|EDU-1810|SummerhillSchool.jpg|The main house of Summerhill School in England
+I|EDU-1810|Neill birthday.jpg|A. S. Neill on his birthday
+I|EDU-1820|SAT Grid-in mathematics question.png|A mathematics question of the kind used in the SAT
+V|EDU-1820|WjVVwMGJ9S8|The problem with America's college entrance exam|Vox|8:50
+I|EDU-1832|Adi Nivas, Sewagram Ashram.JPG|Gandhi's ashram in Sevagram, near Wardha
+I|EDU-1832|Spinning wheel represents Swadeshi and self suffficiency - Nai Talim-a basic education system A concept by Mahatma Gandhi implemented at Majhihira, Purulia- August 2011-P1480448-2.jpg|A spinning wheel at a school that still follows the idea, 2011
+V|EDU-1832|W-P9o8biLTA|Nai Talim: A Gandhism way of Learning|TEDx Talks|20:59
+I|EDU-1840|GI Bill signing.jpg|President Roosevelt signs the law, June 1944
+I|EDU-1840|GIBill.jpg|A poster tells soldiers about the new chance to study
+V|EDU-1840|7_vv7GwVkAU|Looking back at the impact of the GI Bill|CBS Mornings|5:54
+I|EDU-1860|Fulbright JPG.jpg|A certificate of the programme
+I|EDU-1860|James William Fulbright, Democratic senator from Arkansas, head-and-shoulders portrait, facing left Trim.jpg|J. William Fulbright
+I|EDU-1870|Panorama of Paris from the top of UNESCO.jpg|View of Paris from the roof of UNESCO
+V|EDU-1870|1Pvlijgmyzc|What does UNESCO do?|UNESCO|1:13
+I|EDU-1900|IIT Kharagpur Old Building 1951.jpg|The first building in 1951, a former prison camp of the British
+I|EDU-1900|Maulana Abul Kalam Azad.jpg|Maulana Abul Kalam Azad
+I|EDU-1910|Bloom’s Taxonomy Verbs.png|The six levels, from knowing facts (bottom) to judging (top)
+I|EDU-1915|Operation Arkansas, Little Rock Nine.jpg|Soldiers walk with the pupils to school, September 1957
+I|EDU-1915|Elizabeth Eckford.jpg|A mob shouts at Elizabeth Eckford on the way to school
+I|EDU-1915|Little rock integration protest.tif|People protest against shared schools in Little Rock, 1959
+V|EDU-1915|ym8rdtq-KBE|60 Years On, A Look Back at the Little Rock Nine|Associated Press|3:10
+I|EDU-1920|Skinner teaching machine 01.jpg|Skinner's teaching machine
+I|EDU-1920|B.F. Skinner at Harvard circa 1950 (cropped).jpg|B. F. Skinner, about 1950
+I|EDU-1930|Niña - Campaña Nacional de Alfabetización en Cuba (17463111554).jpg|A young teacher of the campaign in Havana, with the badge of her brigade
+I|EDU-1930|Literacy - UNESCO - PHOTO0000000135 0001.tiff|A man in an evening class for adults in Cuba, 1967
+I|EDU-1935|Hutchinson House ^ High Scope Education Research Foundation, (c.1903), 600 North River Street, Ypsilanti, Michigan - panoramio.jpg|The house in Ypsilanti where the foundation behind the study worked
+V|EDU-1935|SY6m8ghxz7A|Introducing the Perry Preschool Project|Mod•U|2:28
+I|EDU-1940|Teachers and children in an italian kindergarten.jpg|A nursery school in the same part of Italy, 2011
+V|EDU-1940|fYx_aGs-DjU|Education Counts Michiana - The Reggio Emilia Approach|PBS Michiana - WNIT|5:53
+I|EDU-1945|Washtenaw head start school superior township michigan.JPG|A Head Start school in Michigan
+V|EDU-1945|GUAVMnWvj8g|What's the legacy of Head Start 50 years on?|PBS NewsHour|7:09
+I|EDU-1950|Turtle draw.jpg|A turtle robot draws
+I|EDU-1950|Seymour Papert.jpg|Seymour Papert
+I|EDU-1950|Remi turtlegrafik.png|A pattern drawn with turtle commands
+V|EDU-1955|7xCe2m0kiSg|Why Finland's schools outperform most others across the developed world|ABC News (Australia)|6:48
+I|EDU-1955|Kuopion Lyseo.jpg|An old grammar school in Kuopio; before the reform only some children went to one
+I|EDU-1960|Paulo Freire (1963).tif|Paulo Freire, 1963
+I|EDU-1990|Walton Hall at Open University Campus in Milton Keynes, spring 2013 (2).JPG|The home of the Open University in Milton Keynes
+I|EDU-1990|Jennie Lee.jpg|Jennie Lee
+V|EDU-1990|1rs0g0DMIV8|The Open University at 50|The Open University|2:04
+I|EDU-2020|Joan Ganz Cooney portrait by ©Lynn Gilbert 1977.jpg|Joan Ganz Cooney, 1977
+V|EDU-2020|rPULue6_r_k|The Creation of Sesame Street: A Turning Point in Educational History|The Better Angels Society|10:00
+I|EDU-2025|1969 press photo of Ivan Illich.jpg|Ivan Illich, 1969
+I|EDU-2028|PS 721 Spec Ed jeh.JPG|A public school in New York for pupils with special needs
+V|EDU-2028|-rlyH97n9Aw|Development of the Individuals with Disabilities Education Act|Mometrix Academy|7:16
+I|EDU-2030|HectorPietersonMemorial1030632.JPG|Memorial to Hector Pieterson, one of the first children killed
+I|EDU-2030|Hector Pieterson shooting site, cnr Vilakazi & Moema Streets, Soweto.jpg|The street corner where he was shot
+V|EDU-2030|I7CtYmQpvDQ|Soweto Uprising 1976: The day Black South African students took a stand|DW History and DW News|2:04
+I|EDU-2032|Supporters of examinees outside Bayi Middle School (20160608142944).jpg|Families wait outside an exam school, 2016
+I|EDU-2032|National Higher Education Entrance Examination NK.JPG|The gate of an exam school in 2013
+V|EDU-2032|ow4z83Zkg84|Resumption of Gaokao 1977|CGTN|1:13
+I|EDU-2033|The Children being served the food under the Mid-day Meal Scheme at a primary school, Wokha district in Nagaland.jpg|Children get their school lunch in Nagaland, India
+V|EDU-2033|V3kEmtqmCt8|India's 'food factory' feeds children|CNN|2:53
+I|EDU-2035|Jomtien Beach 1.jpg|Jomtien in Thailand, where the countries met
+V|EDU-2035|L2QHuVUM14o|Will Education for All be achieved?|UNESCO|10:47
+I|EDU-2038|Reading Room outside the District Central Library, Kannur.jpg|People read newspapers at a public library in Kannur, Kerala
+I|EDU-2041|Students in Ghana in a parade for inclusive education.jpg|Pupils in Ghana march for inclusive education
+I|EDU-2041|University of Salamanca.jpg|The front of the old university in Salamanca
+V|EDU-2041|kEyjlqixq9c|Inclusion and Education: #AllmeansALL|GEM Report UNESCO|2:51
+I|EDU-2043|Sugata Mitra TEDPrize Winner - Conversation..JPG|Sugata Mitra
+V|EDU-2043|xRb7_ffl2D0|Sugata Mitra: Can kids teach themselves?|TED|21:00
+I|EDU-2044|Archiginnasio ora blu Bologna.jpg|The old university building in Bologna, the city that gave the agreement its name
+I|EDU-2047|Pisatest.jpg|PISA test papers in a German school, 2006
+I|EDU-2050|MIT OpenCourseWare - 25th anniversary - 20260408.jpeg|A party for 25 years of OpenCourseWare, April 2026
+I|EDU-2070|One Laptop per Child at Kagugu Primary School, Kigali, Rwanda-19Sept2009.jpg|Pupils with the laptops in Kigali, Rwanda, 2009
+I|EDU-2070|LaptopOLPC a.jpg|The green and white laptop
+V|EDU-2070|W5ySOqtxhbw|Nicholas Negroponte: The vision behind One Laptop Per Child|TED|18:24
+I|EDU-2080|Salman Khan TED 2011.jpg|Salman Khan, 2011
+V|EDU-2080|nTFEUsudhfs|Let's use video to reinvent education|TED|20:28
+I|EDU-2110|Indian School-Girls at Jodhpur.jpg|Schoolgirls in Jodhpur, India
+I|EDU-2140|Daphne Koller 2019.jpg|Daphne Koller, a founder of Coursera
+I|EDU-2140|Sebastian Thrun by Christopher Michel - 6.jpg|Sebastian Thrun, a founder of Udacity
+V|EDU-2140|U6FvJ6jMGHU|Daphne Koller: What we're learning from online education|TED|20:41
+I|EDU-2160|Parents of Chibok kidnapping victims.png|Parents of the girls, 2014
+I|EDU-2160|BringBackOurGirls truck.jpg|A protest truck asks for the rescue of the girls
+V|EDU-2160|o-axqO9fv34|Ten years after 'Bring Back Our Girls,' Nigeria's kidnappings continue|Al Jazeera English|17:04
+I|EDU-2170|Malala Yousafzai and Kailash Satyarthi.jpg|Malala Yousafzai and Kailash Satyarthi
+I|EDU-2170|Malala Yousafzai Oval Office 11 Oct 2013.jpg|Malala Yousafzai visits President Obama and his family, 2013
+V|EDU-2170|8hx0ajieM3M|Watch Malala Yousafzai's Nobel Peace Prize acceptance speech|PBS NewsHour|4:34
+I|EDU-2200|امتحانات نهایی در شرایط کرونا 3470479.jpg|Pupils in Iran sit far apart in an exam, 2020
+I|EDU-2200|Урок математики во время пандемии COVID-19.png|A mathematics lesson over the internet
+V|EDU-2200|YRzBJYzzTy4|UNICEF urges a return to in-person schooling|AP Archive|1:06
+I|EDU-2205|The Prime Minister, Shri Narendra Modi attends the Conclave on Transformational Reforms in Higher Education under National Education Policy-2020 through video conferencing, in New Delhi on August 07, 2020.jpg|K. Kasturirangan, who led the work on the policy, and Prime Minister Modi, August 2020
+I|EDU-2215|Afghan students learn English.jpg|Boys in class in Afghanistan
+V|EDU-2215|7enEgJ5DqQM|The emotional toll behind the education ban on women and girls in Afghanistan|Associated Press|2:44
+I|EDU-2215|Young Afghan girls inside the classroom of Aliabad School-2012.jpg|Afghan girls in class in 2012
+I|EDU-2230|A student utilizing ChatGPT.tif|A student uses ChatGPT
+I|EDU-2230|Tweed Court portico straight sun jeh.jpg|The office of New York's schools
+V|EDU-2230|mpO2-JM68_k|Former NYC Schools Chancellor David Banks talks AI in schools|CBS New York|21:42
+I|EDU-2240|Nalanda University at dusk.jpg|The new campus in the evening
+V|EDU-2240|a7H7iYzY--o|Nalanda University - An Introduction|Nalanda University|8:32
+V|EDU-2250|FGLbt6uGvC8|Estonia: in Europe's most digitally aware country, a school is testing out the TigerLeap|FRANCE 24 English|2:05
+I|EDU-2250|Tallinna Polütehnikum 007-arvutiklass.jpg|A computer room in a school in Tallinn, Estonia
+I|EDU-2260|Mobile phone cage in high school.jpg|Phones are collected at a school
+I|EDU-2260|Cell phone ban poster.jpg|A sign in a school library
+V|EDU-2260|kffTyn7n-Yk|Has New Jersey's cellphone ban made schools better for students?|CBS New York|0:52
+I|EDU-2270|2014 AMISOM CIMIC Schools Visit-7 (13660767724).jpg|A school in Somalia, 2014
+I|EDU-2270|The Right to Education - Refugees.jpg|Refugee pupils in class
+V|EDU-2270|fMZeD921zLs|#YourStoryCounts - 2026 UNESCO GEM Report|UNESCO|0:52
+V|EDU-2280|owumclzjAaU|NEET paper leak: charge sheet filed, 13 arrested|CNN-News18|5:55
+I|EDU-2280|Students from All Over India protesting against 2026 NEET UG paper leak place Jantar Mantar on 20 July 2026 ahead of Parliament March 26.jpg|Students protest in New Delhi, July 2026
+I|EDU-2285|Lyndon Baines Johnson Building.jpg|The former home of the department in Washington
+I|EDU-2285|ED Sec Linda McMahon (cropped).jpg|Linda McMahon, the minister in charge
+V|EDU-2285|3iKauAu0aEU|Trump admin accelerates push to dismantle Department of Education|CNN|9:05
+V|EDU-2287|_oQozTl6gmE|New York City public schools ban AI|ABC News|1:27
+I|EDU-2287|PS 35 E51 St 1st Av sun jeh.jpg|A public school building in New York
+V|EDU-2290|4HBDZmY5BiU|Reading scores drop among U.S. teens: What parents should know|13WHAM ABC News|2:10
