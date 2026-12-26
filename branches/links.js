@@ -2313,5 +2313,16 @@ LIBRARY["links"] = [
   {"from": "PSY-3370", "to": "PSY-3465", "why": "Gardner's idea of several intelligences was a direct forerunner.", "source": "https://www.simplypsychology.org/emotional-intelligence.html"},
   {"from": "BIO-3805", "to": "PSY-3745", "why": "The cells of the memory were switched on with light, the method of optogenetics.", "source": "https://news.mit.edu/2013/neuroscientists-plant-false-memories-in-the-brain-0725"},
   {"from": "HIST-5380", "to": "PSY-3790", "why": "The report measured what the first year of the pandemic did to people's minds.", "source": "https://www.who.int/news/item/02-03-2022-covid-19-pandemic-triggers-25-increase-in-prevalence-of-anxiety-and-depression-worldwide"},
-  {"from": "PSY-1270", "to": "PSY-3865", "why": "The study corrects the old picture of the area that Wernicke described.", "source": "https://www.nih.gov/our-science/nih-research-matters/key-brain-cells-speech-identified"}
+  {"from": "PSY-1270", "to": "PSY-3865", "why": "The study corrects the old picture of the area that Wernicke described.", "source": "https://www.nih.gov/our-science/nih-research-matters/key-brain-cells-speech-identified"},
+  {"from": "MATH-3160", "to": "COMP-1435", "why": "McCulloch and Pitts thought that something like Turing's machine could be a model of the mind.", "source": "https://plato.stanford.edu/entries/computational-mind/"},
+  {"from": "COMP-2025", "to": "COMP-2320", "why": "The makers of Unix knew this system and worked on its follower, Multics, before they made Unix.", "source": "https://www.multicians.org/unix.html"},
+  {"from": "COMP-2150", "to": "COMP-2290", "why": "The ARPANET was the first network to send messages in packets.", "source": "https://www.livinginternet.com/i/iw_packet_inv.htm"},
+  {"from": "COMP-2630", "to": "COMP-3380", "why": "Barcodes could hold only about 20 characters, so users asked for something better.", "source": "https://www.qrcode.com/en/history/"},
+  {"from": "COMP-2740", "to": "COMP-3265", "why": "India was refused a Cray computer and decided to build its own.", "source": "https://cse.iitk.ac.in/users/pmalakar/acmws/Supercomputing_in_India.pdf"},
+  {"from": "COMP-3170", "to": "PSY-3570", "why": "The learning rule turned out to describe how dopamine cells answer to rewards.", "source": "https://www.nsf.gov/news/ai-pioneers-andrew-barto-richard-sutton-win-2025-turing"},
+  {"from": "COMP-3170", "to": "COMP-4150", "why": "The robot learned its strokes by reinforcement learning.", "source": "https://robohub.org/sony-ai-table-tennis-robot-outplays-elite-human-players/"},
+  {"from": "COMP-3860", "to": "COMP-3910", "why": "The winning network was trained on ImageNet's pictures.", "source": "https://www.computerhistory.org/blog/chm-releases-alexnet-source-code/"},
+  {"from": "COMP-3590", "to": "COMP-3910", "why": "Graphics chips gave the computing power that the network needed.", "broad": true, "source": "https://www.computerhistory.org/blog/chm-releases-alexnet-source-code/"},
+  {"from": "COMP-3370", "to": "COMP-4110", "why": "Quantum computers could find the factors of large numbers, so new methods were needed.", "source": "https://www.nist.gov/cybersecurity/what-post-quantum-cryptography"},
+  {"from": "COMP-4030", "to": "COMP-4120", "why": "Willow follows Google's Sycamore chip and was tested with the same task.", "source": "https://blog.google/technology/research/google-willow-quantum-chip/"}
 ];
