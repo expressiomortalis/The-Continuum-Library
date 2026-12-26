@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Victor Hugo by Étienne Carjat 1876 - full.jpg",
+   "w": 9999,
+   "caption": "Victor Hugo, 1876",
+   "credit": "Étienne Carjat, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Emile Bayard - Cosette.jpg",
+   "w": 9999,
+   "caption": "The child Cosette, from an early edition",
+   "credit": "Émile Bayard, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QO3JPTbscuE",
+   "title": "The Beauty and Anguish of Les Misérables!",
+   "credit": "PBS on YouTube",
+   "start": 0,
+   "end": 547
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Margaret Atwood (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "Margaret Atwood",
+   "credit": "Collision Conf, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7v-mfJMyBO0",
+   "title": "Why should you read \"The Handmaid's Tale\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 305
+  }
+ ]
+}

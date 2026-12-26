@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Kabir004.jpg",
+   "w": 9999,
+   "caption": "Kabir at his loom",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Painting of bhagat Kabir with attendants, circa late 17th century.jpg",
+   "w": 9999,
+   "caption": "Kabir with visitors, late 17th century",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pa1a4tfYH3U",
+   "title": "Life and Lessons of Kabir (in Hindi)",
+   "credit": "BBC News Hindi on YouTube",
+   "start": 0,
+   "end": 641
+  }
+ ]
+}

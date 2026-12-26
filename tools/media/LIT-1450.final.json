@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jalal al-Din Rumi, Showing His Love for His Young Disciple Hussam al-Din Chelebi.jpg",
+   "w": 9999,
+   "caption": "Rumi greets his pupil, who wrote down the Masnavi",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Turkey.Konya049.jpg",
+   "w": 9999,
+   "caption": "A copy of the Masnavi from 1490, kept in Konya, Turkey",
+   "credit": "Georges Jansoone ( JoJan ), Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MNw9x53Ybos",
+   "title": "How to love, according to Rumi",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 371
+  }
+ ]
+}

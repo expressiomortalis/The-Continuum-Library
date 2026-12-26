@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tagore in London 1879.jpg",
+   "w": 9999,
+   "caption": "Tagore as a student in London, about 1879",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1926 Rabindrath Tagore.jpg",
+   "w": 9999,
+   "caption": "Rabindranath Tagore, 1926",
+   "credit": "Georges Chevalier, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ALV6Usov6p0",
+   "title": "Rabindranath Tagore, 1913 Nobel Prize in Literature",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 164
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "British Museum Flood Tablet.jpg",
+   "w": 9999,
+   "caption": "A clay tablet with part of the epic",
+   "credit": "British Museum, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Hero lion Dur-Sharrukin Louvre AO19862.jpg",
+   "w": 9999,
+   "caption": "A hero with a lion, perhaps Gilgamesh, from Assyria",
+   "credit": "Louvre Museum, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BV9t3Cp18Rc",
+   "title": "The epic of Gilgamesh, the king who tried to conquer death",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 327
+  }
+ ]
+}

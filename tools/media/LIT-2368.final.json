@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Agatha Christie by Douglas John Connah.jpg",
+   "w": 9999,
+   "caption": "Agatha Christie as a child",
+   "credit": "Douglas John Connah, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "2011-07-26 Belgique - Ellezelles - Hercule Poirot 002.jpg",
+   "w": 9999,
+   "caption": "A figure of her detective Hercule Poirot in Belgium",
+   "credit": "Lumixbx, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "98pNh3LtV8c",
+   "title": "The secret formula to Agatha Christie's murder mysteries",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 311
+  }
+ ]
+}

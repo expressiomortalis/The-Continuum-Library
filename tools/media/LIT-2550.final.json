@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Anne Frank passport photo, May 1942 (cropped).jpg",
+   "w": 9999,
+   "caption": "Anne Frank, May 1942",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "AnneFrankHouse Bookcase.jpg",
+   "w": 9999,
+   "caption": "The bookcase that hid the door",
+   "credit": "Bungle, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "s5g1J6MNQWo",
+   "title": "Anne Frank: Her World and Her Diary",
+   "credit": "United States Holocaust Memorial Museum on YouTube",
+   "start": 0,
+   "end": 688
+  }
+ ]
+}

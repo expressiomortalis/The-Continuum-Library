@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Herman Melville by Joseph O Eaton.jpg",
+   "w": 9999,
+   "caption": "Herman Melville",
+   "credit": "Joseph Oriel Eaton, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Moby Dick p510 illustration.jpg",
+   "w": 9999,
+   "caption": "The white whale attacks, from an edition of 1892",
+   "credit": "Augustus Burnham Shute, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mmoFxVqZ9z4",
+   "title": "Why should you read \"Moby Dick\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 359
+  }
+ ]
+}

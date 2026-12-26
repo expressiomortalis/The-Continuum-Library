@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Bob Dylan 1963 (cropped).jpg",
+   "w": 9999,
+   "caption": "Bob Dylan, 1963",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IRzjikIFnJQ",
+   "title": "The debate over Bob Dylan's Nobel Prize for literature",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 126
+  }
+ ]
+}

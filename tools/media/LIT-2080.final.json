@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Walt Whitman, steel engraving, July 1854.jpg",
+   "w": 9999,
+   "caption": "Walt Whitman, as he showed himself in the book",
+   "credit": "Samuel Hollyer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Walt Whitman - George Collins Cox.jpg",
+   "w": 9999,
+   "caption": "Whitman in 1887",
+   "credit": "George Collins Cox ( fl. 1885–1890), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6jCw8ydqkrg",
+   "title": "A poetic experiment: Walt Whitman, interpreted by three animators",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 209
+  }
+ ]
+}

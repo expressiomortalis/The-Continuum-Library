@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Herma of Aeschylus, Klas08.jpg",
+   "w": 9999,
+   "caption": "Aeschylus",
+   "credit": "Zde, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Dionysus-theater.JPG",
+   "w": 9999,
+   "caption": "Plan of the theatre in Athens where such plays were shown",
+   "credit": "Diggy Benesou, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "v03XFs9_GUU",
+   "title": "The Persians: Greek Plays",
+   "credit": "The Open University on YouTube",
+   "start": 0,
+   "end": 126
+  }
+ ]
+}

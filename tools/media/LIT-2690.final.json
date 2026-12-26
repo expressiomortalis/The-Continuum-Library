@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait photograph of Maya Angelou by Henry Monroe from the 1969 first-edition dust jacket of I Know Why the Caged Bird Sings.png",
+   "w": 9999,
+   "caption": "Maya Angelou, 1969",
+   "credit": "Henry Monroe, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Angelou at Clinton inauguration (cropped 2).jpg",
+   "w": 9999,
+   "caption": "Angelou reads a poem for the new US president, 1993",
+   "credit": "Clinton Library, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rZzOxWAxde0",
+   "title": "Maya Angelou's masterpiece \"Caged Bird\"",
+   "credit": "CBS Evening News on YouTube",
+   "start": 0,
+   "end": 86
+  }
+ ]
+}

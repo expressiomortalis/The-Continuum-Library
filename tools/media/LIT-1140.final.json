@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Kurukshetra.jpg",
+   "w": 9999,
+   "caption": "The great battle of the epic",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ganesa writing the Mahabharat.jpeg",
+   "w": 9999,
+   "caption": "Ganesha writes down the epic as Vyasa tells it",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yh4OxzEFFzA",
+   "title": "Mahabharata: the Ancient Indian Epic",
+   "credit": "World History Encyclopedia on YouTube",
+   "start": 0,
+   "end": 942
+  }
+ ]
+}

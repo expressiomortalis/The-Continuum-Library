@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gabriel Garcia Marquez.jpg",
+   "w": 9999,
+   "caption": "Gabriel García Márquez",
+   "credit": "Jose Lara, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Aracataca train station.jpg",
+   "w": 9999,
+   "caption": "The station of Aracataca, his home town in Colombia",
+   "credit": "Daniel Mendez Moran, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "B2zhLYz4pYo",
+   "title": "Why should you read \"One Hundred Years of Solitude\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 331
+  }
+ ]
+}

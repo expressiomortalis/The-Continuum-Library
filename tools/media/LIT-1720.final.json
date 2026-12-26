@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John-milton.jpg",
+   "w": 9999,
+   "caption": "John Milton as a young man",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Houghton EC65.M6427P.1667aa - Paradise Lost, 1667.jpg",
+   "w": 9999,
+   "caption": "Title page of the first edition, 1667",
+   "credit": "John Milton, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WFC-QlPIEm4",
+   "title": "Analysis of Paradise Lost by John Milton: Book 9",
+   "credit": "Loughborough University on YouTube",
+   "start": 0,
+   "end": 243
+  }
+ ]
+}

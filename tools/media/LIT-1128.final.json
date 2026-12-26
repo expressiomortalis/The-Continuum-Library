@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bust of Aristophanes.jpg",
+   "w": 9999,
+   "caption": "Aristophanes",
+   "credit": "Alexander Mayatsky, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Socrates in a basket.jpg",
+   "w": 9999,
+   "caption": "Socrates hangs in a basket in the play, a picture of the 16th century",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "arQ6U3ev5ic",
+   "title": "Why is Aristophanes called \"The Father of Comedy\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 312
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Vasily Perov - Портрет Ф.М.Достоевского - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Fyodor Dostoevsky, 1872",
+   "credit": "Vasily Perov, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Klodt Michail Petrovich - Raskolnikov and Marmeladov.jpg",
+   "w": 9999,
+   "caption": "The student Raskolnikov (right) in a bar",
+   "credit": "Mikhail Klodt, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Vtkv3-endYc",
+   "title": "Why should you read \"Crime and Punishment\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 286
+  }
+ ]
+}

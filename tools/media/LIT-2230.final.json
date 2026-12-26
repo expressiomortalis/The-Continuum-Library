@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "A Study in Scarlet from Beeton's Christmas Annual 1887.jpg",
+   "w": 9999,
+   "caption": "The magazine with the first story, 1887",
+   "credit": "David Henry Friston, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Arthur Conan Doyle by Herbert Rose Barraud 1893.jpg",
+   "w": 9999,
+   "caption": "Arthur Conan Doyle, 1893",
+   "credit": "Herbert Rose Barraud, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Adventure of Silver Blaze 01.jpg",
+   "w": 9999,
+   "caption": "Holmes and Watson on a train, 1892",
+   "credit": "Sidney Paget, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "I8992A5oAWM",
+   "title": "Who IS Sherlock Holmes",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 294
+  }
+ ]
+}

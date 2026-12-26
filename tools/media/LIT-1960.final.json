@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mary Wollstonecraft Shelley Rothwell.tif",
+   "w": 9999,
+   "caption": "Mary Shelley",
+   "credit": "Richard Rothwell, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "FrankensteinDraft.jpg",
+   "w": 9999,
+   "caption": "A page of her handwritten text",
+   "credit": "Mary Shelley, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PDgu25Dsv34",
+   "title": "Everything you need to know to read \"Frankenstein\"",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 302
+  }
+ ]
+}

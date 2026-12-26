@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "J. R. R. Tolkien, ca. 1925.jpg",
+   "w": 9999,
+   "caption": "J. R. R. Tolkien, about 1925",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Eagle and Child.jpg",
+   "w": 9999,
+   "caption": "The pub in Oxford where he met his writer friends",
+   "credit": "MPerel, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rre7zQGcldI",
+   "title": "1968: Tolkien on Lord of the Rings",
+   "credit": "BBC Archive on YouTube",
+   "start": 0,
+   "end": 427
+  }
+ ]
+}

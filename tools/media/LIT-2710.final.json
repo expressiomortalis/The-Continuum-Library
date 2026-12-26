@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Salman-Rushdie-1.jpg",
+   "w": 9999,
+   "caption": "Salman Rushdie",
+   "credit": "Ken Conley aka kwc, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "x5pPo5KehCk",
+   "title": "Why should you read \"Midnight's Children\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 356
+  }
+ ]
+}

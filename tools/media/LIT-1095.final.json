@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aesop and fox--red-figure cup--Greece--c 450 BC.jpg",
+   "w": 9999,
+   "caption": "Aesop talks with a fox, on a Greek cup, about 450 BCE",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Velázquez - Esopo (Museo del Prado, 1639-41).jpg",
+   "w": 9999,
+   "caption": "Aesop, painted by Velázquez",
+   "credit": "Diego Velázquez, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pBY3RUx4F1U",
+   "title": "An Introduction to Aesop's Fables",
+   "credit": "World History Encyclopedia on YouTube",
+   "start": 0,
+   "end": 496
+  }
+ ]
+}

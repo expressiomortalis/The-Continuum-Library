@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Olivertwist front.jpg",
+   "w": 9999,
+   "caption": "Title page with a picture by George Cruikshank",
+   "credit": "Richard Bentley, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Dickens-at-the-Blacking-Warehouse.jpg",
+   "w": 9999,
+   "caption": "Dickens as a boy at work in a factory, a later drawing",
+   "credit": "w:Fred Barnard , died 1896., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5czA_L_eOp4",
+   "title": "Why should you read Charles Dickens?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 317
+  }
+ ]
+}

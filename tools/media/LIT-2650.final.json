@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Photo portrait of Harper Lee (To Kill a Mockingbird dust jacket, 1960).jpg",
+   "w": 9999,
+   "caption": "Harper Lee, 1960",
+   "credit": "Photo credited to Truman Capote ., Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Mimus polyglottus1 cropped.png",
+   "w": 9999,
+   "caption": "A mockingbird",
+   "credit": "Ryan Hagerty, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3xM8hvEE2dI",
+   "title": "To Kill a Mockingbird, Part 1 - Crash Course Literature 210",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 715
+  }
+ ]
+}

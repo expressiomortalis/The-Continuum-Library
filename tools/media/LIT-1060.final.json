@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Malarz Safony - Kalpis wykonana techniką Six.jpg",
+   "w": 9999,
+   "caption": "Sappho on a Greek vase, about 500 BCE",
+   "credit": "National Museum in Warsaw, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "P.Sapph.Obbink.jpg",
+   "w": 9999,
+   "caption": "A papyrus with poems by Sappho",
+   "credit": "Sappho, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "95SDtZdT8sA",
+   "title": "Sappho of Lesbos: The Female Poet of Ancient Greece",
+   "credit": "World History Encyclopedia on YouTube",
+   "start": 0,
+   "end": 401
+  }
+ ]
+}

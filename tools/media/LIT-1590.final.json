@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Popol vuh.jpg",
+   "w": 9999,
+   "caption": "The first page of the oldest copy left",
+   "credit": "Francisco Ximénez, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hero Twins.JPG",
+   "w": 9999,
+   "caption": "The hero twins, copied from an old Maya pot",
+   "credit": "Lacambalam, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "s-kDttqywJ4",
+   "title": "The twins who tricked the Maya gods of death",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 297
+  }
+ ]
+}

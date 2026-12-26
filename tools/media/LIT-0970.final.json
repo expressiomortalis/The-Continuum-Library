@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Papyrus Ramesseum A 01.jpg",
+   "w": 9999,
+   "caption": "A papyrus with the beginning of the tale",
+   "credit": "Olaf Tausch, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SpxVxa0ex-Y",
+   "title": "Ancient Egyptian poetry: The Tale of Sinuhe",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 444
+  }
+ ]
+}

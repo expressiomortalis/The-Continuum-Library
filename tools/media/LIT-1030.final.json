@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Homer At the British Museum 2024 (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "How people later pictured Homer",
+   "credit": "Mike Peel (www.mikepeel.net), Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Odysseus Sirens BM E440 n2.jpg",
+   "w": 9999,
+   "caption": "Odysseus and the Sirens on a Greek vase",
+   "credit": "British Museum, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8Z9FQxcCAZ0",
+   "title": "Everything you need to know to read Homer's \"Odyssey\"",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 297
+  }
+ ]
+}

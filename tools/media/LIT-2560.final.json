@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "George Orwell press photo.jpg",
+   "w": 9999,
+   "caption": "George Orwell",
+   "credit": "BNUJ, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Barnhill (Cnoc an t-Sabhail) - geograph.org.uk - 451643.jpg",
+   "w": 9999,
+   "caption": "The lonely Scottish house where he wrote the book",
+   "credit": "Ken Craig, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oe64p-QzhNE",
+   "title": "What \"Orwellian\" really means",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 332
+  }
+ ]
+}

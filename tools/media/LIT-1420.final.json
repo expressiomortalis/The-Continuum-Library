@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Court of Gayumars (Cropped).jpg",
+   "w": 9999,
+   "caption": "The first king of the book holds court, about 1525",
+   "credit": "Sultan Mohammed, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The tomb of Ferdosi.jpg",
+   "w": 9999,
+   "caption": "Inside the tomb of Ferdowsi in Iran",
+   "credit": "Omid Izanloo, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "kRNJt2a22xE",
+   "title": "Shahnameh: The Epic Of The Persian Kings",
+   "credit": "BBC Select on YouTube",
+   "start": 0,
+   "end": 177
+  }
+ ]
+}

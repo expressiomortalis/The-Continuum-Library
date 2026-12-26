@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William Shakespeare by John Taylor, edited.jpg",
+   "w": 9999,
+   "caption": "Probably William Shakespeare",
+   "credit": "John Taylor, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Edwin Booth Hamlet 1870.jpg",
+   "w": 9999,
+   "caption": "The actor Edwin Booth as Hamlet, 1870",
+   "credit": "J. Gurney & Son, N.Y., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QTu39aMg_mU",
+   "title": "Why should you read \"Hamlet\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 309
+  }
+ ]
+}

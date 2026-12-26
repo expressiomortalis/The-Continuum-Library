@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edgar Allan Poe, circa 1849, restored, squared off.jpg",
+   "w": 9999,
+   "caption": "Edgar Allan Poe, about 1849",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "RueMorgueManuscript.jpg",
+   "w": 9999,
+   "caption": "The first page of the story in Poe's hand",
+   "credit": "Facsimile of Poe, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8lgg-pVjOok",
+   "title": "Why should you read Edgar Allan Poe?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 296
+  }
+ ]
+}

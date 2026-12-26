@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Franz Kafka, 1923.jpg",
+   "w": 9999,
+   "caption": "Franz Kafka, 1923",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wkPR4Rcf4ww",
+   "title": "What makes something \"Kafkaesque\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 304
+  }
+ ]
+}

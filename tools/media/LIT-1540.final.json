@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Chaucer manuscrit portrait (détail).jpeg",
+   "w": 9999,
+   "caption": "Geoffrey Chaucer",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ellesmere Chaucer, mssEL 26 C 9, folio 153v color enhanced.jpg",
+   "w": 9999,
+   "caption": "Chaucer as a pilgrim in an early copy of the book",
+   "credit": "unknown artist, 1400-1410, England, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "h0ZrBr9DOwA",
+   "title": "Everything you need to know to read \"The Canterbury Tales\"",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 276
+  }
+ ]
+}

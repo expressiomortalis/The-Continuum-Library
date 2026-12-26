@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "CassandraAusten-JaneAusten(c.1810) hires.jpg",
+   "w": 9999,
+   "caption": "Jane Austen, drawn by her sister about 1810",
+   "credit": "Cassandra Austen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "PrideAndPrejudiceTitlePage.jpg",
+   "w": 9999,
+   "caption": "Title page of the first edition, 1813",
+   "credit": "Jane Austen, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NSL55lOwznU",
+   "title": "The wicked wit of Jane Austen",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 301
+  }
+ ]
+}

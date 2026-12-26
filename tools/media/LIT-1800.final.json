@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Phillis Wheatley frontispiece.jpg",
+   "w": 9999,
+   "caption": "Phillis Wheatley, a picture from her book",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Houghton AC85.Aℓ245.Zy773w - Wheatley, title page.jpg",
+   "w": 9999,
+   "caption": "Title page, 1773",
+   "credit": "Phillis Wheatley, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cEzrary7sOY",
+   "title": "Phillis Wheatley: The First Published African-American Poet",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 310
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Peter Lely - Aphra Behn - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Aphra Behn",
+   "credit": "Peter Lely, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Southerne Oroonoko 1776 performance.jpg",
+   "w": 9999,
+   "caption": "The story as a play, 1776",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "djjgCWxKhBg",
+   "title": "Aphra Behn: Memoirs of a Shee Spy",
+   "credit": "The National Archives UK on YouTube",
+   "start": 0,
+   "end": 430
+  }
+ ]
+}

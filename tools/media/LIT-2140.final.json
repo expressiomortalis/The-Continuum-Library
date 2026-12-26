@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tolstoy 1868.jpg",
+   "w": 9999,
+   "caption": "Leo Tolstoy, 1868",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tolstoy - War and Peace - ninth draft.jpg",
+   "w": 9999,
+   "caption": "A page that Tolstoy changed again and again",
+   "credit": "Лев Николаевич Толстой, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4dn7TEjnbPY",
+   "title": "Why should you read Tolstoy's \"War and Peace\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 310
+  }
+ ]
+}

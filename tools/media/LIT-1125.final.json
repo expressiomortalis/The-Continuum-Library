@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Medeia child Louvre K300.jpg",
+   "w": 9999,
+   "caption": "Medea on a Greek vase",
+   "credit": "Bibi Saint-Pol, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Euripide (cropped).jpg",
+   "w": 9999,
+   "caption": "Euripides",
+   "credit": "NikonZ7II, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vsJZF9SzWIw",
+   "title": "Medea: An Ancient Greek Tragedy",
+   "credit": "The Open University on YouTube",
+   "start": 0,
+   "end": 154
+  }
+ ]
+}

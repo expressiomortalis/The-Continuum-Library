@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mark Twain by AF Bradley (cropped 2).jpg",
+   "w": 9999,
+   "caption": "Mark Twain, 1907",
+   "credit": "A.F. Bradley, New York, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Huckleberry-finn-with-rabbit.jpg",
+   "w": 9999,
+   "caption": "Huck, drawn for the first edition",
+   "credit": "E. W. Kemble, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WXKgBIiP8IA",
+   "title": "The Adventures of Huckleberry Finn Part 1: Crash Course Literature 302",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 744
+  }
+ ]
+}

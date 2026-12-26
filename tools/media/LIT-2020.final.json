@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jane Eyre title page.jpg",
+   "w": 9999,
+   "caption": "Title page: Brontë used a man's name",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Brontë Sisters by Patrick Branwell Brontë restored.jpg",
+   "w": 9999,
+   "caption": "Charlotte (right) with her sisters, painted by their brother",
+   "credit": "Branwell Brontë, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Y0F-odUoWd4",
+   "title": "Jane Eyre: The role of women",
+   "credit": "British Library on YouTube",
+   "start": 0,
+   "end": 393
+  }
+ ]
+}

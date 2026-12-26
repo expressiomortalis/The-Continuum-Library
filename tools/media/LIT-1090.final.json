@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Valmiki Ramayana.jpg",
+   "w": 9999,
+   "caption": "Valmiki writes the Ramayana, a painting",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Rama leaving for fourteen years of exile from Ayodhya.jpg",
+   "w": 9999,
+   "caption": "Rama leaves the city for the forest",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qsuqbPda5uo",
+   "title": "Rama and the Ramayana: Crash Course World Mythology #27",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 805
+  }
+ ]
+}

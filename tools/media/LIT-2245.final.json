@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Black-white photograph of Emily Dickinson2.png",
+   "w": 9999,
+   "caption": "Emily Dickinson, about 1847",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Emily Dickinson Homestead, Amherst, Massachusetts (from left).JPG",
+   "w": 9999,
+   "caption": "Her house in Amherst, now a museum",
+   "credit": "Daderot., Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BLeMZ5WIdrI",
+   "title": "Finding Emily Dickinson in the power of her poetry",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 376
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Strawberry Hill House from garden in 2012 after restoration.jpg",
+   "w": 9999,
+   "caption": "Walpole's own house, built like a small castle",
+   "credit": "Chiswick Chap, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Horace Walpole.jpg",
+   "w": 9999,
+   "caption": "Horace Walpole",
+   "credit": "Joshua Reynolds, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gNohDegnaOQ",
+   "title": "The Gothic",
+   "credit": "British Library on YouTube",
+   "start": 0,
+   "end": 532
+  }
+ ]
+}

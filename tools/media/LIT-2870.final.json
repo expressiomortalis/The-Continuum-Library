@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Liu Cixin's Hugo Awards.jpg",
+   "w": 9999,
+   "caption": "The Hugo Award of Liu Cixin",
+   "credit": "Kcx36, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Cixin Liu at Worldcon 75, Helsinki, before the Hugo Awards.jpg",
+   "w": 9999,
+   "caption": "Liu Cixin in Helsinki, 2017",
+   "credit": "Henry Söderlund, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Ken Liu 2016.jpg",
+   "w": 9999,
+   "caption": "Ken Liu, who translated the book, 2016",
+   "credit": "Larry D. Moore, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dlO77rWcpGA",
+   "title": "Exclusive interview with Hugo Award winner Liu Cixin",
+   "credit": "CGTN on YouTube",
+   "start": 0,
+   "end": 38
+  }
+ ]
+}

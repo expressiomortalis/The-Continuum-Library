@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Revolutionary Joyce Better Contrast.jpg",
+   "w": 9999,
+   "caption": "James Joyce, about 1918",
+   "credit": "Camille Ruf, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "JoyceUlysses2.jpg",
+   "w": 9999,
+   "caption": "The first edition, 1922",
+   "credit": "James Joyce, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "X7FobPxu27M",
+   "title": "Why should you read James Joyce's \"Ulysses\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 359
+  }
+ ]
+}

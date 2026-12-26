@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Journey to the West, Shidetang Hall of Jinling in 1592.jpg",
+   "w": 9999,
+   "caption": "Pictures from an old print of the novel",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Evl53201b pic.jpg",
+   "w": 9999,
+   "caption": "The first page of the print of 1592",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Xs-9vfWDJfU",
+   "title": "How Sun Wukong escaped the underworld",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 298
+  }
+ ]
+}

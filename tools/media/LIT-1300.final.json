@@ -1,0 +1,17 @@
+{
+ "images": [
+  {
+   "commons": "LiBai.jpg",
+   "w": 9999,
+   "caption": "Li Bai",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Dufu.jpg",
+   "w": 9999,
+   "caption": "Du Fu",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": []
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dante Domenico di Michelino.jpg",
+   "w": 9999,
+   "caption": "Dante with his book, in front of hell, the mountain and Florence, 1465",
+   "credit": "Domenico di Michelino, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Gustave Doré - Dante Alighieri - Inferno - Plate 9 (Canto III - Charon).jpg",
+   "w": 9999,
+   "caption": "The boatman of the dead, drawn by Gustave Doré",
+   "credit": "Gustave Doré, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YbCEWSip9pQ",
+   "title": "Why should you read Dante's \"Divine Comedy\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 310
+  }
+ ]
+}

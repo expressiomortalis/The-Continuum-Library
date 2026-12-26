@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "Alice par John Tenniel 02.png",
+   "w": 9999,
+   "caption": "The White Rabbit, drawn by John Tenniel",
+   "credit": "John Tenniel, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Alice's Adventures Under Ground - Lewis Carroll - British Library Add MS 46700 f45v.jpg",
+   "w": 9999,
+   "caption": "A page of the first version, written and drawn by Carroll",
+   "credit": "Lewis Carroll, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "LewisCarrollSelfPhoto.jpg",
+   "w": 9999,
+   "caption": "Lewis Carroll",
+   "credit": "Lewis Carroll, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": []
+}

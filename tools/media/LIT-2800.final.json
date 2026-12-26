@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "JK Rowling 1999.jpg",
+   "w": 9999,
+   "caption": "J. K. Rowling, 1999",
+   "credit": "John Mathew Smith, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Platform 9 3-4 (King's Cross station, London, 2014).jpg",
+   "w": 9999,
+   "caption": "The platform from the books at King's Cross station",
+   "credit": "Bert Seghers, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AWTwd511S6I",
+   "title": "From 1999: J.K. Rowling on the origins of Harry Potter",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 549
+  }
+ ]
+}

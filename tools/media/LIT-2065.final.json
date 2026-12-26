@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alanson Fisher - Harriet Beecher Stowe - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Harriet Beecher Stowe",
+   "credit": "Alanson Fisher, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Harriet Beecher Stowe, Uncle Tom's Cabin, vol. 1, 1852, title page.jpg",
+   "w": 9999,
+   "caption": "Title page, 1852",
+   "credit": "Hammatt Billings, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4q-hPUR7QXg",
+   "title": "Who Was Harriet Beecher Stowe?",
+   "credit": "PBS LearningMedia on YouTube",
+   "start": 0,
+   "end": 204
+  }
+ ]
+}

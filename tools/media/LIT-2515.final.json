@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aime Cesaire 2003.jpg",
+   "w": 9999,
+   "caption": "Aimé Césaire, 2003",
+   "credit": "Jean Baptiste Devaux, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "ASC Leiden - NSAG - van Dis 5 - 148 - Le jour de l'indépendance. Le président Léopold Sédar Senghor - Dakar, Sénégal - 4 avril 1962.tif",
+   "w": 9999,
+   "caption": "Léopold Senghor as president of Senegal, 1962",
+   "credit": "NSAG / African Studies Centre Leiden, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VWVdbhSZPds",
+   "title": "Aime Cesaire: The poetics of negritude",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 437
+  }
+ ]
+}

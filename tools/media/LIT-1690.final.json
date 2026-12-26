@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Title page first edition Don Quijote.jpg",
+   "w": 9999,
+   "caption": "Title page of the first edition, 1605",
+   "credit": "Juan de la Cuesta, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Don Quichotte Honoré Daumier.jpg",
+   "w": 9999,
+   "caption": "Don Quixote, painted by Honoré Daumier",
+   "credit": "Honoré Daumier / Yelkrokoyade, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dDUPu6tMWHY",
+   "title": "Why should you read \"Don Quixote\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 339
+  }
+ ]
+}

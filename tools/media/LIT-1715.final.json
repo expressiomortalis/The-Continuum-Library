@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pierre Mignard - Portrait de Jean-Baptiste Poquelin dit Molière (1622-1673) - Google Art Project (cropped).jpg",
+   "w": 9999,
+   "caption": "Molière",
+   "credit": "Pierre Mignard, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "LeMisanthrope.jpg",
+   "w": 9999,
+   "caption": "A picture of the play from 1719",
+   "credit": "Molière, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mdvfXzCoqvA",
+   "title": "Moliere - Man of Satire and Many Burials: Crash Course Theater #21",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 706
+  }
+ ]
+}

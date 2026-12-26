@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Isaac.Asimov01.jpg",
+   "w": 9999,
+   "caption": "Isaac Asimov, 1965",
+   "credit": "Phillip Leonian, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "P9b4tg640ys",
+   "title": "1965: Isaac Asimov's 3 laws of robotics",
+   "credit": "BBC Archive on YouTube",
+   "start": 0,
+   "end": 343
+  }
+ ]
+}
