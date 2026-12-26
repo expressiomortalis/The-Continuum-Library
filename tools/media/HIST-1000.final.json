@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "The great Sesostris (Rameses II) in the Battle of Khadesh.jpg",
+   "w": 9999,
+   "caption": "Ramesses II at Kadesh, drawn after a carving in his temple",
+   "credit": "Publisher New York Ward, Lock, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ramses II British Museum.jpg",
+   "w": 9999,
+   "caption": "Ramesses II",
+   "credit": "Pbuergler, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-j7N-XPi5Z0",
+   "title": "The Hittite Empire and the Battle of Kadesh",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 795
+  },
+  {
+   "id": "A4G9tFzl85o",
+   "title": "The Battle of Kadesh: Ancient Egypt vs. The Hittites",
+   "credit": "World History Encyclopedia on YouTube",
+   "start": 0,
+   "end": 363
+  }
+ ]
+}

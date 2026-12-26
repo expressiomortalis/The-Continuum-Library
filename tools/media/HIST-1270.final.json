@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Marble bust of Herodotos MET DT11742 (cropped).jpg",
+   "w": 9999,
+   "caption": "Herodotus, a Roman copy of a Greek bust",
+   "credit": "The Metropolitan Museum of Art, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "POxy v0017 n2099 a 01 hires.jpg",
+   "w": 9999,
+   "caption": "A scrap of his work on papyrus, 2nd century CE",
+   "credit": "English: Unknown Español: Desconocido Français : inconnu, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "A542ixwyBhc",
+   "title": "Why is Herodotus called \"The Father of History\"?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 303
+  }
+ ]
+}

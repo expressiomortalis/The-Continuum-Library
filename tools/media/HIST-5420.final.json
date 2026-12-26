@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Fires in Israel and the Gaza strip - 7 October 2023 (53245908850).jpg",
+   "w": 9999,
+   "caption": "Smoke over Israel and Gaza on 7 October 2023, seen from space",
+   "credit": "Contains modified Copernicus Sentinel data 2023, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EjfSmnPYHDs",
+   "title": "October 7, hour by hour: How the Hamas attack on Israel unfolded",
+   "credit": "FRANCE 24 English on YouTube",
+   "start": 0,
+   "end": 105
+  },
+  {
+   "id": "lv1SpwwJEW8",
+   "title": "Gaza, explained",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 951
+  }
+ ]
+}

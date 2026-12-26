@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Admiral Zhenghe.jpg",
+   "w": 9999,
+   "caption": "Statue of Zheng He in Malacca",
+   "credit": "jonjanego, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Kunyang - Zheng He Park - P1350545.JPG",
+   "w": 9999,
+   "caption": "Statues in Zheng He Park, in his home town Kunyang",
+   "credit": "Vmenkov, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PN6W8kPUkFI",
+   "title": "Who Was Zheng He?",
+   "credit": "PBS LearningMedia on YouTube",
+   "start": 0,
+   "end": 275
+  }
+ ]
+}

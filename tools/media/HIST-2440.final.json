@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Joan of Arc miniature graded.jpg",
+   "w": 9999,
+   "caption": "Joan of Arc, imagined long after her death",
+   "credit": "Archives nationales, Paris, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jean-Jacques Scherrer - Jeanne d'Arc, victorieuse des anglais, rentre à Orléans et est acclamée par la population.png",
+   "w": 9999,
+   "caption": "Joan enters Orléans, painted in 1887",
+   "credit": "Jean-Jacques Scherrer, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "OvE23dL0rkU",
+   "title": "Joan of Arc",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 3186
+  }
+ ]
+}

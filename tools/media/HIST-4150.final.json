@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "1923 11 03 Resimli Gazete Cumhuriyetin Ilani.jpg",
+   "w": 9999,
+   "caption": "A newspaper reports the new republic, November 1923",
+   "credit": "Resimli Gazete, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ataturk1930s.jpg",
+   "w": 9999,
+   "caption": "Mustafa Kemal Atatürk in 1932",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YTH8Nwih0PQ",
+   "title": "Turkey turns 100: Ataturk's dream, Erdogan's reality",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 409
+  }
+ ]
+}

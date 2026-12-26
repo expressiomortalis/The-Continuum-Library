@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Central Mausoleum.jpg",
+   "w": 9999,
+   "caption": "Ruins of a large tomb at Koumbi Saleh, perhaps the capital, in 1951 and 2007",
+   "credit": "Chloé Capel, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Oualata 02.jpg",
+   "w": 9999,
+   "caption": "Oualata in Mauritania, an old town on the desert trade routes",
+   "credit": "c.hug, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "37XOLJNgRD8",
+   "title": "The Rise and Fall of the Ghana Empire of West Africa",
+   "credit": "World History Encyclopedia on YouTube",
+   "start": 0,
+   "end": 597
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Toussaint Louverture - Girardin.jpg",
+   "w": 9999,
+   "caption": "Toussaint Louverture, 1805",
+   "credit": "Alexandre-François-Louis de Girardin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jean Jacques Dessalines.jpg",
+   "w": 9999,
+   "caption": "Jean-Jacques Dessalines, painted in 1878",
+   "credit": "Louis Rigaud, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5A_o-nU5s2U",
+   "title": "Haitian Revolutions",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 755
+  }
+ ]
+}

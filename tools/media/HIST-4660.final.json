@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "KoreanWarRefugeeWithBaby (cropped).jpg",
+   "w": 9999,
+   "caption": "A girl carries her brother past a broken tank, 1951",
+   "credit": "Maj. R.V. Spencer, UAF (Navy). U.S. Army Korea - Installation Manageme, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chosin.jpg",
+   "w": 9999,
+   "caption": "US soldiers at the Chosin Reservoir, 1950",
+   "credit": "Photo by Corporal Peter McDonald, USMC, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yxaegqvl4aE",
+   "title": "The Korean War (1950–53)",
+   "credit": "Simple History on YouTube",
+   "start": 0,
+   "end": 271
+  }
+ ]
+}

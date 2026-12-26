@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Sack of Rome by the Visigoths on 24 August 410 by JN Sylvestre 1890.jpg",
+   "w": 9999,
+   "caption": "The Visigoths in Rome, painted in 1890",
+   "credit": "Joseph-Noël Sylvestre, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WY-NlSTQ04M",
+   "title": "The Sack of Rome in 410 Explained",
+   "credit": "BBC Timestamp on YouTube",
+   "start": 0,
+   "end": 315
+  },
+  {
+   "id": "uhQO6giXAnY",
+   "title": "Barbarians Rising: Alaric and the Sack of Rome",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 289
+  }
+ ]
+}

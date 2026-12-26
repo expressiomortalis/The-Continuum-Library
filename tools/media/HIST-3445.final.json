@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "TrailofTearsMemorial-3.jpg",
+   "w": 9999,
+   "caption": "A memorial to the Trail of Tears in Georgia, USA",
+   "credit": "http://en.wikipedia.org/wiki/User:Cculber007, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chief John Ross.jpg",
+   "w": 9999,
+   "caption": "John Ross, the Cherokee chief who fought the removal in court",
+   "credit": "Charles Bird King, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Council House, New Echota, GA July 2017.jpg",
+   "w": 9999,
+   "caption": "The rebuilt Cherokee council house in New Echota, Georgia",
+   "credit": "Thomson200, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SosZ2ZRJymU",
+   "title": "How the Brutal Trail of Tears Got Its Name",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 165
+  }
+ ]
+}

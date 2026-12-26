@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Horace Vernet-Barricade rue Soufflot.jpg",
+   "w": 9999,
+   "caption": "Fighting in a street in Paris, June 1848",
+   "credit": "Horace Vernet, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cXTaP1BD1YY",
+   "title": "Revolutions of 1848",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 985
+  }
+ ]
+}

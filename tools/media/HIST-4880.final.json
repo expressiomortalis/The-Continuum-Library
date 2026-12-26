@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Gen. Yakubu Gowon GCFR (cropped).jpg",
+   "w": 9999,
+   "caption": "Yakubu Gowon, who led Nigeria in the war, 1970",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1968 11 Nigeria CDC.png",
+   "w": 9999,
+   "caption": "Dried fish sent as food for people who fled the war, 1968",
+   "credit": "CDC/ Dr. Lyle Conrad, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ojukwu in Ahiara.jpg",
+   "w": 9999,
+   "caption": "Odumegwu Ojukwu, the leader of Biafra",
+   "credit": "Satilijay, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "f9cSA1gLizE",
+   "title": "Nigeria's civil war explained",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 177
+  }
+ ]
+}

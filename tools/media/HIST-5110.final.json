@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "West and East Germans at the Brandenburg Gate in 1989.jpg",
+   "w": 9999,
+   "caption": "People on the wall at the Brandenburg Gate, November 1989",
+   "credit": "Lear 21, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IcmxPeVe4_c",
+   "title": "The Fall of the Berlin Wall - 1989",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 251
+  },
+  {
+   "id": "Mn4VDwaV-oo",
+   "title": "The mistake that toppled the Berlin Wall",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 491
+  }
+ ]
+}

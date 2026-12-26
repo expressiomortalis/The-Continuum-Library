@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Spanish fleet off the coast of Cornwall on 29 July 1588 RMG D3291.tiff",
+   "w": 9999,
+   "caption": "Map of the Spanish fleet near England, July 1588",
+   "credit": "Royal Museums Greenwich, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Marcus Gheeraerts the Younger Elizabeth I Trinity College Cambridge.jpg",
+   "w": 9999,
+   "caption": "Elizabeth I of England",
+   "credit": "Marcus Gheeraerts the Younger, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xaoCs1NFcVc",
+   "title": "Secrets of the Spanish Armada",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 2843
+  }
+ ]
+}

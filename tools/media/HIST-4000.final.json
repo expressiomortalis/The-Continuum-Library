@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "DC-1914-27-d-Sarajevo-cropped.jpg",
+   "w": 9999,
+   "caption": "The murder of Franz Ferdinand, in an Italian newspaper, 1914",
+   "credit": "Achille Beltrame, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bataille de Verdun 1916.jpg",
+   "w": 9999,
+   "caption": "French soldiers at Verdun, 1916",
+   "credit": "Collection DocAnciens/docpix.fr, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Cd2ch4XV84s",
+   "title": "How World War I Started",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 550
+  }
+ ]
+}

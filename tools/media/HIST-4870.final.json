@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "1967-02 1967年的红卫兵.jpg",
+   "w": 9999,
+   "caption": "Red Guards on Tiananmen Square with Mao's book, 1967",
+   "credit": "《人民画报》, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LqJ9IpWOYQA",
+   "title": "What was China's Cultural Revolution?",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 136
+  },
+  {
+   "id": "kXByOrRrO7c",
+   "title": "This photo triggered China's Cultural Revolution",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 385
+  }
+ ]
+}

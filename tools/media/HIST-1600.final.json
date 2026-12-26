@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "东坡赤壁建筑群.JPG",
+   "w": 9999,
+   "caption": "A park in Huanggang, China, one of the places linked to the battle",
+   "credit": "北纬向南, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Battle of Red Cliffs Peking Opera 4.jpg",
+   "w": 9999,
+   "caption": "The story lives on in Peking opera",
+   "credit": "陈文 https://www.flickr.com/people/univers-finder/, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hu7bdq-alRo",
+   "title": "The Three Kingdoms: Yellow Turban Rebellion",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 695
+  }
+ ]
+}

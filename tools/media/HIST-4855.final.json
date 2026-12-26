@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Kennedys arrive at Dallas 11-22-63.JPG",
+   "w": 9999,
+   "caption": "President Kennedy and his wife Jacqueline arrive in Dallas that morning",
+   "credit": "Cecil W. Stoughton, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lee Harvey Oswald.jpg",
+   "w": 9999,
+   "caption": "Lee Harvey Oswald, photographed by the police",
+   "credit": "Dallas Police; Warren Commission, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6PXORQE5-CY",
+   "title": "JFK assassination: Cronkite informs a shocked nation",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 111
+  }
+ ]
+}

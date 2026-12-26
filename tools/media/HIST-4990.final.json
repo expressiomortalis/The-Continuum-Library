@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Tuol Sleng.jpg",
+   "w": 9999,
+   "caption": "A school that was used as a prison, now a museum",
+   "credit": "Michael Gruijters at Dutch Wikipedia, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8_TYFfkc_1U",
+   "title": "Ugly History: The Khmer Rouge murders",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 393
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bizansist touchup.jpg",
+   "w": 9999,
+   "caption": "How Constantinople may have looked",
+   "credit": "http://en.wikipedia.org/wiki/User:DeliDumrul, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Theodosian Walls of Constantinople.jpg",
+   "w": 9999,
+   "caption": "The later walls of the city, partly rebuilt",
+   "credit": "Apaleutos25, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MNMoi5Af1SY",
+   "title": "The city of walls: Constantinople",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 257
+  }
+ ]
+}

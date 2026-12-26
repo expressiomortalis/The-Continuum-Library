@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Boston Tea Party w.jpg",
+   "w": 9999,
+   "caption": "The Boston Tea Party, in a book from 1789",
+   "credit": "Original uploader was Cornischong at lb.wikipedia, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Boston Tea Party Currier colored.jpg",
+   "w": 9999,
+   "caption": "A later picture, from 1846",
+   "credit": "Nathaniel Currier, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1cT_Z0KGhP8",
+   "title": "The story behind the Boston Tea Party",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 228
+  }
+ ]
+}

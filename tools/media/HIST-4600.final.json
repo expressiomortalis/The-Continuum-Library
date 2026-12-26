@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Israel -Independence May 14, 1948.jpg",
+   "w": 9999,
+   "caption": "A crowd outside the hall in Tel Aviv where Israel was declared, 14 May 1948",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tantura expulsion (997008136022405171) (cropped).jpg",
+   "w": 9999,
+   "caption": "Palestinians driven from the village of Tantura, 1948",
+   "credit": "Benno Rothenberg, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iRYZjOuUnlU",
+   "title": "The Israel-Palestine conflict: a brief, simple history",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 619
+  }
+ ]
+}

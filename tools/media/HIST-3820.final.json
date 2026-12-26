@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "A v Werner - Kaiserproklamation am 18 Januar 1871 (3. Fassung 1885).jpg",
+   "w": 9999,
+   "caption": "The new empire is declared at Versailles, 1871",
+   "credit": "Anton von Werner, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Otto von Bismarck 1885 (cropped).jpg",
+   "w": 9999,
+   "caption": "Otto von Bismarck in 1885",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mz9Cy0xUH0E",
+   "title": "Otto von Bismarck / German Unification",
+   "credit": "Simple History on YouTube",
+   "start": 0,
+   "end": 208
+  }
+ ]
+}

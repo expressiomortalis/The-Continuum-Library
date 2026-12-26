@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Westfaelischer Friede in Muenster (Gerard Terborch 1648).jpg",
+   "w": 9999,
+   "caption": "The peace is sworn in Münster, painted by Gerard ter Borch in 1648",
+   "credit": "Gerard ter Borch, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Münster, Historisches Rathaus -- 2014 -- 6855.jpg",
+   "w": 9999,
+   "caption": "The town hall in Münster where it was signed",
+   "credit": "Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cmKHYpC_jVs",
+   "title": "The 17th Century Crisis",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 810
+  }
+ ]
+}

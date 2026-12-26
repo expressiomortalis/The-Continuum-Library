@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Medinet Habu Ramses III. Tempel Nordostwand Abzeichnung 01.jpg",
+   "w": 9999,
+   "caption": "Egypt fights the \"Sea Peoples\", drawn after a temple carving",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sphinx Gate, Hattusa 01.jpg",
+   "w": 9999,
+   "caption": "A gate of Hattusa, the Hittite capital that was left empty",
+   "credit": "Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ErOitC7OyHk",
+   "title": "The End of Civilization (In the Bronze Age)",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 778
+  }
+ ]
+}

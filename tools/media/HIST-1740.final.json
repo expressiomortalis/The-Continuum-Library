@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mosaic of Justinianus I - Basilica San Vitale (Ravenna).jpg",
+   "w": 9999,
+   "caption": "Emperor Justinian, on a mosaic from 547",
+   "credit": "Petar Milošević, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Plaguet03.jpg",
+   "w": 9999,
+   "caption": "Saint Sebastian prays for plague victims, painted about 1497",
+   "credit": "Josse Lieferinxe, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ySClB6-OH-Q",
+   "title": "The past, present, and future of the bubonic plague",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 253
+  }
+ ]
+}

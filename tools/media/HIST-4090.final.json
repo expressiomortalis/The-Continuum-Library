@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William Orpen – The Signing of Peace in the Hall of Mirrors, Versailles 1919, Ausschnitt.jpg",
+   "w": 9999,
+   "caption": "The signing in the palace of Versailles, painted by William Orpen",
+   "credit": "William Orpen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Big four.jpg",
+   "w": 9999,
+   "caption": "The leaders of Britain, Italy, France and the USA, 1919",
+   "credit": "Edward N. Jackson (US Army Signal Corps), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YelG0QcdDq0",
+   "title": "More detail on the Treaty of Versailles and Germany",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 351
+  }
+ ]
+}

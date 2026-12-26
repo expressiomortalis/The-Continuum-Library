@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "SaddamStatue.jpg",
+   "w": 9999,
+   "caption": "A statue of Saddam Hussein falls in Baghdad, April 2003",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_tcUogFo9yE",
+   "title": "Iraq War 2003 Explained",
+   "credit": "Imperial War Museums on YouTube",
+   "start": 0,
+   "end": 535
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "StormontGeneral.jpg",
+   "w": 9999,
+   "caption": "Stormont in Belfast, where the shared government meets",
+   "credit": "https://www.flickr.com/photos/robertpaulyoung/, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Free Derry Corner - geograph.org.uk - 1317804.jpg",
+   "w": 9999,
+   "caption": "Free Derry Corner, a landmark of the conflict",
+   "credit": "louise price, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qNP-9b1nPJA",
+   "title": "Building Peace: The Belfast/Good Friday agreement 20 years on",
+   "credit": "Queen's University Belfast on YouTube",
+   "start": 0,
+   "end": 309
+  }
+ ]
+}

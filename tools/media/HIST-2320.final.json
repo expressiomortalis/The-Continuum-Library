@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Battle of crecy froissart.jpg",
+   "w": 9999,
+   "caption": "The Battle of Crécy, in a 15th-century book",
+   "credit": "Jean Froissart, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Edward-III-king-England.jpg",
+   "w": 9999,
+   "caption": "Edward III of England, on his tomb",
+   "credit": "Anonymous Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "i0NXWfCLIfI",
+   "title": "History of England: The 100 Years War",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 512
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Attack on Pearl Harbor Japanese planes view.jpg",
+   "w": 9999,
+   "caption": "Pearl Harbor under attack, seen from a Japanese plane",
+   "credit": "Imperial Japanese Navy, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DNV8enpVwok",
+   "title": "The Attack on Pearl Harbor",
+   "credit": "Smithsonian National Air and Space Museum on YouTube",
+   "start": 0,
+   "end": 154
+  },
+  {
+   "id": "so4v_2zq35k",
+   "title": "The reason Japan attacked Pearl Harbor",
+   "credit": "Imperial War Museums on YouTube",
+   "start": 0,
+   "end": 832
+  }
+ ]
+}

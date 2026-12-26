@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Srebrenica massacre memorial gravestones 2009 1.jpg",
+   "w": 9999,
+   "caption": "Graves at the memorial near Srebrenica",
+   "credit": "Michael Büker, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Srebrenica massacre memorial wall of names 2009 1.jpg",
+   "w": 9999,
+   "caption": "A wall with the names of the dead",
+   "credit": "Michael Büker, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "U_nigjJ4SVI",
+   "title": "The Srebrenica massacre: A defining moment",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 281
+  }
+ ]
+}

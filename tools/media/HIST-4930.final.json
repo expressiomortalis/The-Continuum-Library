@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "5.জাতীয় স্মৃতিসৌধ.jpg",
+   "w": 9999,
+   "caption": "The memorial to those who died in the war",
+   "credit": "Pinu Rahman, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Official Portrait of Bangabandhu Sheikh Mujibur Rahman.jpg",
+   "w": 9999,
+   "caption": "Sheikh Mujibur Rahman",
+   "credit": "Published by: Press Information Department, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UUzPciR8nQ4",
+   "title": "How Bangladesh Won Independence From Pakistan",
+   "credit": "Hikma History on YouTube",
+   "start": 0,
+   "end": 1238
+  }
+ ]
+}

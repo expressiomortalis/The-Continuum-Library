@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "IAEA 02790015 (5613115146).jpg",
+   "w": 9999,
+   "caption": "The destroyed reactor in 1986",
+   "credit": "IAEA Imagebank, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Pripyat01.jpg",
+   "w": 9999,
+   "caption": "Pripyat, the town that everyone had to leave",
+   "credit": "Kadams1970, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uvpS2lUHZD8",
+   "title": "What Exactly Happened at Chernobyl?",
+   "credit": "Reactions on YouTube",
+   "start": 0,
+   "end": 543
+  }
+ ]
+}

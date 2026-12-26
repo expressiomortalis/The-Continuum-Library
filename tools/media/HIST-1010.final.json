@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Treaty of Kadesh.jpg",
+   "w": 9999,
+   "caption": "A clay copy of the treaty from the Hittite side",
+   "credit": "Iocanus, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Karnak Ägyptisch-Hethitischer Friedensvertrag 06.jpg",
+   "w": 9999,
+   "caption": "The Egyptian version, carved on a temple wall at Karnak",
+   "credit": "Olaf Tausch, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "smqJTUjRx74",
+   "title": "The Egyptian and Hittite Peace Treaty",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 168
+  }
+ ]
+}

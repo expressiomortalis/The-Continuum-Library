@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Atomic bombing of Japan.jpg",
+   "w": 9999,
+   "caption": "The clouds over Hiroshima (left) and Nagasaki",
+   "credit": "George R. Caron, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Genbaku Dome04-r.JPG",
+   "w": 9999,
+   "caption": "A ruin in Hiroshima, kept as a memorial to peace",
+   "credit": "Oilstreet, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-07xiaBl2vk",
+   "title": "Hiroshima atomic bomb: Survivor recalls horrors",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 216
+  }
+ ]
+}

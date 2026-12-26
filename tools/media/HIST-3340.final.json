@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Battle of Waterloo 1815.PNG",
+   "w": 9999,
+   "caption": "The Battle of Waterloo",
+   "credit": "William Sadler, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Napoleon in 1812, painted by Jacques-Louis David",
+   "credit": "Jacques-Louis David, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nDZGL1xsqzs",
+   "title": "Napoleonic Wars: Battle of Waterloo 1815",
+   "credit": "Epic History on YouTube",
+   "start": 0,
+   "end": 837
+  }
+ ]
+}

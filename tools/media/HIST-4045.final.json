@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The shell of the G.P.O. on Sackville Street after the Easter Rising (6937669789).jpg",
+   "w": 9999,
+   "caption": "The ruined post office in Dublin, where the rebels had their headquarters",
+   "credit": "Keogh Brothers Ltd., photographers, Wikimedia Commons, no known restrictions"
+  },
+  {
+   "commons": "Easter Proclamation of 1916.png",
+   "w": 9999,
+   "caption": "The rebels' declaration of a republic",
+   "credit": "originally uploaded to the English Wikipedia by w:User:Jtdirl, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RmaIOG9-BBk",
+   "title": "Easter Rising Centenary",
+   "credit": "BBC Newsnight on YouTube",
+   "start": 0,
+   "end": 386
+  }
+ ]
+}

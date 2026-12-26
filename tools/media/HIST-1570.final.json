@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Karl Brullov - The Last Day of Pompeii - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "The Last Day of Pompeii, painted by Karl Bryullov around 1830",
+   "credit": "Karl Bryullov, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pompeii&Vesuvius.JPG",
+   "w": 9999,
+   "caption": "The ruins of Pompeii with Vesuvius behind",
+   "credit": "Qfl247, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "f-doAnx4dXE",
+   "title": "Escaping a Volcano's Deadly Pyroclastic Flow",
+   "credit": "PBS on YouTube",
+   "start": 0,
+   "end": 458
+  }
+ ]
+}

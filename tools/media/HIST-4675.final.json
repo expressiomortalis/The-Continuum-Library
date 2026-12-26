@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Victory in Battle of Dien Bien Phu.jpg",
+   "w": 9999,
+   "caption": "Vietnamese soldiers raise their flag over the French base",
+   "credit": "Vietnam People's Army, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mr. Vo Nguyen Giap (cropped).jpg",
+   "w": 9999,
+   "caption": "General Vo Nguyen Giap in 1957",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "y7skgKWnZnc",
+   "title": "Dien Bien Phu: The Battle that Ended French Indochina",
+   "credit": "TimeGhost History on YouTube",
+   "start": 0,
+   "end": 1289
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Fall of nineveh.jpg",
+   "w": 9999,
+   "caption": "The Fall of Nineveh, painted by John Martin in 1829",
+   "credit": "(Mu-tamajo) むーたんじょ, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Nineveh - Mashki Gate.jpg",
+   "w": 9999,
+   "caption": "A rebuilt gate of Nineveh, before it was destroyed in 2016",
+   "credit": "Omar Siddeeq Yousif, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7pa54hWROpQ",
+   "title": "The rise and fall of the Assyrian Empire",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

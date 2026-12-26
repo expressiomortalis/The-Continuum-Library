@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Theodor Leutwein & Samuel Maharero (1895).png",
+   "w": 9999,
+   "caption": "The Herero leader Samuel Maharero (right) with the German governor, 1895",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Plateau Waterberg.jpg",
+   "w": 9999,
+   "caption": "The Waterberg in Namibia, where German troops attacked the Herero",
+   "credit": "Harald Süpfle, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ONFOJPDMnaU",
+   "title": "Namibia's century-long fight for justice after Germany's genocide",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 569
+  },
+  {
+   "id": "jgyOYdxirxk",
+   "title": "How Germany's colonial genocide shapes Namibia today",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 611
+  }
+ ]
+}

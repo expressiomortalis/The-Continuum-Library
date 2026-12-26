@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Simón Bolívar. Toro Moreno, Luis. 1922, Legislative Palace, La Paz.png",
+   "w": 9999,
+   "caption": "Simón Bolívar, painted in 1922",
+   "credit": "Luis Enrique Toro Moreno, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Batalla de Boyaca de Martin Tovar y Tovar.jpg",
+   "w": 9999,
+   "caption": "The Battle of Boyacá, which freed Colombia in 1819",
+   "credit": "Martín Tovar y Tovar, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZBw35Ze3bg8",
+   "title": "Latin American Revolutions",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 823
+  }
+ ]
+}

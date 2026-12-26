@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sarnath capital.jpg",
+   "w": 9999,
+   "caption": "The lions from Ashoka's pillar at Sarnath, now India's emblem",
+   "credit": "Chrisi1964, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Ashoka Lauriya Areraj inscription.jpg",
+   "w": 9999,
+   "caption": "One of Ashoka's messages, carved on a pillar",
+   "credit": "Sachin kumar tiwary, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8Nn5uqE3C9w",
+   "title": "Buddha and Ashoka",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 737
+  }
+ ]
+}

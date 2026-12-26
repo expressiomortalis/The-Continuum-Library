@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "VáclavBROŽÍK-Defenestrace.jpg",
+   "w": 9999,
+   "caption": "The officials are thrown out of the window, painted in 1890",
+   "credit": "Václav Brožík, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Prague Castle defenestration site.jpg",
+   "w": 9999,
+   "caption": "The window at Prague Castle",
+   "credit": "DigitalExtropy, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cmKHYpC_jVs",
+   "title": "The 17th Century Crisis",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 810
+  }
+ ]
+}

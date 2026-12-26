@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pedro Américo - Independência ou Morte - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Pedro declares independence, painted by Pedro Américo in 1888",
+   "credit": "Pedro Américo, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "DpedroI-brasil-full (cropped).jpg",
+   "w": 9999,
+   "caption": "Emperor Pedro I",
+   "credit": "Simplício Rodrigues de Sá, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "N9Qb-CRXGyg",
+   "title": "Empire of Brazil: Independence or DEATH!",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 634
+  }
+ ]
+}

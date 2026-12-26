@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Solidarity August 1980 gate of Gdańsk Shipyard.jpg",
+   "w": 9999,
+   "caption": "The shipyard gate during the strike, August 1980",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Strajk sierpniowy w Stoczni Gdańskiej im. Lenina 22.jpg",
+   "w": 9999,
+   "caption": "Lech Wałęsa during the strike",
+   "credit": "European Solidarity Centre, Wikimedia Commons, CC BY-SA 3.0 pl"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qcSEIxxXXcY",
+   "title": "Poland: The legacy of Lech Walesa and the Solidarity movement",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 339
+  }
+ ]
+}

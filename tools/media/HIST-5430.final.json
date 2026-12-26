@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "U.S. Military aircraft return following actions in Venezuela.jpg",
+   "w": 9999,
+   "caption": "US planes return after the operation",
+   "credit": "Senior Airman Katelynn Jackson, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Nicolás Maduro official portrait (cropped 2).png",
+   "w": 9999,
+   "caption": "Nicolás Maduro in 2013",
+   "credit": "Presidency of Bolivarian Republic of Venezuela, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JhDAqz5D988",
+   "title": "'Organized chaos': CNN's forensic reconstruction of the US raid to capture Maduro",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 236
+  }
+ ]
+}

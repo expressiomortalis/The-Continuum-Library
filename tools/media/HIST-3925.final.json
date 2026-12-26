@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Boxer1900.jpg",
+   "w": 9999,
+   "caption": "A Boxer, 1900",
+   "credit": "US Army Signal Corps, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Troops of the Eight nations alliance 1900.jpg",
+   "w": 9999,
+   "caption": "Soldiers of the eight countries, 1900",
+   "credit": "Probably German officer Franz Scholz (in Tientsin / Tianjin), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Empress Dowager Cixi (c. 1890).jpg",
+   "w": 9999,
+   "caption": "Empress Dowager Cixi",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AcwbMmUWHGw",
+   "title": "Sound Smart: The Boxer Rebellion",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 115
+  }
+ ]
+}

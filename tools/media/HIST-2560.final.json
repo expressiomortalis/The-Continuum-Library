@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of a Man, Said to be Christopher Columbus.jpg",
+   "w": 9999,
+   "caption": "A man said to be Columbus, painted after his death",
+   "credit": "Sebastiano del Piombo, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "La Pinta, la Niña y la Santamaría.JPG",
+   "w": 9999,
+   "caption": "Models of the three ships",
+   "credit": "PedroDiazS, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GD3dgiDreGc",
+   "title": "History vs. Christopher Columbus",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 355
+  }
+ ]
+}

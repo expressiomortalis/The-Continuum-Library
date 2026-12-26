@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Golden Bauhinia Square 20080830.JPG",
+   "w": 9999,
+   "caption": "This square remembers the handover",
+   "credit": "Tksteven, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Official photo of Christopher Patten (cropped).jpg",
+   "w": 9999,
+   "caption": "Chris Patten, the last British governor",
+   "credit": "© European Union, 2026, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "k7YzJzq1Mvk",
+   "title": "HONG KONG: BRITAIN HANDS OVER SOVEREIGNTY TO CHINA",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 203
+  },
+  {
+   "id": "db-TcjHS-QM",
+   "title": "From the archives: China takes sovereignty over Hong Kong in 1997",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 440
+  }
+ ]
+}

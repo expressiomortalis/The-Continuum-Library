@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Scene of the Battle of Marathon.jpg",
+   "w": 9999,
+   "caption": "The battle, drawn in modern times",
+   "credit": "John Steeple Davis, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Darius detail on the Darius vase.jpg",
+   "w": 9999,
+   "caption": "King Darius I on a Greek vase",
+   "credit": "Carlo Raso, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0TWYjEKiais",
+   "title": "The Battle of Marathon, 490 BC",
+   "credit": "House of History on YouTube",
+   "start": 0,
+   "end": 789
+  }
+ ]
+}

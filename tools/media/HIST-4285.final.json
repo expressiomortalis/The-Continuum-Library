@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Victims 300000, Nanjing massacre memorial.jpg",
+   "w": 9999,
+   "caption": "The memorial in Nanjing gives the number of victims as 300,000",
+   "credit": "x li, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Some members of the International Committee for Nanking Safety Zone on Dec 13, 1937.jpg",
+   "w": 9999,
+   "caption": "Foreigners who set up a safe zone for civilians in the city",
+   "credit": "Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XujogPXX4r0",
+   "title": "Nanjing massacre remains a collective scar on China",
+   "credit": "CGTN Europe on YouTube",
+   "start": 0,
+   "end": 266
+  }
+ ]
+}

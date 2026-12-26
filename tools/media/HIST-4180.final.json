@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Unemployed men queued outside a depression soup kitchen opened in Chicago by Al Capone, 02-1931 - NARA - 541927.jpg",
+   "w": 9999,
+   "caption": "Men without work wait for food in Chicago, 1931",
+   "credit": "US National Archives, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lange-MigrantMother02.jpg",
+   "w": 9999,
+   "caption": "Migrant Mother, a famous photo by Dorothea Lange, 1936",
+   "credit": "Dorothea Lange, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GCQfMWAikyU",
+   "title": "The Great Depression",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 867
+  }
+ ]
+}

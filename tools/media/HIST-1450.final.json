@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "三才圖會 漢高祖劉邦相.jpg",
+   "w": 9999,
+   "caption": "Liu Bang, in a book from 1609",
+   "credit": "WangQi, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "CMOC Treasures of Ancient China exhibit - painted figure of a cavalryman.jpg",
+   "w": 9999,
+   "caption": "A clay horseman from a Han tomb",
+   "credit": "Editor at Large, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ylWORyToTo4",
+   "title": "2,000 Years of Chinese History! The Mandate of Heaven and Confucius",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 732
+  }
+ ]
+}

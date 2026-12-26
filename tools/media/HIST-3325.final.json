@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Congress of Vienna.PNG",
+   "w": 9999,
+   "caption": "The delegates in Vienna, drawn by Jean-Baptiste Isabey",
+   "credit": "Jean Godefroy after Jean-Baptiste Isabey, Mathiasrex Maciej Szczepańcz, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Prince Metternich by Lawrence.jpeg",
+   "w": 9999,
+   "caption": "Klemens von Metternich, 1815",
+   "credit": "Thomas Lawrence, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DuVw9sGpWUc",
+   "title": "The Congress of Vienna",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 841
+  }
+ ]
+}

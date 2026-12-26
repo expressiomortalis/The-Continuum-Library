@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nehru in the Netherlands, 1957.jpg",
+   "w": 9999,
+   "caption": "Jawaharlal Nehru, India's first prime minister, in 1957",
+   "credit": "Harry Pot, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Jinnah1945c.jpg",
+   "w": 9999,
+   "caption": "Muhammad Ali Jinnah, the founder of Pakistan",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DrcCTgwbsjc",
+   "title": "Why was India split into two countries?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 349
+  }
+ ]
+}
