@@ -1,0 +1,373 @@
+I|BIO-1000|Aristotle Altemps Inv8575.jpg|Aristotle, a Roman copy of a Greek bust
+I|BIO-1000|Octopus macropus.jpg|An octopus: Aristotle watched and described such sea animals
+V|BIO-1000|WbeGLoeO5JA|Aristotle: The First Scientist|Professor Dave Explains|9:50
+I|BIO-1030|Teofrasto Orto botanico detail.jpg|Statue of Theophrastus in a garden in Palermo
+I|BIO-1030|161Theophrastus 161 frontespizio.jpg|His book on plants, printed in 1644
+I|BIO-1060|Galenus.jpg|Galen, as an artist imagined him in the 17th century
+V|BIO-1060|r1BhsWsmjco|Ancient Rome's most notorious doctor|TED-Ed|5:11
+I|BIO-1090|Syrischer Maler um 1335 001.jpg|A page from a copy of the Book of Animals, made about 1335
+I|BIO-1120|Ibn al-nafis page.jpg|A page from one of Ibn al-Nafis's medical books
+I|BIO-1120|Ibn Al Nafis statue.jpg|A modern statue of Ibn al-Nafis
+I|BIO-1150|Vesalius Fabrica fronticepiece.jpg|Title page of Vesalius's book, 1543
+I|BIO-1150|Vesalius Fabrica p190.jpg|The muscles, from the same book
+V|BIO-1150|Ghb_6KfqRCI|Vesalius' De Humani Corporis Fabrica|Royal College of Physicians and Surgeons of Glasgow|1:25
+I|BIO-1180|William Harvey 2.jpg|William Harvey, about 1627
+I|BIO-1180|William Harvey (1578-1657) Venenbild.jpg|His experiment: the veins of the arm let blood flow one way only
+V|BIO-1180|w6q50_qNMoA|Ceaseless motion: William Harvey's experiments in circulation|Royal College of Physicians|6:08
+I|BIO-1210|Marcello Malpighi by Carlo Cignani.jpg|Marcello Malpighi
+I|BIO-1210|A red blood cell in a capillary, pancreatic tissue - TEM.jpg|A red blood cell inside a capillary, in an electron microscope
+I|BIO-1240|RobertHookeMicrographia1665.jpg|Hooke's drawing of cells in cork
+I|BIO-1240|HookeFlea01.jpg|A flea from the same book
+I|BIO-1240|Hooke-microscope.png|Hooke's microscope
+V|BIO-1240|a7M40Yo0R2E|Micrographia: turning the pages of Robert Hooke's masterpiece|The Royal Society|12:37
+V|BIO-1240|4OpBylwH9DU|The wacky history of cell theory|TED-Ed|6:12
+I|BIO-1270|Francesco Redi, founder of experimental biology.jpg|Francesco Redi
+I|BIO-1270|Francesco Redi Esperienze intorno alla Generazione degli Insetti.jpg|His book about the experiments, 1668
+I|BIO-1300|Anthonie van Leeuwenhoek (1632-1723). Natuurkundige te Delft Rijksmuseum SK-A-957.jpeg|Antonie van Leeuwenhoek
+I|BIO-1300|Animalcules observed by anton van leeuwenhoek c1795 1228575.jpg|The tiny creatures he saw, in a picture from about 1795
+I|BIO-1300|Leeuwenhoek Microscope.png|A copy of one of his small microscopes
+V|BIO-1300|YlETYpbQaqY|The Gadget That Changed How We See The World|BBC Earth Science|4:36
+I|BIO-1330|Camerarius, Rudolf Jakob – De sexu plantarum, 1694 – BEIC 11856403.jpg|Camerarius's book, 1694
+I|BIO-1330|Bee carpenter with pollen.jpg|A bee covered in pollen in a flower
+V|BIO-1330|Dfvyoir_SCY|Pollination Explained|Science Sauce|5:53
+I|BIO-1360|Carl von Linné, 1707-1778, botanist, professor (Alexander Roslin) - Nationalmuseum - 15723 (cropped).tif|Carl Linnaeus in 1775
+I|BIO-1360|Linnaeus - Regnum Animale (1735).png|His table of the animals, 1735
+V|BIO-1360|F38BmgPcZ_I|Taxonomy: Life's Filing System|CrashCourse|12:16
+I|BIO-1375|Abraham Trembley's laboratory.png|Trembley at work, from his book of 1744
+I|BIO-1375|Hydra by Abraham Trembley.jpg|A hydra in the same book
+I|BIO-1375|Hydras (8).JPG|Living hydras
+I|BIO-1390|Jan Ingenhousz.jpg|Jan Ingenhousz
+I|BIO-1390|Plagiomnium affine laminazellen.jpeg|Plant cells: the green parts catch light
+V|BIO-1390|Uiuct-2yAxA|"Photosynthesis" experiment (How to make oxygen at home)|MEL Science|1:14
+I|BIO-1450|Georges Cuvier.png|Georges Cuvier
+I|BIO-1450|C W Peale - The Exhumation of the Mastadon.jpeg|People dig up a mastodon in the USA, painted in 1806
+I|BIO-1480|Alexander von Humboldt by Friedrich Georg Weitsch.jpg|Alexander von Humboldt in 1806
+I|BIO-1480|Zentralbibliothek Zürich - Ideen zu einer Geographie der Pflanzen nebst einem Naturgemälde der Tropenländer - 000012142.jpg|His picture of a mountain shows which plants grow at which height
+V|BIO-1480|fj7tRMdmOgs|Introducing Alexander von Humboldt|Smithsonian American Art Museum|4:01
+I|BIO-1510|Jean-Baptiste de Lamarck.jpg|Jean-Baptiste Lamarck, about 1802
+I|BIO-1510|P1090469 Paris V jardin des Plantes statue de Lamarck rwk.jpg|His statue in Paris
+V|BIO-1510|x73bsC7WIsE|Theories of evolution: Lamarck vs Darwin|FuseSchool|3:13
+V|BIO-1510|K4CKmYSMT_0|Biology Before Darwin|CrashCourse|12:51
+I|BIO-1540|Baer KM 1865.jpg|Karl Ernst von Baer in 1865
+I|BIO-1540|Gray3.png|A human egg cell, in a book from 1918
+I|BIO-1570|Robert brown botaniker.jpg|Robert Brown
+I|BIO-1570|HeLa cells stained with Hoechst 33258.jpg|Human cells with the nucleus coloured blue
+V|BIO-1570|JTMsvY_5BMg|Robert Brown's Microscope|Linnean Society|2:54
+I|BIO-1600|Theodor Schwann Litho.jpg|Theodor Schwann in 1857
+I|BIO-1600|PSM V22 D156 Matthias Jacob Schleiden.jpg|Matthias Schleiden
+V|BIO-1600|4OpBylwH9DU|The wacky history of cell theory|TED-Ed|6:12
+I|BIO-1630|Rudolf Virchow NLM3.jpg|Rudolf Virchow
+I|BIO-1630|Virchow-cell.jpg|Drawings of cells from his book
+V|BIO-1630|4OpBylwH9DU|The wacky history of cell theory|TED-Ed|6:12
+I|BIO-1690|Louis Pasteur, foto av Paul Nadar, Crisco edit.jpg|Louis Pasteur in 1895
+I|BIO-1690|Experiment Pasteur English.jpg|His test: broth stays clean while dust cannot get in
+V|BIO-1690|63IoOLXmzKg|3 World-Changing Biology Experiments|SciShow|4:35
+I|BIO-1700|Archaeopteryx lithographica (Berlin specimen).jpg|A later and more complete Archaeopteryx, now in Berlin
+I|BIO-1700|Archaeopteryx (Feather).jpg|The first feather, found about 1861
+V|BIO-1700|eaWb0UUNc00|Are Birds Modern-Day Dinosaurs?|National Geographic|2:54
+I|BIO-1705|Batesplate ArM.jpg|Butterflies that look alike, from Bates's paper
+I|BIO-1705|Naturalist on the River Amazons figure 32.png|Bates among curious birds, from his book about the Amazon
+V|BIO-1705|ORWvDfNTAZU|Butterfly Mimicry|California Academy of Sciences|2:34
+I|BIO-1720|Gregor Mendel 2.jpg|Gregor Mendel, about 1862
+I|BIO-1720|Dominant-recessive inheritance - flowers of pea plants.png|How the colour of pea flowers is passed on
+V|BIO-1720|Mehz7tCxjSE|How Mendel's pea plants helped us understand genetics|TED-Ed|3:07
+V|BIO-1720|GTiOETaZg4w|The Man Who Discovered Dominant & Recessive Genes: Meet Gregor Mendel|SciShow|10:55
+I|BIO-1750|Ernst Haeckel 1860.jpg|Ernst Haeckel in 1860
+I|BIO-1750|Haeckel Actiniae.jpg|Sea anemones, drawn by Haeckel
+V|BIO-1750|izRvPaAWgyw|Ecology: Rules for Living on Earth|CrashCourse|10:26
+I|BIO-1780|Friedrich Miescher.jpg|Friedrich Miescher
+V|BIO-1780|gcWi4vlinuk|The Discovery of DNA|BBC Earth Science|5:00
+I|BIO-1810|Purkinje cell by Cajal.png|A nerve cell stained by Golgi's method, drawn by Ramón y Cajal
+I|BIO-1810|Statua di Camillo golgi - Cortile Università di Pavia.JPG|Statue of Camillo Golgi at his university in Pavia
+I|BIO-1870|Walther flemming 2.jpg|Walther Flemming
+I|BIO-1870|Zellsubstanz-Kern-Kerntheilung.jpg|Dividing cells, drawn by Flemming in 1882
+V|BIO-1870|gaoClYzS3Fw|Mitosis: How One Cell Becomes Two|Professor Dave Explains|6:21
+I|BIO-1900|Santiago Ramón y Cajal (1852-1934) portrait (restored).jpg|Santiago Ramón y Cajal in 1899
+I|BIO-1900|Purkinje cell by Cajal.png|One of his drawings of a nerve cell
+V|BIO-1900|XKjAnNFMfhE|Beautiful, Surreal Drawings of the Brain by the Father of Modern Neuroscience|New York University|2:08
+I|BIO-1930|August Weismann.jpg|August Weismann
+V|BIO-1930|PvoigrzODdE|Zygote differentiating into somatic and germ cells|Khan Academy|9:35
+I|BIO-1960|Martinus Willem Beijerinck 1.jpg|Martinus Beijerinck
+I|BIO-1960|TobaccoMosaicVirus.jpg|The tobacco virus, seen much later with an electron microscope
+I|BIO-1960|Tobacco mosaic virus symptoms tobacco.jpg|A sick tobacco leaf
+I|BIO-1990|Hugo de Vries 2.jpg|Hugo de Vries
+I|BIO-1990|Carl Correns 1910s.jpg|Carl Correns in the 1910s
+V|BIO-1990|QmiwQ0Kosa8|Genetics: Lost and Found|CrashCourse|12:02
+I|BIO-2020|Karl Landsteiner young.jpg|Karl Landsteiner
+I|BIO-2020|UkrArmyBloodGroupIII+2000s.jpg|A badge with a soldier's blood group
+V|BIO-2020|xfZhb6lmxjk|Why do blood types matter?|TED-Ed|4:42
+I|BIO-2050|Theodor Boveri high res-2.jpg|Theodor Boveri
+V|BIO-2050|rV6O3rGulaY|Boveri-Sutton Chromosome Theory|Khan Academy|10:58
+I|BIO-2080|Ernest Starling portrait.jpg|Ernest Starling
+I|BIO-2080|William Bayliss 1918b.jpg|William Bayliss in 1918
+V|BIO-2080|-SPRPkLoKp8|How do your hormones work?|TED-Ed|5:04
+I|BIO-2095|Nettie Maria Stevens.jpg|Nettie Stevens, about 1904
+I|BIO-2095|Mealworm 01 Pengo.jpg|A mealworm, the young of a beetle
+I|BIO-2110|Wilhelm Johannsen 1857-1927.jpg|Wilhelm Johannsen
+V|BIO-2110|C8OL1MTbGpU|Genes vs. DNA vs. Chromosomes|Scientific American|2:30
+I|BIO-2140|Thomas Hunt Morgan.jpg|Thomas Hunt Morgan in 1891
+I|BIO-2140|White-eyed Drosophila.jpg|A fruit fly with white eyes
+V|BIO-2140|huDDaj0PjLU|Thomas Hunt Morgan and fruit flies|Khan Academy|10:39
+V|BIO-2140|ZjWGadPO_yc|What Fruit Flies Taught Us About Human Biology|SciShow|5:46
+I|BIO-2170|Casimir Funk 01.jpg|Casimir Funk, who invented the word "vitamine" in 1912
+V|BIO-2170|ISZLTJH5lYg|How do vitamins work?|TED-Ed|4:44
+I|BIO-2200|Wild-Type vs. Miniature Wings.jpg|Wing shape was one of the traits he mapped in fruit flies
+V|BIO-2200|wrtLyLwt51o|Gene Linkage and Genetic Maps|Professor Dave Explains|6:37
+I|BIO-2215|Martha last passenger pigeon 1912.jpg|Martha in the zoo in 1912
+I|BIO-2215|Pigeon-of-passage.jpg|Passenger pigeons, in an old picture
+V|BIO-2215|wx-cGnvKsvo|This Is Martha, the World's Last-Known Passenger Pigeon|Smithsonian Channel|2:49
+V|BIO-2215|twr53QVGh0E|What Caused the Mass Extinction of Billions of Passenger Pigeons?|SciShow|5:46
+I|BIO-2230|C. H. Best and F. G. Banting ca. 1924 Insulin P10103 0001.jpg|Best and Banting, about 1924
+I|BIO-2230|Inzulín.jpg|Bottles of insulin today
+V|BIO-2230|LhNaIS41eRA|Insulin's impact: The story behind the 1923 Nobel Prize|Nobel Prize|7:21
+I|BIO-2260|Sir Henry Hallett Dale and Otto Loewi. Photograph. Wellcome V0026258.jpg|Henry Dale and Otto Loewi, who shared the Nobel Prize
+I|BIO-2290|Xenopus laevis 02.jpg|A frog, one of the animals later used to study the organiser
+V|BIO-2290|00L05Aqh7_0|Hilde Mangold and the Organizer of Life|SciShow|6:11
+I|BIO-2300|Urease 3LA4.png|Computer picture of the enzyme from jack beans
+I|BIO-2300|Canavalia ensiformis MHNT.BOT.2013.22.55.jpg|Jack beans
+V|BIO-2300|H_1ULIKzwfA|Enzymes: Nature's Factory Workers|Professor Dave Explains|7:17
+I|BIO-2310|HJ Muller 1952.jpg|Hermann Muller in 1952
+I|BIO-2310|Drosophila melanogaster - top (aka).jpg|A fruit fly
+I|BIO-2320|Synthetic Production of Penicillin TR1468.jpg|Alexander Fleming in his laboratory, 1943
+I|BIO-2320|Sample of penicillin mould presented by Alexander Fleming to Douglas Macleod, 1935 (9672239344).jpg|Penicillin mould that Fleming gave to a friend in 1935
+V|BIO-2320|CNbnLgetqHs|The accident that changed the world|TED-Ed|4:51
+V|BIO-2350|6AxaamiNH5g|How 3 Scientists Found that DNA is the Molecule of Heredity|YourekaScience|5:05
+I|BIO-2350|Streptococcus pneumoniae.jpg|The kind of bacteria that Griffith used
+I|BIO-2365|ATP-xtal-3D-balls.png|Model of an ATP molecule
+V|BIO-2365|PK6HmIe2EAg|ATP: Adenosine triphosphate|Khan Academy|6:19
+V|BIO-2365|00jbG_cfGuQ|ATP & Respiration|CrashCourse|13:26
+I|BIO-2380|Ernst Ruska Electron Microscope - Deutsches Museum - Munich-edit.jpg|An electron microscope built by Ernst Ruska in 1933
+I|BIO-2380|Ant SEM.jpg|An ant's head in a modern electron microscope
+V|BIO-2380|a0G7iyz4McM|Electron Microscopy (TEM and SEM)|Professor Dave Explains|8:44
+I|BIO-2410|Lorenz and Tinbergen1.jpg|Konrad Lorenz (right) with Niko Tinbergen in 1978
+I|BIO-2410|Christian Moullec 4.jpg|Birds follow a man in a small aircraft: he raised them, so they imprinted on him
+V|BIO-2410|Y8rel_fYuqI|Imprinting: Animal Behavior|MooMooMath and Science|2:08
+I|BIO-2440|Arthur-Tansley-1893.jpg|Arthur Tansley in the 1890s
+I|BIO-2440|HohRiverTrail 7322.jpg|A rainforest in the USA, one kind of ecosystem
+V|BIO-2440|eGG7hyx_HlA|What Is An Ecosystem?|FuseSchool|2:28
+I|BIO-2470|Hans Adolf Krebs.jpg|Hans Krebs
+V|BIO-2470|FmEm0CgHGdA|Cellular Respiration Part 2: The Citric Acid Cycle|Professor Dave Explains|4:53
+I|BIO-2500|Dobzhansky no Brasil em 1943.jpg|Theodosius Dobzhansky in Brazil, 1943
+V|BIO-2500|aax12eYKd4s|Genetics and The Modern Synthesis|CrashCourse|12:34
+I|BIO-2515|Marjorie Courtenay-Latimer and Coelacanth.jpg|Marjorie Courtenay-Latimer with the fish
+I|BIO-2515|Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png|A living coelacanth near South Africa, 2019
+V|BIO-2515|ujKL1pUHDfo|The coelacanth: A living fossil of a fish|TED-Ed|4:17
+I|BIO-2530|Neurospora crassahyphae.jpg|Threads of the bread mould they used
+V|BIO-2530|fXASTY-YoRQ|Beadle and Tatum Part 2: The Experiment|SciencePrimer|5:16
+I|BIO-2545|Salvador E. Luria ca.1969.jpg|Salvador Luria, about 1969
+I|BIO-2545|Max Delbruck.jpg|Max Delbrück
+I|BIO-2560|Oswald T. Avery portrait 1937.jpg|Oswald Avery in 1937
+I|BIO-2560|DNA in water.jpg|DNA in water looks like white threads
+V|BIO-2560|6AxaamiNH5g|How 3 Scientists Found that DNA is the Molecule of Heredity|YourekaScience|5:05
+I|BIO-2590|Bee waggle dance.png|The angle of the dance shows the way to the flowers
+I|BIO-2590|Apis mellifera carnica worker honeycomb 3.jpg|Honeybees on their comb
+V|BIO-2590|12Q8FfyLLso|The Waggle Dance: Inside the Animal Mind|BBC Earth|2:39
+V|BIO-2590|aUCoLeI5Qxg|The Waggle Dance|NOVA PBS Official|3:26
+I|BIO-2620|Joshua Lederberg lab.jpg|Joshua Lederberg in his laboratory
+I|BIO-2620|Bacterial conjugation.png|Bacteria joined by thin threads, ready to pass on genes
+V|BIO-2620|7Q9Eg1GV6WI|Bacterial Conjugation: Transfer of the F Plasmid|Life Sciences & Applications LSA|1:34
+I|BIO-2650|DNA Structure+Key+Labelled.pn NoBB.png|A always sits opposite T, and G opposite C, which explains the ratios
+I|BIO-2680|Melvin Calvin 1960s.jpg|Melvin Calvin in the 1960s
+V|BIO-2680|0UzMaoaXKaM|Nature's smallest factory: The Calvin cycle|TED-Ed|5:38
+I|BIO-2710|Barbara McClintock (1902-1992) shown in her laboratory in 1947.jpg|Barbara McClintock in 1947
+I|BIO-2710|Corn and microscope.jpg|Her maize and her microscope
+V|BIO-2710|LrY78SwZ3II|Profiles in Science: Barbara McClintock|National Library of Medicine|4:54
+I|BIO-2740|Scientist Alfred Hershey and Martha Chase.jpg|Martha Chase and Alfred Hershey
+I|BIO-2740|Enterobacteria phage T2 transmission electron micrograph.jpg|The kind of virus they used, in an electron microscope
+V|BIO-2740|ZtSfFqqhEIY|The Hershey and Chase Experiment|YourekaScience|5:16
+I|BIO-2770|Giant Axon of Squid (14356033761).jpg|The giant nerve fibre of a squid, which they used
+V|BIO-2770|HYLyhXRp298|The Action Potential|Bozeman Science|14:07
+I|BIO-2800|Miller-Urey experiment-en.svg|How the experiment worked
+V|BIO-2800|TK1E3heBSiI|The Origin of Life on Earth|Professor Dave Explains|5:57
+I|BIO-2830|DNA Model Crick-Watson.jpg|The model that Crick and Watson built, in a museum
+I|BIO-2830|Rosalind Franklin (retouched).jpg|Rosalind Franklin in 1955; her X-ray pictures showed the way
+V|BIO-2830|BIP0lYrdirI|Rosalind Franklin: DNA's unsung hero|TED-Ed|4:10
+V|BIO-2830|VHcPLIccT34|How Three Scientists 'Found the Secret of Life'|BBC Earth Science|4:42
+I|BIO-2860|Frederick Sanger2.jpg|Frederick Sanger
+I|BIO-2860|InsulinMonomer.jpg|Model of insulin
+V|BIO-2860|DY1Na7hKYYs|Fred Sanger 1918-2013|Department of Biochemistry, University of Cambridge|7:52
+I|BIO-2875|Christian de Duve.tif|Christian de Duve
+V|BIO-2875|WB6_pIojikg|Lysosomes: Parts of the Cell|MooMooMath and Science|2:27
+I|BIO-2882|Further page from a photograph album belonging to C.H. Waddington.jpg|A page from Waddington's own photo album
+V|BIO-2882|_aAhcNjmvhc|What is epigenetics?|TED-Ed|5:03
+I|BIO-2890|Francis Crick crop.jpg|Francis Crick
+V|BIO-2890|bKIpDtJdK8Q|Transcription and Translation: From DNA to Protein|Professor Dave Explains|6:27
+I|BIO-2920|DNAreplicationModes.png|Three ideas of how DNA might be copied; the experiment proved the first one right
+I|BIO-2920|Matthew Meselson 2010.jpg|Matthew Meselson in 2010
+V|BIO-2920|7-tnuAqEp9g|The Most Beautiful Experiment: Meselson and Stahl|Science Communication Lab|22:08
+V|BIO-2920|JcUQ_TZCG0w|Meselson-Stahl Experiment|Bozeman Science|4:21
+I|BIO-2950|Myoglobin.png|Computer picture of myoglobin
+V|BIO-2950|DdJqSb4Y6pE|Chromosome 22: Myoglobin (a brief history of structural biology)|The Royal Institution|4:32
+I|BIO-2980|Jane Goodall at TEDGlobal 2007-cropped.jpg|Jane Goodall in 2007
+I|BIO-2980|015 Chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg|A wild chimpanzee in Uganda
+V|BIO-2980|bimP-sptjQc|The Discovery that Started It All|Jane Goodall Institute USA|2:49
+V|BIO-2980|inFkERO30oM|Termite Fishing|Jane Goodall Institute USA|2:07
+V|BIO-3010|N7_K0yl0Egk|Operons and gene regulation in bacteria|Khan Academy|10:09
+I|BIO-3020|Sydney Brenner OIST 2008 (33208371153) (cropped).jpg|Sydney Brenner in 2008
+I|BIO-3020|Translation of template mRNA to produce a protein.png|A ribosome reads messenger RNA and builds a protein
+V|BIO-3020|j6YaOqKORYY|Transcription: How mRNA Helped Save Lives|CrashCourse|12:19
+I|BIO-3040|Atp synthase.PNG|Model of the tiny machine that makes ATP
+V|BIO-3040|kXpzp4RDGJI|ATP synthase in action|Harvard Online|4:59
+I|BIO-3050|Mary Frances Lyon.png|Mary Lyon in 2010
+I|BIO-3050|Short-haired tortoiseshell cat (cropped).jpg|In this female cat, some patches use one X chromosome and some the other
+V|BIO-3050|Y9vXhmI5FXM|X Inactivation|Bozeman Science|6:23
+I|BIO-3060|John Gurdon Cambridge 2012.JPG|John Gurdon in 2012
+I|BIO-3060|Xenopus laevis 02.jpg|The African clawed frog, which he used
+V|BIO-3060|Dhd-C_RhY5w|How John Gurdon's tadpole experiment changed science|Cambridge University|3:46
+I|BIO-3070|Rachel-Carson.jpg|Rachel Carson in 1943
+I|BIO-3070|DDT Powder.jpg|A pack of DDT, the pesticide she warned about
+V|BIO-3070|ezVEzCmiXM4|How one scientist took on the chemical industry|TED-Ed|5:23
+I|BIO-3100|Pheidole2.jpg|Ants: most of them never have young, but help their mother raise more
+V|BIO-3100|wHiXQt9U3kc|Mechanisms of Natural Selection: Altruism and Kin Selection|Professor Dave Explains|6:41
+I|BIO-3130|Nierenberg matthaei.jpg|Heinrich Matthaei and Marshall Nirenberg in 1961
+I|BIO-3130|Har Gobind Khorana receives NIH lecture award.jpg|Har Gobind Khorana gets an award
+I|BIO-3140|Ochre sea stars.jpg|The kind of starfish that Paine removed
+I|BIO-3140|California Mussels 002.jpg|Mussels, which take over when the starfish are gone
+V|BIO-3140|rN5KzBVxNl4|How Starfish Changed Modern Ecology|Nature on PBS|2:56
+I|BIO-3160|Lynn Margulis, 1984 (cropped).jpg|Lynn Margulis in 1984
+I|BIO-3160|Mitochondria, mammalian lung - TEM.jpg|Mitochondria in an electron microscope
+V|BIO-3160|lhF5G2k45vY|How Two Microbes Changed History|PBS Eons|7:57
+V|BIO-3160|ru7Wyt778QQ|Lynn Margulis and the mitochondrial DNA|The Royal Institution|4:36
+I|BIO-3175|Norman Borlaug.jpg|Norman Borlaug
+I|BIO-3175|Wheat-haHula-ISRAEL.JPG|A field of wheat
+I|BIO-3190|1QPS.png|A cutting enzyme (blue and green) holds a piece of DNA
+I|BIO-3190|Hamilton Smith, 2.jpg|Hamilton Smith in 2012
+I|BIO-3220|Howard Martin Temin 1975.jpg|Howard Temin in 1975
+I|BIO-3220|David Baltimore Caltech by c michel in 2021.jpg|David Baltimore in 2021
+V|BIO-3220|X-woQ6fgD4I|David Baltimore (Caltech): Introduction to Viruses and Discovery|Science Communication Lab|29:27
+I|BIO-3250|Paul Berg in 1980.jpg|Paul Berg in 1980
+V|BIO-3250|u-_10gnpdxI|Paul Berg (Stanford): Making the First Recombinant DNA Molecule|iBiology Science Stories|6:11
+I|BIO-3280|SJ Gould 1985 Flamingos Smile Jacket Photo by Eric Taylor.png|Stephen Jay Gould, about 1985
+I|BIO-3280|PunctuatedEquilibrium.png|Change in bursts (above) and slow, steady change (below)
+V|BIO-3280|9uqpcKWuhrU|Niles Eldredge: Trilobites and Punctuated Equilibria|American Museum of Natural History|4:46
+I|BIO-3290|Cell membrane detailed diagram en.svg|The membrane: two layers of fat molecules with proteins in them
+V|BIO-3290|cP8iQu57dQo|Fluid mosaic model of cell membranes|Khan Academy|8:46
+V|BIO-3290|ipa1vmQ7H_4|Fluid mosaic model|FuseSchool|3:18
+I|BIO-3310|Monoclonal antibodies3.jpg|Researchers look at cells that make such antibodies
+V|BIO-3310|dxnjAc-rqz8|How Monoclonal Antibodies Treat Cancer|National Cancer Institute|3:20
+I|BIO-3340|Harold E. Varmus 01.jpg|Harold Varmus
+I|BIO-3340|Nci-vol-8172-300 j michael bishop.jpg|J. Michael Bishop
+V|BIO-3340|C9F3LPlmSJA|Oncogenes: What is Cancer?|National Cancer Institute|0:39
+I|BIO-3345|Dr. Peter Grant measures bill length (2459195735).jpg|Peter Grant measures a bird's beak in 2007
+I|BIO-3345|Daphne Major - L.jpg|Daphne Major, the small island where they work
+I|BIO-3345|Darwin's finches by Gould.jpg|Beaks of four Galápagos finches, drawn in 1845
+V|BIO-3345|0G2uDKYBX-c|Environmental change and adaptation in Galápagos finches|Khan Academy|2:21
+I|BIO-3350|Erwin Neher in Szeged (cropped).jpg|Erwin Neher in 2015
+I|BIO-3350|WholeCellPatchClamp-03.jpg|A very fine glass tube touches a nerve cell
+I|BIO-3370|Frederick Sanger2.jpg|Frederick Sanger
+I|BIO-3370|Radioactive Fluorescent Seq.jpg|DNA read by the old method (left) and by a later, automatic one
+V|BIO-3370|MvuYATh7Y74|How to sequence the human genome|TED-Ed|5:05
+I|BIO-3400|Carl Woese.jpg|Carl Woese in 2004
+I|BIO-3400|Aerial image of Grand Prismatic Spring (view from the south).jpg|Some archaea live in hot springs like this one in Yellowstone
+V|BIO-3400|7LdmcFoYQtU|Are We All Actually Archaea?|PBS Eons|9:51
+I|BIO-3430|Blacksmoker in Atlantic Ocean.jpg|A hot spring on the sea floor
+I|BIO-3430|Riftia tube worm colony Galapagos 2011.jpg|Giant tube worms at a vent near the Galápagos
+I|BIO-3430|ALVIN submersible.jpg|The diving vessel Alvin in 1978
+V|BIO-3430|xFAu8CqCtR8|What are hydrothermal vents?|Woods Hole Oceanographic Institution|2:25
+I|BIO-3460|Phillip A Sharp.jpg|Phillip Sharp with US president George W. Bush
+I|BIO-3460|Roberts, Richard John (1943).jpg|Richard Roberts in 2007
+V|BIO-3460|YgmoHtLGb5c|mRNA splicing|Oxford Academic|5:33
+I|BIO-3490|Christiane Nüsslein-Volhard mg 4383.jpg|Christiane Nüsslein-Volhard
+I|BIO-3490|Wieschaus ecal2011.jpg|Eric Wieschaus in 2011
+V|BIO-3490|k29TkLnFMts|How the Fruit Fly Revolutionized Biology|NOVA PBS Official|12:18
+I|BIO-3520|Thomas Robert Cech.jpg|Thomas Cech in 2005
+I|BIO-3520|Full length hammerhead ribozyme.png|Model of an RNA that works like an enzyme
+V|BIO-3520|WAChisSiW3o|Tom Cech: Discovering Ribozymes|iBiology Science Stories|10:07
+V|BIO-3520|VYQQD0KNOis|The RNA Origin of Life|NOVA PBS Official|3:10
+I|BIO-3530|Stanley B. Prusiner in 2024 (3x4 cropped).jpg|Stanley Prusiner in 2024
+I|BIO-3530|Histology bse.jpg|Brain tissue of a cow with mad cow disease, full of tiny holes
+V|BIO-3530|Pxojz6grwcU|What Actually Caused Mad Cow Disease|SciShow|4:32
+I|BIO-3535|Tim Hunt at UCSF 05 2009 (4).jpg|Tim Hunt in 2009
+I|BIO-3535|Paracentrotus lividus profil.JPG|A sea urchin
+V|BIO-3535|eqJqhA8HSJ0|The Cell Cycle and its Regulation|Professor Dave Explains|12:40
+I|BIO-3550|PCR masina kasutamine.jpg|Small tubes go into a PCR machine
+V|BIO-3550|xd4De47ldYs|Kary Mullis' Eureka Moment|Nobel Prize|4:14
+I|BIO-3580|Elizabeth Blackburn in 2024 by Christopher Michel.jpg|Elizabeth Blackburn in 2024
+I|BIO-3580|Carol Greider by Chris Michel 1s946948-11-23.jpg|Carol Greider in 2021
+V|BIO-3580|0zfpfD_ILF0|Elizabeth Blackburn: Discovery of Telomeric DNA and Telomerase|iBiology Science Stories|20:00
+V|BIO-3580|2wseM6wWd74|The science of cells that never get old|TED|18:47
+I|BIO-3610|Alec Jeffreys.jpg|Alec Jeffreys in 2009
+I|BIO-3610|CBP chemist reads a DNA profile.jpg|A chemist reads a DNA profile
+V|BIO-3610|QxCoG5vuinc|The first use of DNA fingerprinting in a criminal case|University of Leicester|3:18
+I|BIO-3620|Michael Rosbash EM1B8756 (38847326642).jpg|Michael Rosbash in 2017
+I|BIO-3620|Michael W. Young D81 4345 (38162439194).jpg|Michael Young in 2017
+V|BIO-3620|UbQ0RxQu2gM|Circadian Rhythm and Your Brain's Clock|SciShow|4:10
+V|BIO-3620|OAsDkCs6Td4|Why is the circadian clock important?|Nobel Prize|8:10
+I|BIO-3625|Adult Caenorhabditis elegans.jpg|The worm, about one millimetre long
+I|BIO-3625|Apoptosis DU145 cells mosaic.jpg|Cancer cells break into pieces as they die
+V|BIO-3625|Ft-2LCqmdQY|Apoptosis: Programmed Cell Death|Professor Dave Explains|6:29
+I|BIO-3630|Lenski's 12 long-term lines of E. coli on 25 June 2008.jpg|The twelve groups; the cloudy flask learned to eat something new
+I|BIO-3630|Richard Lenski with Long-Term Flasks and Incubator on May 26, 2016.jpg|Richard Lenski with the flasks in 2016
+V|BIO-3630|w4sLAQvEH-M|The Longest-Running Evolution Experiment|Veritasium|17:17
+I|BIO-3633|Dr Linda Buck ForMemRS.jpg|Linda Buck in 2015
+I|BIO-3633|Professor Richard Axel ForMemRS.jpg|Richard Axel in 2014
+V|BIO-3633|snJnO6OpjCs|How do we smell?|TED-Ed|4:20
+I|BIO-3636|Victor Ambros, 2024 Nobel Prize Laureate in Medicine.jpg|Victor Ambros in 2024
+I|BIO-3636|Gary Ruvkun, 2024 Nobel Prize Laureate in Medicine 3 (cropped).jpg|Gary Ruvkun in 2024
+V|BIO-3636|ng1uRRxOLVQ|What does microRNA do?|Nobel Prize|1:00
+I|BIO-3640|Aequorea4.jpg|The jellyfish that the protein comes from
+I|BIO-3640|FPbeachTsien.jpg|A beach scene drawn with bacteria that glow in different colours
+I|BIO-3640|Osamu Shimomura-press conference Dec 06th, 2008-2.jpg|Osamu Shimomura, who found the protein, in 2008
+V|BIO-3640|Z4vJ8rQCNgg|How glow-in-the-dark jellyfish inspired a scientific revolution|University of California|4:07
+I|BIO-3670|Haemophilus influenzae.jpg|The bacterium, grown in a dish
+I|BIO-3670|Craigventer2.jpg|Craig Venter in 2007
+I|BIO-3680|Reintroduced wolves being carried to acclimation pens, Yellowstone National Park, January, 1995.jpg|Wolves are carried into the park, January 1995
+I|BIO-3680|Wolf in Yellowstone National Park NPS15047.jpg|A wolf in Yellowstone
+V|BIO-3680|gc52l5ZcAJ0|How Wolves Saved Yellowstone|Everything Science|5:22
+I|BIO-3700|Dolly face closeup.jpg|Dolly, now in a museum in Edinburgh
+V|BIO-3700|QO2yyS0CMQw|The scientific legacy of Dolly the sheep|Al Jazeera English|2:24
+V|BIO-3700|T23-2gVyvws|Dolly: The World's Most Famous Sheep (1997)|British Pathé|2:27
+I|BIO-3710|Sinosauropteryxfossil.jpg|The fossil, with a dark line of feathers along its back
+V|BIO-3710|Jj1KMVTfRzg|Prehistoric Dinosaur Bird Fossils Found in China|Smithsonian Channel|3:05
+I|BIO-3730|Craig Mello 01 (cropped).jpg|Craig Mello in 2014
+V|BIO-3730|tzlGU5EI9rU|RNAi: Slicing, dicing and serving your cells|TED-Ed|4:08
+I|BIO-3760|Human embryonic stem cell colony phase.jpg|A group of human embryonic stem cells
+I|BIO-3760|Jamie Thomson.jpg|James Thomson in 2008
+V|BIO-3760|evH0I7Coc54|What are stem cells?|TED-Ed|4:11
+I|BIO-3770|Adult Caenorhabditis elegans.jpg|The worm, about one millimetre long
+I|BIO-3770|John Sulston (2008).jpg|John Sulston in 2008
+I|BIO-3770|Dr Robert Waterston, director of the Genome Sequencing Cente.jpg|Robert Waterston
+I|BIO-3780|Ribosome shape.png|The two parts of a ribosome
+I|BIO-3780|Ada Yonath Weizmann Institute of Science.jpg|Ada Yonath
+V|BIO-3780|RYVdDJ1cFrM|The Story of Deciphering the Ribosome|The Royal Institution|1:06:43
+I|BIO-3790|Wellcome genome bookcase.png|The human genome printed as books, in London
+V|BIO-3790|AhsIF-cmoQQ|The race to sequence the human genome|TED-Ed|5:00
+V|BIO-3790|qOW5e4BgEa4|Lessons from the Human Genome Project|National Human Genome Research Institute|7:27
+I|BIO-3805|Karl Deisseroth by Christopher Michel, December 16, 2025.jpg|Karl Deisseroth in 2025
+I|BIO-3805|2026-Nobel-Prize-Channelrhodopsin-Hegasy Illustration.png|How light opens the protein from algae
+V|BIO-3805|CVML3Cjta5Y|Optogenetics Explained: The Science Behind the 2026 Nobel Prize|Stanford Medicine|4:14
+I|BIO-3820|Shinya Yamanaka 20141226.jpg|Shinya Yamanaka in 2014
+I|BIO-3820|Human induced pluripotent stem cell colony (51816035910).jpg|Human cells that were turned back into stem cells
+V|BIO-3820|YfmnKsMo2sk|Nobel News: Capturing Photons, Cloning Frogs|SciShow|4:09
+I|BIO-3850|Tiktaalik Chicago.JPG|The Tiktaalik fossil in Chicago
+I|BIO-3850|Neil Shubin.jpg|Neil Shubin
+V|BIO-3850|yvDQCa7rleI|Finding Tiktaalik: Neil Shubin on the Evolutionary Step from Sea to Land|The Royal Institution|5:50
+I|BIO-3865|Svalbard Global Seed Vault February 2025.jpg|The door of the vault in 2025
+I|BIO-3865|Storage containers in Svalbard Global Seed Vault 01.jpg|Boxes of seeds inside
+V|BIO-3865|2_OEsf-1qgY|Inside the Svalbard Seed Vault|Veritasium|9:17
+V|BIO-3865|QHw4AxJX5Wo|See inside the 'Doomsday' seed vault|CNN|3:23
+I|BIO-3880|Professor Svante Paabo ForMemRS (cropped) (cropped).jpg|Svante Pääbo in 2016
+I|BIO-3880|Neanderthal at AMNH (cropped).jpg|A Neanderthal skeleton, put together for a museum
+V|BIO-3880|kU0ei9ApmsY|DNA clues to our inner neanderthal|TED|17:02
+I|BIO-3890|Известная на весь Мир Денисова пещера. 01.jpg|Denisova Cave in 2008
+I|BIO-3890|Denisova Phalanx distalis.jpg|Copy of the tiny finger bone
+V|BIO-3890|3DiCT5BDIGw|Neanderthals and Denisovans|Professor Dave Explains|7:34
+I|BIO-3895|J. Craig Venter crop 2011 CHAO2011-49.jpg|Craig Venter in 2011
+V|BIO-3895|QHIocNOHd7A|Craig Venter unveils "synthetic life"|TED|18:18
+I|BIO-3910|Jennifer Doudna by Christopher Michel in 2023 01.jpg|Jennifer Doudna in 2023
+I|BIO-3910|Emmanuelle Charpentier.jpg|Emmanuelle Charpentier in 2015
+V|BIO-3910|6tw_JVz_IEc|How CRISPR lets you edit DNA|TED-Ed|5:29
+V|BIO-3910|2pp17E4E-O8|Genome Editing with CRISPR-Cas9|McGovern Institute|4:13
+I|BIO-3920|Skin Microbiome20169-300.jpg|Where different bacteria live on the skin
+V|BIO-3920|VzPD009qTN4|How Bacteria Rule Over Your Body: The Microbiome|Kurzgesagt – In a Nutshell|7:38
+V|BIO-3920|5DTrENdWvvM|The Invisible Universe Of The Human Microbiome|NPR|5:29
+I|BIO-3940|Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 7 (cropped).jpg|Demis Hassabis in 2024
+I|BIO-3940|John Jumper Nobel Week 2026 (cropped).jpg|John Jumper in 2026
+V|BIO-3940|P_fHJIYENdI|AlphaFold: The Most Useful Thing AI Has Ever Done|Veritasium|24:52
+I|BIO-3970|NHGRI human male karyotype.png|The chromosomes of a man, in pairs
+V|BIO-3970|SZpcOy63lWw|Fully Sequencing the Human Genome|National Human Genome Research Institute|1:07
+V|BIO-3990|hg7QM9VruKk|An entire fruit fly brain has been mapped for the first time ever|Princeton University|0:59
+V|BIO-3990|2uMQG5LHWwc|The History of Fruit Fly Connectomics at Janelia|Howard Hughes Medical Institute|6:43
+I|BIO-3990|Drosophila melanogaster - top (aka).jpg|A fruit fly; its brain is smaller than a poppy seed
+V|BIO-4010|ohdM66zrM1I|Scientists create first synthetic cell that can complete life cycle|CBS News|4:11
+V|BIO-4010|kFPifyGtnSs|SpudCell: Newest Breakthrough in Synthetic Biology|Professor Dave Explains|30:11
