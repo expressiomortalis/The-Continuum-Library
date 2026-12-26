@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Confucius, fresco from a Western Han tomb of Dongping County, Shandong province, China.jpg",
+   "w": 9999,
+   "caption": "Confucius, painted in a tomb of the Han dynasty",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Rongo Analects 02.jpg",
+   "w": 9999,
+   "caption": "A page of the Analects",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wFt_VGG0kJU",
+   "title": "Who was Confucius?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 270
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gaspar de Crayer - Alexander and Diogenes - WGA5739.jpg",
+   "w": 9999,
+   "caption": "Diogenes tells Alexander the Great to step out of his sun",
+   "credit": "Gaspar de Crayer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Diogenes-statue-Sinop-enhanced.jpg",
+   "w": 9999,
+   "caption": "Statue in Sinop, his home town in Türkiye",
+   "credit": "Tony f, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Utzym1I_BiY",
+   "title": "The philosophy of cynicism",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 326
+  }
+ ]
+}

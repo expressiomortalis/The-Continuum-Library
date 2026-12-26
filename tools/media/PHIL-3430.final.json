@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Simone De Beauvoir (cropped).jpg",
+   "w": 9999,
+   "caption": "Simone de Beauvoir",
+   "credit": "Government Press Office (Israel), Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Simone de Beauvoir & Jean-Paul Sartre in Beijing 1955.jpg",
+   "w": 9999,
+   "caption": "Beauvoir and Sartre in Beijing, 1955",
+   "credit": "刘东鳌(Liu Dong'ao), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ws2Y2cWme8c",
+   "title": "The meaning of life according to Simone de Beauvoir",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 311
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portraits of Famous Men - Zhu Xi.jpg",
+   "w": 9999,
+   "caption": "Zhu Xi",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lushan White Lotus Grotto Academy.JPG",
+   "w": 9999,
+   "caption": "The White Deer Grotto Academy, which he rebuilt",
+   "credit": "Gisling, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Pn9n-k1JIUo",
+   "title": "Neo-Confucianism and Zhu Xi",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 536
+  }
+ ]
+}

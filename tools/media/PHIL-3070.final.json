@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Edmund Husserl 1910s.jpg",
+   "w": 9999,
+   "caption": "Edmund Husserl",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "J8hzu0Oq-G4",
+   "title": "Continental Philosophy Part 1: Husserl, Bergson, Heidegger",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 426
+  }
+ ]
+}

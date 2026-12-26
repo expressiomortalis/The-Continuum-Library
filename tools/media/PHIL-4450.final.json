@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Jonathan Birch.jpg",
+   "w": 9999,
+   "caption": "Jonathan Birch",
+   "credit": "Jonathan Birch, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VOegNBBQUxU",
+   "title": "AI and the Hard Problem of Consciousness",
+   "credit": "World Science Festival on YouTube",
+   "start": 0,
+   "end": 596
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Paolo Monti - Servizio fotografico (Napoli, 1969) - BEIC 6353768.jpg",
+   "w": 9999,
+   "caption": "A bust of Zeno of Citium",
+   "credit": "Paolo Monti, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Athens Agora Stoa Poikile W end (1991).jpg",
+   "w": 9999,
+   "caption": "Remains of the painted porch in Athens",
+   "credit": "Mark Landon, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "R9OCA6UFE-0",
+   "title": "The philosophy of Stoicism",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 330
+  }
+ ]
+}

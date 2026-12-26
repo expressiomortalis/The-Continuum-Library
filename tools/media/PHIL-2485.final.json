@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Encyclopedie de D'Alembert et Diderot - Premiere Page - ENC 1-NA5.jpg",
+   "w": 9999,
+   "caption": "Title page of the first volume, 1751",
+   "credit": "Diderot and d'Alembert, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Denis Diderot by Louis-Michel van Loo.jpg",
+   "w": 9999,
+   "caption": "Denis Diderot, 1767",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jv4bWkoG4k8",
+   "title": "The controversial origins of the Encyclopedia",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 321
+  }
+ ]
+}

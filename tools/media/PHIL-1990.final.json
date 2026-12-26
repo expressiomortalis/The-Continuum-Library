@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Maimonides bas-relief in the U.S. House of Representatives chamber cropped.jpg",
+   "w": 9999,
+   "caption": "Maimonides, a relief in the US House of Representatives",
+   "credit": "Architect of the Capitol, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Manuscript page by Maimonides Arabic in Hebrew letters.jpg",
+   "w": 9999,
+   "caption": "A page in his own hand, Arabic in Hebrew letters",
+   "credit": "Cambridge University Library, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xSui5OoacKo",
+   "title": "Maimonides: The Guide of the Perplexed",
+   "credit": "University of Dayton on YouTube",
+   "start": 0,
+   "end": 221
+  }
+ ]
+}

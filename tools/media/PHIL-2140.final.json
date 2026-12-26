@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+   "w": 9999,
+   "caption": "Machiavelli, painted after his death",
+   "credit": "Santi di Tito, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Nicolo Machiavelli, Il Principe, 1550, title page.jpg",
+   "w": 9999,
+   "caption": "The Prince, an edition of 1550",
+   "credit": "Niccolò Machiavelli, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fUlGtrHCGzs",
+   "title": "What \"Machiavellian\" really means",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 310
+  }
+ ]
+}

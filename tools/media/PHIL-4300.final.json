@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Nick Bostrom.jpg",
+   "w": 9999,
+   "caption": "Nick Bostrom",
+   "credit": "Future of Humanity Institute, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yGfTDcHJHSI",
+   "title": "Are we living in a simulation?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 264
+  }
+ ]
+}

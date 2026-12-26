@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Zeno Achilles Paradox.png",
+   "w": 9999,
+   "caption": "Achilles and the tortoise",
+   "credit": "Martin Grandjean, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EfqVnj-sgcc",
+   "title": "What is Zeno's Dichotomy Paradox?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 252
+  },
+  {
+   "id": "skM37PcZmWE",
+   "title": "Achilles and the Tortoise",
+   "credit": "The Open University on YouTube",
+   "start": 0,
+   "end": 76
+  }
+ ]
+}

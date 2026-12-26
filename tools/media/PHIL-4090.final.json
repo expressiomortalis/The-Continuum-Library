@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "John Searle speaking at Google 4 (cropped).jpg",
+   "w": 9999,
+   "caption": "John Searle",
+   "credit": "FranksValli, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "D0MD4sRHj1M",
+   "title": "The Chinese Room Experiment",
+   "credit": "BBC Studios on YouTube",
+   "start": 0,
+   "end": 238
+  },
+  {
+   "id": "TryOC83PH1g",
+   "title": "The Chinese Room",
+   "credit": "The Open University on YouTube",
+   "start": 0,
+   "end": 77
+  }
+ ]
+}

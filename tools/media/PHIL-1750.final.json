@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Consolation of philosophy 1385 boethius images.jpg",
+   "w": 9999,
+   "caption": "Boethius teaches, and Boethius in prison, 1385",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Boethius, Consolatio philosophiae (French).jpg",
+   "w": 9999,
+   "caption": "A French copy of the book",
+   "credit": "Boethius (480–524), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "w-tALWHHUaE",
+   "title": "Reconstructing the Songs of Boethius' Consolation of Philosophy",
+   "credit": "Cambridge University on YouTube",
+   "start": 0,
+   "end": 785
+  }
+ ]
+}

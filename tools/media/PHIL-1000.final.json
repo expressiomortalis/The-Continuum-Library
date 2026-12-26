@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Yama teaches Nasiketha.jpg",
+   "w": 9999,
+   "caption": "A boy learns from the god of death, a story in the Katha Upanishad",
+   "credit": "S. B. Krishnamurthy, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "MS Indic 37, Isa upanisad. Wellcome L0027330.jpg",
+   "w": 9999,
+   "caption": "A handwritten Isha Upanishad",
+   "credit": "Wellcome Collection, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WhTpJxlJi2I",
+   "title": "Hinduism Introduction: Core ideas of Brahman, Atman, Samsara",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 609
+  }
+ ]
+}

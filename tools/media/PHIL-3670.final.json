@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Thomas Kuhn (1977) (cropped).jpg",
+   "w": 9999,
+   "caption": "Thomas Kuhn, 1977",
+   "credit": "Bob Bielk, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JQPsc55zsXA",
+   "title": "Thomas Kuhn, scientific revolutions",
+   "credit": "Leiden University on YouTube",
+   "start": 0,
+   "end": 564
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Derrida EHESS (cropped).png",
+   "w": 9999,
+   "caption": "Jacques Derrida",
+   "credit": "Auto-épreuve, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Np72VPguqeI",
+   "title": "Deconstruction I",
+   "credit": "YaleCourses on YouTube",
+   "start": 0,
+   "end": 3103
+  }
+ ]
+}

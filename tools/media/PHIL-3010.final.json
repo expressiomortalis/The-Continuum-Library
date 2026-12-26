@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Henri Bergson 02.jpg",
+   "w": 9999,
+   "caption": "Henri Bergson",
+   "credit": "Henri Manuel, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2_M2y-NQpHs",
+   "title": "Debating the Nature of Time: Einstein vs Bergson",
+   "credit": "NourFoundation on YouTube",
+   "start": 0,
+   "end": 235
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Impact event.jpg",
+   "w": 9999,
+   "caption": "An asteroid hits the Earth, one such danger, as an artist sees it",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "P0Nf3TcMiHo",
+   "title": "The end of humanity",
+   "credit": "TEDx Talks on YouTube",
+   "start": 0,
+   "end": 995
+  }
+ ]
+}

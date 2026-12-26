@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Communist-manifesto.png",
+   "w": 9999,
+   "caption": "First edition of the Manifesto, 1848",
+   "credit": "Friedrich Engels , Karl Marx, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Karl Marx by John Jabez Edwin Mayall 1875 - Restored.png",
+   "w": 9999,
+   "caption": "Karl Marx, 1875",
+   "credit": "John Mayall, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3imIf8NAcWQ",
+   "title": "Who Was Karl Marx?",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 798
+  }
+ ]
+}

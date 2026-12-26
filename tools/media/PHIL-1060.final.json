@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tapa Shotor seated Buddha (Niche V1).jpg",
+   "w": 9999,
+   "caption": "The Buddha, a figure from Afghanistan",
+   "credit": "Marek Gawęcki, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Ancient Buddhist monasteries near Dhamekh Stupa Monument Site, Sarnath.jpg",
+   "w": 9999,
+   "caption": "Sarnath, where he is said to have first taught",
+   "credit": "Yusuke Kawasaki, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "e8FLcGEXsO0",
+   "title": "Life, the Universe, and the Buddha: Crash Course Religions #6",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 670
+  }
+ ]
+}
