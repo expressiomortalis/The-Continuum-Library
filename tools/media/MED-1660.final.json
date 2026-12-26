@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ether Day, or The First Operation with Ether by Robert C. Hinckley.jpg",
+   "w": 9999,
+   "caption": "The first public operation with ether, painted later",
+   "credit": "Robert C. Hinckley, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Inside the Ether Dome at Massachusetts General Hospital.jpg",
+   "w": 9999,
+   "caption": "The room in Boston today",
+   "credit": "Kenneth C. Zirkel, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FBlcU4GdxCc",
+   "title": "What did people do before anesthesia?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 327
+  }
+ ]
+}

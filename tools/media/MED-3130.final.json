@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "PSM V09 D428 Penicillium crustaceum.jpg",
+   "w": 9999,
+   "caption": "A mould of the same family, an old drawing",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Atorvastatin binding.png",
+   "w": 9999,
+   "caption": "A statin (centre) blocks the protein that helps make cholesterol",
+   "credit": "A2-33, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "koyo1hpDwW8",
+   "title": "How do statins prevent heart attacks and strokes?",
+   "credit": "British Heart Foundation on YouTube",
+   "start": 0,
+   "end": 150
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Inzulín.jpg",
+   "w": 9999,
+   "caption": "Insulin today",
+   "credit": "Mr Hyde, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DVy3Y-0F5bQ",
+   "title": "Diabetes and Insulin: A Triumph for Recombinant DNA",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 763
+  }
+ ]
+}

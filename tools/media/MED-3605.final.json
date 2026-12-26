@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gray931.png",
+   "w": 9999,
+   "caption": "Cells of the inner ear that sense sound",
+   "credit": "Henry Vandyke Carter, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Stereocilia of frog inner ear.01.jpg",
+   "w": 9999,
+   "caption": "The fine hairs, here in a frog",
+   "credit": "Bechara Kachar, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oRgjPiShACA",
+   "title": "Pioneering gene therapy restores deaf toddler's hearing",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 212
+  }
+ ]
+}

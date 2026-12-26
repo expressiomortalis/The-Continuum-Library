@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Garudaphala (Kannada- ಗರುಡಫಲ) (5662074766).jpg",
+   "w": 9999,
+   "caption": "Fruits of a tree that gives such an oil",
+   "credit": "Dinesh Valke, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Kalaupapa penninsula.jpg",
+   "w": 9999,
+   "caption": "The place in Hawaii where people with leprosy had to live",
+   "credit": "Djzanni, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dymJcBkGlbs",
+   "title": "The 22 Year-Old Chemist Who Changed Leprosy Treatment",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 321
+  }
+ ]
+}

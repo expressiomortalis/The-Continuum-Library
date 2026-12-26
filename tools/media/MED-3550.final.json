@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Katalin Karikó by Christopher Michel in 2024 02.jpg",
+   "w": 9999,
+   "caption": "Katalin Karikó in 2024",
+   "credit": "Cmichel67, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Drew Weissman, 2023 Nobel Laureate in Medicine (cropped).jpg",
+   "w": 9999,
+   "caption": "Drew Weissman",
+   "credit": "John Sears, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-3x4IMdeFdI",
+   "title": "Nobel Prize Winners Dr. Katalin Karikó and Dr. Drew Weissman",
+   "credit": "Penn Medicine on YouTube",
+   "start": 0,
+   "end": 306
+  }
+ ]
+}

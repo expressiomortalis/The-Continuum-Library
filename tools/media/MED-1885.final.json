@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Bacillus anthracis.png",
+   "w": 9999,
+   "caption": "The bacteria of anthrax, the disease Koch studied",
+   "credit": "CDC, uploaded by en:User:MarcoTolo, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "N9LC-3ZKiok",
+   "title": "How a few scientists transformed the way we think about disease",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 279
+  }
+ ]
+}

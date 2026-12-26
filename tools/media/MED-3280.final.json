@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "EMpylori.jpg",
+   "w": 9999,
+   "caption": "The bacterium Helicobacter pylori",
+   "credit": "Yutaka Tsutsumi, Wikimedia Commons, free use"
+  },
+  {
+   "commons": "Barry J Marshall.jpg",
+   "w": 9999,
+   "caption": "Barry Marshall",
+   "credit": "WikiEdtingProfile2021, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HP6Zf1ff7Sw",
+   "title": "The Man Who Tried to Give Himself An Ulcer... For Science",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 257
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Karl Deisseroth by Christopher Michel, December 16, 2025.jpg",
+   "w": 9999,
+   "caption": "Karl Deisseroth in 2025",
+   "credit": "Cmichel67, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Chlamydomonas EPA.jpg",
+   "w": 9999,
+   "caption": "A tiny green alga of the kind that gave the light switch",
+   "credit": "Environmental Protection Agency, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CVML3Cjta5Y",
+   "title": "Optogenetics Explained: The Science Behind the 2026 Nobel Prize",
+   "credit": "Stanford Medicine on YouTube",
+   "start": 0,
+   "end": 254
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aravind eye hospital madurai1.JPG",
+   "w": 9999,
+   "caption": "The hospital in Madurai",
+   "credit": "Kannan Shanmugam, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Chief in desk.jpg",
+   "w": 9999,
+   "caption": "Govindappa Venkataswamy",
+   "credit": "Aravind Eye Care System, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MhhvNLztZKI",
+   "title": "Aravind Eye Care Model: High Volume, High Quality Eye Care",
+   "credit": "TEDx Talks on YouTube",
+   "start": 0,
+   "end": 988
+  }
+ ]
+}

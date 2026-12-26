@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Mechlorethamine 3D spacefill.png",
+   "w": 9999,
+   "caption": "The first drug: atoms of carbon, hydrogen, nitrogen and chlorine",
+   "credit": "Jynto, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Bn0pTG9JmJ8",
+   "title": "The Birth of Chemotherapy",
+   "credit": "Yale University on YouTube",
+   "start": 0,
+   "end": 140
+  },
+  {
+   "id": "RgWQCGX3MOk",
+   "title": "How does chemotherapy work?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 326
+  }
+ ]
+}

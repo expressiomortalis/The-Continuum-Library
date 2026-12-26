@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Paul C. Lauterbur with a magnetic resonance imaging (MRI) machine - DPLA - 4114afc3fdfcbb6da5706c8fe95c480d (page 2) (cropped).jpg",
+   "w": 9999,
+   "caption": "Paul Lauterbur with an MRI machine",
+   "credit": "Science History Institute, Wikimedia Commons, no known restrictions"
+  },
+  {
+   "commons": "Siemens Magnetom Aera MRI scanner.jpg",
+   "w": 9999,
+   "caption": "An MRI scanner of today",
+   "credit": "Ptrump16, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nFkBhUYynUw",
+   "title": "How does an MRI machine work?",
+   "credit": "Science Museum on YouTube",
+   "start": 0,
+   "end": 191
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "C. H. Best and F. G. Banting ca. 1924 Insulin P10103 0001.jpg",
+   "w": 9999,
+   "caption": "Best and Banting, about 1924",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Leonard Thomson patient Insulin P10046 0001.jpg",
+   "w": 9999,
+   "caption": "Leonard Thompson, the boy who got the first insulin",
+   "credit": "unknown c 1930, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LhNaIS41eRA",
+   "title": "Insulin's impact: The story behind the 1923 Nobel Prize",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 441
+  }
+ ]
+}

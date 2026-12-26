@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "James P. Allison EM1B5525 (46207775441).jpg",
+   "w": 9999,
+   "caption": "James Allison in 2018",
+   "credit": "Bengt Nyman, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Tasuku Honjo EM1B5529 (46157227432).jpg",
+   "w": 9999,
+   "caption": "Tasuku Honjo in 2018",
+   "credit": "Bengt Nyman, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bzxmzcQ-6pA",
+   "title": "Jim Allison: Journey to the Nobel Prize",
+   "credit": "Prostate Cancer Foundation on YouTube",
+   "start": 0,
+   "end": 154
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Ho photo (cropped 3x4).jpg",
+   "w": 9999,
+   "caption": "David Ho",
+   "credit": "Wc2713, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0TipTogQT3E",
+   "title": "Why it's so hard to cure HIV/AIDS",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 271
+  }
+ ]
+}

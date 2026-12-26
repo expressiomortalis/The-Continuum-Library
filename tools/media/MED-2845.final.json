@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Phenylketonuria testing.jpg",
+   "w": 9999,
+   "caption": "A drop of blood is taken from a baby's heel",
+   "credit": "US Air Force, Eric T. Sheler, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "i5FgGrMQGkI",
+   "title": "The Guthrie Test",
+   "credit": "The Royal Institution on YouTube",
+   "start": 0,
+   "end": 114
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Cochlear implant user.jpg",
+   "w": 9999,
+   "caption": "The outer part of an implant",
+   "credit": "Hear hear!, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Blausen 0244 CochlearImplant 01.png",
+   "w": 9999,
+   "caption": "How the implant sends signals to the nerve",
+   "credit": "BruceBlaus, Blausen Medical, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XZF72p1H1FA",
+   "title": "How Cochlear Implants Work",
+   "credit": "Yale Medicine on YouTube",
+   "start": 0,
+   "end": 108
+  }
+ ]
+}

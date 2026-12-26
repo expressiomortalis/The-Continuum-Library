@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Crookes tube xray experiment.jpg",
+   "w": 9999,
+   "caption": "Taking an X-ray picture in 1896",
+   "credit": "William J. Morton, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gsV7SJDDCY4",
+   "title": "How X-rays see through your skin",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 282
+  }
+ ]
+}

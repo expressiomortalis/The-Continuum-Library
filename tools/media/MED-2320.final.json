@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Iron lung CDC.jpg",
+   "w": 9999,
+   "caption": "An iron lung",
+   "credit": "CDC, Mary Hilpertshauser, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-0L8mHUHzPk",
+   "title": "What is the iron lung and how does it work?",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 123
+  }
+ ]
+}

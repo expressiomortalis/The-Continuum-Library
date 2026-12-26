@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John Snow.jpg",
+   "w": 9999,
+   "caption": "John Snow",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pump Handle - John Snow .jpg",
+   "w": 9999,
+   "caption": "A copy of the pump, in London",
+   "credit": "Jamzze, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VJ86D_DtyWg",
+   "title": "The 1850s map that changed how we fight outbreaks",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 417
+  }
+ ]
+}

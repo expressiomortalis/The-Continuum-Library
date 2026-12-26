@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "WalterReed.jpeg",
+   "w": 9999,
+   "caption": "Walter Reed",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Finlay Carlos 1833-1915.jpg",
+   "w": 9999,
+   "caption": "Carlos Finlay",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Aedes aegypti E-A-Goeldi 1905.jpg",
+   "w": 9999,
+   "caption": "The mosquito that carries yellow fever",
+   "credit": "Emil August Goeldi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": []
+}

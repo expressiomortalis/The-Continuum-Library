@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "St. Christopher's Hospice.jpg",
+   "w": 9999,
+   "caption": "St Christopher's Hospice in London",
+   "credit": "Stephen Craven, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gBfSP8C7A3w",
+   "title": "1984: Dame Cicely Saunders, Hospice Pioneer",
+   "credit": "BBC Archive on YouTube",
+   "start": 0,
+   "end": 507
+  }
+ ]
+}

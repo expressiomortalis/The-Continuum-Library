@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Carlos Chagas, sem data.tif",
+   "w": 9999,
+   "caption": "Carlos Chagas",
+   "credit": "Arquivo Nacional, Brazil, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Rp-nymphs-adult.JPG",
+   "w": 9999,
+   "caption": "The kind of insect that carries the disease",
+   "credit": "Etotalora, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ob95Ekj7Ivg",
+   "title": "What to know about the potentially deadly 'kissing bugs'",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 349
+  }
+ ]
+}

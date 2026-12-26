@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Seishu Hanaoka01n.jpg",
+   "w": 9999,
+   "caption": "Statue of Hanaoka",
+   "credit": "663highland, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Datura stramonium - Köhler–s Medizinal-Pflanzen-051.jpg",
+   "w": 9999,
+   "caption": "A plant related to the one in his drug",
+   "credit": "Köhler's Medizinal-Pflanzen, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RNGfown7iys",
+   "title": "Unsung Hero: Seishu Hanaoka",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 118
+  }
+ ]
+}

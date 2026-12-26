@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "1947 defibrillator.jpg",
+   "w": 9999,
+   "caption": "Beck's machine of 1947",
+   "credit": "Brigade Piron, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "AED Oimachi 06z1399sv.jpg",
+   "w": 9999,
+   "caption": "A machine for everyone to use, at a station in Japan",
+   "credit": "Cory, Wikimedia Commons, CC BY 2.1 jp"
+  }
+ ],
+ "videos": [
+  {
+   "id": "H4FjPn48aG0",
+   "title": "What is a defibrillator?",
+   "credit": "British Heart Foundation on YouTube",
+   "start": 0,
+   "end": 137
+  }
+ ]
+}

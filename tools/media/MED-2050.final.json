@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Old Package of Aspirin.jpg",
+   "w": 9999,
+   "caption": "An old package of aspirin",
+   "credit": "Nikolay Komarov, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Felix Hoffman.jpg",
+   "w": 9999,
+   "caption": "Felix Hoffmann",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uRhkDN2WjzI",
+   "title": "How aspirin was discovered",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 345
+  }
+ ]
+}

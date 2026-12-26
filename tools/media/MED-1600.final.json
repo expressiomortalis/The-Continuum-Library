@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Laennecs stethoscope, c 1820. (9660576833).jpg",
+   "w": 9999,
+   "caption": "One of Laennec's wooden stethoscopes, about 1820",
+   "credit": "Science Museum London, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Rene-Theophile-Hyacinthe Laennec.jpg",
+   "w": 9999,
+   "caption": "René Laennec",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ugm3wls2kxA",
+   "title": "The Invention of the Stethoscope",
+   "credit": "Mütter Museum on YouTube",
+   "start": 0,
+   "end": 609
+  }
+ ]
+}

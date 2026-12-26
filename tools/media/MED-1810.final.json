@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Florence Nightingale (H Hering NPG x82368).jpg",
+   "w": 9999,
+   "caption": "Florence Nightingale, about 1860",
+   "credit": "Henry Hering, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mary Jane Seacole.jpeg",
+   "w": 9999,
+   "caption": "Mary Seacole",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yhX0OR1_Vfc",
+   "title": "Florence Nightingale: Joy of Stats",
+   "credit": "The Open University on YouTube",
+   "start": 0,
+   "end": 222
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "X-ray of pelvis with total arthroplasty.jpg",
+   "w": 9999,
+   "caption": "A new hip in an X-ray picture",
+   "credit": "Mikael Häggström, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Lathe used by Sir John Charnley to make cups for hip replacements.jpg",
+   "w": 9999,
+   "caption": "The machine on which Charnley made parts for hips",
+   "credit": "Museumjack, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FtS4CZjZ0ks",
+   "title": "OrthoPioneers: John Charnley",
+   "credit": "Orthopaedic Academy on YouTube",
+   "start": 0,
+   "end": 83
+  }
+ ]
+}

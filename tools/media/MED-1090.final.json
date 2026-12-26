@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Charak.jpg",
+   "w": 9999,
+   "caption": "A monument to Charaka in India",
+   "credit": "Alokprasad , Balajijagadesh, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "A section of the Carakasamhita - sutrasthana Wellcome L0040423.jpg",
+   "w": 9999,
+   "caption": "A page of the Charaka Samhita",
+   "credit": "Wellcome Collection, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "r4ejHER99I8",
+   "title": "Ayurveda, explained.",
+   "credit": "UW-Madison College of Letters & Science on YouTube",
+   "start": 0,
+   "end": 143
+  }
+ ]
+}
