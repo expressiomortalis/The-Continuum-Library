@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Min ozone.jpg",
+   "w": 9999,
+   "caption": "The lowest ozone measured each year",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jonathan Shanklin.jpg",
+   "w": 9999,
+   "caption": "Jonathan Shanklin",
+   "credit": "François Guerraz, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Ozone Hole, 1987 (50700749751).jpg",
+   "w": 9999,
+   "caption": "The hole two years later, measured from space",
+   "credit": "NOAASatellites, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7QGD-KiqKdE",
+   "title": "Discovery of the ozone hole",
+   "credit": "Natural History Museum on YouTube",
+   "start": 0,
+   "end": 158
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Richard Owen original.jpg",
+   "w": 9999,
+   "caption": "Richard Owen",
+   "credit": "Lock & Whitfield, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Dinosaur coining of the word in 1841.jpg",
+   "w": 9999,
+   "caption": "The printed page where the name Dinosauria appears",
+   "credit": "Richard Owen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mantellodon in Crystal Palace Park.jpg",
+   "w": 9999,
+   "caption": "Old dinosaur statues in London show how people pictured them then",
+   "credit": "Ian Wright, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QWItLyDzMyE",
+   "title": "The Scientifically Inaccurate Dinosaurs That Must Stay That Way",
+   "credit": "Tom Scott on YouTube",
+   "start": 0,
+   "end": 122
+  }
+ ]
+}

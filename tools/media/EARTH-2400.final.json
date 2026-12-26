@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Living planktonic foraminifera.png",
+   "w": 9999,
+   "caption": "Tiny sea creatures whose shells keep the record",
+   "credit": "Haruka Takagi, Katsunori Kimoto, Tetsuichi Fujiki, Hiroaki Saito, Chri, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Ocean core sediments on the Polarstern.jpg",
+   "w": 9999,
+   "caption": "Mud cores from the sea floor on a research ship",
+   "credit": "Hannes Grobe , AWI, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_R0_oxgGObQ",
+   "title": "How to determine climate history from cores of deep sea sediment",
+   "credit": "British Library on YouTube",
+   "start": 0,
+   "end": 399
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Argo floats in Feb. 2018 colour coded by country.png",
+   "w": 9999,
+   "caption": "Where the floats were in February 2018",
+   "credit": "Hjfreeland, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Argo float Aranda.jpg",
+   "w": 9999,
+   "caption": "An Argo float on the research ship Aranda",
+   "credit": "Antti Leppänen, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hUlHWQndPdM",
+   "title": "Argo Program: \"Silent sentinels\"",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 220
+  }
+ ]
+}

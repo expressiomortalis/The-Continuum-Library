@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Léon Teisserenc de Bort.jpg",
+   "w": 9999,
+   "caption": "Léon Teisserenc de Bort",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Assmann Berson.jpg",
+   "w": 9999,
+   "caption": "Richard Assmann, left, with his colleague Berson",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "ISS-46 Soyuz TMA-17M reentry.jpg",
+   "w": 9999,
+   "caption": "Layers of the air seen from space",
+   "credit": "NASA/Scott Kelly, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IWJclb0_5-8",
+   "title": "Layers of the atmosphere",
+   "credit": "MooMooMath and Science on YouTube",
+   "start": 0,
+   "end": 287
+  }
+ ]
+}

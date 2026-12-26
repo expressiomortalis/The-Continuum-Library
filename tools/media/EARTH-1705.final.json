@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Tyrannosaurus Rex Holotype.jpg",
+   "w": 9999,
+   "caption": "The bones found by Brown in 1902, now in Pittsburgh, USA",
+   "credit": "ScottRobertAnselmo, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Tyrannosaurus skeleton.jpg",
+   "w": 9999,
+   "caption": "An early drawing of the whole skeleton",
+   "credit": "William D. Matthew, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "FMNH SUE Trex.jpg",
+   "w": 9999,
+   "caption": "Sue, one of the most complete T. rex skeletons",
+   "credit": "Evolutionnumber9, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SDpVAZEefHY",
+   "title": "Barnum Brown: The Man Who Discovered Tyrannosaurus rex",
+   "credit": "American Museum of Natural History on YouTube",
+   "start": 0,
+   "end": 233
+  }
+ ]
+}

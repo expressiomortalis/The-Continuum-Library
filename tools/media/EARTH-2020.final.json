@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Milutin Milanković.jpg",
+   "w": 9999,
+   "caption": "Milutin Milanković as a young man",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "MilankovitchCyclesOrbitandCores.png",
+   "w": 9999,
+   "caption": "The slow changes in orbit and tilt, with climate records from ice and mud",
+   "credit": "Incredio, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qKY7AN3tB_s",
+   "title": "How Earth's Climate Cycles Work",
+   "credit": "NOVA PBS Official on YouTube",
+   "start": 0,
+   "end": 307
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Arthur holmes blue plaque.jpg",
+   "w": 9999,
+   "caption": "A sign that remembers Arthur Holmes",
+   "credit": "HJ Grey, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "f8GK2oEN-uI",
+   "title": "Plates moving due to convection in mantle",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 363
+  }
+ ]
+}

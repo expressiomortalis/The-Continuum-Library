@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of Nicolas Stenonus.jpg",
+   "w": 9999,
+   "caption": "Nicolas Steno",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Steno De Solido Dissertationis Prodromus 1669.jpg",
+   "w": 9999,
+   "caption": "Title page of his book of 1669",
+   "credit": "Steno, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "IsfjordenSuperposition.jpg",
+   "w": 9999,
+   "caption": "Rock layers on Svalbard: the lowest are the oldest",
+   "credit": "Wilson44691, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "If4I3aF1PRg",
+   "title": "The most groundbreaking scientist you've never heard of",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 273
+  }
+ ]
+}

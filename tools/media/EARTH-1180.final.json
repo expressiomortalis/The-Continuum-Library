@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Sir Henry Raeburn - James Hutton, 1726 - 1797. Geologist - PG 2686 - National Galleries of Scotland.jpg",
+   "w": 9999,
+   "caption": "James Hutton, painted by Raeburn",
+   "credit": "Henry Raeburn, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hutton's unconformity at Siccar Point, Scotland.jpg",
+   "w": 9999,
+   "caption": "Siccar Point: sloping red rock lies on older, upright layers",
+   "credit": "PawełS, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Huttons Unconformity at Sicar Point by James Hall (1788).jpg",
+   "w": 9999,
+   "caption": "Siccar Point, drawn in 1788 by James Hall",
+   "credit": "Sir James Hall of Dunglass, 4th Baronet (17 January 1761 – 23 June 183, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "esqxYO5vsEI",
+   "title": "The man who discovered the 'abyss of time'",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 780
+  }
+ ]
+}

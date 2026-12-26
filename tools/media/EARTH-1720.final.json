@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Transmission of Eathquake Waves Oldham 1906 Figure 3 14.png",
+   "w": 9999,
+   "caption": "Oldham's drawing of waves passing through the Earth, 1906",
+   "credit": "Oldham, Richard Dixon, 1858-1936, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Earth cutaway.png",
+   "w": 9999,
+   "caption": "The inside of the Earth as known today",
+   "credit": "CharlesC, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Earthquake wave shadow zone.png",
+   "w": 9999,
+   "caption": "The core bends the waves, so some places feel none",
+   "credit": "USGS, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7eeqzRUg4DU",
+   "title": "Seismic Shadow Zones",
+   "credit": "IRIS Earthquake Science on YouTube",
+   "start": 0,
+   "end": 121
+  }
+ ]
+}

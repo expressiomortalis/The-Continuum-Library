@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "HMS Challenger (1858).jpg",
+   "w": 9999,
+   "caption": "HMS Challenger, 1872",
+   "credit": "The Illustrated London News, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Track of H.M.S. Challenger Dec.r 1872 to May 1876 - UvA-BC OTM HB-KZL 62 04 07.jpg",
+   "w": 9999,
+   "caption": "The ship's route, on a map of sea water made from its measurements",
+   "credit": "Malby & Sons, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "FMIB 36374 Sir Wyville Thomson (cropped).jpeg",
+   "w": 9999,
+   "caption": "Charles Wyville Thomson",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3SzGGiti2go",
+   "title": "HMS Challenger Laboratory",
+   "credit": "National Maritime Museum Cornwall on YouTube",
+   "start": 0,
+   "end": 165
+  }
+ ]
+}

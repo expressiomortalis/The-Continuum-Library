@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Fourier2 - restoration1.jpg",
+   "w": 9999,
+   "caption": "Joseph Fourier",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SN5-DnOHQmE",
+   "title": "What Is the Greenhouse Effect?",
+   "credit": "NASA Space Place on YouTube",
+   "start": 0,
+   "end": 150
+  }
+ ]
+}

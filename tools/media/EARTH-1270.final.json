@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Mary Anning painting.jpg",
+   "w": 9999,
+   "caption": "Mary Anning with her dog Tray",
+   "credit": "Credited to 'Mr. Grey' in Crispin Tickell's book 'Mary Anning of Lyme, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "AnningIchthyosaurSkull.jpg",
+   "w": 9999,
+   "caption": "The skull that the Annings found, drawn in 1814",
+   "credit": "Everard Home, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Blue lias cliffs at Lyme Regis.jpg",
+   "w": 9999,
+   "caption": "The cliffs at Lyme Regis",
+   "credit": "MichaelMaggs, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BEbgTpdwRgI",
+   "title": "The true story of Mary Anning",
+   "credit": "BBC Ideas on YouTube",
+   "start": 0,
+   "end": 220
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Charles David Keeling 2001.jpg",
+   "w": 9999,
+   "caption": "Keeling receives a medal, 2001",
+   "credit": "National Science Foundation, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "NOAA Mauna Loa Observatory in Hawaii.png",
+   "w": 9999,
+   "caption": "The Mauna Loa station in Hawaii",
+   "credit": "Unidentified NOAA photographer, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0Z8g-smE2sk",
+   "title": "Keeling's Curve: The Story of CO2",
+   "credit": "American Museum of Natural History on YouTube",
+   "start": 0,
+   "end": 218
+  }
+ ]
+}

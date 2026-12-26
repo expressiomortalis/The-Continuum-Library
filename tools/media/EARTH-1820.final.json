@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Post-and-Grant-Avenue-Look.jpg",
+   "w": 9999,
+   "caption": "San Francisco after the earthquake and fire of 1906",
+   "credit": "Chadwick, H. D, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Aerial-SanAndreas-CarrizoPlain.jpg",
+   "w": 9999,
+   "caption": "The San Andreas Fault from the air",
+   "credit": "John Wiley User:Jw4nvc - Santa Barbara, California, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "HarryFieldingReid 1933.jpg",
+   "w": 9999,
+   "caption": "Harry Fielding Reid",
+   "credit": "Charles Will Wright, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wUwpHGNRGOY",
+   "title": "Elastic Rebound Demonstration",
+   "credit": "IRIS Earthquake Science on YouTube",
+   "start": 0,
+   "end": 69
+  }
+ ]
+}

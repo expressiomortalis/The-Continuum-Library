@@ -1,0 +1,37 @@
+{
+ "images": [
+  {
+   "commons": "MSH80 bulge on north side 04-27-80.jpg",
+   "w": 9999,
+   "caption": "The swelling on the north side, 27 April 1980",
+   "credit": "Peter Lipman, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "MSH80 eruption mount st helens 05-18-80-dramatic-edit.jpg",
+   "w": 9999,
+   "caption": "The eruption, 18 May 1980",
+   "credit": "Austin Post Description American photographer, glaciologist and mounta, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mount St. Helens, one day before the devastating eruption.jpg",
+   "w": 9999,
+   "caption": "The mountain one day before",
+   "credit": "Harry Glicken, USGS/CVO, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "MSH82 st helens plume from harrys ridge 05-19-82.jpg",
+   "w": 9999,
+   "caption": "The open side of the mountain, 1982",
+   "credit": "Lyn Topinka, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AYla6q3is6w",
+   "title": "Footage of the 1980 Mount St. Helens Eruption",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 228
+  }
+ ]
+}

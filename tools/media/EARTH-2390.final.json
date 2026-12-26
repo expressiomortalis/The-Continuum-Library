@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Wally Broecker, c. 2010.jpg",
+   "w": 9999,
+   "caption": "Wallace Broecker, about 2010",
+   "credit": "Bruce Gilbert, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Thermohaline Circulation 2.png",
+   "w": 9999,
+   "caption": "Broecker also described ocean currents that move like one long belt",
+   "credit": "Robert Simmon, NASA. Minor modifications by Robert A. Rohde also relea, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "T-hqUz4asJQ",
+   "title": "Wallace Broecker, 2008 Laureate",
+   "credit": "The Franklin Institute on YouTube",
+   "start": 0,
+   "end": 385
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jack Hills, Western Australia (Landsat 5 TM, 2009-07-14, detail).jpg",
+   "w": 9999,
+   "caption": "The Jack Hills in Australia, seen from space",
+   "credit": "Gretarsson, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Zirkon 372.jpg",
+   "w": 9999,
+   "caption": "A zircon grain under an electron microscope",
+   "credit": "Gunnar Ries, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "L76mti4OVC0",
+   "title": "How the Oldest Rocks on Earth Changed History",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 327
+  }
+ ]
+}

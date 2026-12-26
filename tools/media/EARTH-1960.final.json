@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Inge Lehman.jpg",
+   "w": 9999,
+   "caption": "Inge Lehmann, 1932",
+   "credit": "Even Neuhaus (6.2.1863-20.4.1946), Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Earth Inner Core.png",
+   "w": 9999,
+   "caption": "The inner core lies in the middle of the Earth",
+   "credit": "K12K12K12, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_ATY-OR6sI0",
+   "title": "How Inge Lehmann Discovered Earth's Inner Core in 1936",
+   "credit": "Earth Science on YouTube",
+   "start": 0,
+   "end": 297
+  }
+ ]
+}

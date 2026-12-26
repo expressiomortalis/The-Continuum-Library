@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Franklin-Folger Gulf Stream chart, London, 1769 version, LOC.jpg",
+   "w": 9999,
+   "caption": "The chart by Franklin and Folger, printed in London",
+   "credit": "Benjamin Franklin and Timothy Folger, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Gulfstream.jpg",
+   "w": 9999,
+   "caption": "Warm water, red, flows north and cools, blue",
+   "credit": "RedAndr, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3g0ZpYAzvh0",
+   "title": "Benjamin Franklin and the Gulf Stream",
+   "credit": "Murtugudde Climate Academy on YouTube",
+   "start": 0,
+   "end": 411
+  }
+ ]
+}

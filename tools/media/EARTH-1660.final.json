@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Krakatoa eruption lithograph.jpg",
+   "w": 9999,
+   "caption": "The eruption, printed in 1888",
+   "credit": "Lithograph: Parker & Coward, Britain, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "COLLECTIE TROPENMUSEUM Groot brok koraal uit zee dat bij Anjer op land is geworpen na de uitbarsting van de Krakatau in 1883. TMnr 60005541.jpg",
+   "w": 9999,
+   "caption": "A huge block of coral that the waves threw onto land",
+   "credit": "Collectie Wereldmuseum (v/h Tropenmuseum), part of the National Museum, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Houghton 71-1250 - Krakatoa, twilight and afterglow.jpg",
+   "w": 9999,
+   "caption": "Strange red evening skies seen in England afterwards",
+   "credit": "Krakatoa Committee of the Royal Society, G. J. Symons (editor), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MrEIT66oPqU",
+   "title": "Krakatoa: The Great Volcanic Eruption",
+   "credit": "Naked Science on YouTube",
+   "start": 0,
+   "end": 5135
+  }
+ ]
+}

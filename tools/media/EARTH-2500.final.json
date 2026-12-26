@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Yucatan chix crater.jpg",
+   "w": 9999,
+   "caption": "The edge of the crater, a faint line on this map from radar",
+   "credit": "NASA/JPL-Caltech, modified b, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chicxulub Free-Air Gravity anomaly.png",
+   "w": 9999,
+   "caption": "The hidden crater shown by tiny differences in gravity",
+   "credit": "J. Klokočník, J. Kostelecký, I. Pešek, P. Novák, C. A. Wagner, and J., Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Cenote 2.jpg",
+   "w": 9999,
+   "caption": "A water-filled sinkhole: many lie along the crater's edge",
+   "credit": "Son of Groucho, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TJY5vWXZHgI",
+   "title": "How We Figured Out an Asteroid Killed the Dinosaurs",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 760
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "GlomarChallengerBW.JPG",
+   "w": 9999,
+   "caption": "The drilling ship Glomar Challenger",
+   "credit": "US Government, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bohrkrone Glomar Challenger Basel 27102013.jpg",
+   "w": 9999,
+   "caption": "A drill bit from the Glomar Challenger",
+   "credit": "Vassil, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MqsoOiGbFJ8",
+   "title": "That Very Special Ship (SS Glomar Challenger)",
+   "credit": "Ship History on YouTube",
+   "start": 0,
+   "end": 1607
+  }
+ ]
+}

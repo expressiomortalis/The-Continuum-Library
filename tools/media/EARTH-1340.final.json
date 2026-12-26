@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Mount Tambora Volcano, Sumbawa Island, Indonesia.jpg",
+   "w": 9999,
+   "caption": "The crater of Tambora, seen from space",
+   "credit": "This image was taken by the NASA Expedition 20 crew., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1816 summer.png",
+   "w": 9999,
+   "caption": "How much colder than normal the summer of 1816 was in Europe",
+   "credit": "Giorgiogp2, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Chichester Canal (1828).jpg",
+   "w": 9999,
+   "caption": "Chichester Canal by Turner: ash in the air may have made such yellow skies",
+   "credit": "J. M. W. Turner, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lkv1pDmN7JY",
+   "title": "Why the Year 1816 Was the Year Without Summer",
+   "credit": "Weird History on YouTube",
+   "start": 0,
+   "end": 694
+  }
+ ]
+}

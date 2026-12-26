@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gaspard-Gustave de Coriolis.jpg",
+   "w": 9999,
+   "caption": "Gaspard-Gustave de Coriolis",
+   "credit": "gravure de Zéphyrin Belliard d'après le tableau de Roller, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Northern vs Southern hemisphere tropical cyclones.jpg",
+   "w": 9999,
+   "caption": "Storms turn in opposite directions north and south of the equator",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mPsLanVS1Q8",
+   "title": "Coriolis Effect",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 178
+  }
+ ]
+}

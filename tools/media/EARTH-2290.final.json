@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Crafoord Prize EM1B0732 (42329290061).jpg",
+   "w": 9999,
+   "caption": "Syukuro Manabe, 2018",
+   "credit": "Bengt Nyman from Vaxholm, Sweden, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Global Climate Model.png",
+   "w": 9999,
+   "caption": "How a climate model divides the world",
+   "credit": "NOAA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Z44rGqrnXYA",
+   "title": "Syukuro Manabe: 2015 Benjamin Franklin Medal",
+   "credit": "The Franklin Institute on YouTube",
+   "start": 0,
+   "end": 315
+  }
+ ]
+}

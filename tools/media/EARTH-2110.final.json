@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Canyon-diablo-meteorite.jpg",
+   "w": 9999,
+   "caption": "A piece of the Canyon Diablo meteorite, which Patterson used",
+   "credit": "Geoffrey Notkin, Aerolite Meteorites of Tucson Original uploader was G, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Holsinger Meteorite.jpg",
+   "w": 9999,
+   "caption": "The largest piece found of the same meteorite",
+   "credit": "Marcin Wichary, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LXEFQH5UXHQ",
+   "title": "How Do We Know How Old the Earth Is?",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 879
+  }
+ ]
+}

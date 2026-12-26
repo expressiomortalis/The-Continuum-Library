@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Fujita in 1977.png",
+   "w": 9999,
+   "caption": "Ted Fujita, 1977",
+   "credit": "Jon Anderson, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "F2 tornado damage example.jpg",
+   "w": 9999,
+   "caption": "Damage of strength F2",
+   "credit": "NWS Memphis, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "F5 tornado damage example.jpg",
+   "w": 9999,
+   "caption": "Damage of strength F5",
+   "credit": "Chuck Doswell, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "R9AMc51X3A4",
+   "title": "What is the Enhanced Fujita Scale?",
+   "credit": "Met Office on YouTube",
+   "start": 0,
+   "end": 136
+  }
+ ]
+}

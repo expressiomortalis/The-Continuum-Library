@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Larsen B Collapse.jpg",
+   "w": 9999,
+   "caption": "The ice shelf breaks up, 2002",
+   "credit": "Robert A. Rohde, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "H2a3Oemo1e4",
+   "title": "Antarctica's Larsen B Ice Shelf: The Final Act",
+   "credit": "NASA Jet Propulsion Laboratory on YouTube",
+   "start": 0,
+   "end": 60
+  }
+ ]
+}

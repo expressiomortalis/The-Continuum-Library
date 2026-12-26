@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "IPCC adoption of the Summary for Policymakers of the Special Report on Global Warming of 1.5°C.jpg",
+   "w": 9999,
+   "caption": "The panel accepts a report, 2018",
+   "credit": "Sean Wu, International Institute for Sustainable Development, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "The Minister of Environment & Forests, Shri A. Raja inaugurating the 22nd Plenary Session of Intergovernmental Panel on Climate Change (IPCC) on November 9, 2004.jpg",
+   "w": 9999,
+   "caption": "A meeting of the panel in New Delhi, 2004",
+   "credit": "Government of India, Wikimedia Commons, GODL-India"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HC_PI1rNVQ0",
+   "title": "Why do we trust the IPCC?",
+   "credit": "Global Change Institute on YouTube",
+   "start": 0,
+   "end": 347
+  }
+ ]
+}

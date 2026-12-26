@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Friedrich Mohs.jpg",
+   "w": 9999,
+   "caption": "Friedrich Mohs, 1832",
+   "credit": "Josef Kriehuber, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mohssche-haerteskala hg.jpg",
+   "w": 9999,
+   "caption": "A box with the minerals of the scale",
+   "credit": "Hannes Grobe, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xZUgWzRpA-4",
+   "title": "The Mohs Scale of Hardness Explained",
+   "credit": "MooMooMath and Science on YouTube",
+   "start": 0,
+   "end": 141
+  }
+ ]
+}

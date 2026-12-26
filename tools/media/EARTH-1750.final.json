@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bertram Boltwood in the lab 1917 at Yale 1917.jpg",
+   "w": 9999,
+   "caption": "Bertram Boltwood in his laboratory, 1917",
+   "credit": "unknown, picture taken 1917, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pitchblende schlema-alberoda.JPG",
+   "w": 9999,
+   "caption": "Pitchblende, a rock with much uranium",
+   "credit": "Geomartin, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GwgxCQL2FLc",
+   "title": "Methods of Dating the Earth Part 2: Absolute Dating",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 579
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Pinatubo Ausbruch 1991.jpg",
+   "w": 9999,
+   "caption": "The eruption on 12 June 1991",
+   "credit": "Richard P. Hoblitt, USGS, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pinatubo 1991 (before).jpg",
+   "w": 9999,
+   "caption": "Pinatubo before the eruption",
+   "credit": "Chris Newhall, United States Geological Survey, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mt Pinatubo trekking - panoramio (5).jpg",
+   "w": 9999,
+   "caption": "A lake fills the crater today",
+   "credit": "Sindre Helvik, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2t5hB7t0iyA",
+   "title": "How Volcanic Eruptions Can Cool Earth?",
+   "credit": "India Science on YouTube",
+   "start": 0,
+   "end": 325
+  }
+ ]
+}

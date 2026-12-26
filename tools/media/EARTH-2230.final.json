@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Robert S Dietz 1961.jpg",
+   "w": 9999,
+   "caption": "Robert Dietz, 1961",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "MIT 12.007 Geobiology, Spring 2007 - Atlantic Seafloor Spreading.jpg",
+   "w": 9999,
+   "caption": "The Atlantic 80 million years ago, left, and today",
+   "credit": "mitopencourseware, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Earth seafloor crust age 1996 - 2.png",
+   "w": 9999,
+   "caption": "Age of the sea floor: red is youngest, along the ridges",
+   "credit": "NOAA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qZxAwgWd-go",
+   "title": "Hess & The Discovery Of Seafloor Spreading",
+   "credit": "Earth Science Classroom on YouTube",
+   "start": 0,
+   "end": 639
+  }
+ ]
+}

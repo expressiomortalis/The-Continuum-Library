@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Bathyscaphe Trieste.jpg",
+   "w": 9999,
+   "caption": "The Trieste, the vessel that went down",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bathyscaphe Trieste Piccard-Walsh.jpg",
+   "w": 9999,
+   "caption": "Walsh and Piccard inside the Trieste",
+   "credit": "Archival Photography by Steve Nicklas, NOS, NGS, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bathyscaphe Trieste with USS Lewis (DE-535) over the Marianas Trench, 23 January 1960 (NH 96797).jpg",
+   "w": 9999,
+   "caption": "Just before the dive, 23 January 1960",
+   "credit": "US Navy, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JX3UiFnOCK0",
+   "title": "What Really Happened at 10,916 Meters Deep?",
+   "credit": "Depth History on YouTube",
+   "start": 0,
+   "end": 489
+  }
+ ]
+}

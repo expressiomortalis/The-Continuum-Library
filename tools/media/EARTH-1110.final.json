@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edmond Halley's map of the trade winds, 1686.jpg",
+   "w": 9999,
+   "caption": "Halley's map of the winds, 1686",
+   "credit": "Edmond Halley, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Edmund Halley.jpg",
+   "w": 9999,
+   "caption": "Edmond Halley, about 1690",
+   "credit": "Thomas Murray, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HDsUMqYuUm8",
+   "title": "All about Global Winds",
+   "credit": "MooMooMath and Science on YouTube",
+   "start": 0,
+   "end": 283
+  }
+ ]
+}

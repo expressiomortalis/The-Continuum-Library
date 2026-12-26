@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Camp Century trench construction.png",
+   "w": 9999,
+   "caption": "Building the tunnels of Camp Century",
+   "credit": "U.S. Army Corps of Engineers, Cold Regions Research and Engineering La, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Icecore 4.jpg",
+   "w": 9999,
+   "caption": "A piece of an ice core",
+   "credit": "Photo by Lonnie Thompson, Byrd Polar Research Center, Ohio State Unive, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "CRREL engineers capture an ice core in Greenland - USACE-p15141coll5-654.jpeg",
+   "w": 9999,
+   "caption": "US Army engineers with an ice core in Greenland",
+   "credit": "US Army Corps of Engineers, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0xIwzhE_pho",
+   "title": "The Nuclear City Lost Under Ice: Camp Century",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 322
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Gilbert Walker.jpg",
+   "w": 9999,
+   "caption": "Gilbert Walker, who found the seesaw of air pressure",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jacob bjerknes headshot.jpg",
+   "w": 9999,
+   "caption": "Jacob Bjerknes, 1968",
+   "credit": "Hedvig Bjerknes, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "NOAA Nino.jpg",
+   "w": 9999,
+   "caption": "What El Niño does to weather around the world",
+   "credit": "Content published by Rebecca Lindsey and reviewed by Tom Di Liberto. I, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "d6s0T0m3F8s",
+   "title": "El Niño 101",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 171
+  }
+ ]
+}
