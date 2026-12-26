@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Paul Anastas CHF-Innovation-Day-2014-287 crop.jpg",
+   "w": 9999,
+   "caption": "Paul Anastas in 2014",
+   "credit": "Science History Institute, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "John Warner CHF-Innovation-Day-2014-302.jpg",
+   "w": 9999,
+   "caption": "John Warner in 2014",
+   "credit": "Science History Institute, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tZ274PB7tI8",
+   "title": "Green Chemistry Principles: Catalysis",
+   "credit": "FuseSchool on YouTube",
+   "start": 0,
+   "end": 142
+  },
+  {
+   "id": "oTjdt4LR3vM",
+   "title": "Green Chemistry: Paul Anastas",
+   "credit": "Volvo Environment Prize on YouTube",
+   "start": 0,
+   "end": 633
+  }
+ ]
+}

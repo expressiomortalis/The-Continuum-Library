@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Dissolution of gold in aqua regia (I).JPG",
+   "w": 9999,
+   "caption": "Gold starts to dissolve in aqua regia",
+   "credit": "Daniel Grohmann, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Dissolution of gold in aqua regia (III).JPG",
+   "w": 9999,
+   "caption": "The gold has dissolved",
+   "credit": "Daniel Grohmann, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iwnKU89CCdI",
+   "title": "Aqua Regia dissolves Gold",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 316
+  },
+  {
+   "id": "100Bk580mPY",
+   "title": "Sulfuric Acid",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 462
+  }
+ ]
+}

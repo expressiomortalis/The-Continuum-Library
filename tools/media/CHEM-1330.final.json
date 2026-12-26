@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "David - Portrait of Monsieur Lavoisier and His Wife.jpg",
+   "w": 9999,
+   "caption": "Antoine and Marie-Anne Lavoisier, painted in 1788",
+   "credit": "Jacques-Louis David, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lavoisier humanexp.jpg",
+   "w": 9999,
+   "caption": "An experiment on breathing, drawn by Marie-Anne Lavoisier, who sits at the right",
+   "credit": "Marie-Anne Paulze Lavoisier, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2S6e11NBwiw",
+   "title": "The law of conservation of mass",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 277
+  }
+ ]
+}

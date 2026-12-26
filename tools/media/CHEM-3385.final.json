@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nobel Prize 2010-Press Conference KVA-DSC 7383.jpg",
+   "w": 9999,
+   "caption": "Akira Suzuki in 2010",
+   "credit": "Holger Motzkau, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "OLED transparent.jpg",
+   "w": 9999,
+   "caption": "A see-through OLED light",
+   "credit": "Thibault GUILLAUMONT, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oeacV4KYw1A",
+   "title": "Introduction to C-C Cross-Coupling: The Suzuki-Miyaura Reaction",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 580
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Eduardbuchner.jpg",
+   "w": 9999,
+   "caption": "Eduard Buchner",
+   "credit": "Nobel Foundation, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "S cerevisiae under DIC microscopy.jpg",
+   "w": 9999,
+   "caption": "Yeast cells under a microscope",
+   "credit": "Masur, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-ntbeRiQ0cg",
+   "title": "How We Figured Out Fermentation",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 593
+  }
+ ]
+}

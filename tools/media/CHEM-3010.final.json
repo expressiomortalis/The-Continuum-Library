@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Willard Libby in Lab.jpg",
+   "w": 9999,
+   "caption": "Willard Libby in his laboratory",
+   "credit": "Unknown author, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "1 MV accelerator mass spectrometer.jpg",
+   "w": 9999,
+   "caption": "A modern machine that counts carbon-14 atoms",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "phZeE7Att_s",
+   "title": "How Does Radiocarbon Dating Work?",
+   "credit": "Scientific American on YouTube",
+   "start": 0,
+   "end": 131
+  },
+  {
+   "id": "xQka8ohWLFo",
+   "title": "The Radiocarbon Dating Process: the Journey of a Sample",
+   "credit": "University of Oxford on YouTube",
+   "start": 0,
+   "end": 86
+  }
+ ]
+}

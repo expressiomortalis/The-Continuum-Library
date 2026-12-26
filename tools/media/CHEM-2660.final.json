@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Otto Diels Gedenktafel.jpg",
+   "w": 9999,
+   "caption": "A plaque for Otto Diels",
+   "credit": "Mario-WL, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1J3ZAHf4tio",
+   "title": "Nobel Prize Winner: Diels Of Kiel University And Alder Of Cologne University (1950)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 44
+  },
+  {
+   "id": "9Ng6Zv9oLzk",
+   "title": "Diels-Alder reaction",
+   "credit": "Khan Academy Organic Chemistry on YouTube",
+   "start": 0,
+   "end": 482
+  }
+ ]
+}

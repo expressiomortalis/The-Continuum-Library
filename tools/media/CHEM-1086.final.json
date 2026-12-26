@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "ALCHEMIA. ANDREAE LIBAVII.png",
+   "w": 9999,
+   "caption": "Title page of Alchemia, 1597",
+   "credit": "Andreas Libavius, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Andreas Libavius.jpg",
+   "w": 9999,
+   "caption": "Andreas Libavius",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "maQ_Gd7TapI",
+   "title": "How Alchemy Led to Modern-Day Chemistry & Medicine",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 694
+  }
+ ]
+}

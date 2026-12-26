@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Paul Karrer.jpg",
+   "w": 9999,
+   "caption": "Paul Karrer",
+   "credit": "Nobel Foundation, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "CarrotDiversityLg.jpg",
+   "w": 9999,
+   "caption": "Carrots hold carotene, which the body turns into vitamin A",
+   "credit": "User Larsinio on en.wikipedia, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NnmgM_Lz3o0",
+   "title": "Vitamin Names: Explained",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 288
+  }
+ ]
+}

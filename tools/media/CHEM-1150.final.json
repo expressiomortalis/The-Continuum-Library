@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Joseph Wright of Derby The Alchemist.jpg",
+   "w": 9999,
+   "caption": "The Alchemist Discovering Phosphorus, painted by Joseph Wright in 1771",
+   "credit": "Joseph Wright of Derby, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Weißer Phosphor.JPG",
+   "w": 9999,
+   "caption": "White phosphorus, which can catch fire by itself in air",
+   "credit": "BXXXD, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LSYLUat03A4",
+   "title": "Phosphorus",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 229
+  },
+  {
+   "id": "ZTb640Rbq74",
+   "title": "Urine = Philosopher's Stone? The Story of Science",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 113
+  }
+ ]
+}

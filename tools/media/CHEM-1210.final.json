@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Joseph Black b1728.jpg",
+   "w": 9999,
+   "caption": "Joseph Black",
+   "credit": "Rogers, J, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Dry Ice Pellets Subliming.jpg",
+   "w": 9999,
+   "caption": "Dry ice is frozen carbon dioxide",
+   "credit": "Richard Wheeler ( Zephyris ) at en.wikipedia, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "trhXiCxvzu4",
+   "title": "Carbon Dioxide (Part I)",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 441
+  },
+  {
+   "id": "2cWa5ENWxAg",
+   "title": "How to make Carbon Dioxide (The Old-Fashioned Way)",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 450
+  }
+ ]
+}

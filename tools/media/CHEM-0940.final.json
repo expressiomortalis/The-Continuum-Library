@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Egyptian blue.jpg",
+   "w": 9999,
+   "caption": "Egyptian blue powder",
+   "credit": "FK1954, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Egyptian blue Altes Museum.JPG",
+   "w": 9999,
+   "caption": "An ancient container made of Egyptian blue",
+   "credit": "Bairuilong, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yX_VaS0CQFQ",
+   "title": "Egyptian Painting: Making Egyptian Blue",
+   "credit": "The Fitzwilliam Museum on YouTube",
+   "start": 0,
+   "end": 177
+  },
+  {
+   "id": "K2Bwmdl61Sw",
+   "title": "Egyptian Blue: How an Ancient Pigment Could Save Lives",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 227
+  }
+ ]
+}

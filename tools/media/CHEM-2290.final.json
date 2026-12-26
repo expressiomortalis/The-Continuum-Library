@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hermann Emil Fischer. Photograph by Atelier Victoria, 1895. Wellcome V0027668 (cropped).jpg",
+   "w": 9999,
+   "caption": "Emil Fischer in 1895",
+   "credit": "Atelier Victoria, Wellcome Collection, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Glucosidase enzyme.png",
+   "w": 9999,
+   "caption": "An enzyme holds a sugar, maltose, and splits it into two glucose molecules",
+   "credit": "Thomas Shafee, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dRV1IFKVV78",
+   "title": "Lock and Key Theory of Enzymes Explained",
+   "credit": "KayScience on YouTube",
+   "start": 0,
+   "end": 162
+  }
+ ]
+}

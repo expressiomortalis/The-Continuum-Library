@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sceptical chymist 1661 Boyle Title page AQ18 (3).jpg",
+   "w": 9999,
+   "caption": "Title page of The Sceptical Chymist, 1661",
+   "credit": "Science History Institute, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Robert Boyle by Johann Kerseboom.jpg",
+   "w": 9999,
+   "caption": "Robert Boyle, about 1689",
+   "credit": "Johann Kerseboom, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QiiyvzZBKT8",
+   "title": "The Creation of Chemistry: The Fundamental Laws",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 659
+  }
+ ]
+}

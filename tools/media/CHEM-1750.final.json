@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Tartaric-acid-3D-balls.png",
+   "w": 9999,
+   "caption": "Model of a tartaric acid molecule",
+   "credit": "Benjah-bmm27 and Jynto, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Louis Pasteur, foto av Paul Nadar, Crisco edit.jpg",
+   "w": 9999,
+   "caption": "Louis Pasteur, 1895",
+   "credit": "Paul Nadar, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "71GjsRnsoL8",
+   "title": "What is chirality and how did it get in my molecules?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 305
+  },
+  {
+   "id": "0h960rrdvPI",
+   "title": "Tartaric Acid (12 Days of Christmas)",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 237
+  }
+ ]
+}

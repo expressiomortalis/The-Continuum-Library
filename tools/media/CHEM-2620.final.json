@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hermann Staudinger.jpg",
+   "w": 9999,
+   "caption": "Hermann Staudinger",
+   "credit": "Nobel Foundation, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "XBio illustration – Polymer.png",
+   "w": 9999,
+   "caption": "Small units join to make a long chain",
+   "credit": "explorebiology, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rHxxLYzJ8Sw",
+   "title": "Polymers",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 615
+  }
+ ]
+}

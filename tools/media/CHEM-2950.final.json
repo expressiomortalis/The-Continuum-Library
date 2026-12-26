@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Robert Burns Woodward in 1965.jpg",
+   "w": 9999,
+   "caption": "Robert Burns Woodward in 1965",
+   "credit": "Peter Geymayer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cinchona calisaya - Köhler–s Medizinal-Pflanzen-179.jpg",
+   "w": 9999,
+   "caption": "Cinchona, the tree whose bark holds quinine",
+   "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tonic water uv.jpg",
+   "w": 9999,
+   "caption": "Tonic water holds quinine, which glows under ultraviolet light",
+   "credit": "Splarka from en:wp, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YewUnM0hXs4",
+   "title": "R. B. Woodward, chemistry legend",
+   "credit": "Chemical & Engineering News on YouTube",
+   "start": 0,
+   "end": 357
+  }
+ ]
+}

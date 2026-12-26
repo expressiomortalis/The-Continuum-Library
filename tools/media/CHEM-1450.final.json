@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dalton's symbols of the elements. 1806 Wellcome M0004592.jpg",
+   "w": 9999,
+   "caption": "Dalton's signs for atoms, about 1806",
+   "credit": "Wellcome Collection, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "John Dalton by Thomas Phillips, 1835.jpg",
+   "w": 9999,
+   "caption": "John Dalton, 1835",
+   "credit": "Thomas Phillips, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "thnDxFdkzZs",
+   "title": "The History of Atomic Chemistry",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 582
+  }
+ ]
+}

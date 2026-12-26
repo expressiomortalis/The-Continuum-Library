@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Mario Molina 1c389 8387.jpg",
+   "w": 9999,
+   "caption": "Mario Molina in 2011",
+   "credit": "science.in2pic.com, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "CFCs & Ozone.jpg",
+   "w": 9999,
+   "caption": "How a chlorine atom from a CFC breaks ozone again and again",
+   "credit": "Nicole Leihe, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5wVJeq4mLL0",
+   "title": "Whatever happened to the hole in the ozone layer?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 313
+  },
+  {
+   "id": "bwUb_IZ7h3Y",
+   "title": "A Story of Ozone: The Earth's Natural Sunscreen",
+   "credit": "NASA Goddard on YouTube",
+   "start": 0,
+   "end": 920
+  }
+ ]
+}

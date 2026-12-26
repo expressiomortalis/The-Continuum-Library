@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Yuri Oganessian (cropped).jpg",
+   "w": 9999,
+   "caption": "Yuri Oganessian in 2016",
+   "credit": "VPRO, Wikimedia Commons, CC BY-SA 3.0 nl"
+  },
+  {
+   "commons": "Yuri Oganessian 2017 stamp of Armenia.jpg",
+   "w": 9999,
+   "caption": "Oganessian and his element on an Armenian stamp, 2017",
+   "credit": "Armenia Post, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VMv44bIBdQI",
+   "title": "Oganesson",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 493
+  }
+ ]
+}

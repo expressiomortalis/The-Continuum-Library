@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alfred Werner ETH-Bib Portr 09965.jpg",
+   "w": 9999,
+   "caption": "Alfred Werner, about 1915",
+   "credit": "ETH Zürich, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Cis-dichlorotetraamminecobalt(III).png",
+   "w": 9999,
+   "caption": "A cobalt complex: six neighbours around one metal atom",
+   "credit": "Benjah-bmm27, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Zm-J06Cq2IY",
+   "title": "Alfred Werner: Nobel Prize in Chemistry 1913",
+   "credit": "Universität Zürich on YouTube",
+   "start": 0,
+   "end": 263
+  }
+ ]
+}

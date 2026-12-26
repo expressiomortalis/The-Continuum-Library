@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Deuterium discharge tube.jpg",
+   "w": 9999,
+   "caption": "Heavy hydrogen glows in a glass tube",
+   "credit": "Alchemist-hp, Wikimedia Commons, FAL"
+  },
+  {
+   "commons": "Harold Urey, 1934.jpg",
+   "w": 9999,
+   "caption": "Harold Urey in 1934",
+   "credit": "US Department of Energy, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hUVzb0fzHsk",
+   "title": "Heavy Water",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 506
+  }
+ ]
+}

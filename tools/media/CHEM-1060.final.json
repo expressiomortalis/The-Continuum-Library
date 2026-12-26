@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Chinese Gunpowder Formula.JPG",
+   "w": 9999,
+   "caption": "A gunpowder recipe in a Chinese book first written in 1044",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Black Powder-1.JPG",
+   "w": 9999,
+   "caption": "Black powder, as used in muzzle-loading guns",
+   "credit": "Lord Mountbatten, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mqHVRgCkCDE",
+   "title": "The deadly irony of gunpowder",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 205
+  },
+  {
+   "id": "j6hO1MCWKAg",
+   "title": "Contains Loud Bangs",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 356
+  }
+ ]
+}

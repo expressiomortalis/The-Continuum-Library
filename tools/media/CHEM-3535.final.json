@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ahmed Zewail 1986.png",
+   "w": 9999,
+   "caption": "Ahmed Zewail in 1986",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "ODIN Ti-Sapphire laser in operation.jpg",
+   "w": 9999,
+   "caption": "A laser that makes very short flashes",
+   "credit": "FDominec, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oWq35BQSwzQ",
+   "title": "The Nobel Prize for Chemistry awarded to an Egyptian-American",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 156
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jacobus van 't Hoff by Perscheid 1904.jpg",
+   "w": 9999,
+   "caption": "Jacobus van 't Hoff in 1904",
+   "credit": "Nicola Perscheid, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "L- and d- alanine scheme and 3d representation.png",
+   "w": 9999,
+   "caption": "The two mirror forms of one molecule",
+   "credit": "Synpath, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tk-SNvCPLCE",
+   "title": "Introduction to chirality",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 406
+  }
+ ]
+}

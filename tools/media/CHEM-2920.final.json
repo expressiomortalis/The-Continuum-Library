@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Plutonium ring.jpg",
+   "w": 9999,
+   "caption": "A ring of plutonium metal",
+   "credit": "Los Alamos National Laboratory, Wikimedia Commons, free use with credit"
+  },
+  {
+   "commons": "Glenn Seaborg - 1964.jpg",
+   "w": 9999,
+   "caption": "Glenn Seaborg in 1964",
+   "credit": "Atomic Energy Commission., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3iJAet5p450",
+   "title": "Glenn Seaborg: Shaking Up the Periodic Table",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 306
+  },
+  {
+   "id": "XLufmakbiU0",
+   "title": "Plutonium",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 239
+  }
+ ]
+}

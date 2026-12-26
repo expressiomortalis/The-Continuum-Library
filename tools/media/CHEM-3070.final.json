@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ferrocene-from-xtal-3D-balls.png",
+   "w": 9999,
+   "caption": "An iron atom between two rings of carbon",
+   "credit": "Benjah-bmm27, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Photo of Ferrocene (powdered).JPG",
+   "w": 9999,
+   "caption": "Ferrocene is an orange powder",
+   "credit": "TMaster, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "H6_E6C_e_fg",
+   "title": "Ferrocene",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 459
+  }
+ ]
+}

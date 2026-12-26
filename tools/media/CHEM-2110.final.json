@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Josiah Willard Gibbs -from MMS-.jpg",
+   "w": 9999,
+   "caption": "Josiah Willard Gibbs",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Maxwell's thermodynamic surface, commentary book figures 1,2.jpg",
+   "w": 9999,
+   "caption": "A plaster model that Maxwell made from the ideas of Gibbs",
+   "credit": "Internet Archive Book Images, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_ikwCBn8wLE",
+   "title": "Introduction to Gibbs free energy",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 339
+  }
+ ]
+}

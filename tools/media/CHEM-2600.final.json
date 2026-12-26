@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Irving Langmuir.jpg",
+   "w": 9999,
+   "caption": "Irving Langmuir",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Katharine Burr Blodgett (1898-1979), demonstrating equipment in lab.jpg",
+   "w": 9999,
+   "caption": "Katharine Blodgett, who worked with Langmuir, makes thin films in 1938",
+   "credit": "Smithsonian Institution, Wikimedia Commons, no known restrictions"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yn4fuWM007c",
+   "title": "Surface Chemistry: Thin Film Experiments with Dr Irving Langmuir",
+   "credit": "Ri Archives on YouTube",
+   "start": 0,
+   "end": 1793
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "William Ramsay.jpg",
+   "w": 9999,
+   "caption": "William Ramsay",
+   "credit": "Elliott & Fry ( fl. 1880), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "NeTube.jpg",
+   "w": 9999,
+   "caption": "Neon glows when electricity passes through it",
+   "credit": "Pslawinski, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Lord Rayleigh Vanity Fair 21 December 1899.jpg",
+   "w": 9999,
+   "caption": "Lord Rayleigh, drawn for a magazine in 1899",
+   "credit": "F. T. Dalton, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "N0Gw6-xMLlo",
+   "title": "Argon",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 487
+  }
+ ]
+}

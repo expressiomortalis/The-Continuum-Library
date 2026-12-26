@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Wilhelm Ostwald by Nicola Perscheid.jpg",
+   "w": 9999,
+   "caption": "Wilhelm Ostwald, about 1913",
+   "credit": "Nicola Perscheid, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Van 't Hoff und Ostwald 01.jpg",
+   "w": 9999,
+   "caption": "Jacobus van 't Hoff (left) and Wilhelm Ostwald",
+   "credit": "F. Bruckmann, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "D0ZyjpAin_Y",
+   "title": "Activation energy: Kickstarting chemical reactions",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 203
+  }
+ ]
+}

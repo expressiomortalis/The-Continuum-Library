@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Multi-walled Carbon Nanotube.png",
+   "w": 9999,
+   "caption": "Tubes inside tubes of carbon",
+   "credit": "Eric Wieser, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "名城2010Fとともに.jpg",
+   "w": 9999,
+   "caption": "Sumio Iijima with an electron microscope",
+   "credit": "齋藤千絵, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pVpsoDDUCXw",
+   "title": "Spinning a Thread from a Carbon Nanotube Forest",
+   "credit": "BytesizeScience on YouTube",
+   "start": 0,
+   "end": 167
+  },
+  {
+   "id": "CzW2Xqw7k6A",
+   "title": "Carbon nanotubes built this bizarre ultrablack material",
+   "credit": "Verge Science on YouTube",
+   "start": 0,
+   "end": 401
+  }
+ ]
+}

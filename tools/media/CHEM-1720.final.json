@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Justus von Liebigs Labor, 1840.jpg",
+   "w": 9999,
+   "caption": "Liebig's laboratory in Giessen, about 1840",
+   "credit": "Wilhelm Trautschold, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Compound fertiliser.jpg",
+   "w": 9999,
+   "caption": "Mineral fertiliser",
+   "credit": "Wee Hong, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jJSUN-r3ZXo",
+   "title": "What Are Fertilisers?",
+   "credit": "FuseSchool on YouTube",
+   "start": 0,
+   "end": 97
+  }
+ ]
+}

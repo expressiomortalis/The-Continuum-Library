@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Stephanie Kwolek 1986.TIF",
+   "w": 9999,
+   "caption": "Stephanie Kwolek in 1986",
+   "credit": "Science History Institute, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Aramid fiber2.jpg",
+   "w": 9999,
+   "caption": "Golden aramid fibre, the material of Kevlar",
+   "credit": "Cjp24, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3TfsvaMsk8w",
+   "title": "The life and achievements of chemist Stephanie Kwolek, inventor of Kevlar",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 347
+  }
+ ]
+}

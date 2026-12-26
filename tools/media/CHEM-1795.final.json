@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bunsen burner flame types.jpg",
+   "w": 9999,
+   "caption": "More air makes the flame hotter and less bright, from left to right",
+   "credit": "Arthur Jan Fijałkowski, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Robert Wilhelm Bunsen (HeidICON 53016) (cropped).jpg",
+   "w": 9999,
+   "caption": "Robert Bunsen",
+   "credit": "Heidelberg University Library, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZmtbMKJLUJo",
+   "title": "Bunsen Burner",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 377
+  }
+ ]
+}

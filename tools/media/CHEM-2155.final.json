@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Recherches sur l’isolement du fluor, Fig. 5.PNG",
+   "w": 9999,
+   "caption": "The equipment that Moissan used, drawn in 1887",
+   "credit": "Henri Moissan et E. Peuchot, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Fluoro liquido a -196°C 1.jpg",
+   "w": 9999,
+   "caption": "Liquid fluorine at a very low temperature",
+   "credit": "Fulvio314, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "3192M-fluorite1.jpg",
+   "w": 9999,
+   "caption": "Fluorite, the mineral that gave fluorine its name",
+   "credit": "CarlesMillan, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vtWp45Eewtw",
+   "title": "Fluorine",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 402
+  }
+ ]
+}

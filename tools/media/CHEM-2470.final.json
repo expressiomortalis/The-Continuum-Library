@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ammoniak-Reaktor 1913 Oppau (retuschiert).jpg",
+   "w": 9999,
+   "caption": "An early ammonia reactor from Oppau in Germany",
+   "credit": "BASF, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Portret van Professor Fritz Haber, een chemicus uit Duitsland (foto 1918- 1934), SFA002023057.jpg",
+   "w": 9999,
+   "caption": "Fritz Haber",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "o1_D4FscMnU",
+   "title": "The chemical reaction that feeds the world",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 319
+  }
+ ]
+}

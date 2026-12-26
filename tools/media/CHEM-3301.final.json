@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nobel Laureates in Chemistry 2005 on stage (restored).jpg",
+   "w": 9999,
+   "caption": "Chauvin, Grubbs and Schrock received the Nobel Prize in 2005",
+   "credit": "Barney Grubbs, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Metathesis mechanism jypx3.png",
+   "w": 9999,
+   "caption": "The reaction runs in a circle, with a metal atom (M) in every step",
+   "credit": "Jypx3, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "c9tAuBLA2mI",
+   "title": "Organometallic Reactions: Metathesis Reactions",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 470
+  }
+ ]
+}

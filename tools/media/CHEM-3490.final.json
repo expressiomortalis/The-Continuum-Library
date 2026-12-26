@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "C60a.png",
+   "w": 9999,
+   "caption": "Model of C60, with the shape of a football",
+   "credit": "Mstroeck, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Harry Kroto 1c389 8471.jpg",
+   "w": 9999,
+   "caption": "Harold Kroto in 2011",
+   "credit": "science.in2pic.com, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ljF5QhD5hnI",
+   "title": "Buckyballs (C60)",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 570
+  },
+  {
+   "id": "4z8Q0aUKuUU",
+   "title": "Buckyball: Tiny Carbon Soccer Balls",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 287
+  }
+ ]
+}

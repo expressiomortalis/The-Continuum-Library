@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lavoisier-7.jpg",
+   "w": 9999,
+   "caption": "Title page of Lavoisier's textbook, 1789",
+   "credit": "Lavoisier, Antoine-Laurent de, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lavoisier-10.jpg",
+   "w": 9999,
+   "caption": "Its table of contents",
+   "credit": "Lavoisier, Antoine-Laurent de, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0RRVV4Diomg",
+   "title": "The Periodic Table",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 682
+  }
+ ]
+}

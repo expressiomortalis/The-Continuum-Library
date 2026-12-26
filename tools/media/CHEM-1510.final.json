@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Amadeo Avogadro.png",
+   "w": 9999,
+   "caption": "Amedeo Avogadro",
+   "credit": "Anton, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TEl4jeETVmg",
+   "title": "How big is a mole? (Not the animal, the other one.)",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 273
+  },
+  {
+   "id": "2dzS_LXvYA0",
+   "title": "Avogadro's Number (Mole)",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 597
+  }
+ ]
+}

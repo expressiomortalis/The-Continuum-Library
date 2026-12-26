@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jean-Marie Lehn par Claude Truong-Ngoc octobre 2018.jpg",
+   "w": 9999,
+   "caption": "Jean-Marie Lehn in 2018",
+   "credit": "Claude Truong-Ngoc, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Cryptate of potassium cation.jpg",
+   "w": 9999,
+   "caption": "A cryptand holds a potassium ion inside its cage",
+   "credit": "M stone, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "m85mC_k6l_Q",
+   "title": "Jean-Marie Lehn, Nobel Prize in Chemistry 1987: Interview",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 1277
+  }
+ ]
+}

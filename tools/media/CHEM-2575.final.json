@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Flanders WWI gas attack.jpg",
+   "w": 9999,
+   "caption": "A gas attack in the First World War, seen from the air",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "William Roberts-The First German Gas Attack at Ypres.jpg",
+   "w": 9999,
+   "caption": "The First German Gas Attack at Ypres, painted by William Roberts in 1918",
+   "credit": "William Roberts, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YVrmvIDfOac",
+   "title": "Chlorine and War",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 317
+  },
+  {
+   "id": "tdEE5uvFhOM",
+   "title": "Fritz Haber: Great Minds",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 581
+  }
+ ]
+}

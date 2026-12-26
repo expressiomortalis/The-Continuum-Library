@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Early Mass Spectrometer (replica).jpg",
+   "w": 9999,
+   "caption": "A copy of an early mass spectrometer",
+   "credit": "Jeff Dahl, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Francis William Aston.jpg",
+   "w": 9999,
+   "caption": "Francis Aston",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "J-wao0O0_qM",
+   "title": "Mass Spectrometry",
+   "credit": "Royal Society of Chemistry on YouTube",
+   "start": 0,
+   "end": 479
+  }
+ ]
+}

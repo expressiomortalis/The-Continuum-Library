@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Empedocles four elements.jpg",
+   "w": 9999,
+   "caption": "The four elements in an old printed book",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Empedocles in Thomas Stanley History of Philosophy.jpg",
+   "w": 9999,
+   "caption": "Empedocles, as imagined in the 17th century",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xazQRcSCRaY",
+   "title": "The 2,400-year search for the atom",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 323
+  }
+ ]
+}

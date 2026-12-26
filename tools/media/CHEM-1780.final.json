@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Edward Frankland.jpg",
+   "w": 9999,
+   "caption": "Edward Frankland",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NgD9yHSJ29I",
+   "title": "How atoms bond",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 214
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Friedrich August Kekulé von Stradonitz (1890er).jpg",
+   "w": 9999,
+   "caption": "August Kekulé in the 1890s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Coupers-molecule.jpg",
+   "w": 9999,
+   "caption": "Molecules as Couper drew them in 1858",
+   "credit": "The original uploader was Sadi Carnot ., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QnQe0xW_JY4",
+   "title": "Carbon... SO SIMPLE",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 717
+  }
+ ]
+}

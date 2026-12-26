@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "DDT Powder.jpg",
+   "w": 9999,
+   "caption": "DDT powder in an old packet",
+   "credit": "Xanthis, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Paul Hermann Müller nobel.jpg",
+   "w": 9999,
+   "caption": "Paul Müller",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fpqlPyCB0Cs",
+   "title": "Here Comes the Spray Man (When DDT was Cool)",
+   "credit": "Science History Institute on YouTube",
+   "start": 0,
+   "end": 67
+  },
+  {
+   "id": "ezVEzCmiXM4",
+   "title": "How one scientist took on the chemical industry",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 323
+  }
+ ]
+}

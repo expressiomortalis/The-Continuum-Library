@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Kensō Soai 202611.jpg",
+   "w": 9999,
+   "caption": "Kenso Soai in 2026",
+   "credit": "MEXT, Japan, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Henri Kagan.jpg",
+   "w": 9999,
+   "caption": "Henri Kagan in 2014",
+   "credit": "Ecole polytechnique from Paris, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3zmkq2uSFi4",
+   "title": "Nobel Prize in Chemistry 2026",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 595
+  },
+  {
+   "id": "YOgw1GvHlbo",
+   "title": "Henri Kagan and Kenso Soai win the 2026 Nobel Prize in Chemistry",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 113
+  }
+ ]
+}

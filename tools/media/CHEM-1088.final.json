@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of J.B. van Helmont, Aufgang...1683 Wellcome L0003194.jpg",
+   "w": 9999,
+   "caption": "Jan Baptist van Helmont",
+   "credit": "Wellcome Collection, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Title page of Ortus medicinae (cropped).jpg",
+   "w": 9999,
+   "caption": "His book Ortus medicinae",
+   "credit": "Jan Baptist van Helmont, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2KZb2_vcNTg",
+   "title": "Where Do Trees Get Their Mass?",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 250
+  }
+ ]
+}

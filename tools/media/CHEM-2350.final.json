@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Pierre and Marie Curie.jpg",
+   "w": 9999,
+   "caption": "Pierre and Marie Curie in their laboratory",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pitchblende schlema-alberoda.JPG",
+   "w": 9999,
+   "caption": "Pitchblende, the ore in which they found the new elements",
+   "credit": "Geomartin, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "w6JFRi0Qm_s",
+   "title": "The genius of Marie Curie",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 304
+  },
+  {
+   "id": "5_I6vj-lXNM",
+   "title": "Radium",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 142
+  }
+ ]
+}

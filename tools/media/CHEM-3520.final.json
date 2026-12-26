@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Li ion laptop battery.jpg",
+   "w": 9999,
+   "caption": "A lithium-ion battery from a laptop",
+   "credit": "Kristoferb, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Akira Yoshino 20170920 (cropped 2).jpg",
+   "w": 9999,
+   "caption": "Akira Yoshino in 2017",
+   "credit": "MEXT, Japan, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Nobel 9 Dec 2019 029 copy (49204051647) (cropped).jpg",
+   "w": 9999,
+   "caption": "John Goodenough in 2019",
+   "credit": "US Embassy Sweden, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8xwovQN4WSM",
+   "title": "Nobel Prize Lessons: The Nobel Prize in Chemistry 2019",
+   "credit": "Nobel Prize Museum on YouTube",
+   "start": 0,
+   "end": 137
+  }
+ ]
+}

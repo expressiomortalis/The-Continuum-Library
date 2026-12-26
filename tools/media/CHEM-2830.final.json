@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Particolare di calza di nylon.jpg",
+   "w": 9999,
+   "caption": "A nylon stocking up close",
+   "credit": "Vigorini, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "The worn out nylon stockings in this barrel full of salvaged stockings will be reprocessed and made into parachutes... - NARA - 196427.jpg",
+   "w": 9999,
+   "caption": "Old nylon stockings collected in the Second World War to make parachutes",
+   "credit": "US National Archives, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CL6M14SONs0",
+   "title": "The Nylon Rope Trick",
+   "credit": "UW-Madison Science Expeditions on YouTube",
+   "start": 0,
+   "end": 220
+  }
+ ]
+}

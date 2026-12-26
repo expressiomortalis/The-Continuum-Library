@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Paper chromatography.jpg",
+   "w": 9999,
+   "caption": "Paper chromatography",
+   "credit": "Yuliiaoleksii, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Archer John Porter Martin Nobel.jpg",
+   "w": 9999,
+   "caption": "Archer Martin",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ByJ6lzD2Vbg",
+   "title": "Paper & Thin Layer Chromatography",
+   "credit": "FuseSchool on YouTube",
+   "start": 0,
+   "end": 242
+  }
+ ]
+}

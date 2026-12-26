@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Flame test.jpg",
+   "w": 9999,
+   "caption": "A flame test",
+   "credit": "Burn, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Bunsen-Kirchhoff.jpg",
+   "w": 9999,
+   "caption": "Kirchhoff (left) and Bunsen",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Rb&Cs crystals.jpg",
+   "w": 9999,
+   "caption": "Rubidium and caesium, the two metals they discovered this way",
+   "credit": "ErpingWu, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cBGTskrLn18",
+   "title": "Flame Tests of Metals",
+   "credit": "Harvard Natural Sciences Lecture Demonstrations on YouTube",
+   "start": 0,
+   "end": 307
+  },
+  {
+   "id": "5aD6HwUE2c0",
+   "title": "Caesium or Cesium",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 437
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jöns Jacob Berzelius 1826.jpg",
+   "w": 9999,
+   "caption": "Jöns Jacob Berzelius, 1826",
+   "credit": "John Way, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Dalton's Element List.jpg",
+   "w": 9999,
+   "caption": "The older signs of John Dalton, which were harder to print",
+   "credit": "John Dalton, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wDXUDq2KLM4",
+   "title": "Berzelius Day",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 470
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Henry Moseley (1887-1915).jpg",
+   "w": 9999,
+   "caption": "Henry Moseley",
+   "credit": "AIP Emilio Segrè Visual Archives, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Moseley step ladder.jpg",
+   "w": 9999,
+   "caption": "His X-ray lines move by one regular step for each element",
+   "credit": "Henry Moseley, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Crut4GvgU6g",
+   "title": "Moseley's Law",
+   "credit": "MIT OpenCourseWare on YouTube",
+   "start": 0,
+   "end": 555
+  }
+ ]
+}
