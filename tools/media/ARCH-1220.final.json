@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Al Khazneh 02.jpg",
+   "w": 9999,
+   "caption": "Carving on the front of the Treasury",
+   "credit": "Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Al Deir Petra.JPG",
+   "w": 9999,
+   "caption": "The so-called Monastery at Petra",
+   "credit": "Azurfrog, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ezDiSkOU0wc",
+   "title": "Stunning Stone Monuments of Petra",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 147
+  }
+ ]
+}

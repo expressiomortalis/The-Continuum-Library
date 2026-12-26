@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Panorama milano porta Nuova.jpg",
+   "w": 9999,
+   "caption": "The two green towers among the buildings of Milan",
+   "credit": "Maurizio Ghidoli, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Stefano Boeri-Stati Generali Expo 2015.jpg",
+   "w": 9999,
+   "caption": "Stefano Boeri, 2015",
+   "credit": "Bruno Cordioli, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-MFnHT-x1Ak",
+   "title": "Could vertical forests improve our cities?",
+   "credit": "BBC World Service on YouTube",
+   "start": 0,
+   "end": 219
+  }
+ ]
+}

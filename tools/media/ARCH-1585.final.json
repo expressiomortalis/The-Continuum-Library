@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Konarka Temple.jpg",
+   "w": 9999,
+   "caption": "The temple at Konark",
+   "credit": "Subham9423, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Closeup of the center of a stone wheel - Konark Sun Temple, Orissa, India.jpg",
+   "w": 9999,
+   "caption": "The middle of a carved stone wheel",
+   "credit": "Subhrajyoti07, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GqYAggbOh9I",
+   "title": "Sun Temple, Konârak",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 185
+  }
+ ]
+}

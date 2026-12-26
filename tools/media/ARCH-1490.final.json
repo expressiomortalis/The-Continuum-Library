@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Rani ki vav 02.jpg",
+   "w": 9999,
+   "caption": "The steps going down to the water",
+   "credit": "Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Rani ki vav1.jpg",
+   "w": 9999,
+   "caption": "Carved walls around the well",
+   "credit": "Kshitij Charania, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TqWONmur-Q0",
+   "title": "Rani ki Vav: A stepwell or a place of worship?",
+   "credit": "HISTORY TV18 on YouTube",
+   "start": 0,
+   "end": 610
+  }
+ ]
+}

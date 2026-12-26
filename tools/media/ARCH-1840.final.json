@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Chateau Versailles Galerie des Glaces.jpg",
+   "w": 9999,
+   "caption": "The Hall of Mirrors",
+   "credit": "Myrabella, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Chateau de Versailles 1668 Pierre Patel.jpg",
+   "w": 9999,
+   "caption": "Versailles in 1668, before the court moved in",
+   "credit": "Pierre Patel, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "m8fF7nlUZWI",
+   "title": "Louis XIV's Obsession With the Palace of Versailles",
+   "credit": "SLICE History on YouTube",
+   "start": 0,
+   "end": 3510
+  }
+ ]
+}

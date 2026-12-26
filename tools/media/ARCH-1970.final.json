@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Brooklyn Bridge and the Lower Manhattan skyline from Pebble Beach, New York.jpg",
+   "w": 9999,
+   "caption": "The bridge today",
+   "credit": "Christian David, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Brooklyn Museum - Portrait of Emily Warren Roebling - Charles-Émile-Auguste Carolus-Duran.jpg",
+   "w": 9999,
+   "caption": "Emily Roebling",
+   "credit": "Carolus-Duran, Brooklyn Museum, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dyckL6HuLRU",
+   "title": "One of the most epic engineering feats in history",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

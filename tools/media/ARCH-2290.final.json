@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Burj Khalifa (worlds tallest building) and the Dubai skyline (25781049892).jpg",
+   "w": 9999,
+   "caption": "The tower above Dubai",
+   "credit": "imran shahabuddin, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "el1K-xILtwo",
+   "title": "How the world's tallest skyscraper was built",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 368
+  }
+ ]
+}

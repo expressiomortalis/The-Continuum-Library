@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Incendie Notre Dame de Paris.jpg",
+   "w": 9999,
+   "caption": "The fire on 15 April 2019",
+   "credit": "LeLaisserPasserA38, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Notre-Dame de Paris, 4 October 2017.jpg",
+   "w": 9999,
+   "caption": "The cathedral before the fire, 2017",
+   "credit": "Ali Sabbagh, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1p8kZfxNGEI",
+   "title": "Discover the video that launched Paris' Notre-Dame reopening",
+   "credit": "FRANCE 24 English on YouTube",
+   "start": 0,
+   "end": 258
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Levittown houses. LOC gsc.5a25989.jpg",
+   "w": 9999,
+   "caption": "Houses at Levittown, 1958",
+   "credit": "Gottscho-Schleisner Collection, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "LevittownPA.jpg",
+   "w": 9999,
+   "caption": "A second Levittown, in Pennsylvania",
+   "credit": "US National Archives, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ksmH5OcLQFw",
+   "title": "This Man Is the Father of Modern American Suburbia",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 156
+  }
+ ]
+}

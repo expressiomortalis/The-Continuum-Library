@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "The Great Wall of China at Jinshanling-edit.jpg",
+   "w": 9999,
+   "caption": "A later part of the wall, from the Ming period",
+   "credit": "Severin.stalder, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "23oHqNEqRyo",
+   "title": "What makes the Great Wall of China so extraordinary",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 270
+  }
+ ]
+}

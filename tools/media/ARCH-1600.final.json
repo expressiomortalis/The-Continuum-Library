@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Great-Zimbabwe.jpg",
+   "w": 9999,
+   "caption": "Great Zimbabwe seen from the hill",
+   "credit": "janderk, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Conical tower.jpg",
+   "w": 9999,
+   "caption": "The cone-shaped tower",
+   "credit": "Marius Loots, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "quzjmZ-7s6w",
+   "title": "Who built Great Zimbabwe? And why?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 307
+  }
+ ]
+}

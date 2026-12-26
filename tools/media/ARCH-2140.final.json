@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Palace of Assembly Chandigarh 2006.jpg",
+   "w": 9999,
+   "caption": "The parliament building of Punjab and Haryana",
+   "credit": "duncid, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Open Hand monument, Chandigarh.jpg",
+   "w": 9999,
+   "caption": "The Open Hand, a sign of the city",
+   "credit": "Raakesh Blokhra, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IfPYcfEM1Ck",
+   "title": "Is Chandigarh a perfectly planned city?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

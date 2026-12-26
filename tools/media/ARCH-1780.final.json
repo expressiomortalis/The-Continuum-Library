@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Villa Rotonda front.jpg",
+   "w": 9999,
+   "caption": "A villa by Palladio near Vicenza",
+   "credit": "Stefan Bauer, http://www.ferras.at, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Palladio Titel 1642.jpg",
+   "w": 9999,
+   "caption": "A copy of his books from 1642",
+   "credit": "Andrea Palladio, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cWtm2RuBn8o",
+   "title": "City of Vicenza and the Palladian Villas of the Veneto",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 156
+  }
+ ]
+}

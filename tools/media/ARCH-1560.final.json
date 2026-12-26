@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Notre Dame de Chartres.jpg",
+   "w": 9999,
+   "caption": "The cathedral of Chartres",
+   "credit": "Olvr, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Chartres Cathédrale Notre-Dame de Chartres Innen Chor 4.jpg",
+   "w": 9999,
+   "caption": "Tall coloured windows behind the altar",
+   "credit": "Zairon, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "16zh6zPlX98",
+   "title": "Engineering the Impossible: Chartres Cathedral",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 218
+  }
+ ]
+}

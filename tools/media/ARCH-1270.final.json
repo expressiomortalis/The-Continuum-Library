@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pantheon (Rome) - Right side and front.jpg",
+   "w": 9999,
+   "caption": "The Pantheon in Rome",
+   "credit": "NikonZ7II, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Pantheon11111.jpg",
+   "w": 9999,
+   "caption": "The hall under the dome",
+   "credit": "Macrons, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-aDhzQMIGCY",
+   "title": "The Pantheon - Under the Dome",
+   "credit": "Naked Science on YouTube",
+   "start": 0,
+   "end": 280
+  }
+ ]
+}

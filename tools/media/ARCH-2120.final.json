@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Golden Gate Bridge as seen from Battery East.jpg",
+   "w": 9999,
+   "caption": "The Golden Gate Bridge",
+   "credit": "Frank Schulenburg, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EPd2w5d_qAk",
+   "title": "Building the impossible: Golden Gate Bridge",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 327
+  }
+ ]
+}

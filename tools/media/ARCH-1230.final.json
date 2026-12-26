@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pont du Gard BLS.jpg",
+   "w": 9999,
+   "caption": "The Pont du Gard",
+   "credit": "Benh LIEU SONG ( Flickr ), Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Cross section Pont du Gard 1875.jpg",
+   "w": 9999,
+   "caption": "A cut through the bridge, drawn in 1875",
+   "credit": "A. Léger, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zQqtiwIq9gw",
+   "title": "Pont du Gard (Roman Aqueduct)",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 138
+  }
+ ]
+}

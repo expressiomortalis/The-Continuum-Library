@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Antoni Gaudi 1878.jpg",
+   "w": 9999,
+   "caption": "Antoni Gaudí, 1878",
+   "credit": "Pau Audouard Deglaire, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sagradafamilia-1.jpg",
+   "w": 9999,
+   "caption": "A craftsman at work in the model workshop",
+   "credit": "Pachango, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uqGe6ZRgFDU",
+   "title": "The Sagrada Família",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 489
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Entrance Grand Egyptian museum.jpg",
+   "w": 9999,
+   "caption": "The entrance of the museum",
+   "credit": "Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Grand Egyptian Museum.jpg",
+   "w": 9999,
+   "caption": "The museum at night",
+   "credit": "Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gLBnnDjEyR0",
+   "title": "Egypt unveils Grand Egyptian Museum",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 124
+  }
+ ]
+}

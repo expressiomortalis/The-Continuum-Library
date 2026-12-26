@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Taj Mahal (Edited).jpeg",
+   "w": 9999,
+   "caption": "The Taj Mahal",
+   "credit": "Yann ; edited by Jim Carter, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "v580zy82rcE",
+   "title": "Is this the most beautiful building in the world?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 335
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Primary School Gando.jpg",
+   "w": 9999,
+   "caption": "The school in Gando, with its raised roof",
+   "credit": "Schulbausteine, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Francis Kere, 2019 (cropped).jpg",
+   "w": 9999,
+   "caption": "Francis Kéré, 2019",
+   "credit": "Astrid Eckert, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MD23gIlr52Y",
+   "title": "How to build with clay... and community",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 732
+  }
+ ]
+}

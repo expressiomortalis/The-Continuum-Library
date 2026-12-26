@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Krak des Chevaliers landscape (cropped).jpg",
+   "w": 9999,
+   "caption": "The castle before the civil war",
+   "credit": "Ergo, Nev1, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Krak Cutaway.png",
+   "w": 9999,
+   "caption": "A cut through the castle, based on a drawing from 1871",
+   "credit": "Philg88, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ojW7PbO3c4c",
+   "title": "Crac des Chevaliers and Qal'at Salah El-Din",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 173
+  }
+ ]
+}

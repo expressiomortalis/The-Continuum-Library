@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jerusalem DomeoftheRock J65 (cropped).JPG",
+   "w": 9999,
+   "caption": "The Dome of the Rock",
+   "credit": "Ludvig14, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Dome of the Dome of the Rock inside (2018) 1.jpg",
+   "w": 9999,
+   "caption": "The dome from inside",
+   "credit": "Virtutepetens, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bXhcfU5K9Go",
+   "title": "Why Is The Dome of the Rock So Important?",
+   "credit": "Hikma History on YouTube",
+   "start": 0,
+   "end": 373
+  }
+ ]
+}

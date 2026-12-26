@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Khajuraho.KandariyaMahadeva.jpg",
+   "w": 9999,
+   "caption": "The Kandariya Mahadeva temple",
+   "credit": "China Crisis, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "1 Khajuraho.jpg",
+   "w": 9999,
+   "caption": "The same temple with its smaller neighbour",
+   "credit": "PLBechly, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "K4kSta_WGz4",
+   "title": "India: Marvels & Mysteries: Khajuraho's Unique Sculptures",
+   "credit": "HISTORY TV18 on YouTube",
+   "start": 0,
+   "end": 478
+  }
+ ]
+}

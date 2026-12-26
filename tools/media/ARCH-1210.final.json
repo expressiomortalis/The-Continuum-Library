@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "De architectura.jpg",
+   "w": 9999,
+   "caption": "An Italian translation of the book, printed in 1521",
+   "credit": "Mark Pellegrini, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Da Vinci Vitruve Luc Viatour.jpg",
+   "w": 9999,
+   "caption": "Leonardo da Vinci drew the body as Vitruvius had described it",
+   "credit": "Leonardo da Vinci, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DESrzJ7QzMU",
+   "title": "Conserving Rusconi: Vitruvius's Ten Books on Architecture",
+   "credit": "The Met on YouTube",
+   "start": 0,
+   "end": 517
+  }
+ ]
+}

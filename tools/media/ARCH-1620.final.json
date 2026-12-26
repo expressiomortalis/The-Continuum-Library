@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Granada - View from Mirador de San Nicolás - 02.jpg",
+   "w": 9999,
+   "caption": "The Alhambra above Granada",
+   "credit": "Benjamin Smith, Diego Delso, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Fountain in Patio de los Leones, Alhambra, 16.08.14.jpg",
+   "w": 9999,
+   "caption": "The Court of the Lions",
+   "credit": "Liberaler Humanist, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4QmunUp6VLU",
+   "title": "The hidden world beneath the ancient Alhambra fortress",
+   "credit": "BBC Global on YouTube",
+   "start": 0,
+   "end": 257
+  }
+ ]
+}

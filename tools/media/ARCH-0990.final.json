@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Newgrange, Meath.jpg",
+   "w": 9999,
+   "caption": "The entrance of Newgrange, with a carved stone in front",
+   "credit": "spudmurphy, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Knowth passage tomb 5.jpg",
+   "w": 9999,
+   "caption": "The mound of Knowth, a similar tomb nearby",
+   "credit": "AndieW, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KVXWZkwV0RQ",
+   "title": "Newgrange",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 157
+  }
+ ]
+}

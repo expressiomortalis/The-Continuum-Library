@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Persepolis east side at spring.jpg",
+   "w": 9999,
+   "caption": "The stone platform of Persepolis from the east",
+   "credit": "Masoudkhalife, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Persepolis Reconstruction Apadana Chipiez.jpg",
+   "w": 9999,
+   "caption": "How the great hall may have looked, drawn in the 1800s",
+   "credit": "Charles Chipiez, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FFEE4cTCijs",
+   "title": "Persepolis",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 178
+  }
+ ]
+}

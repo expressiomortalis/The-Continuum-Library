@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dessau Bauhaus-Gebäude asv2024-06 img1.jpg",
+   "w": 9999,
+   "caption": "The Bauhaus building in Dessau",
+   "credit": "A.Savin, Wikimedia Commons, FAL"
+  },
+  {
+   "commons": "WalterGropius-1919.jpg",
+   "w": 9999,
+   "caption": "Walter Gropius, 1919",
+   "credit": "Louis Held, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Bgta7qvCErI",
+   "title": "From Dessau to Your Desk – The Bauhaus Design",
+   "credit": "DW Travel on YouTube",
+   "start": 0,
+   "end": 511
+  }
+ ]
+}

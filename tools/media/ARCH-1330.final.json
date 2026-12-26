@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hagia Sophia (228968325).jpeg",
+   "w": 9999,
+   "caption": "Hagia Sophia in Istanbul",
+   "credit": "Adli Wahid, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Hagia Szophia - Isztambul, 2014.10.23 (14).JPG",
+   "w": 9999,
+   "caption": "A carved stone column head outside the building",
+   "credit": "Derzsi Elekes Andor, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KRPp3jzv1Tw",
+   "title": "It's a church. It's a mosque. It's Hagia Sophia.",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 312
+  }
+ ]
+}

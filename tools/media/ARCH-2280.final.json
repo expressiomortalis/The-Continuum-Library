@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Baden-Württemberg Weil am Rhein Vitra Fire station 01.jpg",
+   "w": 9999,
+   "caption": "Her fire station in Germany, 1993",
+   "credit": "Calips, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Zaha Hadid - Presentation 'What is new?' (cropped) (cropped).jpg",
+   "w": 9999,
+   "caption": "Zaha Hadid",
+   "credit": "Columbia GSAPP, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "b3Bhv2T8Naw",
+   "title": "Zaha Hadid: A look back at her work",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 149
+  }
+ ]
+}

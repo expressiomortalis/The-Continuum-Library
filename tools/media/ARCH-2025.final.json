@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tassel House stairway.JPG",
+   "w": 9999,
+   "caption": "The stairs of the Hôtel Tassel",
+   "credit": "Henry Townsend, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hôtel Tassel (rue Paul Emile Janson, 6, Brussels, Belgium).jpg",
+   "w": 9999,
+   "caption": "The front of the house",
+   "credit": "Horta Museum, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tIo2VUz9A5c",
+   "title": "Major Town Houses of the Architect Victor Horta",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 179
+  }
+ ]
+}

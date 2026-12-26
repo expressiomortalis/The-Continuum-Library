@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ggantija Temple on Gozo.jpg",
+   "w": 9999,
+   "caption": "The temple of Ġgantija on Gozo",
+   "credit": "FritzPhotography, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Facade Hagar Qim.jpg",
+   "w": 9999,
+   "caption": "The front of the temple Ħaġar Qim",
+   "credit": "Hamelin de Guettelet, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "e0PjuMvp8x8",
+   "title": "Temple and Tomb: Prehistoric Malta",
+   "credit": "New York University on YouTube",
+   "start": 0,
+   "end": 260
+  }
+ ]
+}

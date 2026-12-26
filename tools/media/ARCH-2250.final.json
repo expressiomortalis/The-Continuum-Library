@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Shigeru Ban.jpg",
+   "w": 9999,
+   "caption": "Shigeru Ban",
+   "credit": "準建築人手札網站, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Christchurch Cardboard Cathedral 1 (31310889165).jpg",
+   "w": 9999,
+   "caption": "His church of cardboard tubes in New Zealand, built after an earthquake",
+   "credit": "Tony Hisgett, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "q43uXdOKPD8",
+   "title": "Emergency shelters made from paper",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 703
+  }
+ ]
+}

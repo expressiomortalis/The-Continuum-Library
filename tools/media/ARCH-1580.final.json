@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Qutb Minar 2022.jpg",
+   "w": 9999,
+   "caption": "The Qutb Minar",
+   "credit": "Wasir kasab, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Details of the balcony, Qutub Minar.jpg",
+   "w": 9999,
+   "caption": "Carving under a balcony",
+   "credit": "Matthias Rosenkranz, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6m_7fkjOKmU",
+   "title": "Qutb Minar and its Monuments, Delhi",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 171
+  }
+ ]
+}

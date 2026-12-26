@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tour Eiffel Wikimedia Commons (cropped).jpg",
+   "w": 9999,
+   "caption": "The Eiffel Tower",
+   "credit": "Benh LIEU SONG, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Gustave Eiffel 1888 Nadar2.jpg",
+   "w": 9999,
+   "caption": "Gustave Eiffel, 1888",
+   "credit": "Nadar, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9W8qkf96Hp8",
+   "title": "How was the Eiffel Tower built?",
+   "credit": "BBC Earth Science on YouTube",
+   "start": 0,
+   "end": 191
+  }
+ ]
+}

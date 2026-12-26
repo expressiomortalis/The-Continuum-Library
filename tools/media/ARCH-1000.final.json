@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pyramid of Djoser (Step Pyramid) (14613620207).jpg",
+   "w": 9999,
+   "caption": "The step pyramid at Saqqara",
+   "credit": "Jorge Láscar, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Imhotep, donated by Padisu MET DP164134 (cropped).jpg",
+   "w": 9999,
+   "caption": "A figure of Imhotep, made more than 2,000 years after him",
+   "credit": "Metropolitan Museum of Art, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bea0SAtASPo",
+   "title": "The Step Pyramid of Djoser, an Architectural Revolution",
+   "credit": "SLICE History on YouTube",
+   "start": 0,
+   "end": 2600
+  }
+ ]
+}

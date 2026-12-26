@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "High Line Park, Section 1a.jpg",
+   "w": 9999,
+   "caption": "The High Line",
+   "credit": "Dansnguyen, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "The High Line, New York (17643199203).jpg",
+   "w": 9999,
+   "caption": "Plants along the old railway line",
+   "credit": "Bryan Ledgard, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MyWrjCgvtr8",
+   "title": "The High Line: N.Y.C.'s garden in the sky",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 275
+  }
+ ]
+}

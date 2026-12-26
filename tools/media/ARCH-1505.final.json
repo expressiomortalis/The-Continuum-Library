@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Urnes Stave Church 1.jpg",
+   "w": 9999,
+   "caption": "The church at Urnes",
+   "credit": "Leo-setä, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Carvings in north wall portal, Urnes Stave Church-3.jpg",
+   "w": 9999,
+   "caption": "Animals carved on the north wall",
+   "credit": "Bjørn Erik Pedersen, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "87YxCJoJqfw",
+   "title": "Urnes Stave Church",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 172
+  }
+ ]
+}

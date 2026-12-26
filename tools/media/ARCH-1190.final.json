@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ajanta (63).jpg",
+   "w": 9999,
+   "caption": "The caves in the cliff at Ajanta",
+   "credit": "Soman, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Ajanta, cave 9, chaitya-griha, with stupa (9842167554).jpg",
+   "w": 9999,
+   "caption": "A prayer hall in one of the oldest caves",
+   "credit": "Arian Zwegers, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "InmFDhVyszw",
+   "title": "Ajanta Caves",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 179
+  }
+ ]
+}

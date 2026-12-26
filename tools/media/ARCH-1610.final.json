@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Djingareiber cour.jpg",
+   "w": 9999,
+   "caption": "The mosque's mud tower with wooden beams",
+   "credit": "KaTeznik, Wikimedia Commons, CC BY-SA 2.0 fr"
+  },
+  {
+   "commons": "Fortier 372 Timbuktu Djingereber Mosque.jpg",
+   "w": 9999,
+   "caption": "The mosque in the early 1900s",
+   "credit": "Edmond Fortier, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BOv7Alnxqfo",
+   "title": "Timbuktu's great mosque: Annual festival restores ancient site",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 126
+  }
+ ]
+}

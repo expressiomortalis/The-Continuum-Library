@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "SüleymaniyeMosqueIstanbul (cropped).jpg",
+   "w": 9999,
+   "caption": "The mosque above Istanbul",
+   "credit": "Hunanuk, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Interior of the Suleymaniye Mosque, Nave (3672472413).jpg",
+   "w": 9999,
+   "caption": "Under the great dome",
+   "credit": "Cornell University Library, Wikimedia Commons, no known restrictions"
+  }
+ ],
+ "videos": [
+  {
+   "id": "G2rePZHydl8",
+   "title": "From Hagia Sophia to Suleymaniye Mosque, Istanbul",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 260
+  }
+ ]
+}
