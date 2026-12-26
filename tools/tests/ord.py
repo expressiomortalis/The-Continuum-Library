@@ -1,0 +1,4 @@
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    b=p.chromium.launch();g=b.new_page(viewport=dict(width=1440,height=900));g.goto('http://localhost:8123/',wait_until='load');g.wait_for_timeout(2500)
+    print(g.evaluate('''()=>{const N=["Language","Religion","Sports","Art","Geography","Music","Architecture","Economics","Chemistry","Astronomy","Engineering","Mathematics","History","Physics","Media","Education","Literature","Politics","Medicine","Philosophy","Psychology","Biology","Computing","Earth Science"];const o=[];document.querySelectorAll('*').forEach(e=>{if(e.children.length==0&&N.includes(e.textContent.trim())){const r=e.getBoundingClientRect();o.push([Math.round(r.top+scrollY),e.textContent.trim(),e.tagName+'.'+e.className])}});return o.sort((a,b)=>a[0]-b[0]).slice(0,60)}'''))
