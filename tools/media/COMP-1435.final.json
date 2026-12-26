@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Lettvin Pitts.jpg",
+   "w": 9999,
+   "caption": "Walter Pitts and Jerome Lettvin with a frog",
+   "credit": "Iapx86, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jmmW0F0biz0",
+   "title": "Neural Networks Explained in 5 minutes",
+   "credit": "IBM Technology on YouTube",
+   "start": 0,
+   "end": 272
+  }
+ ]
+}

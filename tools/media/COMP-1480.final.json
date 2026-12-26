@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Harvard Mark I Computer - Left Segment.jpg",
+   "w": 9999,
+   "caption": "Part of the Mark I",
+   "credit": "Daderot, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Harvard Mark I program tape.agr.jpg",
+   "w": 9999,
+   "caption": "A program tape with repairs",
+   "credit": "ArnoldReinhold, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zFvxHpCXexw",
+   "title": "New life for Mark I, world's first programmable computer",
+   "credit": "Harvard University on YouTube",
+   "start": 0,
+   "end": 40
+  }
+ ]
+}

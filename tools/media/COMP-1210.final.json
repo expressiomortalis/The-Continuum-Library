@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Babbages Analytical Engine, 1834-1871. (9660574685).jpg",
+   "w": 9999,
+   "caption": "A trial part of the Analytical Engine",
+   "credit": "Science Museum London, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "PunchedCardsAnalyticalEngine.jpg",
+   "w": 9999,
+   "caption": "Cards made to control it",
+   "credit": "Karoly Lorentey, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FlfChYGv3Z4",
+   "title": "The greatest machine that never was",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 735
+  }
+ ]
+}

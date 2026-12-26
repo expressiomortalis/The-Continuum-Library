@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Guido van Rossum OSCON 2006.jpg",
+   "w": 9999,
+   "caption": "Guido van Rossum in 2006",
+   "credit": "Doc Searls, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xLVxoz-mQFs",
+   "title": "Guido van Rossum: The Early Years of Python",
+   "credit": "IEEE Computer Society on YouTube",
+   "start": 0,
+   "end": 691
+  }
+ ]
+}

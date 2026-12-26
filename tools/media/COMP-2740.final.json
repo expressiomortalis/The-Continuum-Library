@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Science Museum 20180227 132902 (49362732462).jpg",
+   "w": 9999,
+   "caption": "A Cray-1 in London",
+   "credit": "Irid Escent, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Cray 1 IMG 9126.jpg",
+   "w": 9999,
+   "caption": "A Cray-1 with its inside open",
+   "credit": "Rama, Wikimedia Commons, CC BY-SA 2.0 fr"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MQYGPAZJZ-s",
+   "title": "The Cray Way",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 381
+  }
+ ]
+}

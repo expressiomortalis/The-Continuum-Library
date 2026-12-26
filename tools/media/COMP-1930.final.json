@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "LISP machine.jpg",
+   "w": 9999,
+   "caption": "A later computer made to run Lisp",
+   "credit": "Jszigetvari, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "kkuDmSZzJvo",
+   "title": "John McCarthy: Origin of LISP Programming Language",
+   "credit": "Simons Foundation on YouTube",
+   "start": 0,
+   "end": 149
+  }
+ ]
+}

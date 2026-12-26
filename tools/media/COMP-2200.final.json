@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "ELIZA conversation.png",
+   "w": 9999,
+   "caption": "A talk with ELIZA",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Weizenbaum 1982.jpg",
+   "w": 9999,
+   "caption": "Joseph Weizenbaum, 1982",
+   "credit": "Rochester Institute of Technology, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GxSJQnWzJOs",
+   "title": "The Chatbot Inventor's Warning (1978)",
+   "credit": "GBH Archives on YouTube",
+   "start": 0,
+   "end": 158
+  }
+ ]
+}

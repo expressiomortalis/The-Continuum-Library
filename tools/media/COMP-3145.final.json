@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Acorn Archimedes A3000 Computer Main Unit.jpg",
+   "w": 9999,
+   "caption": "An Acorn Archimedes",
+   "credit": "Binarysequence, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Sophie Wilson.jpg",
+   "w": 9999,
+   "caption": "Sophie Wilson with a plan of the chip, 2013",
+   "credit": "Chris Monk, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Steve Furber.jpg",
+   "w": 9999,
+   "caption": "Steve Furber in 2009",
+   "credit": "Peter Howkins, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1jOJl8gRPyQ",
+   "title": "ARM Processor: Sowing the Seeds of Success",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 800
+  }
+ ]
+}

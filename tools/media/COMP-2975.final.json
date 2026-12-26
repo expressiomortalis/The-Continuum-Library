@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Leslie Lamport.jpg",
+   "w": 9999,
+   "caption": "Leslie Lamport in 2008",
+   "credit": "Leslie Lamport, Wikimedia Commons, free use"
+  },
+  {
+   "commons": "Byzantine Generals.png",
+   "w": 9999,
+   "caption": "Generals who attack together win, and those who split lose",
+   "credit": "Lord Belbury, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IP-rGJKSZ3s",
+   "title": "The Two Generals' Problem",
+   "credit": "Tom Scott on YouTube",
+   "start": 0,
+   "end": 506
+  }
+ ]
+}

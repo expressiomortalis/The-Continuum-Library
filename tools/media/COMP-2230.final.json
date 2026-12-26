@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "SRI Shakey with callouts.jpg",
+   "w": 9999,
+   "caption": "Shakey with its parts named",
+   "credit": "SRI International, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "SRI Shakey robot, 1969, Computer History Museum.jpg",
+   "w": 9999,
+   "caption": "Shakey in a museum today",
+   "credit": "The wub, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GmU7SimFkpU",
+   "title": "Shakey: Experiments in Robot Planning and Learning",
+   "credit": "Stanford University Libraries on YouTube",
+   "start": 0,
+   "end": 1463
+  }
+ ]
+}

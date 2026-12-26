@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "First Web Server.jpg",
+   "w": 9999,
+   "caption": "The first web server, at CERN",
+   "credit": "Coolcaesar, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Tim Berners-Lee.jpg",
+   "w": 9999,
+   "caption": "Tim Berners-Lee",
+   "credit": "Uldis Bojārs, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "sSqZ_hJu9zA",
+   "title": "A brief history of the World Wide Web",
+   "credit": "CERN on YouTube",
+   "start": 0,
+   "end": 214
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Edsger Dijkstra 1994.jpg",
+   "w": 9999,
+   "caption": "Edsger Dijkstra in 1994",
+   "credit": "Andreas F. Borchert, Wikimedia Commons, CC BY-SA 3.0 de"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FGAWniPGKjc",
+   "title": "GOTO, Goto & Goto",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 338
+  }
+ ]
+}

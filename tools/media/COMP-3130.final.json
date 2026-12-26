@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Geoffrey Hinton in 2026.jpg",
+   "w": 9999,
+   "caption": "Geoffrey Hinton in 2026",
+   "credit": "Cmichel67, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "DavidRumelhart-IJCNNseattle1991-07-08.jpg",
+   "w": 9999,
+   "caption": "David Rumelhart, 1991",
+   "credit": "Rolf Kickuth, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "S5AGN9XfPK4",
+   "title": "What is Back Propagation",
+   "credit": "IBM Technology on YouTube",
+   "start": 0,
+   "end": 480
+  }
+ ]
+}

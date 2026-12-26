@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Shafi Goldwasser.JPG",
+   "w": 9999,
+   "caption": "Shafi Goldwasser in 2010",
+   "credit": "Weizmann Institute of Science, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Zkip alibaba1.png",
+   "w": 9999,
+   "caption": "The cave story: she goes in by A or B",
+   "credit": "Dake, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Zkip alibaba3.png",
+   "w": 9999,
+   "caption": "She comes out where asked, so she must know the secret door word",
+   "credit": "Dake, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HUs1bH85X9I",
+   "title": "Zero Knowledge Proofs",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 579
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Wikipedia founders Jimmy Wales and Larry Sanger in 2026.jpg",
+   "w": 9999,
+   "caption": "Jimmy Wales and Larry Sanger in 2026",
+   "credit": "@ReasonTV on YouTube, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "English Wikipedia HomePage 2001-12-20.png",
+   "w": 9999,
+   "caption": "The front page in December 2001",
+   "credit": "Wikipedia users, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WQR0gx0QBZ4",
+   "title": "How a ragtag band created Wikipedia",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1249
+  }
+ ]
+}

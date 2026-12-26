@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "IBM PC-IMG 7271 (transparent).png",
+   "w": 9999,
+   "caption": "An IBM PC",
+   "credit": "Rama & Musée Bolo, Wikimedia Commons, CC BY-SA 2.0 fr"
+  },
+  {
+   "commons": "IBM PC Motherboard (1981).jpg",
+   "w": 9999,
+   "caption": "Its main board, 1981",
+   "credit": "German, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "M5BZou6C01w",
+   "title": "The Personal Computer Revolution: Crash Course Computer Science #25",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 615
+  }
+ ]
+}

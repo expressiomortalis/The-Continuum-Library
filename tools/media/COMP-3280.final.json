@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Party SMS.jpg",
+   "w": 9999,
+   "caption": "A text message on an early phone",
+   "credit": "Thomas van de Weerd, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WKUPVJ0n2wA",
+   "title": "First SMS text message sent 25 years ago",
+   "credit": "CBC News: The National on YouTube",
+   "start": 0,
+   "end": 83
+  }
+ ]
+}

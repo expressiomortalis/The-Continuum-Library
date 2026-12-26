@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Ilya Sutskever and Sam Altman in TAU.jpg",
+   "w": 9999,
+   "caption": "Ilya Sutskever and Sam Altman on a stage",
+   "credit": "Eladkarmel, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QzY57FaENXg",
+   "title": "What are Convolutional Neural Networks (CNNs)?",
+   "credit": "IBM Technology on YouTube",
+   "start": 0,
+   "end": 381
+  }
+ ]
+}

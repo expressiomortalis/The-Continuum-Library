@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ada Lovelace portrait.jpg",
+   "w": 9999,
+   "caption": "Ada Lovelace",
+   "credit": "Alfred Edward Chalon, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Diagram for the computation of Bernoulli numbers.jpg",
+   "w": 9999,
+   "caption": "Her table of steps for the machine",
+   "credit": "Ada Lovelace, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uBbVbqRvqTM",
+   "title": "The Brilliant Mind of Ada Lovelace",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 211
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "NES-Console-Set.png",
+   "w": 9999,
+   "caption": "The Nintendo Entertainment System",
+   "credit": "Evan-Amos, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Nintendo-Famicom-Console-Set-FL.png",
+   "w": 9999,
+   "caption": "The Japanese model, the Famicom",
+   "credit": "Evan-Amos, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uJvpRGibFhg",
+   "title": "The Untold Story of the Nintendo Entertainment System",
+   "credit": "The Video Game History Foundation on YouTube",
+   "start": 0,
+   "end": 2694
+  }
+ ]
+}

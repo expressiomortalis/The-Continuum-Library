@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "First-arpanet-imp-log.jpg",
+   "w": 9999,
+   "caption": "The log of the first message",
+   "credit": "Charles S. Kline, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "A sketch of the ARPANET in December 1969.png",
+   "w": 9999,
+   "caption": "The network in December 1969",
+   "credit": "DARPA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3QhU9jd03a0",
+   "title": "Computer Networks: Crash Course Computer Science #28",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 740
+  }
+ ]
+}

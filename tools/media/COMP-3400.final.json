@@ -1,0 +1,17 @@
+{
+ "images": [
+  {
+   "commons": "James Gosling 2008.jpg",
+   "w": 9999,
+   "caption": "James Gosling",
+   "credit": "Peter Campbell, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Brendan Eich Mozilla Foundation official photo.jpg",
+   "w": 9999,
+   "caption": "Brendan Eich",
+   "credit": "Darcy Padilla, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": []
+}

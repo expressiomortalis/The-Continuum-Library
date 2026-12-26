@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Agc view.jpg",
+   "w": 9999,
+   "caption": "The computer and its keyboard",
+   "credit": "Grabert, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Margaret Hamilton - restoration.jpg",
+   "w": 9999,
+   "caption": "Margaret Hamilton beside printed Apollo code",
+   "credit": "Draper Laboratory, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "kYCZPXSVvOQ",
+   "title": "NASA's first software engineer: Margaret Hamilton",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 310
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Commodore-64-Computer-FL.jpg",
+   "w": 9999,
+   "caption": "A Commodore 64",
+   "credit": "Evan-Amos, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NBvbsPNBIyk",
+   "title": "Commodore 64: 25th Anniversary Celebration",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 5536
+  }
+ ]
+}

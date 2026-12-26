@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Linus-Torvalds IEEE Ibuka Award 2018.jpg",
+   "w": 9999,
+   "caption": "Linus Torvalds (middle) receives an award, 2018",
+   "credit": "Notsoimp2012, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wpISo9TNjfU",
+   "title": "Git vs. GitHub: What's the difference?",
+   "credit": "IBM Technology on YouTube",
+   "start": 0,
+   "end": 606
+  }
+ ]
+}

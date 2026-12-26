@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "LondonScienceMuseumsReplicaDifferenceEngine.jpg",
+   "w": 9999,
+   "caption": "Number wheels of the engine built in London from his plans",
+   "credit": "Carsten Ullrich, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Charles Babbage - 1860.jpg",
+   "w": 9999,
+   "caption": "Charles Babbage, 1860",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "be1EM3gQkAY",
+   "title": "The Babbage Difference Engine #2 at CHM",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 124
+  }
+ ]
+}

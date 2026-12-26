@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Signed Pong Cabinet.jpg",
+   "w": 9999,
+   "caption": "A Pong machine signed by its maker",
+   "credit": "Chris Rand, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Pong prototype.jpg",
+   "w": 9999,
+   "caption": "An early Pong machine",
+   "credit": "Frmorrison, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qRJvi2AQAN4",
+   "title": "The Rise of Pong",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 91
+  }
+ ]
+}

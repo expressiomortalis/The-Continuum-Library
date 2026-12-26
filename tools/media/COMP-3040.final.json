@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Paul Mockapetris.JPG",
+   "w": 9999,
+   "caption": "Paul Mockapetris in 2013",
+   "credit": "Jordiipa, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Jon Postel sitting in office (cropped).jpg",
+   "w": 9999,
+   "caption": "Jon Postel in his office",
+   "credit": "Carl Malamud, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uOfonONtIuk",
+   "title": "How DNS Works",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 484
+  }
+ ]
+}

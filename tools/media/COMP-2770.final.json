@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Adi Shamir Royal Society.jpg",
+   "w": 9999,
+   "caption": "Adi Shamir in 2018",
+   "credit": "The Royal Society, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Ronald L Rivest photo.jpg",
+   "w": 9999,
+   "caption": "Ron Rivest in 2012",
+   "credit": "Ronald L. Rivest, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GSIDS_lvRv4",
+   "title": "Public Key Cryptography",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 380
+  }
+ ]
+}

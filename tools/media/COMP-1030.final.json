@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dixit algorizmi.png",
+   "w": 9999,
+   "caption": "A Latin page that begins with his name, Algorizmi",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Houghton Typ 520.03.736 - Margarita philosophica.jpg",
+   "w": 9999,
+   "caption": "Counting with written numbers against counting on a board, 1503",
+   "credit": "Gregor Reisch, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oRkNaF0QvnI",
+   "title": "Why algorithms are called algorithms",
+   "credit": "BBC Ideas on YouTube",
+   "start": 0,
+   "end": 189
+  }
+ ]
+}

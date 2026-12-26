@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Robert Dennard.jpg",
+   "w": 9999,
+   "caption": "Robert Dennard",
+   "credit": "Fred Holland, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "MT4C1024-HD.jpg",
+   "w": 9999,
+   "caption": "A later memory chip of this kind",
+   "credit": "ZeptoBars, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "p3q5zWCw8J4",
+   "title": "How computer memory works",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 305
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "HTC Android T-Mobile G1.jpg",
+   "w": 9999,
+   "caption": "The first Android phone",
+   "credit": "Luis Alberto Arjona Chin, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "T-Mobile G1 launch event 2.jpg",
+   "w": 9999,
+   "caption": "The phone is presented, 2008",
+   "credit": "Michael Oryl, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CPozepuLaRU",
+   "title": "Android: Google Enters the Cellphone Business",
+   "credit": "Associated Press on YouTube",
+   "start": 0,
+   "end": 52
+  }
+ ]
+}

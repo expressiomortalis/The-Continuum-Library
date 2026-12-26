@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "EDSAC (19).jpg",
+   "w": 9999,
+   "caption": "EDSAC in June 1948",
+   "credit": "Computer Laboratory, University of Cambridge, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "EDSAC (9).jpg",
+   "w": 9999,
+   "caption": "Maurice Wilkes with part of the computer's memory",
+   "credit": "Computer Laboratory, University of Cambridge, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "54-9SoeG1is",
+   "title": "How the EDSAC computer changed science in the 1940s and 50s",
+   "credit": "New Scientist on YouTube",
+   "start": 0,
+   "end": 488
+  }
+ ]
+}

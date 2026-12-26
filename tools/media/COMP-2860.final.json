@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Visicalc.png",
+   "w": 9999,
+   "caption": "VisiCalc on an Apple II",
+   "credit": "Gortu, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Dan Bricklin (2010) (cropped).jpg",
+   "w": 9999,
+   "caption": "Dan Bricklin in 2010",
+   "credit": "Paul Downey, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YDvbDiJZpy0",
+   "title": "Meet the inventor of the electronic spreadsheet",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 720
+  }
+ ]
+}

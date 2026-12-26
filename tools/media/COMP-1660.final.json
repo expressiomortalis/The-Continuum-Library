@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alan turing header.jpg",
+   "w": 9999,
+   "caption": "Alan Turing, 1951",
+   "credit": "Elliott & Fry, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Turing test diagram.png",
+   "w": 9999,
+   "caption": "C must find out which of A and B is the computer",
+   "credit": "Juan Alberto Sánchez Margallo, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3wLqsRLvV-c",
+   "title": "The Turing test: Can a computer pass for a human?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 283
+  }
+ ]
+}

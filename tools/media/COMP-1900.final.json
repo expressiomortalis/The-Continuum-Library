@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "330-PSA-80-60 (USN 710739) (20897323365).jpg",
+   "w": 9999,
+   "caption": "The Mark I Perceptron",
+   "credit": "National Museum of the U.S. Navy, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Organization of a biological brain and a perceptron.png",
+   "w": 9999,
+   "caption": "A brain and a perceptron compared, by Rosenblatt",
+   "credit": "Rosenblatt, F., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0yCJMt9Mx9c",
+   "title": "How does artificial intelligence learn?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 297
+  }
+ ]
+}

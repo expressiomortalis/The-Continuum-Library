@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "IBM 7094 console3.agr.jpg",
+   "w": 9999,
+   "caption": "Control desk of an IBM 7094, the kind of machine MIT shared",
+   "credit": "ArnoldReinhold, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Q07PhW5sCEk",
+   "title": "1963 Timesharing: A Solution to Computer Bottlenecks",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 1658
+  }
+ ]
+}

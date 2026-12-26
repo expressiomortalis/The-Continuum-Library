@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Atanasoff-Berry Computer at Durhum Center.jpg",
+   "w": 9999,
+   "caption": "A working copy at Iowa State University",
+   "credit": "Manop, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YyxGIbtMS9E",
+   "title": "The Atanasoff-Berry Computer In Operation",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 687
+  }
+ ]
+}

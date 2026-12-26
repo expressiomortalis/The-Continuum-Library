@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Wartime picture of a Bletchley Park Bombe.jpg",
+   "w": 9999,
+   "caption": "A Bombe during the war",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "EnigmaMachineLabeled.jpg",
+   "w": 9999,
+   "caption": "An Enigma machine with its parts named",
+   "credit": "Karsten Sperling, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mXZNayEPFKc",
+   "title": "How Was Hitler's Enigma Machine Cracked?",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 186
+  }
+ ]
+}

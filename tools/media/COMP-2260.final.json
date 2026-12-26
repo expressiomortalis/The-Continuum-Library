@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "SRI Computer Mouse.jpg",
+   "w": 9999,
+   "caption": "The first mouse, made of wood",
+   "credit": "SRI International, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "SRI Douglas Engelbart 1968.jpg",
+   "w": 9999,
+   "caption": "Engelbart at his desk, 1968",
+   "credit": "SRI International, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JQ8ZiT1sn88",
+   "title": "The Mother of All Demos",
+   "credit": "Stanford on YouTube",
+   "start": 0,
+   "end": 124
+  }
+ ]
+}

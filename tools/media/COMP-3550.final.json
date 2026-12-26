@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Linksys-Wireless-G-Router.jpg",
+   "w": 9999,
+   "caption": "A Wi-Fi router for the home",
+   "credit": "Evan-Amos, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Apple Airport Extreme 802.11g card.jpg",
+   "w": 9999,
+   "caption": "A Wi-Fi card for a computer",
+   "credit": "Sgroey, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xmabFJUKMdg",
+   "title": "How Does Wi-Fi Work?",
+   "credit": "BBC Earth Science on YouTube",
+   "start": 0,
+   "end": 240
+  }
+ ]
+}

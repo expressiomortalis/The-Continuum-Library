@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John J. Hopfield delivering his lecture at the 2024 Nobel Prize Lectures in Stockholm.jpg",
+   "w": 9999,
+   "caption": "John Hopfield gives his Nobel lecture, 2024",
+   "credit": "Jay Dixit, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Energy landscape.png",
+   "w": 9999,
+   "caption": "The network rolls down to the nearest memory",
+   "credit": "Mrazvan22, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8SffhDk4mdU",
+   "title": "Nobel Prize lecture: John J. Hopfield",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 2401
+  }
+ ]
+}

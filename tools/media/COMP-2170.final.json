@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Moore's Law Transistor Count 1970-2020.png",
+   "w": 9999,
+   "caption": "Parts on a chip, 1970 to 2020",
+   "credit": "Max Roser, Hannah Ritchie, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Gordon Moore 1978 (cropped).png",
+   "w": 9999,
+   "caption": "Gordon Moore, 1978",
+   "credit": "Intel Free Press, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "sbXie768ZZQ",
+   "title": "Have we reached the limit of computer power?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 314
+  }
+ ]
+}

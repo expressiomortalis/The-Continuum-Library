@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "ChatGPT hallucination.png",
+   "w": 9999,
+   "caption": "ChatGPT invents a summary of an article that does not exist",
+   "credit": "ChatGPT, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sam Altman speaking at TED.jpg",
+   "w": 9999,
+   "caption": "Sam Altman, head of OpenAI",
+   "credit": "Steve Jurvetson, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "viJt_DXTfwA",
+   "title": "ChatGPT with Rob Miles",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 2162
+  }
+ ]
+}

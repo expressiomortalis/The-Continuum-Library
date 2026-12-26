@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "NCSA Mosaic Browser Screenshot.png",
+   "w": 9999,
+   "caption": "The Mosaic browser",
+   "credit": "Charles Severance, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Marc Andreessen-9 (cropped).jpg",
+   "w": 9999,
+   "caption": "Marc Andreessen in 2013",
+   "credit": "JD Lasica, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MbK6K8sRWLU",
+   "title": "First Web browser revived during hackathon",
+   "credit": "CERN on YouTube",
+   "start": 0,
+   "end": 240
+  }
+ ]
+}

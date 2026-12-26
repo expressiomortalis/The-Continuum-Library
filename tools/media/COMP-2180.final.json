@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "27. Dr. Edward A. Feigenbaum 1994-1997.jpg",
+   "w": 9999,
+   "caption": "Edward Feigenbaum",
+   "credit": "United States Air Force, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Carl Djerassi HD2004 AIC Gold Medal crop.JPG",
+   "w": 9999,
+   "caption": "Carl Djerassi in 2004",
+   "credit": "Science History Institute, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "B9zVdU3N7DY",
+   "title": "Ed Feigenbaum's Search for A.I.",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 2752
+  }
+ ]
+}

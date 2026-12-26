@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Frontier Supercomputer (2).jpg",
+   "w": 9999,
+   "caption": "Frontier",
+   "credit": "OLCF at ORNL, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bTvm-yhiwYY",
+   "title": "Frontier: The World's First Exascale Supercomputer",
+   "credit": "Rice Ken Kennedy Institute on YouTube",
+   "start": 0,
+   "end": 2909
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "LaTeX sample.png",
+   "w": 9999,
+   "caption": "A page made with LaTeX, which is built on TeX",
+   "credit": "Grendelkhan, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Donald Ervin Knuth (cropped).jpg",
+   "w": 9999,
+   "caption": "Donald Knuth in 2011",
+   "credit": "Alex Handy, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QS8qwMna8_o",
+   "title": "Why Don Knuth Doesn't Use Email",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 153
+  }
+ ]
+}

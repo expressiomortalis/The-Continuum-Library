@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "DM IBM S360.jpg",
+   "w": 9999,
+   "caption": "A System/360",
+   "credit": "Ben Franske, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Bundesarchiv B 145 Bild-F038812-0014, Wolfsburg, VW Autowerk.jpg",
+   "w": 9999,
+   "caption": "One at work in a car factory in Germany",
+   "credit": "Bundesarchiv, Lothar Schaack, Wikimedia Commons, CC BY-SA 3.0 de"
+  }
+ ],
+ "videos": [
+  {
+   "id": "npgvV_-Nh60",
+   "title": "1960's Computer History: Remembering the IBM System/360",
+   "credit": "Computer History Archives Project on YouTube",
+   "start": 0,
+   "end": 979
+  }
+ ]
+}

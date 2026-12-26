@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "CerfKahnMedalOfFreedom.jpg",
+   "w": 9999,
+   "caption": "Cerf and Kahn receive a medal in 2005",
+   "credit": "Paul Morse, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "SRI Packet Radio Van.jpg",
+   "w": 9999,
+   "caption": "The van that joined different networks in tests",
+   "credit": "SRI International, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UZomljVNNak",
+   "title": "Vinton Gray Cerf & Robert Kahn: Inventors of Internet Protocol",
+   "credit": "The Franklin Institute on YouTube",
+   "start": 0,
+   "end": 233
+  }
+ ]
+}

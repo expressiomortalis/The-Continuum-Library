@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "SD 2025 - Richard Sutton 01 (cropped).jpg",
+   "w": 9999,
+   "caption": "Richard Sutton in 2025",
+   "credit": "Xuthoria, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nIgIv4IfJ6s",
+   "title": "Reinforcement Learning: Crash Course AI #9",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 688
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Deep Blue.jpg",
+   "w": 9999,
+   "caption": "A computer like Deep Blue",
+   "credit": "James the photographer, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Kasparov-11.jpg",
+   "w": 9999,
+   "caption": "Garry Kasparov (left) at another match, against Vladimir Kramnik",
+   "credit": "Owen Williams, The Kasparov Agency, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KF6sLCeBj0s",
+   "title": "Deep Blue vs Kasparov",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 186
+  }
+ ]
+}

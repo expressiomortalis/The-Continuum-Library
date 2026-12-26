@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Floppy disk 2009 G1.jpg",
+   "w": 9999,
+   "caption": "Floppy disks in three sizes",
+   "credit": "George Chernilevsky, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Floppy Disk Drive 8 inch.jpg",
+   "w": 9999,
+   "caption": "A drive for the large, early size",
+   "credit": "Michael Holley, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cWKo_dMUw7M",
+   "title": "Magnetic Media (Floppies and Tapes)",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 589
+  }
+ ]
+}

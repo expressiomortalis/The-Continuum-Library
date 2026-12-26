@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "LinuxCon Europe Linus Torvalds 03 (cropped).jpg",
+   "w": 9999,
+   "caption": "Linus Torvalds in 2014",
+   "credit": "Krd, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Linux 0 12.jpg",
+   "w": 9999,
+   "caption": "A very early Linux on floppy disks",
+   "credit": "Shermozle, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "o8NPllzkFhE",
+   "title": "The Mind Behind Linux",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1291
+  }
+ ]
+}

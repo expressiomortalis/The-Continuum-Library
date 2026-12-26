@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Robert Noyce with Motherboard 1959.png",
+   "w": 9999,
+   "caption": "Robert Noyce, 1959",
+   "credit": "Intel Free Press, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Siliconchip by shapeshifter.png",
+   "w": 9999,
+   "caption": "A chip seen very close",
+   "credit": "David Carron, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IkRXpFIRUl4",
+   "title": "How are microchips made?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 329
+  }
+ ]
+}

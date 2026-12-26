@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Edvac.jpg",
+   "w": 9999,
+   "caption": "The EDVAC computer",
+   "credit": "US Army, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ml3-kVYLNr8",
+   "title": "Von Neumann Architecture",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 980
+  }
+ ]
+}

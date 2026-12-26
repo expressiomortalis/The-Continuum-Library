@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "NicoBZH - Richard Stallman (by-sa) (10).jpg",
+   "w": 9999,
+   "caption": "Richard Stallman",
+   "credit": "NicoBZH, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ag1AKIl_2GM",
+   "title": "Free software, free society",
+   "credit": "TEDx Talks on YouTube",
+   "start": 0,
+   "end": 820
+  }
+ ]
+}

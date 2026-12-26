@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Peter Shor 2017 Dirac Medal Award Ceremony.png",
+   "w": 9999,
+   "caption": "Peter Shor receives a medal",
+   "credit": "International Centre for Theoretical Physics, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wUwZZaI5u0c",
+   "title": "Hacking at Quantum Speed with Shor's Algorithm",
+   "credit": "PBS Infinite Series on YouTube",
+   "start": 0,
+   "end": 996
+  }
+ ]
+}

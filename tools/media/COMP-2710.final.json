@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Whitfield Diffie Royal Society.jpg",
+   "w": 9999,
+   "caption": "Whitfield Diffie",
+   "credit": "The Royal Society, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NmM9HA2MQGI",
+   "title": "Secret Key Exchange (Diffie-Hellman)",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 520
+  }
+ ]
+}

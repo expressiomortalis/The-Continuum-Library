@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Spacewar!-PDP-1-20070512.jpg",
+   "w": 9999,
+   "caption": "Spacewar on a PDP-1",
+   "credit": "Joi Ito, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Steve Russell-PDP-1-20070512.jpg",
+   "w": 9999,
+   "caption": "Steve Russell at a PDP-1 in 2007",
+   "credit": "Joi Ito, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_L1HeZ2kPck",
+   "title": "SpaceWar!",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 255
+  }
+ ]
+}

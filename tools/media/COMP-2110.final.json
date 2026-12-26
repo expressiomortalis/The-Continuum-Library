@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Ivan Sutherland at CHM.jpg",
+   "w": 9999,
+   "caption": "Ivan Sutherland in 2008",
+   "credit": "Dick Lyon, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fC4nW2o-Rwk",
+   "title": "Sketchpad",
+   "credit": "Computer History Museum on YouTube",
+   "start": 0,
+   "end": 431
+  }
+ ]
+}
