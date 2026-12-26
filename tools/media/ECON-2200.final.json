@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Marshall Plan poster.JPG",
+   "w": 9999,
+   "caption": "A poster for the plan",
+   "credit": "E. Spreckmeester, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "George C. Marshall, U.S. Secretary of State.jpg",
+   "w": 9999,
+   "caption": "George Marshall",
+   "credit": "U.S. Department of State, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tMXjsVLOznc",
+   "title": "What Was the Marshall Plan?",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 197
+  }
+ ]
+}

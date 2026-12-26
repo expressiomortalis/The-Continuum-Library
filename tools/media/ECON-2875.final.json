@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Panorama of United States Supreme Court Building at Dusk.jpg",
+   "w": 9999,
+   "caption": "The Supreme Court in Washington",
+   "credit": "Joe Ravi, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jWHoO1f2CMY",
+   "title": "Supreme Court strikes down Trump's tariffs",
+   "credit": "Associated Press on YouTube",
+   "start": 0,
+   "end": 113
+  }
+ ]
+}

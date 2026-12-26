@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Northern Rock Customers, September 14, 2007.jpg",
+   "w": 9999,
+   "caption": "People wait to take their money out of a British bank, 2007",
+   "credit": "Alex Gunningham, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Lehman Brothers Times Square by David Shankbone.jpg",
+   "w": 9999,
+   "caption": "The bank Lehman Brothers, which failed in September 2008",
+   "credit": "David Shankbone, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GPOv72Awo68",
+   "title": "How it Happened - The 2008 Financial Crisis: Crash Course Economics #12",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 685
+  }
+ ]
+}

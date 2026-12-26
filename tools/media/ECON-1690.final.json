@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Thomas Robert Malthus Wellcome L0069037 -crop.jpg",
+   "w": 9999,
+   "caption": "Thomas Malthus",
+   "credit": "John Linnell, Wellcome Collection, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "An Essay on the Principle of Population.jpg",
+   "w": 9999,
+   "caption": "The title page of his book, 1798",
+   "credit": "The original uploader was Lupo ., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LSBcWSK3dyE",
+   "title": "Malthusian Theory, Explained",
+   "credit": "Heimler's History on YouTube",
+   "start": 0,
+   "end": 214
+  }
+ ]
+}

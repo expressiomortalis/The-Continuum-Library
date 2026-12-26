@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Official Portrait of the Prime Minister Dr. Manmohan Singh (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "Manmohan Singh, later prime minister",
+   "credit": "Prime Minister's Office, India, Wikimedia Commons, GODL-India"
+  },
+  {
+   "commons": "Visit of Narasimha Rao, Indian Minister for Foreign Affairs, to the CEC (cropped).jpg",
+   "w": 9999,
+   "caption": "P. V. Narasimha Rao",
+   "credit": "© European Union, 2026, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "65gf1wFfi1s",
+   "title": "When Manmohan Singh addressed India's liberalisation plans",
+   "credit": "BBC News India on YouTube",
+   "start": 0,
+   "end": 71
+  }
+ ]
+}

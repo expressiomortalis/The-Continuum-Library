@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of J. D. Rockefeller.jpg",
+   "w": 9999,
+   "caption": "John D. Rockefeller",
+   "credit": "Scientific American, 1907, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Standard Oil Company 1889 CP04381 - DPLA - 032e381bb16b1a45abecfd1a6a86ae3a (cropped).jpg",
+   "w": 9999,
+   "caption": "Works of Standard Oil, 1889",
+   "credit": "DPLA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "reWe7POryt0",
+   "title": "Teddy Roosevelt the Trustbuster - Big Oil",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 707
+  }
+ ]
+}

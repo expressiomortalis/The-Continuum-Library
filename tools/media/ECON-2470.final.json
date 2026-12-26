@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Myron Scholes 2008 in Lindau.png",
+   "w": 9999,
+   "caption": "Myron Scholes, 2008",
+   "credit": "The original uploader was Nobellaureatesphotographer ., Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Robert Merton November 2010 03(1).jpg",
+   "w": 9999,
+   "caption": "Robert Merton, 2010",
+   "credit": "Massachusetts Institute of Technology, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pr-u4LCFYEY",
+   "title": "Introduction to the Black-Scholes formula",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 624
+  }
+ ]
+}

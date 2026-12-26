@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "President Ronald Reagan and Nancy Reagan in The East Room Congratulating Milton Friedman Receiving The Presidential Medal of Freedom - DPLA - 185d0a10c1b918fb02b27e4d4d56f2be.jpg",
+   "w": 9999,
+   "caption": "Milton Friedman receives a medal from President Reagan, 1988",
+   "credit": "White House, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Anna Schwartz by David Shankbone (cropped).jpg",
+   "w": 9999,
+   "caption": "Anna Schwartz, 2007",
+   "credit": "David Shankbone, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BA_YUJweWKA",
+   "title": "Milton Friedman and the Long History of Monetary Policy",
+   "credit": "Hoover Institution on YouTube",
+   "start": 0,
+   "end": 2386
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nobel Prize 2009-Press Conference KVA-30.jpg",
+   "w": 9999,
+   "caption": "Elinor Ostrom, 2009",
+   "credit": "Holger Motzkau, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Cows on Selsley Common - geograph.org.uk - 192472.jpg",
+   "w": 9999,
+   "caption": "Cows on land that people share, in England",
+   "credit": "Sharon Loxton, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BDEAgmklNyE",
+   "title": "Elinor Ostrom: Women in Economics",
+   "credit": "Marginal Revolution University on YouTube",
+   "start": 0,
+   "end": 326
+  }
+ ]
+}

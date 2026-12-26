@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Phillips and MONIAC LSE.jpg",
+   "w": 9999,
+   "caption": "Bill Phillips with his machine that shows the economy with water",
+   "credit": "LSE Library, Wikimedia Commons, no known restrictions"
+  }
+ ],
+ "videos": [
+  {
+   "id": "H_LHFs_Htak",
+   "title": "The Phillips Curve - 60 Second Adventures in Economics",
+   "credit": "OpenLearn from The Open University on YouTube",
+   "start": 0,
+   "end": 81
+  }
+ ]
+}

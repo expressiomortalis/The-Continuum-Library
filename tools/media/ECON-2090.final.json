@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Signing Of The Social Security Act.jpg",
+   "w": 9999,
+   "caption": "Roosevelt signs the law; Frances Perkins stands behind him",
+   "credit": "Social Security Online, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Frances Perkins LCCN2014708218 Trim.jpg",
+   "w": 9999,
+   "caption": "Frances Perkins, the minister who led the work",
+   "credit": "Bain News Service, publisher, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cdE_EV3wnXM",
+   "title": "Here's How the Great Depression Brought on Social Security",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 200
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "M-PESA mobile money and Equity agent, Nairobi, Kenya.jpg",
+   "w": 9999,
+   "caption": "A shop in Nairobi where people pay in and take out money",
+   "credit": "Fiona Graham, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "M-Pesa on Nokia 1100 20120430.jpg",
+   "w": 9999,
+   "caption": "The service on a simple phone",
+   "credit": "Rosenfeld Media, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "n87VBVbjUeE",
+   "title": "Mobile payment in Africa: M-Pesa",
+   "credit": "DW Shift on YouTube",
+   "start": 0,
+   "end": 251
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Electronics factory in Shenzhen.jpg",
+   "w": 9999,
+   "caption": "A factory in Shenzhen",
+   "credit": "Steve Jurvetson, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Shennanroad Zhuzilin Junction East2021.jpg",
+   "w": 9999,
+   "caption": "Shenzhen in 2021",
+   "credit": "Charlie fong, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ON9b7osJLbg",
+   "title": "Shenzhen, a miracle that began in 1980",
+   "credit": "CGTN on YouTube",
+   "start": 0,
+   "end": 101
+  }
+ ]
+}

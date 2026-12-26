@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Cerro Rico Potosí,Bolivia - panoramio (cropped).jpg",
+   "w": 9999,
+   "caption": "The silver mountain today",
+   "credit": "VENTURA, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "1553-cerro rico-cieza.png",
+   "w": 9999,
+   "caption": "The mountain in a book of 1553",
+   "credit": "José Fuertes, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "czNMUu4Jbbo",
+   "title": "The Open Veins of Potosí",
+   "credit": "Bertelsmann Foundation on YouTube",
+   "start": 0,
+   "end": 760
+  }
+ ]
+}

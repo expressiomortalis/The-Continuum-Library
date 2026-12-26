@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bulgarian Small Euro Starter Kit.jpg",
+   "w": 9999,
+   "caption": "A first bag of Bulgarian euro coins",
+   "credit": "AlokinBlogs, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Welcome to the euro Bulgaria 01.jpg",
+   "w": 9999,
+   "caption": "A banner welcomes Bulgaria to the euro",
+   "credit": "FrDr, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TPBUOiR3Z6k",
+   "title": "Bulgaria adopts euro, joins Europe's 21-nation currency club",
+   "credit": "Reuters on YouTube",
+   "start": 0,
+   "end": 68
+  }
+ ]
+}

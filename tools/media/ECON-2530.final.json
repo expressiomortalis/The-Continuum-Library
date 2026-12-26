@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Muhammad yunus at weforum.jpg",
+   "w": 9999,
+   "caption": "Muhammad Yunus",
+   "credit": "World Economic Forum, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Grameen.JPG",
+   "w": 9999,
+   "caption": "The bank's main building in Dhaka",
+   "credit": "Mamun2a, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KZPafxkdeR4",
+   "title": "Muhammad Yunus: The Founding of Grameen Bank",
+   "credit": "Harvard Innovation Labs on YouTube",
+   "start": 0,
+   "end": 621
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Thomas Piketty, 2015 (cropped).jpg",
+   "w": 9999,
+   "caption": "Thomas Piketty, 2015",
+   "credit": "Gobierno de Chile, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HL-YUTFqtuI",
+   "title": "Thomas Piketty's 'Capital' in 3 minutes",
+   "credit": "BBC Politics on YouTube",
+   "start": 0,
+   "end": 195
+  }
+ ]
+}

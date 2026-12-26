@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "FRED Inflation Rate - 1960 to present.png",
+   "w": 9999,
+   "caption": "Yearly price rises in America since 1960; the peak on the right is 2022",
+   "credit": "United States Federal Reserve Bank, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "R8VBRCs2jTU",
+   "title": "How does raising interest rates control inflation?",
+   "credit": "The Economist on YouTube",
+   "start": 0,
+   "end": 494
+  }
+ ]
+}

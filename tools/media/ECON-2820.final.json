@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Rana Plaza.jpg",
+   "w": 9999,
+   "caption": "The building a year before it fell",
+   "credit": "Sean Robertson, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vB3lOyyBfOU",
+   "title": "Are your clothes made in safer factories after the 2013 Bangladesh collapse?",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 459
+  }
+ ]
+}

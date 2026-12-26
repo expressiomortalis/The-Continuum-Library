@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Colbert1666.jpg",
+   "w": 9999,
+   "caption": "Jean-Baptiste Colbert, 1666",
+   "credit": "Claude Lefèbvre, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Manufacture des Gobelins.jpg",
+   "w": 9999,
+   "caption": "The Gobelins in Paris, which Colbert made a royal workshop",
+   "credit": "PHGCOM, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "C0T7g_2cXVo",
+   "title": "Mercantilism, Explained",
+   "credit": "Heimler's History on YouTube",
+   "start": 0,
+   "end": 305
+  }
+ ]
+}

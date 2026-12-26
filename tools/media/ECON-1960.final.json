@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alfred Marshall.jpg",
+   "w": 9999,
+   "caption": "Alfred Marshall",
+   "credit": "Emery Walker, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Marshall's Supply and Demand Graph.png",
+   "w": 9999,
+   "caption": "Marshall's drawing of supply and demand",
+   "credit": "Alfred Marshall, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "g9aDizJpd_s",
+   "title": "Supply and Demand: Crash Course Economics #4",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 622
+  }
+ ]
+}

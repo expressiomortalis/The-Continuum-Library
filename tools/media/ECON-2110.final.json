@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "WhiteandKeynes.jpg",
+   "w": 9999,
+   "caption": "John Maynard Keynes (right), 1946",
+   "credit": "International Monetary Fund, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cYNVB5iqydk",
+   "title": "Game of Theories: The Keynesians",
+   "credit": "Marginal Revolution University on YouTube",
+   "start": 0,
+   "end": 484
+  }
+ ]
+}

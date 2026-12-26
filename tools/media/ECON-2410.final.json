@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "ASSA 2025 - George Akerlof 01.jpg",
+   "w": 9999,
+   "caption": "George Akerlof, 2025",
+   "credit": "Xuthoria, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Used car dealers on the Industrial Estate - geograph.org.uk - 766208.jpg",
+   "w": 9999,
+   "caption": "A buyer can't know which used car is bad",
+   "credit": "Eric Jones, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "sXPXpJ5vMnU",
+   "title": "Asymmetric Information and Used Cars",
+   "credit": "Marginal Revolution University on YouTube",
+   "start": 0,
+   "end": 160
+  }
+ ]
+}

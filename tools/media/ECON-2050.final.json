@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "FDR in 1933 (cropped).jpg",
+   "w": 9999,
+   "caption": "Franklin D. Roosevelt, 1933",
+   "credit": "Elias Goldensky, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "CCC-poster-1935.jpg",
+   "w": 9999,
+   "caption": "A poster for one of the work programmes, 1935",
+   "credit": "Albert M. Bender, WPA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6bMq9Ek6jnA",
+   "title": "The New Deal: Crash Course US History #34",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 897
+  }
+ ]
+}

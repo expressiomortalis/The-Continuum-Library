@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Adam Smith The Muir portrait.jpg",
+   "w": 9999,
+   "caption": "Adam Smith",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Wealth of Nations.jpg",
+   "w": 9999,
+   "caption": "The title page of his book, 1776",
+   "credit": "Gerhard Streminger, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5HcWgyXA494",
+   "title": "The Wealth of Nations (Adam Smith), Explained",
+   "credit": "Heimler's History on YouTube",
+   "start": 0,
+   "end": 701
+  }
+ ]
+}

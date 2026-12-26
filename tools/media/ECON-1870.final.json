@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Carl Menger Portrait ONB cropped.png",
+   "w": 9999,
+   "caption": "Carl Menger",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "e7S8jWh6AEs",
+   "title": "The paradox of value",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 226
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Albrecht Dürer 080.jpg",
+   "w": 9999,
+   "caption": "Jakob Fugger, painted by Albrecht Dürer",
+   "credit": "Albrecht Dürer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Augsburg - Herrengasse.jpg",
+   "w": 9999,
+   "caption": "The houses that Fugger built for poor people in Augsburg",
+   "credit": "Tiia Monto, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LOv96QanYLs",
+   "title": "From Fugger to Musk: Why Billionaires Never Change",
+   "credit": "DW History on YouTube",
+   "start": 0,
+   "end": 736
+  }
+ ]
+}

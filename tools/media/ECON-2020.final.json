@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bundesarchiv Bild 183-R1215-506, Berlin, Reichsbank, Geldauflieferungsstelle.jpg",
+   "w": 9999,
+   "caption": "Bundles of money at the central bank in Berlin",
+   "credit": "Bundesarchiv, Bild 183-R1215-506, Wikimedia Commons, CC BY-SA 3.0 de"
+  },
+  {
+   "commons": "500000 Mark Leipzig 1923 front.jpg",
+   "w": 9999,
+   "caption": "A note for 500,000 marks, 1923",
+   "credit": "Leipzig, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "kJmbLz-5Ubg",
+   "title": "GCSE Rapid Revision: Hyperinflation in Germany",
+   "credit": "MrClokeHistory on YouTube",
+   "start": 0,
+   "end": 551
+  }
+ ]
+}

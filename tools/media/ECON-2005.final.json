@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of Arthur Cecil Pigou, c. 1918-1921.jpg",
+   "w": 9999,
+   "caption": "Arthur Pigou, about 1920",
+   "credit": "John Palmer Clarke, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Air pollution by industrial chimneys.jpg",
+   "w": 9999,
+   "caption": "Smoke from factories harms people who do not buy their goods",
+   "credit": "NPS, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BlAfFgKQ5r8",
+   "title": "Environmental Econ: Crash Course Economics #22",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 503
+  }
+ ]
+}

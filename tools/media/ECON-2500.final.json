@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Deng Xiaoping at the arrival ceremony for the Vice Premier of China (cropped).jpg",
+   "w": 9999,
+   "caption": "Deng Xiaoping, 1979",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Time is money, Efficiency is life.jpg",
+   "w": 9999,
+   "caption": "A famous sign in Shenzhen: time is money",
+   "credit": "Wishva de Silva, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hF__EF_yrFA",
+   "title": "China's 40 years of reform",
+   "credit": "ABC News (Australia) on YouTube",
+   "start": 0,
+   "end": 204
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "158ava Reunión de países miembros de la OPEP (5251965558).jpg",
+   "w": 9999,
+   "caption": "A meeting of the group, 2010",
+   "credit": "Cancillería Ecuador, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Wien - OPEC-Zentrale (b).JPG",
+   "w": 9999,
+   "caption": "The main office in Vienna",
+   "credit": "C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "67xnH4xjZyQ",
+   "title": "OPEC 50 years later",
+   "credit": "CNN Business on YouTube",
+   "start": 0,
+   "end": 240
+  }
+ ]
+}

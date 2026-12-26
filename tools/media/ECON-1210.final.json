@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bust of Ibn Khaldun (Casbah of Bejaia, Algeria).jpg",
+   "w": 9999,
+   "caption": "A modern bust of Ibn Khaldun in Algeria",
+   "credit": "Reda Kerbush, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Handwriting of Ibn Khaldūn, al-Muqaddima, MS Atıf Efendi 1936, f. 7a.png",
+   "w": 9999,
+   "caption": "Ibn Khaldun's own handwriting",
+   "credit": "Ibn Khaldūn, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tw0oMLFz4aY",
+   "title": "Ibn Khaldun and the Origins of Economics",
+   "credit": "TIDE Centre Oxford on YouTube",
+   "start": 0,
+   "end": 236
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of David Ricardo by Thomas Phillips.jpg",
+   "w": 9999,
+   "caption": "David Ricardo",
+   "credit": "Thomas Phillips, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "U12yZXBmQmY",
+   "title": "The Principle of Comparative Advantage",
+   "credit": "OpenLearn from The Open University on YouTube",
+   "start": 0,
+   "end": 83
+  }
+ ]
+}

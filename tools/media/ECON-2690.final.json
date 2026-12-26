@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Esther Duflo en Abhijit Banerjee (cropped).jpg",
+   "w": 9999,
+   "caption": "Esther Duflo",
+   "credit": "M.s.klop, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Kremer bio.jpg",
+   "w": 9999,
+   "caption": "Michael Kremer",
+   "credit": "Harvard University, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0zvrGiPkVcs",
+   "title": "Esther Duflo: Social experiments to fight poverty",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1038
+  }
+ ]
+}

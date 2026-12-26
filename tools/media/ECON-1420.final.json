@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jan Brueghel the Younger, Satire on Tulip Mania, c. 1640.jpg",
+   "w": 9999,
+   "caption": "Monkeys trade tulips in a painting that laughs at the buyers",
+   "credit": "Jan Brueghel the Younger, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Semper Augustus - Six Collection (no book).jpg",
+   "w": 9999,
+   "caption": "A tulip of the most expensive kind",
+   "credit": "Tulpenboek Six, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QL5-YbvmYLE",
+   "title": "The World's First Financial Bubble? - Tulip Mania",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 635
+  }
+ ]
+}

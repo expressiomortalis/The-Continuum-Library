@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Daron Acemoglu, 2024 Nobel Prize Laureate in Economics 4.jpg",
+   "w": 9999,
+   "caption": "Daron Acemoglu gives his Nobel lecture, 2024",
+   "credit": "John Sears, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "James A. Robinson, 2024 Nobel Prize Laureate in Economics 3 (cropped).jpg",
+   "w": 9999,
+   "caption": "James Robinson, 2024",
+   "credit": "John Sears, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Simon Johnson, 2024 Nobel Prize Laureate in Economics 4 (cropped).jpg",
+   "w": 9999,
+   "caption": "Simon Johnson, 2024",
+   "credit": "John Sears, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NreR9fKte3A",
+   "title": "Prize lecture: James A. Robinson",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 2108
+  }
+ ]
+}

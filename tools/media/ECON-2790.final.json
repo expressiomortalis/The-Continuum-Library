@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Richard Thaler Chatham.jpg",
+   "w": 9999,
+   "caption": "Richard Thaler",
+   "credit": "Chatham House, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Cass Sunstein in 2008 (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "Cass Sunstein, 2008",
+   "credit": "Matthew W. Hutchins, Harvard Law Record, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xoA8N6nJMRs",
+   "title": "Richard Thaler - Nudge: An Overview",
+   "credit": "The University of Chicago on YouTube",
+   "start": 0,
+   "end": 185
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John Sherman, Brady-Handy photo portrait, ca1860-1875.jpg",
+   "w": 9999,
+   "caption": "Senator John Sherman, who gave the law its name",
+   "credit": "Mathew Brady, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sherman Antitrust Act 09 21 1911.jpg",
+   "w": 9999,
+   "caption": "A cartoon of 1911: will the Sherman law hold the meat companies?",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Sb_-wfmJnHA",
+   "title": "Monopolies and Anti-Competitive Markets: Crash Course Economics #25",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 617
+  }
+ ]
+}
