@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Netflix envelope (2655128664).jpg",
+   "w": 9999,
+   "caption": "Before streaming, films came by post in red envelopes",
+   "credit": "Marit & Toomas Hinnosaar, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Re publica 2015 - Tag 1 (17381870955) (cropped).jpg",
+   "w": 9999,
+   "caption": "Reed Hastings, 2015",
+   "credit": "re:publica, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LsAN-TEJfN0",
+   "title": "How Netflix changed entertainment -- and where it's headed",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1252
+  }
+ ]
+}

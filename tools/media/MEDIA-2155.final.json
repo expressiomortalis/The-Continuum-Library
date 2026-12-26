@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "AI Protest Sign 2023 WGA Strike.jpg",
+   "w": 9999,
+   "caption": "A sign about AI at the strike",
+   "credit": "David James Henry, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Writers Guild of America strikers outside Warner Brothers Studios (cropped).jpg",
+   "w": 9999,
+   "caption": "Writers on strike outside a studio",
+   "credit": "Chris Long, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SHsDfXs69RI",
+   "title": "Why artificial intelligence is a central dispute in the Hollywood strikes",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 320
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Fox News 6th 48 jeh.JPG",
+   "w": 9999,
+   "caption": "The home of Fox News in New York",
+   "credit": "Jim.henderson, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Rupert Murdoch - WEF Davos 2007.jpg",
+   "w": 9999,
+   "caption": "Rupert Murdoch, 2007",
+   "credit": "World Economic Forum, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vyR5u81YVJQ",
+   "title": "The Rise of the Murdoch Dynasty",
+   "credit": "BBC Select on YouTube",
+   "start": 0,
+   "end": 132
+  }
+ ]
+}

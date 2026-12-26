@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Twttr sketch-Dorsey-2006.jpg",
+   "w": 9999,
+   "caption": "A first sketch of the idea by Jack Dorsey",
+   "credit": "Jack Dorsey, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Jack Dorsey-20080723.jpg",
+   "w": 9999,
+   "caption": "Jack Dorsey, 2008",
+   "credit": "Joi Ito, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "11_DTV8bMa4",
+   "title": "Jack Dorsey: The Birth of Twitter",
+   "credit": "Stanford eCorner on YouTube",
+   "start": 0,
+   "end": 222
+  }
+ ]
+}

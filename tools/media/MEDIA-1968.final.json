@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sony-Betamax-Recorder.jpg",
+   "w": 9999,
+   "caption": "A Betamax recorder by Sony",
+   "credit": "Bettenburg at de.wikipedia, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Video Rental Store, Berwyn, Illinois.jpg",
+   "w": 9999,
+   "caption": "A video shop in Illinois",
+   "credit": "David Wilson, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AvpZZ6S18Ms",
+   "title": "1983: Video wars - Betamax versus VHS",
+   "credit": "BBC Archive on YouTube",
+   "start": 0,
+   "end": 458
+  }
+ ]
+}

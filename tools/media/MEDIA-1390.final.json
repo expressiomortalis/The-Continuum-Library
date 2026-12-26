@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Horse in Motion high res.jpg",
+   "w": 9999,
+   "caption": "The pictures of the galloping horse",
+   "credit": "Eadweard Muybridge, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Optic Projection fig 411.jpg",
+   "w": 9999,
+   "caption": "Eadweard Muybridge",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wNU7sXkZmSw",
+   "title": "Slices of Time: Eadweard Muybridge's Cinematic Legacy",
+   "credit": "San Francisco Museum of Modern Art on YouTube",
+   "start": 0,
+   "end": 231
+  }
+ ]
+}

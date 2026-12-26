@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Latticed window at lacock abbey 1835.jpg",
+   "w": 9999,
+   "caption": "One of his earliest negatives, 1835",
+   "credit": "William Fox Talbot, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Talbot by Claudet.jpg",
+   "w": 9999,
+   "caption": "William Henry Fox Talbot",
+   "credit": "Antoine Claudet, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "INCmDNC5KJE",
+   "title": "Photographic Processes: The Calotype",
+   "credit": "Victoria and Albert Museum on YouTube",
+   "start": 0,
+   "end": 172
+  }
+ ]
+}

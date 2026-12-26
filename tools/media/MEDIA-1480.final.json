@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Melies's Montreuil studio.jpg",
+   "w": 9999,
+   "caption": "Méliès's glass studio near Paris",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Méliès portrait (cropped).png",
+   "w": 9999,
+   "caption": "Georges Méliès",
+   "credit": "Georges Méliès, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "L8is28gAOTc",
+   "title": "Georges Melies - Master of Illusion: Crash Course Film History #4",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 622
+  }
+ ]
+}

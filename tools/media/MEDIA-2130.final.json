@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Julian Assange 20091117 Copenhagen 2.jpg",
+   "w": 9999,
+   "caption": "Julian Assange, 2009",
+   "credit": "New Media Days / Peter Erichsen, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Chelsea Manning on 18 May 2017.jpg",
+   "w": 9999,
+   "caption": "Chelsea Manning, 2017",
+   "credit": "Tim Travers Hawkins, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GaxVq11K8Wo",
+   "title": "Who is Julian Assange?",
+   "credit": "CNN Business on YouTube",
+   "start": 0,
+   "end": 99
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "LDBALL1950s.jpg",
+   "w": 9999,
+   "caption": "Lucille Ball",
+   "credit": "CBS Television, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "I Love Lucy Cast.JPG",
+   "w": 9999,
+   "caption": "The four main actors of the show",
+   "credit": "CBS Television, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RroCT-l-Ob4",
+   "title": "We still love Lucy",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 522
+  }
+ ]
+}

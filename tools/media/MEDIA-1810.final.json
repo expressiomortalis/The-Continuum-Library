@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Satyajit Ray in New York (cropped).jpg",
+   "w": 9999,
+   "caption": "Satyajit Ray",
+   "credit": "Dinu Alam Newyork, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Satyajit Ray 1994 stamp of India.jpg",
+   "w": 9999,
+   "caption": "Ray and a picture from the film on an Indian stamp",
+   "credit": "India Post, Government of India, Wikimedia Commons, GODL-India"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Uuw39xTTx1c",
+   "title": "Satyajit Ray (in Hindi)",
+   "credit": "BBC News Hindi on YouTube",
+   "start": 0,
+   "end": 857
+  }
+ ]
+}

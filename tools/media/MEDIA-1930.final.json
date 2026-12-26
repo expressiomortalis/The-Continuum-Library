@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Steven Spielberg 1999.jpg",
+   "w": 9999,
+   "caption": "Steven Spielberg, 1999",
+   "credit": "Helene C. Stikkel, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-Pr4IdgbmRk",
+   "title": "The history of the blockbuster movie",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 410
+  }
+ ]
+}

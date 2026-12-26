@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edward Snowden 2013-10-9 (1) (cropped).jpg",
+   "w": 9999,
+   "caption": "Edward Snowden in Moscow, 2013",
+   "credit": "TheWikiLeaksChannel, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Is Snowden a Hero? SnowdenHK 香港聲援斯諾登遊行 Hong Kong Rally to Support Snowden SML.20130615.7D.42298.jpg",
+   "w": 9999,
+   "caption": "A march for Snowden in Hong Kong, 2013",
+   "credit": "See-ming Lee, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0hLjuVyIIrs",
+   "title": "NSA whistleblower Edward Snowden: 'I don't want to live in a society that does these sort of things'",
+   "credit": "The Guardian on YouTube",
+   "start": 0,
+   "end": 755
+  }
+ ]
+}

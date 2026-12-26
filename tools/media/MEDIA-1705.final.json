@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Will-H-Hays.jpg",
+   "w": 9999,
+   "caption": "Will Hays",
+   "credit": "Underwood & Underwood, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Motion Picture Production Code.png",
+   "w": 9999,
+   "caption": "The cover of the rules",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HXZGKhpv8eg",
+   "title": "How the Catholic Church censored Hollywood's Golden Age",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 360
+  }
+ ]
+}

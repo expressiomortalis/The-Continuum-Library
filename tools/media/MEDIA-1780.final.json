@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Orson Welles 1937 cr3-4.jpg",
+   "w": 9999,
+   "caption": "Orson Welles, 1937",
+   "credit": "Carl Van Vechten, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qk0-m_LARCY",
+   "title": "Citizen Kane: Crash Course Film Criticism #1",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 640
+  }
+ ]
+}

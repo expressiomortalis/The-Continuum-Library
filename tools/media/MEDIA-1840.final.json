@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "First 1960 presidential debate.jpg",
+   "w": 9999,
+   "caption": "The first debate in a Chicago studio",
+   "credit": "Associated Press, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Kennedy Nixon Debate (1960).jpg",
+   "w": 9999,
+   "caption": "The second debate, in Washington",
+   "credit": "United Press International, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AYP8-oxq8ig",
+   "title": "Kennedy vs. Nixon: The first 1960 presidential debate",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 3491
+  }
+ ]
+}

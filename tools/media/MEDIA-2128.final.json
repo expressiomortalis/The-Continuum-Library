@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "James Cameron at TED (2).jpg",
+   "w": 9999,
+   "caption": "James Cameron",
+   "credit": "Steve Jurvetson, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Motion capture facial.jpg",
+   "w": 9999,
+   "caption": "Small dots on a face let cameras follow its movements",
+   "credit": "Mounirzok, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7XiPrbTzDDY",
+   "title": "James Cameron Explains 'Avatar'",
+   "credit": "Associated Press on YouTube",
+   "start": 0,
+   "end": 126
+  }
+ ]
+}

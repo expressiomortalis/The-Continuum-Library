@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "You press the button, we do the rest (Kodak).jpg",
+   "w": 9999,
+   "caption": "An advertisement for the camera",
+   "credit": "Eastman Kodak, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "GeorgeEastman2.jpg",
+   "w": 9999,
+   "caption": "George Eastman",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "k-a0EFhr3vE",
+   "title": "How Kodak invented the \"snapshot\"",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 376
+  }
+ ]
+}

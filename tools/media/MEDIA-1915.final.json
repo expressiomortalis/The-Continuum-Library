@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ap11-S69-31575HR.jpg",
+   "w": 9999,
+   "caption": "The television camera on the landing craft before the flight",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Parkes Radio Telescope 09.jpg",
+   "w": 9999,
+   "caption": "The Parkes dish in Australia, which received much of the broadcast",
+   "credit": "Diceman Stephen West, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0TYuXj5sq6A",
+   "title": "Cronkite Anchors First Moonwalk",
+   "credit": "CBS on YouTube",
+   "start": 0,
+   "end": 204
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jamal Khashoggi in March 2018 (cropped).jpg",
+   "w": 9999,
+   "caption": "Jamal Khashoggi, March 2018",
+   "credit": "April Brady / POMED, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Protest after murder of Jamal Khashoggi.jpg",
+   "w": 9999,
+   "caption": "People protest after the murder",
+   "credit": "Hilmi Hacaloğlu (VOA), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xaeYMysnuvY",
+   "title": "The Jamal Khashoggi murder reconstructed",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 224
+  }
+ ]
+}

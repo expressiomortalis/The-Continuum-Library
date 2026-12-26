@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Mark Zuckerberg, World Economic Forum 2009 Annual Meeting.jpg",
+   "w": 9999,
+   "caption": "Mark Zuckerberg, 2009",
+   "credit": "World Economic Forum / Remy Steinegger, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "y74cdtfl4Oo",
+   "title": "Zuckerberg shares painful moment in Facebook history",
+   "credit": "CNN Business on YouTube",
+   "start": 0,
+   "end": 120
+  }
+ ]
+}

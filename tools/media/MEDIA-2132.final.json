@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Kevin Systrom 2013.jpg",
+   "w": 9999,
+   "caption": "Kevin Systrom, 2013",
+   "credit": "TechCrunch, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Instagram app on smartphone.jpg",
+   "w": 9999,
+   "caption": "The app on a phone",
+   "credit": "Santeri Viinamäki, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WH6h3ImVn0U",
+   "title": "Why Facebook bought Instagram",
+   "credit": "CNN Business on YouTube",
+   "start": 0,
+   "end": 150
+  }
+ ]
+}

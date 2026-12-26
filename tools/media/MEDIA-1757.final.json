@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Orson Welles War of the Worlds 1938.jpg",
+   "w": 9999,
+   "caption": "Orson Welles speaks to reporters the day after the play",
+   "credit": "Acme News Photos, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Welles-Radio-Scare-1938-crop.jpg",
+   "w": 9999,
+   "caption": "Orson Welles in a newspaper, 1938",
+   "credit": "The Evening Journal, 1938, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BkG70_wa4a8",
+   "title": "Orson Welles: The 'alien invasion' that fooled America",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 200
+  }
+ ]
+}

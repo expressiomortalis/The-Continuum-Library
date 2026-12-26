@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Walt Disney 1946 (cropped2).JPG",
+   "w": 9999,
+   "caption": "Walt Disney, 1946",
+   "credit": "Boy Scouts of America, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Colony theatre (NWC) theatre bill from November 18th 1928.png",
+   "w": 9999,
+   "caption": "The programme of the theatre on the first day",
+   "credit": "Colony Theatre, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Rq_BM8_yyQM",
+   "title": "Disney loses famous Mickey Mouse copyright in 2024",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 304
+  }
+ ]
+}

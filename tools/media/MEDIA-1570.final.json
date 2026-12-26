@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Lord reith.jpg",
+   "w": 9999,
+   "caption": "John Reith, the first head of the BBC",
+   "credit": "Howard Coster, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eKQwnB6Or9w",
+   "title": "How the radio transmitter gave us the BBC",
+   "credit": "Science Museum on YouTube",
+   "start": 0,
+   "end": 185
+  }
+ ]
+}

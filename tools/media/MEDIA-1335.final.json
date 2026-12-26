@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Mathew B. Brady (1857).jpg",
+   "w": 9999,
+   "caption": "Mathew Brady in a painting of 1857",
+   "credit": "Charles Loring Elliott, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "MathewBrady1861.jpg",
+   "w": 9999,
+   "caption": "Brady back from the battle of Bull Run, 1861",
+   "credit": "Studio of Mathew Brady, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Alexander Gardner by James Gardner - 1863.jpg",
+   "w": 9999,
+   "caption": "Alexander Gardner, 1863",
+   "credit": "James Gardner; restored by Adam Cuerden, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "koLnFvPaya0",
+   "title": "Mathew Brady's Vision",
+   "credit": "Smithsonian Magazine on YouTube",
+   "start": 0,
+   "end": 293
+  }
+ ]
+}

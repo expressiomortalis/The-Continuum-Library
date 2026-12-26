@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ve301w.jpg",
+   "w": 9999,
+   "caption": "The cheap people's radio of 1933",
+   "credit": "Hihiman, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Bundesarchiv Bild 102-17049, Joseph Goebbels spricht.jpg",
+   "w": 9999,
+   "caption": "Joseph Goebbels makes a speech in Berlin",
+   "credit": "Bundesarchiv, Bild 102-17049 / Georg Pahl, Wikimedia Commons, CC BY-SA 3.0 de"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aD6zpu0H6d4",
+   "title": "Nazi Germany Propaganda: The Radio (1923-45)",
+   "credit": "Simple History on YouTube",
+   "start": 0,
+   "end": 414
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edward R. Murrow.jpg",
+   "w": 9999,
+   "caption": "Edward R. Murrow",
+   "credit": "US Information Agency, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Welch-McCarthy-Hearings.jpg",
+   "w": 9999,
+   "caption": "Senator McCarthy (right) in a hearing, 1954",
+   "credit": "United States Senate, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hzi4R9xjRUY",
+   "title": "60th anniversary of Edward R. Murrow's \"See It Now\"",
+   "credit": "CBS Evening News on YouTube",
+   "start": 0,
+   "end": 50
+  }
+ ]
+}

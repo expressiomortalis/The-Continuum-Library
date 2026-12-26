@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Shooting a nollywood movie in Awka.jpg",
+   "w": 9999,
+   "caption": "A film is made in Awka, Nigeria",
+   "credit": "Bestvillage, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "A film set in Nollywood Awka.jpg",
+   "w": 9999,
+   "caption": "Actors and crew at a film set in Awka",
+   "credit": "Bestvillage, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "K1_Of4UfLlk",
+   "title": "Welcome to Nollywood: The world's second-largest film industry",
+   "credit": "FRANCE 24 English on YouTube",
+   "start": 0,
+   "end": 985
+  }
+ ]
+}

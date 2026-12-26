@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John Logie Baird and mechanical television.jpg",
+   "w": 9999,
+   "caption": "A test of the machine in the 1920s",
+   "credit": "H. Winfield Secor, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "John Logie Baird and Stooky Bill.png",
+   "w": 9999,
+   "caption": "Baird with the puppet heads that he used in his tests",
+   "credit": "Orrin Dunlap, Jr., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GcKik2iHgws",
+   "title": "1980: The BAIRD Television System",
+   "credit": "BBC Archive on YouTube",
+   "start": 0,
+   "end": 246
+  }
+ ]
+}

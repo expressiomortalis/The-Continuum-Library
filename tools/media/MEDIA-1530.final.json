@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Profile portrait of Joseph Pulitzer.jpg",
+   "w": 9999,
+   "caption": "Joseph Pulitzer",
+   "credit": "Benjamin Joseph Falk, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pulitzer Medal - obverse.png",
+   "w": 9999,
+   "caption": "The gold medal, with the head of Benjamin Franklin",
+   "credit": "Daniel Chester French, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WKL06rRAWFY",
+   "title": "Joseph Pulitzer: Voice of the People (preview)",
+   "credit": "PBS on YouTube",
+   "start": 0,
+   "end": 135
+  }
+ ]
+}

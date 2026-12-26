@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Marche Charlie Hebdo Paris 02.jpg",
+   "w": 9999,
+   "caption": "Religious leaders at the march in Paris, 11 January 2015",
+   "credit": "Guerric Poncet sur Flickr, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Charlie-Hebdo-2015-11.JPG",
+   "w": 9999,
+   "caption": "Police and ambulances near the office on the day of the attack",
+   "credit": "Thierry Caro / Jérémie Hartmann, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "V4a06_P2J8g",
+   "title": "What is Charlie Hebdo?",
+   "credit": "CNN Business on YouTube",
+   "start": 0,
+   "end": 79
+  }
+ ]
+}

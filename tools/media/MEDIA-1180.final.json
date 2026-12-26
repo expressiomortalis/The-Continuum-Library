@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "View from the Window at Le Gras, Joseph Nicéphore Niépce.jpg",
+   "w": 9999,
+   "caption": "The view from his window, with stronger contrast",
+   "credit": "Nicéphore Niépce, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Posthumous portrait of Nicéphore Niépce.jpg",
+   "w": 9999,
+   "caption": "Nicéphore Niépce",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "78KfCkCN3ck",
+   "title": "The First Photograph: Scientific Analysis",
+   "credit": "Getty Conservation Institute on YouTube",
+   "start": 0,
+   "end": 261
+  }
+ ]
+}

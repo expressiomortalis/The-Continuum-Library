@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "PulitzerHearstWarYellowKids.jpg",
+   "w": 9999,
+   "caption": "A cartoon of 1898 shows Pulitzer and Hearst fighting over the war",
+   "credit": "Leon Barritt, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "World98.jpg",
+   "w": 9999,
+   "caption": "Pulitzer's paper after an American ship exploded in Havana, 1898",
+   "credit": "New York World, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oXf0F4GYzWQ",
+   "title": "History of Media Literacy, Part 1: Crash Course Media Literacy #2",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 591
+  }
+ ]
+}

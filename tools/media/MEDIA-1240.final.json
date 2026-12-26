@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Boulevard du Temple by Daguerre.jpg",
+   "w": 9999,
+   "caption": "A street in Paris, 1838; a man having his shoes cleaned stood still long enough to be seen",
+   "credit": "Louis Daguerre, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Louis Daguerre 2.jpg",
+   "w": 9999,
+   "caption": "Louis Daguerre, 1844",
+   "credit": "Jean-Baptiste Sabatier-Blot, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DAPgdo5H7ZY",
+   "title": "How was it made? The Daguerreotype",
+   "credit": "Victoria and Albert Museum on YouTube",
+   "start": 0,
+   "end": 203
+  }
+ ]
+}

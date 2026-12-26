@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Heed Their Rising Voices.jpg",
+   "w": 9999,
+   "caption": "The advert with the small errors",
+   "credit": "US National Archives, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "US Supreme Court Justice William Brennan - 1972 official portrait.jpg",
+   "w": 9999,
+   "caption": "Judge William Brennan, who wrote the decision",
+   "credit": "Robert S. Oakes, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QeZ1mFTtn8s",
+   "title": "New York Times Co. v. Sullivan: A Landmark Case for Free Speech",
+   "credit": "The Federalist Society on YouTube",
+   "start": 0,
+   "end": 227
+  }
+ ]
+}

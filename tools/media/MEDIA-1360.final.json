@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Edison and phonograph edit1.jpg",
+   "w": 9999,
+   "caption": "Thomas Edison with his machine",
+   "credit": "Levin C. Handy, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KRnTFiXkNFw",
+   "title": "Meet Edison's Tinfoil Phonograph from 1877",
+   "credit": "National Museum of American History on YouTube",
+   "start": 0,
+   "end": 137
+  }
+ ]
+}
