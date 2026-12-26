@@ -1,0 +1,335 @@
+I|AST-0970|Nebra disc 1.jpg|The disc from Nebra
+V|AST-0970|szT9P_i4tRs|Nebra Star Disc Age|BBC Studios|2:04
+I|AST-1000|Babylonian tablet recording Halley's comet.jpg|A Babylonian tablet with notes on the sky
+V|AST-1000|ICBj_FqqTc8|How Ancient Babylonians Predicted Eclipses|SciShow|6:40
+I|AST-1030|Eudoxus' Homocentric Spheres.png|The turning spheres of the Moon, with the Earth in the middle
+I|AST-1060|Aristarchus working.jpg|A copy of the work of Aristarchus on the sizes of Sun, Earth and Moon
+V|AST-1060|ZGr1nHdzLyk|History of Astronomy Part 3: Copernicus and Heliocentrism|Professor Dave Explains|7:01
+I|AST-1090|Lspn comet halley.jpg|Halley's Comet in 1986
+I|AST-1090|Mawangdui Astrology Comets Ms.JPG|Comets drawn on Chinese silk, more than 2,100 years ago
+I|AST-1120|Outside view of precession.jpg|The Earth's axis slowly draws a circle on the sky (blue)
+I|AST-1120|Head of Hipparchus (cropped).jpg|Hipparchus, as a later artist imagined him
+I|AST-1150|Atlas (Farnese Globe).jpg|A Roman statue whose globe shows the old star pictures
+I|AST-1180|Aryabhatta.jpg|A modern drawing of Aryabhata
+V|AST-1180|wfj1pDer3x0|India's Greatest Astronomers: Aryabhatta & Brahmgupta|HISTORY TV18|3:20
+I|AST-1210|Latin 7266; folio 78r (BnF).jpg|The Sun and the Moon's phases in a Latin copy of his book
+I|AST-1240|Unknown, Iraq - The Book of Fixed Stars - Google Art Project (cropped).jpg|Two pages from an old copy of al-Sufi's book
+I|AST-1240|M31-Andromede-16-09-2023-Hamois.jpg|The Andromeda galaxy
+I|AST-1270|Crab Nebula.jpg|The Crab Nebula, what is left of the star
+I|AST-1270|Chinese report of guest star identified as the supernova of 1054 (SN 1054) in the Lidai mingchen zouyi (历代名臣奏议).jpg|A Chinese report on the guest star
+V|AST-1270|Bw-NtS3lM9w|The Supernova of 1054, Our Very Special "Guest Star"|SciShow Space|4:05
+I|AST-1300|Nasir al-Din al-Tusi at observatory.jpg|Al-Tusi and other astronomers at Maragha, in an old picture
+I|AST-1300|Tusi couple.jpg|A drawing by al-Tusi of two moving circles
+I|AST-1330|Ulugh Beg Observatory 02.jpg|The place of the observatory in Samarkand today
+I|AST-1330|Ulugh Beg, Timurid painting 1425-50.jpg|Ulugh Beg, painted in his lifetime
+V|AST-1330|On4I2RIqCcs|The Ulugh Beg Observatory, birthplace of Central Asian astronomy|CGTN|1:23
+I|AST-1360|Tycho Cas SN1572.jpg|Tycho's drawing; the new star is marked with I
+I|AST-1360|Tycho-supernova-xray.jpg|What is left of the star today, seen in X-rays
+V|AST-1360|H4tZ9tyd_MM|Great Minds: Tycho Brahe, the Astronomer With a Pet Elk|SciShow Space|5:08
+I|AST-1390|Tycho-Brahe-Mural-Quadrant.jpg|Tycho at his large wall instrument
+I|AST-1390|Uraniborg main building.jpg|His observatory on the island of Ven
+V|AST-1390|7QDvKzY4aqA|Tycho Brahe, the scandalous astronomer|TED-Ed|4:08
+I|AST-1420|Galileo's sketches of the moon.png|Galileo's drawings of the Moon
+I|AST-1420|Houghton IC6.G1333.610sa - Sidereus nuncius.jpg|The title page of his book, 1610
+I|AST-1440|Harmonices Mundi 0001-lg.jpg|The title page of Kepler's book, 1619
+I|AST-1440|JKepler.jpg|Johannes Kepler
+I|AST-1445|Galileo before the Holy Office - Joseph-Nicolas Robert-Fleury, 1847.png|Galileo before the judges, painted in 1847
+V|AST-1445|6LB4YyjKsP8|The Trial of Galileo|The University of Chicago|51:32
+I|AST-1446|Horrocks observing the 1639 transit of Venus by Eyre Crowe.jpg|Horrocks sees Venus, in a much later painting
+I|AST-1446|Horrocks Venus in sole.jpg|Venus on its way across the Sun, in a book of 1662
+I|AST-1450|Caspar Netscher - Christiaan Huygens, the astronomer, 1671.jpg|Christiaan Huygens, 1671
+I|AST-1450|Titan in true color by Kevin M. Gill.jpg|Titan, seen by the Cassini probe
+I|AST-1480|Newton telescope replica 1668.jpg|A copy of Newton's telescope
+V|AST-1480|JKeFTWp_CZU|Isaac Newton's Telescope and Studies on Light|Epic History World|2:10
+I|AST-1510|Royal observatory greenwich.jpg|The observatory today
+I|AST-1510|John Flamsteed (Gemälde).jpg|John Flamsteed, the first Astronomer Royal
+V|AST-1510|tdDmGnWKW_A|The History of the Royal Observatory Greenwich|Royal Observatory Greenwich|3:34
+I|AST-1540|Edmond Halley 072.jpg|Edmond Halley
+I|AST-1540|Lspn comet halley.jpg|The comet in 1986
+V|AST-1540|Lzuh4eCrXzU|Halley's Comet changed humanity. This is how.|Scientific American|3:18
+I|AST-1570|Jantar Mantar at Jaipur.jpg|The stone instruments in Jaipur
+I|AST-1570|1 Maharaja Sawai Jai Singh II ca 1725 Jaipur. British museum.jpg|Jai Singh, about 1725
+V|AST-1570|DAMdQ-1yVbU|How did they build an observatory so precise and accurate?|HISTORY TV18|3:50
+I|AST-1600|James Bradley by Thomas Hudson.jpg|James Bradley
+V|AST-1600|Wd5s5uLk7xs|Stellar Aberration|MIT OpenCourseWare|3:54
+I|AST-1630|NASA's SDO Satellite Captures First Image of 2012 Venus Transit (Full Disc).jpg|Venus crosses the Sun again, 2012
+V|AST-1630|og1CzUmnSlE|Transit of Venus! Sydney 2012|Veritasium|5:58
+I|AST-1660|William Herschel01.jpg|William Herschel, 1785
+I|AST-1660|Uranus Voyager2 color calibrated.png|Uranus, seen by Voyager 2
+V|AST-1660|Jsi-Dl82gWE|Founders of Modern Astronomy|NOVA PBS Official|4:24
+I|AST-1690|Charles Messier.jpg|Charles Messier
+I|AST-1690|Messier 5 - HST.jpg|The star cluster number 5 in his list
+V|AST-1690|ZI3FraMTARc|Explore the Universe with Hubble Messier Catalog|NASA Goddard|46:58
+I|AST-1705|Herschel-Galaxy.png|Herschel's drawing of the Milky Way
+I|AST-1705|Herschel 40 foot.jpg|His largest telescope
+I|AST-1710|Sir William Herschel and Caroline Herschel. Wellcome V0002731 (cropped).jpg|Caroline and William at work, in a later picture
+I|AST-1710|1829 Melchior Gommar Tieleman, Ölgemälde Caroline Herschel Hannover.tif|Caroline Herschel, 1829
+V|AST-1710|_JsSqxbfqLE|The amazing story of astronomer Caroline Herschel|The Royal Society|12:56
+I|AST-1720|Pierre-Simon de Laplace by Johann Ernst Heinsius (1775).jpg|Pierre-Simon Laplace, 1775
+I|AST-1720|SPHERE images a zoo of dusty discs around young stars.jpg|Discs of dust around young stars
+V|AST-1720|gxKCDjnWabk|The Formation of the Solar System|Professor Dave Explains|11:49
+I|AST-1750|Ceres - RC3 - Haulani Crater (22381131691) (cropped).jpg|Ceres, seen by the Dawn probe
+I|AST-1750|Costanzo Angelini, L'astronomo Piazzi 1825 ca.jpg|Giuseppe Piazzi
+V|AST-1750|PRgpuvjV_Vs|New Findings From NASA's Dawn Mission at Dwarf Planet Ceres|NASA|2:30
+I|AST-1780|Joseph v Fraunhofer.jpg|Joseph von Fraunhofer
+I|AST-1810|Koenigsberg observatory.jpg|Bessel's observatory in Königsberg
+I|AST-1810|Friedrich Wilhelm Bessel (1839 painting).jpg|Friedrich Bessel, 1839
+V|AST-1810|6FP-hLuAlr4|Stellar parallax clarification|Khan Academy|2:22
+I|AST-1835|Sunspots 1302 Sep 2011 by NASA.jpg|Sunspots in 2011
+I|AST-1835|Sunspot Numbers.png|The number of sunspots over 400 years
+V|AST-1835|sASbVkK-p0w|Solar Cycle|NASA Goddard|3:26
+I|AST-1840|M51Sketch.jpg|Lord Rosse's drawing, 1845
+I|AST-1840|Messier51 sRGB.jpg|The same galaxy, seen by Hubble
+I|AST-1840|Lossy-page1-6940px-Lord Rosse's Great Reflecting Telescope, at Parsonstown, Ireland RMG F8661 (cropped).jpg|His giant telescope in Ireland
+V|AST-1840|pa4S4DRShnU|Zoom video: M51|HubbleWebbESA|1:24
+I|AST-1870|Neptune Voyager2 color calibrated.png|Neptune, seen by Voyager 2
+I|AST-1870|Johann-Gottfried-Galle.jpg|Johann Galle, who found it in the sky
+I|AST-1900|Carrington Richard drawing of 1859 sunspots.jpeg|Carrington's drawing of the spots; the flare is at A and B
+I|AST-1900|Aurora Australis From ISS.JPG|Storms on the Sun cause lights like these in the sky
+V|AST-1900|SUhK7WzprU4|The Great 1859 Solar Storm - Carrington Event|SparkScience|3:11
+I|AST-1930|Jules Janssen.png|Jules Janssen
+I|AST-1930|Picture of Norman Lockyer.jpg|Norman Lockyer
+I|AST-1960|Phobos colour 2008.jpg|Phobos
+I|AST-1960|NASA-Deimos-MarsMoon-20090221.jpg|Deimos
+I|AST-1960|Professor Asaph Hall.jpg|Asaph Hall
+V|AST-1960|Pw0IZg7_4mo|The Moons of Mars Explained|Kurzgesagt – In a Nutshell|1:55
+I|AST-1990|Annie Jump Cannon sitting at desk.jpg|Annie Jump Cannon at her desk
+I|AST-1990|Astronomer Edward Charles Pickering's Harvard computers.jpg|Women of the Harvard Observatory study pictures of stars
+V|AST-1990|51JSzU53z4Q|Who Was Annie Jump Cannon?|Museum of Science|2:49
+I|AST-2020|Henrietta Swan Leavitt.jpg|Henrietta Leavitt
+I|AST-2020|HSLeavittHSCr13Fig2 1912.png|Her chart of 1912: brighter stars pulse more slowly
+V|AST-2020|2FrY6gRPC7k|Who Was Henrietta Leavitt?|SciShow|3:57
+I|AST-2035|Portrait of George Ellery Hale.jpg|George Ellery Hale
+I|AST-2035|NASA's SDO Observes Largest Sunspot of the Solar Cycle (15430820129).jpg|A very large sunspot, 2014
+I|AST-2050|HRDiagram.png|Each dot is a star: hot stars on the left, bright stars at the top
+I|AST-2050|Portrait of Henry Norris Russell.jpg|Henry Norris Russell
+I|AST-2050|Ejnar Hertzsprung.jpg|Ejnar Hertzsprung
+V|AST-2050|ld75W1dz-h0|Stars: Crash Course Astronomy #26|CrashCourse|10:41
+I|AST-2080|Karl schwarzschild.portrait.jpg|Karl Schwarzschild
+V|AST-2080|zJRLHKBgskI|How to Make Black Holes|Professor Dave Explains|9:26
+I|AST-2110|A Swarm of Ancient Stars - GPN-2000-000930.jpg|A round star cluster of the kind that Shapley used
+V|AST-2110|MX3PIkbTQwQ|Our Milky Way Galaxy: How Big is Space?|NASA Solar System|1:47
+I|AST-2140|Studio portrait photograph of Edwin Powell Hubble (cropped).JPG|Edwin Hubble
+I|AST-2140|100inchHooker.jpg|The telescope that he used on Mount Wilson
+I|AST-2140|Snapshots of the star that changed the Universe (opo1115d).jpg|Andromeda, and Hubble's picture of 1923 with the star that he used
+I|AST-2170|Cecilia Helena Payne Gaposchkin (1900-1979) (2).jpg|Cecilia Payne
+V|AST-2170|I_qF-jTY2zY|Great Minds of Astronomy: Cecilia Payne-Gaposchkin|SciShow Space|5:35
+I|AST-2178|JanOort.jpg|Jan Oort
+I|AST-2178|ESO-VLT-Laser-phot-33a-07.jpg|A telescope points a laser at the middle of the Milky Way
+I|AST-2200|Clyde W. Tombaugh.jpeg|Clyde Tombaugh with a telescope that he had built
+I|AST-2200|Pluto in True Color - High-Res.jpg|Pluto, seen in 2015
+V|AST-2200|J4Kg98--Hvk|The Pluto Files: Meet the Tombaugh Family|NOVA PBS Official|5:23
+I|AST-2230|Subrahmanyan Chandrasekhar.jpg|Subrahmanyan Chandrasekhar
+V|AST-2230|yRUHEa1z0Og|1983 Nobel Laureate in Physics, Subramanyan Chandrasekhar|Nobel Prize|1:23
+I|AST-2260|Lemaitre-1.jpg|Georges Lemaître as a young priest
+V|AST-2260|iO1-8dw3v2E|Faith and Science|Vatican Observatory Foundation|3:39
+I|AST-2290|Janksy Karl radio telescope.jpg|A copy of Jansky's turning antenna
+I|AST-2290|Jansky-Pose.jpg|Karl Jansky
+I|AST-2320|The Coma Galaxy Cluster as seen by Hubble Heic0813a.jpg|The group of galaxies that Zwicky studied, seen by Hubble
+I|AST-2320|Fritz Zwicky in 1960.jpg|Fritz Zwicky, 1960
+V|AST-2320|C8ZOgKIsqEA|Dark Matter - 60 Second Adventures in Astronomy|OpenLearn from The Open University|1:22
+I|AST-2350|Moving heart of the Crab Nebula.jpg|A neutron star lies in the middle of the Crab Nebula
+V|AST-2350|udFxKZRyQt4|Neutron Stars – The Most Extreme Things that are not Black Holes|Kurzgesagt – In a Nutshell|7:26
+I|AST-2380|Hans Bethe.jpg|Hans Bethe
+I|AST-2380|The Sun in white light.jpg|The Sun
+I|AST-2390|Palomar Observatory Dome - High Resolution.jpg|The dome on Palomar Mountain
+I|AST-2390|HaleTelescope-MountPalomar.jpg|The Hale Telescope
+I|AST-2392|Jan Oort 1970.jpg|Jan Oort, 1970
+V|AST-2392|zhb43EbnvpI|Where does the solar system end? The Oort Cloud.|NASA Space Place|1:39
+I|AST-2396|Green Banks - Ewen-Purcell Horn Antenna.jpg|The horn in which American scientists first caught the waves, 1951
+I|AST-2396|Hendrik C. van de Hulst 1977.jpg|Hendrik van de Hulst, 1977
+I|AST-2410|Margaret Burbidge 1974.jpg|Margaret Burbidge, 1974
+I|AST-2410|Fred Hoyle 1967.jpg|Fred Hoyle, 1967
+V|AST-2410|6yLGeviU8FM|We Are Star Stuff|PBS Space Time|13:38
+I|AST-2430|Lovell Telescope 5.jpg|The telescope today
+I|AST-2430|Sir Bernard Lovell.jpg|Bernard Lovell
+V|AST-2430|YrZyJuaBfKA|I cannot believe Jodrell Bank let me do this|Tom Scott|23:10
+I|AST-2440|Первый в мире искусственный спутник Земли.jpg|A model of Sputnik 1
+V|AST-2440|DTDb3eKpPiw|Sputnik 1 - Earth's First Artificial Satellite|SciNews|2:07
+I|AST-2450|Laika ac Sputnik 2 Replica (6995685051).jpg|A model of the ship that carried Laika
+I|AST-2450|Posta Romana - 1959 - Laika 120 B.jpg|Laika on a Romanian stamp
+I|AST-2470|Rendering of Van Allen radiation belts of Earth 2.jpg|The two belts around the Earth
+I|AST-2470|Explorer 1 conference 1958.jpg|Van Allen (middle) with a model of the satellite
+V|AST-2470|hI2vRJZK-yI|ScienceCasts: The Radiation Belt Storm Probes|NASA Video|4:28
+I|AST-2500|Luna 3 moon.jpg|The first picture of the far side
+I|AST-2500|Луна-3 (14562265547).jpg|A model of Luna 3
+I|AST-2500|Moon Farside LRO.jpg|The far side in a modern picture
+I|AST-2515|GBTatelDrake.jpg|The telescope that Drake used
+I|AST-2515|Frank Drake 2012.jpg|Frank Drake, 2012
+I|AST-2530|Космонавт Юрий Гагарин.jpg|Yuri Gagarin in his space suit
+I|AST-2530|Gagarin Capsule.jpg|The capsule in which he came back
+V|AST-2530|7iMa03BApcQ|Yuri Gagarin, First Human in Space (1961)|Simple History|3:05
+I|AST-2545|Giacconi lg1.jpg|Riccardo Giacconi
+I|AST-2545|Chandra-crab.jpg|The Crab Nebula in X-rays
+V|AST-2545|aLBI3MH0Gh8|The Telescope That Revealed the X-Ray Universe|SciShow Space|6:43
+I|AST-2550|Mariner 2.jpg|Mariner 2
+V|AST-2550|q9a3jS6vWRE|Mariner 2 50th Anniversary of Planetary Exploration|NASA Video|2:29
+I|AST-2560|Best image of bright quasar 3C 273 (10953173335).jpg|The quasar 3C 273, seen by Hubble
+I|AST-2560|Maarten Schmidt 1978.png|Maarten Schmidt, 1978
+V|AST-2560|_O2sg-PGhEg|Galaxies, part 2: Crash Course Astronomy #39|CrashCourse|15:35
+I|AST-2590|RIAN archive 612748 Valentina Tereshkova.jpg|Valentina Tereshkova
+I|AST-2590|Vostok 6 capsule on display, 2016.jpg|Her capsule in a museum
+V|AST-2590|SpWhWRn42p0|The Girl From Space (1963)|British Pathé|1:08
+I|AST-2620|Alexei Leonov.jpg|Alexei Leonov
+I|AST-2620|1980 CPA 5064.jpg|The space walk on a Soviet stamp
+V|AST-2620|c5ZtBhQQPjM|Aleksei Leonov's First Spacewalk|Smithsonian National Air and Space Museum|2:01
+I|AST-2640|First TV Image of Mars.jpg|The team coloured in the first picture of Mars by hand, from numbers
+I|AST-2640|Mariner 4 1304 1964novembemariner4.jpg|Mariner 4
+V|AST-2640|-yyzw45ouPQ|Five Ways Mariner 4 Changed Mars Exploration|NASA Jet Propulsion Laboratory|2:40
+I|AST-2650|Susan Jocelyn Bell (Burnell), 1967.jpg|Jocelyn Bell, 1967
+I|AST-2650|Chart Showing Radio Signal of First Identified Pulsar.jpg|The first pulsar on her paper chart
+V|AST-2650|z_3zNw91MSY|Journeys of Discovery: Jocelyn Bell Burnell and Pulsars|Cambridge University|6:16
+I|AST-2665|A Man on the Moon, AS11-40-5903 (cropped).jpg|Buzz Aldrin on the Moon
+I|AST-2665|Apollo 11 Crew.jpg|Neil Armstrong, Michael Collins and Buzz Aldrin
+V|AST-2665|nOcDftgR5UQ|Apollo 11: Landing on the Moon|NASA|2:37
+I|AST-2680|Vera Rubin measuring spectra (cropped).jpg|Vera Rubin at work
+I|AST-2680|Comparison of rotating disc galaxies in the distant Universe and the present day.jpg|Drawing: the arrows show how fast the outer parts of a galaxy turn
+V|AST-2680|ywppy_2M03I|How Vera Rubin Found the First Direct Evidence for Dark Matter|SciShow Space|5:05
+I|AST-2690|Apollo 13 Service Module (lossless crop).jpg|The damaged side of the ship
+I|AST-2690|1970 Mission Control Apollo 13.jpg|The control room during the flight
+V|AST-2690|MdvoA-sjs0A|Apollo 13: 'Houston, We've Had a Problem'|NASA|7:01
+I|AST-2710|Venera-7 spuskaemiy apparat.jpg|A model of the part that landed
+V|AST-2710|Nf7GRinP4gc|The Surface of Venus - Our Only Images|The Planetary Society|1:28
+I|AST-2740|The Soviet Union 1971 CPA 4060 stamp (Cosmonauts Georgy Dobrovolsky, Vladislav Volkov and Viktor Patsayev).jpg|The three cosmonauts who lived there; they died on the way back
+I|AST-2760|Aryabhata Satellite.jpg|The satellite Aryabhata
+I|AST-2760|1984 CPA 5493.jpg|Three Indian satellites on a Soviet stamp
+I|AST-2765|ASTP handshake - cropped.jpg|Stafford and Leonov shake hands in orbit
+I|AST-2765|Portrait of ASTP crews - restoration.jpg|The two crews
+V|AST-2765|es7Br9kJBbo|Apollo-Soyuz Docking: July 17, 1975|NASA Video|0:36
+I|AST-2770|Mars Viking 12a001.png|The first picture from the ground of Mars
+I|AST-2770|Viking spacecraft.jpg|The ship that carried the lander to Mars
+V|AST-2770|50-QVbaIdbM|First U.S. Mars Landing|NASA STI Program|4:02
+I|AST-2800|Voyager Program - spacecraft diagram.png|The parts of a Voyager probe
+I|AST-2800|The Sounds of Earth - GPN-2000-001976.jpg|The golden record with sounds of Earth
+V|AST-2800|nLspKqYyemM|How Voyager Changed Our View of the Solar System|NASA Jet Propulsion Laboratory|3:04
+I|AST-2830|AlanGuthCambridge.jpg|Alan Guth
+V|AST-2830|rEXDgpttmyc|Alan Guth Explains Inflation Theory|World Science Festival|2:54
+I|AST-2840|Rakesh Sharma.jpg|Rakesh Sharma
+I|AST-2840|Soyuz T-11 primary and backup crew.jpg|The crews before the flight
+I|AST-2850|Mir Space Station viewed from Endeavour during STS-89.jpg|Mir in 1998
+V|AST-2850|ePnCXu7aTBw|The Hot Mess That Was the Mir Space Station|SciShow Space|5:28
+I|AST-2855|Comet Halley close up.jpg|The heart of the comet, seen by Giotto
+V|AST-2855|YPZcji32IBs|Giotto 25 years movie|European Space Agency, ESA|3:29
+I|AST-2860|New Hubble Observations of Supernova 1987A Trace Shock Wave (4954621859).jpg|Rings of gas around the star that exploded
+I|AST-2890|Hubble 2009 close-up 2.jpg|The Hubble telescope, 2009
+I|AST-2890|Eagle nebula pillars.jpg|One of its most famous pictures, the Pillars of Creation, 1995
+V|AST-2890|dMKG6OhQfF8|From the archives: NASA launches Hubble Telescope in 1990|CBS News|9:05
+I|AST-2920|Pale Blue Dot.png|Earth is the tiny dot in the band of light on the right
+V|AST-2920|tgQ1PtkZvGU|Carl Sagan unveils the Pale Blue Dot image|The Planetary Society|1:35
+I|AST-2950|COBE cmb fluctuations.png|The map of small differences in the glow
+I|AST-2950|Cosmic Background Explorer spacecraft model.png|The satellite COBE
+V|AST-2950|H5Hxhgnni2E|The Cosmic Background Explorer (COBE)|NASA Goddard|2:46
+I|AST-2980|1992 QB1 crop.jpg|The object that Jewitt and Luu found, in the circle
+I|AST-2980|Jane Luu.jpg|Jane Luu
+I|AST-3010|Artist's concept of PSR B1257+12 system.jpg|How an artist imagines the planets
+I|AST-3010|Aleksander Wolszczan.jpg|Aleksander Wolszczan
+V|AST-3010|TFTSORiJt1U|The First Exoplanets Were Found Around... a Pulsar?|SciShow Space|6:07
+I|AST-3025|STS061-98-050 - Astronauts Musgrave and Hoffman during servicing of HST (Retouched).jpg|Musgrave (top) and Hoffman work on the telescope
+I|AST-3025|Improvement in Hubble images after SMM1.jpg|A galaxy before and after the repair
+I|AST-3040|Jupiter showing SL9 impact sites.jpg|Dark marks where the pieces hit
+I|AST-3040|Shoemaker-Levy 9 on 1994-05-17.png|The broken comet before it hit
+V|AST-3040|gbsqWozEBBw|The Lasting Impacts of Comet Shoemaker-Levy 9|NASA Science|4:00
+I|AST-3070|Artist impression of the exoplanet 51 Pegasi b.jpg|How an artist imagines the planet and its star
+I|AST-3070|Didier Queloz and Michel Mayor at La Silla (6812451755).jpg|Didier Queloz and Michel Mayor
+V|AST-3070|2h-oKCbhYG8|The 2019 Nobel Prize in Physics - The discovery of the first exoplanet|Nobel Prize|2:53
+I|AST-3075|HubbleDeepField.800px.jpg|The Hubble Deep Field
+V|AST-3075|95Tc0Rk2cNg|The 1995 Hubble photo that changed astronomy|Vox|5:27
+I|AST-3080|Sojourner on Mars PIA01122.jpg|Sojourner beside a rock
+I|AST-3080|Mars Pathfinder Lander preparations.jpg|The lander before the flight
+V|AST-3080|9HGRReKUzfU|NASA's Mars Pathfinder & Sojourner Rover|NASA Jet Propulsion Laboratory|2:01
+I|AST-3100|Andrea Ghez with a celestial globe at UCLA by Christopher Michel.jpg|Andrea Ghez
+I|AST-3100|Reinhard Genzel.jpg|Reinhard Genzel
+V|AST-3100|c8re1U9rCo4|The hunt for a supermassive black hole|TED|16:57
+I|AST-3120|Crew of STS-107, official photo.jpg|The crew of the last flight
+I|AST-3120|Kalpana Chawla, NASA photo portrait in orange suit.jpg|Kalpana Chawla
+V|AST-3120|-euNiLdcu_I|Feb. 1, 2003: Space shuttle Columbia disaster|ABC News|3:39
+I|AST-3130|CMB Timeline75.jpg|The history of the universe in one picture
+V|AST-3130|Eq_uRmsXRCU|WMAP: From the Archives|NASA Video|2:39
+I|AST-3140|Yang Liwei.jpg|Yang Liwei
+V|AST-3140|tIviKg4Mduw|Yang Liwei: China's first astronaut in space|CGTN|1:08
+I|AST-3145|PIA22222-Mars-OpportunityRover-FirstSelfie-20180220.jpg|Opportunity takes a blurred picture of itself, 2018
+I|AST-3145|NASA Mars Rover.jpg|How an artist imagines the rover on Mars
+V|AST-3145|1Ll-VHYxWXU|Opportunity: NASA Rover Completes Mars Mission|NASA Jet Propulsion Laboratory|3:52
+I|AST-3160|Huygens surface color sr.jpg|The ground of Titan
+I|AST-3160|Huygens probe model.jpg|A model of the probe
+V|AST-3160|msiLWxDayuA|Titan Touchdown|NASA Jet Propulsion Laboratory|2:28
+I|AST-3165|Primera foto planeta extrasolar ESO.jpg|The planet is the red dot
+I|AST-3170|PIA17202 - Approaching Enceladus.jpg|Enceladus
+I|AST-3170|Interior of Saturn's moon Enceladus ESA513029.jpg|What may be under the ice
+V|AST-3170|BZ1KowQXc3Y|Deep Dive into Enceladus Plume|NASA Jet Propulsion Laboratory|1:52
+I|AST-3190|IAU-GA-2006-Pluto-Vote.jpg|Astronomers vote in Prague
+V|AST-3190|iIk29MnzZWA|Why is Pluto not a planet?|BBC News|3:32
+I|AST-3220|Water Around Fresh Moon Crater.jpg|Blue shows where the probe found signs of water around a small crater
+I|AST-3220|CY1 2007 (cropped).jpg|A drawing of the probe's parts
+I|AST-3250|Kepler in Astrotech's Hazardous Processing Facility (KSC-2009-1645).jpg|The telescope before its launch
+V|AST-3250|_V7J05fK5e0|Legacy of NASA's Kepler Space Telescope: More Planets Than Stars|NASA|4:37
+I|AST-3265|Asteroid (25143) Itokawa seen in close-up (eso1405c).jpg|The asteroid Itokawa
+I|AST-3265|Replica of Hayabusa capsule at JAXA i.jpg|A copy of the capsule that landed
+V|AST-3265|gfYA4f-AIL0|NASA Team Captures Hayabusa Spacecraft Reentry|NASA's Ames Research Center|1:03
+I|AST-3280|Curiosity Self-Portrait at 'Big Sky' Drilling Site.jpg|Curiosity takes a picture of itself, 2015
+V|AST-3280|Ki_Af_o9Q9s|7 Minutes of Terror: The Challenges of Getting to Mars|NASA Jet Propulsion Laboratory|5:08
+I|AST-3285|PIA22835-VoyagerProgram&Heliosphere-Chart-20181210.png|Both probes are now outside the Sun's bubble
+V|AST-3285|L4hf8HyP0LI|Voyager Reaches Interstellar Space|NASA Jet Propulsion Laboratory|2:09
+I|AST-3295|ALMA Antennas on Chajnantor.jpg|The antennas in the Atacama desert
+V|AST-3295|Yg_Fis7uG1k|ALMA: What We've Learned from One of the Best Telescopes on Earth|SciShow Space|5:09
+I|AST-3300|Gaia spacecraft.jpeg|How an artist imagines Gaia
+V|AST-3300|ke460IeOaFg|Gaia's new map of our galaxy and its neighbours|European Space Agency, ESA|4:05
+I|AST-3310|Mars Orbiter Mission Over Mars (15237158879).jpg|How an artist imagines the probe at Mars
+I|AST-3310|Mars Orbiter Mission in cleanroom (1).jpg|The probe before its flight
+V|AST-3310|SY6HL9M7BYo|India's Budget Mission To Mars Explained|Sky News|1:22
+I|AST-3340|67P Churyumov-Gerasimenko - Rosetta (32755885495).png|The comet, seen by Rosetta
+I|AST-3340|Rosetta and Philae at comet (11206660686).jpg|How an artist imagines Rosetta and the lander
+V|AST-3340|MWxijOjmn-g|How we landed on a comet 300 million miles away|Vox|3:04
+I|AST-3370|Pluto in True Color - High-Res.jpg|Pluto, July 2015
+I|AST-3370|New Horizons on work stand.jpg|The probe before its flight
+V|AST-3370|g1fPhhTT2Oo|New Horizons Flyover of Pluto|NASA Video|2:00
+I|AST-3390|Comparison of the TRAPPIST-1 system with the inner Solar System and the Galilean Moons of Jupiter.jpg|The seven planets move much closer to their star than ours do
+V|AST-3390|bnKFaAS30X8|NASA & TRAPPIST-1: A Treasure Trove of Planets Found|NASA Jet Propulsion Laboratory|1:57
+I|AST-3400|A2017U1 5gsmoothWHT enhanced.jpg|ʻOumuamua is the small dot in the middle
+V|AST-3400|fbL1ZoAQgUU|First Interstellar Asteroid Wows Scientists|NASA Jet Propulsion Laboratory|3:16
+I|AST-3430|Artist NSIllustration CREDIT NSF LIGO Sonoma State University A. Simonnet.jpg|How an artist imagines the crash
+V|AST-3430|EAyk2OsKvtU|Neutron Star Merger Gravitational Waves and Gamma Rays|Veritasium|5:26
+I|AST-3435|Parker Solar Probe.jpg|How an artist imagines the probe near the Sun
+I|AST-3435|Eugene Parker 2019.jpg|Eugene Parker, after whom the probe is named
+V|AST-3435|LkaLfbuB_6E|NASA's Parker Solar Probe Touches The Sun For The First Time|NASA Goddard|5:15
+I|AST-3440|Yutu-2 leaving Chang e-4-iau1901a.jpg|Yutu-2 drives away from the lander
+V|AST-3440|zZnyW6DzEf4|Chang'e-4 lunar mission: Facts you should know|CGTN|9:31
+I|AST-3450|SpaceX Demo-2 Launch (NHQ202005300044).jpg|The launch, 30 May 2020
+I|AST-3450|The SpaceX Crew Dragon approaches the International Space Station (iss063e021463).jpg|The ship comes close to the station
+V|AST-3450|duhHk_Tnt0I|NASA's SpaceX DM-2 Mission Highlights|NASA Video|59:52
+I|AST-3456|Mars helicopter on sol 46.png|Ingenuity on Mars, April 2021
+I|AST-3456|Mars Helicopter Team (2018).jpg|The team, 2018
+V|AST-3456|wMnOo2zcjXA|First Video of NASA's Ingenuity Mars Helicopter in Flight|NASA Jet Propulsion Laboratory|0:57
+I|AST-3460|JWST spacecraft model 3.png|A model of the telescope
+V|AST-3460|dCSNtPC-2zA|NASA successfully launches $10 billion James Webb space telescope|CBS News|7:11
+I|AST-3470|EHT Sagittarius A black hole.tif|The ring of light around Sagittarius A*
+V|AST-3470|diLnxT11hYI|Sagittarius A*: First black hole images unveiled by astronomers|DW News|4:56
+I|AST-3475|DRACO intergration to DART.jpg|The camera is fitted to the probe
+V|AST-3475|ZuVUrsKkaNI|See the moment NASA's DART spacecraft collides with asteroid|CNN|8:02
+I|AST-3490|Chandrayaan-3 – Image of Vikram lander on lunar surface taken by Pragyan rover navcam at 1104 IST, 30 August 2023 from 15 meters away (with text).webp|The lander Vikram, seen by the rover Pragyan
+V|AST-3490|dim8elzo5vE|India's Chandrayaan-3 makes historic moon landing|Guardian News|1:46
+I|AST-3494|Aditya-L1 spacecraft.jpg|Aditya-L1 on top of its rocket stage
+V|AST-3494|udvuXFdr9fk|Aditya-L1 launch|SciNews|4:37
+I|AST-3496|Bennu mosaic OSIRIS-REx (square).png|The asteroid Bennu
+V|AST-3496|O8R2hsoIgTc|To Bennu and Back: Journey's End|NASA Goddard|3:46
+I|AST-3500|Chang'e 6 lunar samples at IAC 2024 03 (cropped).jpg|Dust from the far side
+I|AST-3500|Chang'e-6 scooped sampling area.jpg|The place where the arm took dust
+I|AST-3505|Artistic Composition of DESI Year-One Data Slice Above the Nicholas U Mayall 4-meter Telescope (noirlab2408a).jpg|The map of galaxies above the telescope in Arizona
+V|AST-3505|fHdGdK8ZinU|Mapping the Universe: Dark Energy Spectroscopic Instrument|National Science Foundation News|3:33
+I|AST-3510|Trifid and Lagoon nebulae.jpg|One of the first pictures: clouds where stars are born
+I|AST-3510|Rubin Observatory and Its Target.jpg|The observatory in Chile
+V|AST-3510|EfHZ2oai9rA|NSF–DOE Rubin Observatory First Look|SETI Institute|34:10
+I|AST-3515|Wing Commander Shubhanshu Shukla.jpg|Shubhanshu Shukla
+I|AST-3515|Axiom Mission 4 and Expedition 73 crews (cropped).jpg|The people on the station, June 2025
+I|AST-3520|3I-ATLAS noirlab2532b.jpg|The comet 3I/ATLAS
+V|AST-3520|-vzafaw0t08|NASA: What We Know About Interstellar Comet 3I/ATLAS|NASA Jet Propulsion Laboratory|2:20
+I|AST-3530|Earthset (art002e009288).jpg|Earth goes down behind the Moon, photographed by the crew
+I|AST-3530|Artemis 2 Crew Portrait.jpg|The crew
+V|AST-3530|8A3MOpi-cKc|Key moments from Artemis II's mission, from launch to splashdown|CBC News|1:46
+I|AST-3535|Skyroot’s Vikram-I on the Launch Pad at SDSC SHAR.webp|Vikram-1 on the launch pad
+V|AST-3535|gVAKo2iaqnA|India's First Privately Developed Orbital Rocket Vikram-1 Lifts Off|CNN-News18|5:55
+I|AST-3545|Nancy Grace Roman 1969 NASA Portrait (41124536895).jpg|Nancy Grace Roman, 1969
+I|AST-3545|Nancy Grace Roman Space Telescope Illustrations (Roman Space Telescope Animation1 Still) (flatter cropped).jpg|How an artist imagines the telescope
+V|AST-3545|ese7PJWNRSg|NASA's Roman First Images: Center of the Milky Way|NASA Goddard|2:34
+I|AST-3550|Voyager spacecraft model.png|A model of Voyager
+V|AST-3550|0Ke0s62W4yY|How Far Away Is Voyager 1? One Light-Day, Explained|NASA Jet Propulsion Laboratory|1:24
