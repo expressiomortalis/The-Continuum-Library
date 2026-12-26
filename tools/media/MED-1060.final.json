@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Koteidaikei Myodo.jpg",
+   "w": 9999,
+   "caption": "A page of an old Chinese text on points of the body, later copy",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Acupuncture Needles.jpg",
+   "w": 9999,
+   "caption": "Acupuncture needles today",
+   "credit": "Acuhealth, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "G87SfHPHj0A",
+   "title": "Acupuncture and moxibustion of traditional Chinese medicine",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 528
+  }
+ ]
+}

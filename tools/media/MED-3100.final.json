@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Ebola virus virion.jpg",
+   "w": 9999,
+   "caption": "The Ebola virus, made visible with electrons",
+   "credit": "CDC/Cynthia Goldsmith, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XuK87joZ1y0",
+   "title": "The Ebola Outbreak of 1976",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 335
+  }
+ ]
+}

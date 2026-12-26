@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Measles US 1938-2019.png",
+   "w": 9999,
+   "caption": "Cases in the USA fell after the vaccine came in 1963",
+   "credit": "Julius Senegal, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FDB2woHfBoI",
+   "title": "Mission, Measles: The Story of a Vaccine",
+   "credit": "National Library of Medicine on YouTube",
+   "start": 0,
+   "end": 1195
+  }
+ ]
+}

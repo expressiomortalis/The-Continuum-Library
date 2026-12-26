@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Henrietta Lacks statue, Bristol, RHS.jpg",
+   "w": 9999,
+   "caption": "Statue of Henrietta Lacks in Bristol",
+   "credit": "14GTR, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "HeLa-I.jpg",
+   "w": 9999,
+   "caption": "Her cells dividing",
+   "credit": "National Institutes of Health (NIH), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "22lGbAVWhro",
+   "title": "The immortal cells of Henrietta Lacks",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 267
+  }
+ ]
+}

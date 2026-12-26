@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bernard M. Fantus.jpg",
+   "w": 9999,
+   "caption": "Bernard Fantus",
+   "credit": "Smithsonian Institution Archives, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Blood transfusion ww2 poster.jpg",
+   "w": 9999,
+   "caption": "Bristol asks for blood in the Second World War",
+   "credit": "UK government (Life time: na), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vFddM7p2zH4",
+   "title": "The life and legacy of Charles Drew",
+   "credit": "CBS Mornings on YouTube",
+   "start": 0,
+   "end": 303
+  }
+ ]
+}

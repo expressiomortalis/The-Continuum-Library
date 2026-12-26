@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Hemodialysismachine.jpg",
+   "w": 9999,
+   "caption": "A dialysis machine of today",
+   "credit": "Patrick Glanz, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9KZHowze7lg",
+   "title": "Kidney Disease and Dialysis",
+   "credit": "FuseSchool on YouTube",
+   "start": 0,
+   "end": 200
+  }
+ ]
+}

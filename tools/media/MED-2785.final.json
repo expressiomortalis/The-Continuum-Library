@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Obsteric ultrasonograph.jpg",
+   "w": 9999,
+   "caption": "A baby in the womb at 16 weeks",
+   "credit": "Doctor, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4JLNb8-LOB0",
+   "title": "How to see with sound",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

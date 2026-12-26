@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Sickle cells.jpg",
+   "w": 9999,
+   "caption": "Sickle-shaped red blood cells among round ones",
+   "credit": "Dr Graham Beards, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RqWJHmxXM2E",
+   "title": "Creating the World's First CRISPR Medicine",
+   "credit": "Harvard Medical School on YouTube",
+   "start": 0,
+   "end": 189
+  }
+ ]
+}

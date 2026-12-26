@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Glivec 400mg.jpg",
+   "w": 9999,
+   "caption": "A pack of the drug",
+   "credit": "D. Meyer, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Druker Brian.jpg",
+   "w": 9999,
+   "caption": "Brian Druker",
+   "credit": "Rubenstein, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_rr1jWEGPe4",
+   "title": "American Cancer Society Legends: Dr. Brian Druker",
+   "credit": "American Cancer Society on YouTube",
+   "start": 0,
+   "end": 143
+  }
+ ]
+}

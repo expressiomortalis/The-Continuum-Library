@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gerhard Henrik Armauer Hansen.jpg",
+   "w": 9999,
+   "caption": "Gerhard Armauer Hansen",
+   "credit": "Unknown author, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Mycobacterium leprae in Magnification of 2000X.jpg",
+   "w": 9999,
+   "caption": "The bacteria that cause leprosy",
+   "credit": "Ajay Kumar Chaurasiya, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "n6SKQXuQ43w",
+   "title": "What is leprosy (a.k.a. Hansen's disease)?",
+   "credit": "Emerging Pathogens Institute on YouTube",
+   "start": 0,
+   "end": 105
+  }
+ ]
+}

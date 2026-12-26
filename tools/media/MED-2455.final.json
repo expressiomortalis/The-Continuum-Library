@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gnpapanikolaou.jpg",
+   "w": 9999,
+   "caption": "George Papanicolaou",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pap test normal.jpg",
+   "w": 9999,
+   "caption": "Healthy cells in a Pap test",
+   "credit": "myself ( Alex_brollo ), Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "r1xIuRHidQM",
+   "title": "The love story behind the Pap smear test",
+   "credit": "BBC World Service on YouTube",
+   "start": 0,
+   "end": 134
+  }
+ ]
+}

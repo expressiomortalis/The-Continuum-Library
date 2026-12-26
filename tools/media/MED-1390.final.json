@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Cinchona calisaya - Köhler–s Medizinal-Pflanzen-179.jpg",
+   "w": 9999,
+   "caption": "The tree that gives the bark",
+   "credit": "Köhler's Medizinal-Pflanzen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Peru offers a branch of cinchona to Science (17th century engraving).jpg",
+   "w": 9999,
+   "caption": "Peru offers the plant to science, 17th century",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IrNL27eWKOI",
+   "title": "Herbs And Empires: A Brief History Of Malaria Drugs",
+   "credit": "NPR on YouTube",
+   "start": 0,
+   "end": 156
+  }
+ ]
+}

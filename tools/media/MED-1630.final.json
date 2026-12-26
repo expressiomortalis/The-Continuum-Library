@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Blood bag 2020.jpg",
+   "w": 9999,
+   "caption": "A bag of blood today",
+   "credit": "Own work, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FmhQkZsyPVQ",
+   "title": "Big Idea: Blood Transfusions",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 277
+  }
+ ]
+}

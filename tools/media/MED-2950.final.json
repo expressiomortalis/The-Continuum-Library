@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Christiaan Barnard 1968.jpg",
+   "w": 9999,
+   "caption": "Christiaan Barnard, 1968",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ki68k4eX2Qg",
+   "title": "Prof. Barnard performed world's first heart transplant",
+   "credit": "SABC News on YouTube",
+   "start": 0,
+   "end": 123
+  }
+ ]
+}

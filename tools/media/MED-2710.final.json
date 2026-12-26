@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Kidney Transplant.png",
+   "w": 9999,
+   "caption": "Where the new kidney is placed",
+   "credit": "BruceBlaus, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Bwh-longwood.jpg",
+   "w": 9999,
+   "caption": "The Boston hospital today",
+   "credit": "Joseph Barillari, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gzCDOSQ6Cio",
+   "title": "What was the first successful organ transplant?",
+   "credit": "Harvard University on YouTube",
+   "start": 0,
+   "end": 115
+  },
+  {
+   "id": "al_H8f1cG-I",
+   "title": "How does kidney transplant surgery work?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 318
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Blausen 0034 Angioplasty Stent 01.png",
+   "w": 9999,
+   "caption": "How a balloon opens an artery",
+   "credit": "BruceBlaus, Blausen Medical, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UwpUaZuOIVw",
+   "title": "Coronary angioplasty",
+   "credit": "Geneva University Hospitals on YouTube",
+   "start": 0,
+   "end": 55
+  }
+ ]
+}

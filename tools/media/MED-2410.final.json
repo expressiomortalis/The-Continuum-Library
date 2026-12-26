@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sir Howard Florey.jpg",
+   "w": 9999,
+   "caption": "Howard Florey",
+   "credit": "Julian Smith, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Penicillin Past, Present and Future- the Development and Production of Penicillin, England, 1943 D16965.jpg",
+   "w": 9999,
+   "caption": "Making penicillin in England, 1943",
+   "credit": "Ministry of Information, UK, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "q7igpUWGHS0",
+   "title": "Howard Florey's Oxford: Producing Penicillin",
+   "credit": "Rob's Oxford on YouTube",
+   "start": 0,
+   "end": 988
+  }
+ ]
+}

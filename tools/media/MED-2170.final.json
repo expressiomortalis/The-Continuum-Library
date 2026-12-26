@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Willem Einthoven ECG.jpg",
+   "w": 9999,
+   "caption": "Early recorder: hands and a foot stand in salt water",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Willem Einthoven.jpg",
+   "w": 9999,
+   "caption": "Willem Einthoven",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qsrBlkESI18",
+   "title": "What's an electrocardiogram (ECG)?",
+   "credit": "British Heart Foundation on YouTube",
+   "start": 0,
+   "end": 110
+  }
+ ]
+}

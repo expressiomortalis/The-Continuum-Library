@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Coronaviruses 004 lores.jpg",
+   "w": 9999,
+   "caption": "Coronaviruses, the family to which SARS belongs",
+   "credit": "CDC, Fred Murphy, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Hy5gplP0JVw",
+   "title": "Covid-19 and Sars: How the world battled a deadly respiratory disease",
+   "credit": "BBC World Service on YouTube",
+   "start": 0,
+   "end": 545
+  }
+ ]
+}

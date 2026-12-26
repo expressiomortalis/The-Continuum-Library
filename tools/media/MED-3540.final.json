@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "J. P. Allison & C. H. June (2015) (June cropped).JPG",
+   "w": 9999,
+   "caption": "Carl June in 2015",
+   "credit": "Gerbil, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wwN_hxzhDp0",
+   "title": "The girl whose T cells beat cancer",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 389
+  },
+  {
+   "id": "qmaYBpYD4dk",
+   "title": "Dr. Carl June: Pioneer in CAR T Cell Immunotherapy",
+   "credit": "Penn Medicine on YouTube",
+   "start": 0,
+   "end": 228
+  }
+ ]
+}

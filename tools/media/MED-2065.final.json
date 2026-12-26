@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "Christiaan Eijkman.jpg",
+   "w": 9999,
+   "caption": "Christiaan Eijkman",
+   "credit": "Museum Boerhaave, Wikimedia Commons, free use"
+  },
+  {
+   "commons": "Reis - Sorte C voll.jpg",
+   "w": 9999,
+   "caption": "Brown rice, with its thin skin",
+   "credit": "Sven Teschke, Wikimedia Commons, CC BY-SA 2.0 de"
+  },
+  {
+   "commons": "Reis - Sorte C weiss.jpg",
+   "w": 9999,
+   "caption": "White rice, without the skin",
+   "credit": "Sven Teschke, Wikimedia Commons, CC BY-SA 2.0 de"
+  }
+ ],
+ "videos": []
+}

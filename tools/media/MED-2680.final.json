@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John H. Gibbon Jr..jpg",
+   "w": 9999,
+   "caption": "John Gibbon",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1955 heart lung machine.jpg",
+   "w": 9999,
+   "caption": "A heart-lung machine of 1955",
+   "credit": "Geni, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-8pZ74zdZ3Q",
+   "title": "How Philadelphia revolutionized open heart surgery",
+   "credit": "CBS Philadelphia on YouTube",
+   "start": 0,
+   "end": 124
+  }
+ ]
+}

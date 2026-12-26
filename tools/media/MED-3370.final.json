@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dr. W. French Anderson at Gene therapy press conference (cropped).jpg",
+   "w": 9999,
+   "caption": "French Anderson",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Gene therapy.jpg",
+   "w": 9999,
+   "caption": "How a virus carries a gene into a cell",
+   "credit": "US National Library of Medicine, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "19fSG4Skvws",
+   "title": "Gene Therapy",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 345
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edward Jenner by James Northcote.jpg",
+   "w": 9999,
+   "caption": "Edward Jenner",
+   "credit": "James Northcote, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The cow pock.jpg",
+   "w": 9999,
+   "caption": "A joke of 1802: people fear to turn into cows",
+   "credit": "James Gillray, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eXKThTSnot8",
+   "title": "Edward Jenner and the Dawn of Immunology",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 814
+  }
+ ]
+}

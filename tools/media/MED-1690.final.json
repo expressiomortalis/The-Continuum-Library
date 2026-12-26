@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Borsos & Doctor Semmelweis Ignác cropped.jpg",
+   "w": 9999,
+   "caption": "Ignaz Semmelweis, 1860",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Monthly mortality rates 1841-1849.png",
+   "w": 9999,
+   "caption": "Deaths fell sharply when handwashing began in 1847",
+   "credit": "Power.corrupts, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "w04gTXu1mHM",
+   "title": "The surprising history of hand-washing",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 268
+  }
+ ]
+}

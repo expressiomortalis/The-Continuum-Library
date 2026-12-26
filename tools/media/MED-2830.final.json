@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Frances Oldham Kelsey and John F. Kennedy.jpg",
+   "w": 9999,
+   "caption": "Frances Kelsey kept it out of the USA; with President Kennedy, 1962",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pack of Thalidomide tablets.jpg",
+   "w": 9999,
+   "caption": "A later pack: today it treats some other diseases, under strict rules",
+   "credit": "Stephencdickson, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4wIBCoxuOJ0",
+   "title": "How one scientist averted a national health crisis",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 332
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Senning, Elmqvist & Crafoord 1954.jpg",
+   "w": 9999,
+   "caption": "Senning, Elmqvist and a colleague, 1954",
+   "credit": "Marko Turina, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "St Jude Medical pacemaker with ruler.jpg",
+   "w": 9999,
+   "caption": "A pacemaker of today",
+   "credit": "Steven Fruitsmaak, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SMXBR_YFocs",
+   "title": "How pacemakers work",
+   "credit": "The Economist on YouTube",
+   "start": 0,
+   "end": 173
+  }
+ ]
+}

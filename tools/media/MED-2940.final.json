@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Arvid Carlsson 2011a (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "Arvid Carlsson in 2011",
+   "credit": "Vogler, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cRLB7WqX0fU",
+   "title": "What is Parkinson's?",
+   "credit": "The Michael J. Fox Foundation on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

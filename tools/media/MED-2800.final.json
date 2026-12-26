@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Package of Lutera Birth Control Pills.jpg",
+   "w": 9999,
+   "caption": "A month's pack of pills",
+   "credit": "ParentingPatch, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Margaret Sanger talks about birth control, Los Angeles, 1936.jpg",
+   "w": 9999,
+   "caption": "Margaret Sanger, 1936",
+   "credit": "Los Angeles Times, restored by Adam Cuerden, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vXSu68PmbKQ",
+   "title": "A Brief History of Birth Control",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 576
+  }
+ ]
+}
