@@ -1,0 +1,375 @@
+I|COMP-1000|Antikythera Fragment A (Front).webp|The largest piece of the mechanism, front
+I|COMP-1000|Antikythera Fragment A (Back).webp|The same piece from behind
+V|COMP-1000|XNEHP6qFeCs|The machine that changed our understanding of human history|TED-Ed|6:19
+I|COMP-1010|Banu musa mechanical.jpg|A self-trimming lamp drawn in the brothers' book
+I|COMP-1010|An invention from the Book of Ingenious Devices.png|Another machine from the same book
+I|COMP-1030|Dixit algorizmi.png|A Latin page that begins with his name, Algorizmi
+I|COMP-1030|Houghton Typ 520.03.736 - Margarita philosophica.jpg|Counting with written numbers against counting on a board, 1503
+V|COMP-1030|oRkNaF0QvnI|Why algorithms are called algorithms|BBC Ideas|3:09
+I|COMP-1060|Pascaline-CnAM 823-1-IMG 1506-black.jpg|A Pascaline kept in Paris
+I|COMP-1060|Pascaline - top view and mechanism.jpg|The machine from above and its inside
+V|COMP-1060|O5nskjZ_GoI|Early Computing: Crash Course Computer Science #1|CrashCourse|11:53
+I|COMP-1090|Leibniz Calculator.jpg|A Leibniz calculator
+I|COMP-1090|Leibniz Stepped Reckoner drawing.png|A drawing of the machine
+I|COMP-1120|Christoph Bernhard Francke - Bildnis des Philosophen Leibniz (ca. 1695).jpg|Leibniz, about 1695
+V|COMP-1120|1GSjbWt0c9M|Representing Numbers and Letters with Binary: Crash Course Computer Science #4|CrashCourse|10:46
+I|COMP-1150|A Jacquard loom showing information punchcards, National Museum of Scotland.jpg|A Jacquard loom with its chain of cards
+I|COMP-1150|A la mémoire de J.M. Jacquard.jpg|Portrait of Jacquard, woven on such a loom
+V|COMP-1150|K6NgMNvK52A|How was it Made? Jacquard weaving|Victoria and Albert Museum|3:24
+I|COMP-1180|LondonScienceMuseumsReplicaDifferenceEngine.jpg|Number wheels of the engine built in London from his plans
+I|COMP-1180|Charles Babbage - 1860.jpg|Charles Babbage, 1860
+V|COMP-1180|be1EM3gQkAY|The Babbage Difference Engine #2 at CHM|Computer History Museum|2:04
+I|COMP-1210|Babbages Analytical Engine, 1834-1871. (9660574685).jpg|A trial part of the Analytical Engine
+I|COMP-1210|PunchedCardsAnalyticalEngine.jpg|Cards made to control it
+V|COMP-1210|FlfChYGv3Z4|The greatest machine that never was|TED-Ed|12:15
+I|COMP-1240|Ada Lovelace portrait.jpg|Ada Lovelace
+I|COMP-1240|Diagram for the computation of Bernoulli numbers.jpg|Her table of steps for the machine
+V|COMP-1240|uBbVbqRvqTM|The Brilliant Mind of Ada Lovelace|SciShow|3:31
+I|COMP-1300|HollerithMachine.CHM.jpg|Copy of a Hollerith machine with its sorting box
+I|COMP-1300|Hollerith Punched Card.jpg|A Hollerith card
+V|COMP-1300|Kvk3_MfF7SA|Archives & Oddities: Hollerith|The Franklin Institute|1:14
+I|COMP-1315|Ajedrecista primero1.JPG|The first chess machine
+I|COMP-1315|El Ajedrecista de Leonardo Torres Quevedo 02.jpg|The second machine
+V|COMP-1315|D51VYOTrNWU|Leonardo Torres Quevedo, the inventor of our time|TEDx Talks|18:02
+I|COMP-1330|KayMcNultyAlyseSnyderSisStumpDifferentialAnalyzer.jpg|Working at a differential analyser in the 1940s
+I|COMP-1330|DA Cambridge c1937.jpg|A small one built from toy parts in Cambridge
+I|COMP-1360|C.E. Shannon. Tekniska museet 43069 (2x3 crop).jpg|Claude Shannon
+V|COMP-1360|o1xYti4_onY|A Theory, a Paper, a Turning Point: Claude Shannon's story|The Better Angels Society|10:01
+I|COMP-1390|Atanasoff-Berry Computer at Durhum Center.jpg|A working copy at Iowa State University
+V|COMP-1390|YyxGIbtMS9E|The Atanasoff-Berry Computer In Operation|Computer History Museum|11:27
+I|COMP-1405|Wartime picture of a Bletchley Park Bombe.jpg|A Bombe during the war
+I|COMP-1405|EnigmaMachineLabeled.jpg|An Enigma machine with its parts named
+V|COMP-1405|mXZNayEPFKc|How Was Hitler's Enigma Machine Cracked?|Smithsonian Channel|3:06
+I|COMP-1420|Z3 Deutsches Museum b.jpg|Copy of the Z3 in Munich
+I|COMP-1420|Konrad Zuse (1992).jpg|Konrad Zuse in 1992
+V|COMP-1420|aUXnhVrT4CI|Die Z3 von Konrad Zuse (in German)|Deutsches Museum|5:12
+I|COMP-1435|Lettvin Pitts.jpg|Walter Pitts and Jerome Lettvin with a frog
+V|COMP-1435|jmmW0F0biz0|Neural Networks Explained in 5 minutes|IBM Technology|4:32
+I|COMP-1450|Colossus.jpg|Two women at work on a Colossus
+I|COMP-1450|Frontal view of the reconstructed Colossus at The National Museum of Computing, Bletchley Park.jpg|The rebuilt Colossus at Bletchley Park
+V|COMP-1450|9HH-asvLAj4|Colossus & Bletchley Park|Computerphile|8:42
+I|COMP-1480|Harvard Mark I Computer - Left Segment.jpg|Part of the Mark I
+I|COMP-1480|Harvard Mark I program tape.agr.jpg|A program tape with repairs
+V|COMP-1480|zFvxHpCXexw|New life for Mark I, world's first programmable computer|Harvard University|0:40
+I|COMP-1510|Edvac.jpg|The EDVAC computer
+V|COMP-1510|Ml3-kVYLNr8|Von Neumann Architecture|Computerphile|16:20
+I|COMP-1540|Memex at Das Netz exhibition of Deutsches Technikmuseum.jpg|A model of the memex desk
+I|COMP-1540|Vannevar Bush portrait.jpg|Vannevar Bush
+V|COMP-1540|hUHsmnWmI3k|Navigating Knowledge: Hypertext Pioneers|Computer History Museum|5:37
+I|COMP-1570|Glen Beck and Betty Snyder program the ENIAC in building 328 at the Ballistic Research Laboratory.jpg|Setting up a program on ENIAC
+I|COMP-1570|Two women operating ENIAC (full resolution).jpg|Two women at work on ENIAC
+V|COMP-1570|aPweFhhXFvY|Jean Bartik and the ENIAC Women|Computer History Museum|6:10
+I|COMP-1585|First Computer Bug, 1947.jpg|The moth taped into the logbook
+V|COMP-1585|qli2juiEBUE|Grace Hopper Pioneers Computer Programming|HISTORY|1:13
+I|COMP-1600|Manchester Baby Replica.webp|The copy of the Baby in Manchester
+I|COMP-1600|Manchester Baby Replica (Output CRT).webp|Dots on its round screen show what is in memory
+V|COMP-1600|golNhUyRLcQ|Dai Edwards: The first stored program computer|British Library|5:13
+I|COMP-1630|EDSAC (19).jpg|EDSAC in June 1948
+I|COMP-1630|EDSAC (9).jpg|Maurice Wilkes with part of the computer's memory
+V|COMP-1630|54-9SoeG1is|How the EDSAC computer changed science in the 1940s and 50s|New Scientist|8:08
+I|COMP-1660|Alan turing header.jpg|Alan Turing, 1951
+I|COMP-1660|Turing test diagram.png|C must find out which of A and B is the computer
+V|COMP-1660|3wLqsRLvV-c|The Turing test: Can a computer pass for a human?|TED-Ed|4:43
+V|COMP-1690|5sskbSvha9M|Error Correction|Computerphile|11:30
+I|COMP-1720|Commodore Grace M. Hopper, USN (covered) head and shoulders crop.jpg|Grace Hopper in 1984
+V|COMP-1720|RU1u-js7db8|The First Programming Languages: Crash Course Computer Science #11|CrashCourse|11:52
+I|COMP-1750|Univac I at Census Bureau with two operators.jpg|A UNIVAC I and its operators
+I|COMP-1750|UNIVAC-I-BRL61-0977.jpg|A UNIVAC I room
+V|COMP-1750|Om4C0aAA7Zs|How the first computer predicted the 1952 election|CBS Mornings|2:00
+I|COMP-1765|KL CoreMemory.jpg|Tiny rings threaded on wires
+I|COMP-1765|Project Whirlwind - core memory, circa 1951 - detail 1.JPG|Early core memory made for Whirlwind
+V|COMP-1765|TQCr9RV7twk|Memory & Storage: Crash Course Computer Science #19|CrashCourse|12:17
+I|COMP-1780|John McCarthy Stanford.jpg|John McCarthy in 2006
+V|COMP-1780|3FX2wmJ1fAQ|Early AI: The 1956 Dartmouth Conference|Computer History Museum|1:33
+I|COMP-1810|IBM 305 RAMAC system (1).jpg|The RAMAC system
+I|COMP-1810|RAMAC 305 disk.JPG|One of its disks
+V|COMP-1810|oyWsdS1h-TM|IBM 305 RAMAC and 650 RAMAC|Computer History Archives Project|9:21
+I|COMP-1840|FortranCardPROJ039.agr.jpg|One line of FORTRAN on a card
+I|COMP-1840|FortranCodingForm.agr.jpg|A form for writing FORTRAN by hand
+I|COMP-1870|Robert Noyce with Motherboard 1959.png|Robert Noyce, 1959
+I|COMP-1870|Siliconchip by shapeshifter.png|A chip seen very close
+V|COMP-1870|IkRXpFIRUl4|How are microchips made?|TED-Ed|5:29
+I|COMP-1900|330-PSA-80-60 (USN 710739) (20897323365).jpg|The Mark I Perceptron
+I|COMP-1900|Organization of a biological brain and a perceptron.png|A brain and a perceptron compared, by Rosenblatt
+V|COMP-1900|0yCJMt9Mx9c|How does artificial intelligence learn?|TED-Ed|4:57
+I|COMP-1930|LISP machine.jpg|A later computer made to run Lisp
+V|COMP-1930|kkuDmSZzJvo|John McCarthy: Origin of LISP Programming Language|Simons Foundation|2:29
+I|COMP-1945|Tennis For Two on a DuMont Lab Oscilloscope Type 304-A.jpg|The game, rebuilt on an old screen
+I|COMP-1945|Tennis For Two in 1959.jpg|The machine in 1959
+V|COMP-1945|6QSHZ20MQfE|When Games Went Click: The Story of Tennis for Two|Stony Brook University|17:58
+I|COMP-1960|Edsger Wybe Dijkstra.jpg|Edsger Dijkstra in 2002
+V|COMP-1960|GazC3A4OQTE|Dijkstra's Algorithm|Computerphile|10:43
+I|COMP-1990|IBM keypunch deck for Cobol student program at New York University 1979.jpg|A student's COBOL program on cards, 1979
+I|COMP-1990|Jean Sammet UMD 1979.jpg|Jean Sammet, 1979
+I|COMP-1995|TIFRAC.jpg|TIFRAC
+I|COMP-2020|Sir Tony Hoare IMG 5125.jpg|Tony Hoare in 2011
+V|COMP-2020|XE4VP_8Y0BU|Quick Sort|Computerphile|3:23
+I|COMP-2025|IBM 7094 console3.agr.jpg|Control desk of an IBM 7094, the kind of machine MIT shared
+V|COMP-2025|Q07PhW5sCEk|1963 Timesharing: A Solution to Computer Bottlenecks|Computer History Museum|27:38
+I|COMP-2050|Spacewar!-PDP-1-20070512.jpg|Spacewar on a PDP-1
+I|COMP-2050|Steve Russell-PDP-1-20070512.jpg|Steve Russell at a PDP-1 in 2007
+V|COMP-2050|_L1HeZ2kPck|SpaceWar!|Computer History Museum|4:15
+I|COMP-2060|IBM 701console.jpg|An IBM 701, on which early versions ran
+I|COMP-2080|US ASCII Control Character Symbols.png|Signs for the control codes
+I|COMP-2080|Teletype-IMG 7287.jpg|A Teletype that used ASCII
+V|COMP-2080|I-pQH_krD0M|ASCII and Unicode Character Sets|Computer Science Lessons|12:49
+I|COMP-2110|Ivan Sutherland at CHM.jpg|Ivan Sutherland in 2008
+V|COMP-2110|fC4nW2o-Rwk|Sketchpad|Computer History Museum|7:11
+I|COMP-2130|IBM 7090 console.jpg|An IBM 7090, the kind of computer that ran it
+V|COMP-2130|YIxf6wH0d7Y|IBM SABRE Reservation System|Computer History Archives Project|14:39
+I|COMP-2135|DM IBM S360.jpg|A System/360
+I|COMP-2135|Bundesarchiv B 145 Bild-F038812-0014, Wolfsburg, VW Autowerk.jpg|One at work in a car factory in Germany
+V|COMP-2135|npgvV_-Nh60|1960's Computer History: Remembering the IBM System/360|Computer History Archives Project|16:19
+I|COMP-2140|Green bottles BASIC.png|A small BASIC program and what it prints
+I|COMP-2150|Paul Baran.jpg|Paul Baran in 2003
+V|COMP-2150|aD_yi5VjF78|Packet, routers, and reliability|Khan Academy|6:26
+I|COMP-2170|Moore's Law Transistor Count 1970-2020.png|Parts on a chip, 1970 to 2020
+I|COMP-2170|Gordon Moore 1978 (cropped).png|Gordon Moore, 1978
+V|COMP-2170|sbXie768ZZQ|Have we reached the limit of computer power?|TED-Ed|5:14
+V|COMP-2175|KyTUN6_Z9TM|Pong & Object Oriented Programming|Computerphile|12:51
+I|COMP-2180|27. Dr. Edward A. Feigenbaum 1994-1997.jpg|Edward Feigenbaum
+I|COMP-2180|Carl Djerassi HD2004 AIC Gold Medal crop.JPG|Carl Djerassi in 2004
+V|COMP-2180|B9zVdU3N7DY|Ed Feigenbaum's Search for A.I.|Computer History Museum|45:52
+I|COMP-2200|ELIZA conversation.png|A talk with ELIZA
+I|COMP-2200|Weizenbaum 1982.jpg|Joseph Weizenbaum, 1982
+V|COMP-2200|GxSJQnWzJOs|The Chatbot Inventor's Warning (1978)|GBH Archives|2:38
+I|COMP-2230|SRI Shakey with callouts.jpg|Shakey with its parts named
+I|COMP-2230|SRI Shakey robot, 1969, Computer History Museum.jpg|Shakey in a museum today
+V|COMP-2230|GmU7SimFkpU|Shakey: Experiments in Robot Planning and Learning|Stanford University Libraries|24:23
+I|COMP-2240|Robert Dennard.jpg|Robert Dennard
+I|COMP-2240|MT4C1024-HD.jpg|A later memory chip of this kind
+V|COMP-2240|p3q5zWCw8J4|How computer memory works|TED-Ed|5:05
+I|COMP-2260|SRI Computer Mouse.jpg|The first mouse, made of wood
+I|COMP-2260|SRI Douglas Engelbart 1968.jpg|Engelbart at his desk, 1968
+V|COMP-2260|JQ8ZiT1sn88|The Mother of All Demos|Stanford|2:04
+I|COMP-2265|Edsger Dijkstra 1994.jpg|Edsger Dijkstra in 1994
+V|COMP-2265|FGAWniPGKjc|GOTO, Goto & Goto|Computerphile|5:38
+I|COMP-2290|First-arpanet-imp-log.jpg|The log of the first message
+I|COMP-2290|A sketch of the ARPANET in December 1969.png|The network in December 1969
+V|COMP-2290|3QhU9jd03a0|Computer Networks: Crash Course Computer Science #28|CrashCourse|12:20
+I|COMP-2320|Pdp7-oslo-2005.jpeg|A PDP-7, the kind of computer used for the first Unix
+I|COMP-2320|Dennis Ritchie 2011.jpg|Dennis Ritchie in 2011
+V|COMP-2320|vT_J6xc-Az0|UNIX Special: Profs Kernighan & Brailsford|Computerphile|28:16
+I|COMP-2350|Agc view.jpg|The computer and its keyboard
+I|COMP-2350|Margaret Hamilton - restoration.jpg|Margaret Hamilton beside printed Apollo code
+V|COMP-2350|kYCZPXSVvOQ|NASA's first software engineer: Margaret Hamilton|TED-Ed|5:10
+V|COMP-2380|OqjJjpjDRLc|What is a Relational Database?|IBM Technology|7:54
+I|COMP-2410|Timesharing and Development KA-10s at BBN, circa 1970.jpg|Computers at Tomlinson's company, about 1970
+I|COMP-2410|Ray Tomlinson.jpg|Ray Tomlinson in 2004
+V|COMP-2410|kJp0NHkBIAY|Raymond Tomlinson: Internet Hall of Fame Innovator|Internet Society|4:20
+I|COMP-2440|Intel C4004.jpg|The Intel 4004
+I|COMP-2440|Busicom 141 PF 1.jpg|The desk calculator it was made for
+V|COMP-2440|4XxYtJnMeVw|Intel 4004 50th Anniversary Celebration|Computer History Museum|1:29:08
+I|COMP-2450|Floppy disk 2009 G1.jpg|Floppy disks in three sizes
+I|COMP-2450|Floppy Disk Drive 8 inch.jpg|A drive for the large, early size
+V|COMP-2450|cWKo_dMUw7M|Magnetic Media (Floppies and Tapes)|Computerphile|9:49
+I|COMP-2470|Prof.Cook.jpg|Stephen Cook in 2008
+I|COMP-2470|LeonidLevin2010.jpg|Leonid Levin in 2010
+V|COMP-2470|dJUEkjxylBw|P vs NP on TV|Computerphile|5:49
+I|COMP-2485|Magnavox-Odyssey-Console-Set.jpg|The Magnavox Odyssey
+I|COMP-2485|BrownBox.jpg|Baer's trial model, the Brown Box
+V|COMP-2485|-I73oK9q-jk|This Man Invented the World's First Video Game Console|Smithsonian Channel|5:01
+I|COMP-2500|Hello World Brian Kernighan 1978.jpg|The well-known first C program, written out by Brian Kernighan
+V|COMP-2500|de2Hsvxaf8M|"C" Programming Language: Brian Kernighan|Computerphile|8:26
+I|COMP-2530|Signed Pong Cabinet.jpg|A Pong machine signed by its maker
+I|COMP-2530|Pong prototype.jpg|An early Pong machine
+V|COMP-2530|qRJvi2AQAN4|The Rise of Pong|National Geographic|1:31
+I|COMP-2560|10Base5transcievers.jpg|Boxes that joined computers to early Ethernet cable
+I|COMP-2560|With Bob Metcalfe (cropped).jpg|Robert Metcalfe in 2004
+V|COMP-2560|m_agCPNGOzU|Bob Metcalfe on the First Ethernet LAN|IEEE Computer Society|16:54
+I|COMP-2590|Xero Alto Computer.jpg|A Xerox Alto with its tall screen
+I|COMP-2590|Alan Kay and the prototype of the Dynabook (3009206205).jpg|Alan Kay with a model of his dream computer, the Dynabook
+V|COMP-2590|q_Na1SJXSBg|Yesterday's Computer of Tomorrow: The Xerox Alto|Computer History Museum|15:50
+I|COMP-2620|CerfKahnMedalOfFreedom.jpg|Cerf and Kahn receive a medal in 2005
+I|COMP-2620|SRI Packet Radio Van.jpg|The van that joined different networks in tests
+V|COMP-2620|UZomljVNNak|Vinton Gray Cerf & Robert Kahn: Inventors of Internet Protocol|The Franklin Institute|3:53
+V|COMP-2630|VbHzx4nWqWY|How Do Barcodes Work|BBC Earth Science|4:27
+I|COMP-2650|Altair 8800 at the Computer History Museum, cropped.jpg|An Altair 8800
+I|COMP-2650|Altair Computer Ad May 1975.jpg|An advert from May 1975
+V|COMP-2650|cwEmnfy2BhI|The Computer That Changed Everything (Altair 8800)|Computerphile|4:55
+I|COMP-2680|Bill Gates and Paul Allen Business Cards.jpg|Early business cards of the founders
+I|COMP-2680|Altair BASIC Paper Tape.jpg|Their first product, BASIC on paper tape
+V|COMP-2680|4IM0SvIiMI4|Paul Allen on Gates, Microsoft|CBS News|14:15
+I|COMP-2710|Whitfield Diffie Royal Society.jpg|Whitfield Diffie
+V|COMP-2710|NmM9HA2MQGI|Secret Key Exchange (Diffie-Hellman)|Computerphile|8:40
+I|COMP-2740|Science Museum 20180227 132902 (49362732462).jpg|A Cray-1 in London
+I|COMP-2740|Cray 1 IMG 9126.jpg|A Cray-1 with its inside open
+V|COMP-2740|MQYGPAZJZ-s|The Cray Way|Computer History Museum|6:21
+I|COMP-2770|Adi Shamir Royal Society.jpg|Adi Shamir in 2018
+I|COMP-2770|Ronald L Rivest photo.jpg|Ron Rivest in 2012
+V|COMP-2770|GSIDS_lvRv4|Public Key Cryptography|Computerphile|6:20
+I|COMP-2800|Apple II typical configuration 1977.png|An Apple II of 1977
+I|COMP-2800|Apple II motherboard (53171103722).jpg|Its main board
+I|COMP-2830|Abraham Lempel.JPG|Abraham Lempel in 2007
+I|COMP-2830|Jacob Ziv.jpeg|Jacob Ziv
+V|COMP-2830|goOa3DGezUA|Elegant Compression in Text (The LZ 77 Method)|Computerphile|8:43
+I|COMP-2840|LaTeX sample.png|A page made with LaTeX, which is built on TeX
+I|COMP-2840|Donald Ervin Knuth (cropped).jpg|Donald Knuth in 2011
+V|COMP-2840|QS8qwMna8_o|Why Don Knuth Doesn't Use Email|Computerphile|2:33
+I|COMP-2860|Visicalc.png|VisiCalc on an Apple II
+I|COMP-2860|Dan Bricklin (2010) (cropped).jpg|Dan Bricklin in 2010
+V|COMP-2860|YDvbDiJZpy0|Meet the inventor of the electronic spreadsheet|TED|12:00
+V|COMP-2870|Zi63jGYeUOk|Building a Neural Network: Dr. Kunihiko Fukushima|The Franklin Institute|4:43
+I|COMP-2890|Toru Iwatani, creator of Pac-Man, at GDC 2011.jpg|Toru Iwatani in 2011
+V|COMP-2890|rvp9E8GWPLw|The true story behind Pac-Man and his ghosts|CNN|3:18
+I|COMP-2920|IBM PC-IMG 7271 (transparent).png|An IBM PC
+I|COMP-2920|IBM PC Motherboard (1981).jpg|Its main board, 1981
+V|COMP-2920|M5BZou6C01w|The Personal Computer Revolution: Crash Course Computer Science #25|CrashCourse|10:15
+I|COMP-2950|Feynman-richard p.jpg|Richard Feynman as a young man
+V|COMP-2950|g_IaVepNDT4|How Does a Quantum Computer Work?|Veritasium|6:47
+I|COMP-2960|Commodore-64-Computer-FL.jpg|A Commodore 64
+V|COMP-2960|NBvbsPNBIyk|Commodore 64: 25th Anniversary Celebration|Computer History Museum|1:32:16
+I|COMP-2965|Apple II-IMG 7064.jpg|An Apple II with two floppy drives
+I|COMP-2970|John J. Hopfield delivering his lecture at the 2024 Nobel Prize Lectures in Stockholm.jpg|John Hopfield gives his Nobel lecture, 2024
+I|COMP-2970|Energy landscape.png|The network rolls down to the nearest memory
+V|COMP-2970|8SffhDk4mdU|Nobel Prize lecture: John J. Hopfield|Nobel Prize|40:01
+I|COMP-2975|Leslie Lamport.jpg|Leslie Lamport in 2008
+I|COMP-2975|Byzantine Generals.png|Generals who attack together win, and those who split lose
+V|COMP-2975|IP-rGJKSZ3s|The Two Generals' Problem|Tom Scott|8:26
+I|COMP-2980|NicoBZH - Richard Stallman (by-sa) (10).jpg|Richard Stallman
+V|COMP-2980|Ag1AKIl_2GM|Free software, free society|TEDx Talks|13:40
+I|COMP-3010|Arpanet in the 1970s.png|ARPANET in the 1970s
+V|COMP-3010|AEaKrq3SpW8|The Internet: Crash Course Computer Science #29|CrashCourse|11:58
+I|COMP-3040|Paul Mockapetris.JPG|Paul Mockapetris in 2013
+I|COMP-3040|Jon Postel sitting in office (cropped).jpg|Jon Postel in his office
+V|COMP-3040|uOfonONtIuk|How DNS Works|Computerphile|8:04
+I|COMP-3070|Computer macintosh 128k, 1984 (all about Apple onlus).jpg|The first Macintosh
+I|COMP-3070|Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg|Steve Jobs with a Macintosh, January 1984
+V|COMP-3070|1tQ5XwvjPmA|Steve Jobs Introduces the Macintosh|Computer History Museum|1:20:30
+I|COMP-3080|Flash memory cards size.jpg|Memory cards that use flash
+I|COMP-3085|Gilles Brassard (2019).jpg|Gilles Brassard in 2019
+I|COMP-3085|Dr. Charles Bennett IBM Fellow.jpg|Charles Bennett
+V|COMP-3085|PZFp_JTERRk|Secure Communication in a Quantum World: BB84|Yale University|1:07:03
+I|COMP-3100|Bjarne Stroustrup (2013).jpg|Bjarne Stroustrup in 2013
+V|COMP-3100|9fJ5rZhw4Fc|Inventor of C++ Bjarne Stroustrup|IEEE Computer Society|15:24
+I|COMP-3110|NES-Console-Set.png|The Nintendo Entertainment System
+I|COMP-3110|Nintendo-Famicom-Console-Set-FL.png|The Japanese model, the Famicom
+V|COMP-3110|uJvpRGibFhg|The Untold Story of the Nintendo Entertainment System|The Video Game History Foundation|44:54
+I|COMP-3115|Shafi Goldwasser.JPG|Shafi Goldwasser in 2010
+I|COMP-3115|Zkip alibaba1.png|The cave story: she goes in by A or B
+I|COMP-3115|Zkip alibaba3.png|She comes out where asked, so she must know the secret door word
+V|COMP-3115|HUs1bH85X9I|Zero Knowledge Proofs|Computerphile|9:39
+I|COMP-3130|Geoffrey Hinton in 2026.jpg|Geoffrey Hinton in 2026
+I|COMP-3130|DavidRumelhart-IJCNNseattle1991-07-08.jpg|David Rumelhart, 1991
+V|COMP-3130|S5AGN9XfPK4|What is Back Propagation|IBM Technology|8:00
+I|COMP-3145|Acorn Archimedes A3000 Computer Main Unit.jpg|An Acorn Archimedes
+I|COMP-3145|Sophie Wilson.jpg|Sophie Wilson with a plan of the chip, 2013
+I|COMP-3145|Steve Furber.jpg|Steve Furber in 2009
+V|COMP-3145|1jOJl8gRPyQ|ARM Processor: Sowing the Seeds of Success|Computerphile|13:20
+I|COMP-3160|Morris Worm.jpg|A disk with the worm's code
+V|COMP-3160|2QwMv0_Rkec|The First Internet Worm (Morris Worm)|Computerphile|14:21
+I|COMP-3170|SD 2025 - Richard Sutton 01 (cropped).jpg|Richard Sutton in 2025
+V|COMP-3170|nIgIv4IfJ6s|Reinforcement Learning: Crash Course AI #9|CrashCourse|11:28
+I|COMP-3190|First Web Server.jpg|The first web server, at CERN
+I|COMP-3190|Tim Berners-Lee.jpg|Tim Berners-Lee
+V|COMP-3190|sSqZ_hJu9zA|A brief history of the World Wide Web|CERN|3:34
+I|COMP-3200|Game-Boy-FL.png|The first Game Boy
+I|COMP-3200|Alexey Pajitnov January 2008 cropped.jpg|Alexey Pajitnov in 2008
+I|COMP-3210|Stock horses in corral.png|A photo of horses
+I|COMP-3210|Stock horses in corral composite.png|The same horses placed in another photo
+V|COMP-3210|9n5kGFAyPzM|The Beginning of Photoshop|Computer History Museum|1:23
+I|COMP-3220|LinuxCon Europe Linus Torvalds 03 (cropped).jpg|Linus Torvalds in 2014
+I|COMP-3220|Linux 0 12.jpg|A very early Linux on floppy disks
+V|COMP-3220|o8NPllzkFhE|The Mind Behind Linux|TED|21:31
+I|COMP-3250|Guido van Rossum OSCON 2006.jpg|Guido van Rossum in 2006
+V|COMP-3250|xLVxoz-mQFs|Guido van Rossum: The Early Years of Python|IEEE Computer Society|11:31
+I|COMP-3265|Vijay Bhatkar Portrait Photo.jpg|Vijay Bhatkar
+I|COMP-3280|Party SMS.jpg|A text message on an early phone
+V|COMP-3280|WKUPVJ0n2wA|First SMS text message sent 25 years ago|CBC News: The National|1:23
+I|COMP-3310|Felis silvestris silvestris small gradual decrease of quality - JPEG compression.jpg|One photo, saved with less and less detail from right to left
+V|COMP-3310|n_uNPbdenRs|JPEG 'files' & Colour|Computerphile|7:18
+I|COMP-3340|NCSA Mosaic Browser Screenshot.png|The Mosaic browser
+I|COMP-3340|Marc Andreessen-9 (cropped).jpg|Marc Andreessen in 2013
+V|COMP-3340|MbK6K8sRWLU|First Web browser revived during hackathon|CERN|4:00
+I|COMP-3370|Peter Shor 2017 Dirac Medal Award Ceremony.png|Peter Shor receives a medal
+V|COMP-3370|wUwZZaI5u0c|Hacking at Quantum Speed with Shor's Algorithm|PBS Infinite Series|16:36
+I|COMP-3380|Masahiro Hara honored by French artist qargo.jpg|Masahiro Hara with a work of art in his honour
+I|COMP-3380|Japan-qr-code-billboard.jpg|A QR code on a big sign in Japan
+V|COMP-3380|w5ebcowAJD8|How do QR codes actually work?|Veritasium|35:13
+I|COMP-3400|James Gosling 2008.jpg|James Gosling
+I|COMP-3400|Brendan Eich Mozilla Foundation official photo.jpg|Brendan Eich
+I|COMP-3430|Disquetes y CD-ROM de instalacion de Windows 95.jpg|Windows 95 on floppy disks and a CD
+V|COMP-3430|Gx7oHmp9Cxg|1995: Windows 95 launch|BBC Archive|12:27
+I|COMP-3460|Amazon's founding site in Bellevue, Washington - exterior.jpg|The house where Amazon began
+I|COMP-3460|Pomidyarji (cropped).jpg|Pierre Omidyar in 2007
+I|COMP-3490|Deep Blue.jpg|A computer like Deep Blue
+I|COMP-3490|Kasparov-11.jpg|Garry Kasparov (left) at another match, against Vladimir Kramnik
+V|COMP-3490|KF6sLCeBj0s|Deep Blue vs Kasparov|BBC News|3:06
+I|COMP-3520|Sepp Hochreiter - Buch Wien 2025.JPG|Sepp Hochreiter in 2025
+I|COMP-3520|Jürgen Schmidhuber, 2017 (cropped).jpg|Jürgen Schmidhuber in 2017
+V|COMP-3520|b61DPVFX03I|What is LSTM (Long Short Term Memory)?|IBM Technology|8:19
+I|COMP-3550|Linksys-Wireless-G-Router.jpg|A Wi-Fi router for the home
+I|COMP-3550|Apple Airport Extreme 802.11g card.jpg|A Wi-Fi card for a computer
+V|COMP-3550|xmabFJUKMdg|How Does Wi-Fi Work?|BBC Earth Science|4:00
+I|COMP-3580|Google page brin.jpg|Larry Page and Sergey Brin
+I|COMP-3580|Googleplex HQ (cropped).jpg|Google's main office
+V|COMP-3580|2FSE3TNFkJQ|The genesis of Google|TED|22:31
+I|COMP-3590|VisionTek GeForce 256.jpg|A GeForce 256 card
+I|COMP-3590|KL NVIDIA Geforce 256.jpg|The chip itself
+V|COMP-3590|_cyVDoyI6NE|CPU vs GPU (What's the Difference?)|Computerphile|6:39
+I|COMP-3610|Bug de l'an 2000.jpg|A sign in France shows 1900 instead of 2000
+V|COMP-3610|ddzbxJasID4|The Y2K Scare|National Geographic|2:19
+I|COMP-3640|Wikipedia founders Jimmy Wales and Larry Sanger in 2026.jpg|Jimmy Wales and Larry Sanger in 2026
+I|COMP-3640|English Wikipedia HomePage 2001-12-20.png|The front page in December 2001
+V|COMP-3640|WQR0gx0QBZ4|How a ragtag band created Wikipedia|TED|20:49
+I|COMP-3700|Team Caltech at March 2004 DARPA Grand Challenge QID.jpg|One team's car at the first race, 2004
+I|COMP-3700|Stanley2.JPG|Stanley, winner of the second race
+I|COMP-3730|Linus-Torvalds IEEE Ibuka Award 2018.jpg|Linus Torvalds (middle) receives an award, 2018
+V|COMP-3730|wpISo9TNjfU|Git vs. GitHub: What's the difference?|IBM Technology|10:06
+I|COMP-3760|Amazon AWS us-west-2 morrow east AZ 01.jpg|An Amazon data centre
+I|COMP-3790|IPhone First Generation 8GB (3677961514).jpg|The first iPhone
+I|COMP-3790|First iPhone Macworld 2007 DSCF1286.agr.jpg|It was first shown behind glass, 2007
+V|COMP-3790|P2SraxoofFQ|From the archives: Apple releases first iPhone in 2007|CBS News|2:20
+I|COMP-3820|Bust of Satoshi Nakamoto in Budapest.jpg|A statue for Satoshi Nakamoto, whose face nobody knows
+I|COMP-3820|Argo Blockchain Mirabel Facility.jpg|A hall of machines that make bitcoins
+V|COMP-3820|s4g1XFU8Gto|Bitcoin explained and made simple|The Guardian|3:25
+I|COMP-3850|HTC Android T-Mobile G1.jpg|The first Android phone
+I|COMP-3850|T-Mobile G1 launch event 2.jpg|The phone is presented, 2008
+V|COMP-3850|CPozepuLaRU|Android: Google Enters the Cellphone Business|Associated Press|0:52
+I|COMP-3860|Fei-Fei Li at AI for Good 2017.jpg|Fei-Fei Li in 2017
+V|COMP-3860|40riCqvRoMs|How we teach computers to understand pictures|TED|18:03
+I|COMP-3865|Markus Persson at GDC 2011.jpg|Markus Persson in 2011
+V|COMP-3865|cdVLFDfRZUI|Learning through gaming: using Minecraft in the classroom|TED-Ed Educator Talks|11:51
+I|COMP-3870|S7300.JPG|A factory controller of the kind it attacked
+I|COMP-3870|Natanz nuclear.jpg|The site at Natanz
+I|COMP-3870|Atomanlage Natanz (2022).jpg|The site at Natanz, 2022
+I|COMP-3880|IBMWatson.jpg|Visitors look at Watson
+V|COMP-3880|P18EdAKuC1U|Watson and the Jeopardy! Challenge|IBM Research|3:46
+I|COMP-3890|IPhone 4S No shadow.png|An iPhone 4s
+I|COMP-3900|Front of Raspberry Pi.jpg|The first Raspberry Pi, 2012
+I|COMP-3900|Eben Upton (portrait crop).jpg|Eben Upton in 2014
+V|COMP-3900|6xFzVuxldqs|Raspberry Pi: Eben Upton|TEDx Talks|17:26
+I|COMP-3910|Ilya Sutskever and Sam Altman in TAU.jpg|Ilya Sutskever and Sam Altman on a stage
+V|COMP-3910|QzY57FaENXg|What are Convolutional Neural Networks (CNNs)?|IBM Technology|6:21
+I|COMP-3940|Woman 1.jpg|This woman does not exist: a network made the picture
+I|COMP-3940|Ian Goodfellow.jpg|Ian Goodfellow in 2017
+V|COMP-3940|TpMIssRdhco|What are GANs (Generative Adversarial Networks)?|IBM Technology|8:23
+I|COMP-3970|Lee Se-Dol - 2016 (cropped).jpg|Lee Sedol in 2016
+I|COMP-3970|AlphaGo computer rack.jpg|Computers used by AlphaGo
+V|COMP-3970|l7ngy56GY6k|AlphaGo beats Lee Sedol|SciNews|1:25
+I|COMP-4000|Transformer, full architecture.png|Plan of a transformer
+V|COMP-4000|ZXiruGOCn9s|What are Transformers (Machine Learning Model)?|IBM Technology|5:51
+I|COMP-4030|Sycamore Quantum Chip.jpg|The Sycamore chip
+V|COMP-4030|W9bsO7NLY7A|Google claims quantum computer completed 10,000-year task in 200 seconds|CBS News|0:33
+V|COMP-4045|_8yVOC4ciXc|GPT3: An Even Bigger Language Model|Computerphile|25:57
+I|COMP-4060|DALL-E radish.jpg|Drawings by DALL-E of a radish walking a dog
+I|COMP-4060|DALL-E 3 AI image of an avocado speaking.png|A picture by a later version
+V|COMP-4060|1CIpzeNxIhU|How AI Image Generators Work|Computerphile|17:50
+I|COMP-4075|Frontier Supercomputer (2).jpg|Frontier
+V|COMP-4075|bTvm-yhiwYY|Frontier: The World's First Exascale Supercomputer|Rice Ken Kennedy Institute|48:29
+I|COMP-4090|ChatGPT hallucination.png|ChatGPT invents a summary of an article that does not exist
+I|COMP-4090|Sam Altman speaking at TED.jpg|Sam Altman, head of OpenAI
+V|COMP-4090|viJt_DXTfwA|ChatGPT with Rob Miles|Computerphile|36:02
+I|COMP-4105|CrowdStrike BSOD at LGA.jpg|Blue error screens at an airport in New York
+I|COMP-4105|Ngurah Rai Microsoft Outage 2024.jpg|People wait at the airport in Bali
+V|COMP-4105|NUmfDGS2anU|CrowdStrike IT outage: How and why it happened|BBC News|5:15
+I|COMP-4110|NIST AML building.jpg|A laboratory building at NIST
+I|COMP-4110|NIST sign Gaithersburg MD 2026-10-21 10-03-45.jpg|The entrance of NIST
+V|COMP-4110|uE_Y1C4QPU8|Post-Quantum Cryptography: the Good, the Bad, and the Powerful|NIST|2:50
+I|COMP-4120|Hartmut Neven.png|Hartmut Neven, who leads the team
+V|COMP-4120|BrtT2P-LyW0|Google's quantum computer makes breakthrough|CBS News|2:59
+I|COMP-4135|梁文鋒 Liang WenFeng.png|Liang Wenfeng, founder of DeepSeek, 2025
+V|COMP-4135|KTonvXhsxpc|What is DeepSeek? AI Model Basics Explained|IBM Technology|10:22
+I|COMP-4150|TOPIO 3.jpg|TOPIO, an older table tennis robot
+V|COMP-4150|RbuRkje9dTg|A robot is beating human pros at table tennis|Associated Press|1:23
+I|COMP-4165|IBM Q system (Fraunhofer 2).jpg|An earlier IBM quantum computer in Germany
