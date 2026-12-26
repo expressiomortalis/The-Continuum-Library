@@ -1,0 +1,254 @@
+I|GEO-0960|TurinPapyrus1.jpg|Pieces of the Turin Papyrus Map
+I|GEO-0970|PortVilaLapita.jpg|A Lapita pot in a museum in Vanuatu
+I|GEO-0970|Carte lapita.png|Where Lapita pottery has been found
+I|GEO-1000|Babylon's world view.jpg|The world as the Babylonians pictured it; a modern drawing
+V|GEO-1000|LUxFzh8r384|The Babylonian Map of the World|The British Museum|18:00
+I|GEO-1010|Anaximander.jpg|Anaximander, painted by Raphael
+I|GEO-1030|Darius I.jpg|King Darius the First, carved in stone
+I|GEO-1030|Achaemenid Empire at its greatest extent according to Oxford Atlas of World History 2002.jpg|The Persian Empire at its largest
+I|GEO-1060|Mogador island.jpg|Mogador island, off Morocco
+I|GEO-1060|Phenician plate with red slip 7th century BCE excavated in Mogador island.jpg|A Phoenician plate found on Mogador island
+I|GEO-1090|Aristotle Altemps Inv8575.jpg|Aristotle; a Roman copy of a Greek bust
+I|GEO-1090|Rising over the horizon.jpg|A ship rising over the horizon, because the sea is curved
+I|GEO-1120|Ptolemy-british-isles.jpg|The British Isles on an old map drawn from Ptolemy
+I|GEO-1135|Mawangdui lacquerwares and tray.jpg|A lacquer tray and dishes from the Mawangdui tombs
+V|GEO-1135|OrMxAGA3k-M|Mawangdui Han Tomb's oriental sleeping beauty|CGTN|4:53
+I|GEO-1150|Strabo.jpg|Strabo, in a later engraving
+I|GEO-1150|Strabon Rerum geographicarum 1620.jpg|Strabo's Geography, printed in 1620
+I|GEO-1180|Claudius Ptolemy- The World.jpg|The world on a map drawn from Ptolemy
+I|GEO-1180|Ptolemy 1476 with armillary sphere model.jpg|Ptolemy, painted in 1476
+V|GEO-1180|MXvSzcfO8tM|The World of Ptolemy and the Birth of the Cartographic Atlas|Library of Congress|1:00:11
+I|GEO-1210|Fa Hsien at the ruins of Asoka's palace.jpg|Faxian at the ruins of Ashoka's palace; a later drawing
+I|GEO-1210|BEAL(1869) FAH-HIAN'S ROUTE THROUGH INDIA AND TARTARY.jpg|Faxian's route, on a map from 1869
+I|GEO-1230|Madagascar - Traditional fishing pirogue.jpg|A traditional sailing canoe in Madagascar
+I|GEO-1240|Xuanzang w.jpg|Xuanzang carrying his books; an old painting
+I|GEO-1240|Buddhas of Bamiyan 1885.jpg|The Bamiyan Buddhas, drawn in 1885
+I|GEO-1270|Ingolf by Raadsig.jpg|Ingólfur Arnarson raises his house pillars; a later painting
+I|GEO-1280|NHM Bellariastraße side risalit right - Al Masudi - Emmerich Alexius Swoboda 3890.jpg|Statue of Al-Masudi in Vienna
+I|GEO-1290|Hvalsey Church.jpg|The Norse church at Hvalsey, Greenland
+I|GEO-1290|Eric the Red.png|Erik the Red, in an old book
+I|GEO-1300|Authentic Viking recreation.jpg|The place in Newfoundland where Norse houses were found
+I|GEO-1300|Christian Krohg - Leiv Eirikson discovering America - Google Art Project.jpg|Leif Erikson sees land; painted in 1893
+I|GEO-1315|Lunar phases al-Biruni.jpg|Phases of the Moon, drawn by Al-Biruni
+I|GEO-1325|Song Dynasty Map.JPG|China on a grid of squares; a rubbing from the stone map
+I|GEO-1330|Tabula Rogeriana 1929 copy by Konrad Miller.jpg|Al-Idrisi's world map, in a copy from 1929
+I|GEO-1345|LetterGuyugToInnocence.jpg|Güyük Khan's letter to the Pope
+I|GEO-1345|Guyuk khan from Persian miniature.jpg|Güyük Khan, in a Persian painting
+I|GEO-1360|Caravane Marco Polo.jpg|A caravan on the Silk Road, from the Catalan Atlas
+I|GEO-1360|Marco Polo Mosaic from Palazzo Tursi.jpg|Marco Polo, in a mosaic
+V|GEO-1360|vn3e37VWc0k|The Silk Road: Connecting the ancient world through trade|TED-Ed|5:20
+I|GEO-1375|00 27 0561 Waitangi NZ - Kriegskanu der Maori.jpg|A Māori war canoe at Waitangi
+I|GEO-1375|Early Maori objects from Wairau Bar, Canterbury Museum, 2016-01-27.jpg|Early Māori objects from Wairau Bar
+I|GEO-1380|Mediterranean chart fourteenth century2.jpg|A sea chart from the 1300s
+I|GEO-1380|Jorge Aguiar 1492 MR.jpg|A Portuguese sea chart from 1492
+V|GEO-1380|Eb3N2tU9CgA|Portolan Charts|Beinecke Library at Yale|1:04
+I|GEO-1385|Hereford-Karte.jpg|The Hereford world map
+I|GEO-1385|Hereford Cathedral Exterior from NW, Herefordshire, UK - Diliff.jpg|Hereford Cathedral, where the map is kept
+V|GEO-1385|Ndijfk-ayuI|The Hereford Mappa Mundi c.1300 - The Beauty of Maps|BBC|4:00
+V|GEO-1390|TEI0sVYKtg8|Ibn Battuta - The Great Traveler|Extra History|8:43
+I|GEO-1390|Handmade oil painting reproduction of Ibn Battuta in Egypt, a painting by Hippolyte Leon Benett..jpg|Ibn Battuta in Egypt; a later drawing
+I|GEO-1400|1375 Atlas Catalan Abraham Cresques.jpg|The Catalan Atlas
+I|GEO-1400|Catalan Atlas BNF Sheet 6 Mansa Musa.jpg|Mansa Musa of Mali, in the Catalan Atlas
+V|GEO-1400|O3YJMaL55TM|Mansa Musa, one of the wealthiest people who ever lived|TED-Ed|3:55
+I|GEO-1410|Henry the Navigator1.jpg|A portrait long said to be Prince Henry
+I|GEO-1410|Faro en Cabo Bojador.jpg|The lighthouse at Cape Bojador
+I|GEO-1420|Kapstadt - Kap der guten Hoffnung.jpg|The Cape of Good Hope
+I|GEO-1420|Bartolomeu Dias, South Africa House (cut).JPG|Statue of Bartolomeu Dias in London
+I|GEO-1450|Behaims Erdapfel.jpg|Behaim's globe
+I|GEO-1450|Martin Behaim portrait.jpg|Martin Behaim
+I|GEO-1460|The Matthew Dec09 side view.jpg|A modern copy of Cabot's ship, the Matthew
+I|GEO-1460|JohnCabotPainting.jpg|John Cabot, in a later painting
+V|GEO-1460|mSmhJp_KXVg|Who Was John Cabot?|PBS LearningMedia|4:24
+I|GEO-1465|A partida de Vasco da Gama para a Índia em 1497.jpg|Vasco da Gama leaves for India; a later painting
+V|GEO-1465|rxHf_2zTcQo|Vasco da Gama: Portuguese Explorer - Fast Facts|HISTORY|3:37
+I|GEO-1480|Waldseemüller quadratic.jpg|The name America, in a drawing of the 1507 map
+I|GEO-1510|Topkapi B16-07.jpg|Topkapı Palace in Istanbul, where the map was found
+I|GEO-1510|Piri reis.jpg|Statue of Piri Reis
+I|GEO-1515|Retrato de Vasco Nuñez de Balboa (1475-1517) - Anónimo.jpg|Vasco Núñez de Balboa
+I|GEO-1525|NaoVictoria.JPG|A modern copy of the ship Victoria
+I|GEO-1525|Ferdinand Magellan.jpg|Ferdinand Magellan
+V|GEO-1525|pFdiX8mj0Es|How Magellan circumnavigated the globe|TED-Ed|5:53
+I|GEO-1530|Jacques Cartier 1851-1852.jpg|Jacques Cartier, in a later painting
+I|GEO-1530|Carte espagnole fleuve Saint Laurent.jpg|An old map of the Saint Lawrence River
+V|GEO-1530|Vy0GjZH0EuY|Jacques Cartier: French Explorer That Named Canada - Fast Facts|HISTORY|3:05
+I|GEO-1535|Grand Canyon from air.JPG|The Grand Canyon from an aeroplane
+I|GEO-1535|La conquista del Colorado.jpg|Spanish soldiers at the Grand Canyon; a modern painting
+V|GEO-1535|dGGWu_noS3w|A Brief History of Grand Canyon National Park|National Geographic|4:40
+I|GEO-1540|Mercator 1569 composite.jpg|Mercator's world map of 1569
+I|GEO-1540|Gerardus Mercator 3.jpg|Gerardus Mercator
+V|GEO-1540|kIID5FDi2JQ|Why all world maps are wrong|Vox|6:00
+I|GEO-1570|Theatrum Orbis Terrarum, by Abraham Ortelius, World, 1572.jpg|A world map from Ortelius's atlas
+I|GEO-1570|Abraham Ortelius by Peter Paul Rubens.jpg|Abraham Ortelius
+V|GEO-1570|L_c6D-EcSkw|Conserving the Ortelius Atlas|University of Michigan Library|3:02
+I|GEO-1575|Francis-drake-galleon-southwark-london-uk.jpg|A modern copy of Drake's ship, the Golden Hinde
+I|GEO-1575|Gheeraerts Francis Drake 1591.jpg|Francis Drake, painted in 1591
+V|GEO-1575|WiwEwSdKh0c|Francis Drake Sails Around the World|Epic History|12:09
+I|GEO-1580|Kunyu Wanguo Quantu (坤輿萬國全圖).jpg|Ricci's world map in Chinese
+I|GEO-1580|利玛窦像，游文辉绘.jpg|Matteo Ricci, painted in 1610
+I|GEO-1585|Quebec City Rue St-Louis 2010.jpg|A street in Old Quebec
+I|GEO-1585|Champlain 1613 Port de la heue.jpg|A harbour drawn by Champlain, printed in 1613
+V|GEO-1585|5dCNzOtGL-M|Who Was Samuel de Champlain?|PBS LearningMedia|4:13
+I|GEO-1590|Last Voyage Of Henry Hudson.jpg|Henry Hudson set adrift; a painting from 1881
+I|GEO-1590|Hudson Bay 2008-07-21 by Aqua.jpg|Hudson Bay from space
+V|GEO-1590|grWQwf58a9U|Henry Hudson: Searching for the Northwest Passage - Fast Facts|HISTORY|3:11
+I|GEO-1600|Gilsemans 1642.jpg|Tasman's ships and Māori canoes, drawn in 1642
+I|GEO-1600|Abel Tasman Navigateur en Australie (cropped).jpg|Abel Tasman
+I|GEO-1610|Lasalle au Mississippi.jpg|La Salle at the Mississippi; a later picture
+I|GEO-1610|Efmo View from Fire Point.jpg|The Mississippi River
+V|GEO-1610|B_NjhbRnXak|Who Was René-Robert Cavelier de La Salle?|PBS LearningMedia|4:33
+I|GEO-1620|Amur River.JPG|The Amur River
+I|GEO-1620|Латинскии Текст Нерчинского Договорa (авпр, Փ. 163, Оп. 1, Д. 22, Ал. 6 Об.) - 1.jpg|The Latin text of the treaty
+I|GEO-1630|Bering Strait.jpeg|The Bering Strait from space
+I|GEO-1630|Berings ships wrecked.jpg|Bering's ships wrecked; an old picture
+I|GEO-1640|Amazon CIAT (2).jpg|The Amazon River
+I|GEO-1640|Charles Marie de La Condamine.jpg|Charles-Marie de La Condamine
+I|GEO-1650|Jeanne Barret.jpg|Jeanne Baret in sailor's clothes; an old picture
+I|GEO-1650|Ducreux - Louis Antoine de Bougainville.jpg|Louis-Antoine de Bougainville
+V|GEO-1650|60GAfOakQHA|The contributions of female explorers|TED-Ed|4:26
+I|GEO-1660|Captainjamescookportrait.jpg|Captain James Cook
+I|GEO-1660|Cook'sFirstVoyage54.png|The route of Cook's first voyage
+V|GEO-1660|ZpIyHGODIEo|What is the impact and legacy of Cook's voyages?|British Library|2:39
+I|GEO-1670|Cook in Antarctica.jpg|Cook's ship among icebergs, drawn on the voyage
+I|GEO-1670|Antarctic Circle Icberg.JPG|An iceberg near the Antarctic Circle
+I|GEO-1690|Versailles 0 Carte Cassini.jpg|Versailles on the Cassini map
+I|GEO-1690|César-François Cassini - Jean-Marc Nattier.jpg|César-François Cassini
+I|GEO-1700|Alexander MacKenzie by Thomas Lawrence (c.1800).jpg|Alexander Mackenzie
+I|GEO-1700|Alex MacKenzie from Canada by land.jpg|Mackenzie's words, on the rock at the Pacific coast
+I|GEO-1710|Mungo Park portrait bw.jpg|Mungo Park
+I|GEO-1710|Kamalia Mungo Park 1790s.jpg|The town of Kamalia, from Park's book
+I|GEO-1715|Humboldt and Bonplant in the Jungle.jpg|Humboldt and Bonpland in the Amazon; a later painting
+I|GEO-1715|Chimborazo, aspecto norte, Ecuador. (26354503702).jpg|Chimborazo in Ecuador
+V|GEO-1715|EzakQuKqBeQ|Who is Alexander von Humboldt?|TED-Ed|4:22
+I|GEO-1720|Great Trigonometrical Survey Tower - Sukchar - North 24 Parganas 2012-04-11 9482.JPG|A tower built for the survey, near Kolkata
+I|GEO-1720|Ramsden Great Theodolite.jpg|The Great Theodolite, used to measure angles
+I|GEO-1720|1922 Index of Great Trigonometrical Survey of India.jpg|Lines measured by the survey, on a map from 1922
+I|GEO-1740|Augustus Earle Portrait of Bungaree.jpg|Bungaree, painted in Sydney
+I|GEO-1740|Toussaint Antoine DE CHAZAL DE Chamerel - Portrait of Captain Matthew Flinders, RN, 1774-1814 - Google Art Project.jpg|Matthew Flinders
+I|GEO-1750|Detail Lewis & Clark at Three Forks.jpg|Lewis, Clark and Sacagawea; a later painting
+I|GEO-1750|Fort Clatsop replica 2007.jpg|A rebuilt Fort Clatsop, their winter home
+V|GEO-1750|sN3G88dPk4c|Without This Woman's Help, Lewis and Clark Were Goners|Smithsonian Channel|3:48
+I|GEO-1770|Treasury petra crop.jpeg|The Treasury at Petra
+I|GEO-1770|Johann Ludwig Burckhardt.png|Johann Ludwig Burckhardt
+I|GEO-1775|Hammerfest, fuglenes, memoriale per l'arco geodetico di struve, misurato a partire da qui, colonna 02.jpg|The northern end of the arc, in Hammerfest, Norway
+I|GEO-1775|Tartu asv2022-04 img06 Old Observatory.jpg|The observatory in Tartu, Estonia, where Struve worked
+V|GEO-1775|ilTV5EsZjTA|Struve Geodetic Arc - UNESCO World Heritage Site|World Heritage Journey|2:43
+I|GEO-1780|Faddey Faddeevich Bellingshausen.jpg|Fabian Gottlieb von Bellingshausen
+I|GEO-1800|François Etienne Musin (1820-1888) - HMS 'Erebus' in the Ice, 1846 - BHC3325 - Royal Museums Greenwich.jpg|HMS Erebus in the ice; a painting
+I|GEO-1800|John Franklin 1845.JPG|John Franklin in 1845
+V|GEO-1800|QjTe-PqoKC0|Shipwreck in Far North sheds new light on Franklin Expedition mystery|CBC News: The National|2:11
+I|GEO-1810|Mt. Everest from Gokyo Ri November 5, 2012.jpg|Mount Everest
+I|GEO-1810|Radhanath Sikdar, the Mathematician who calculated the height of Mount Everest.jpg|Radhanath Sikdar
+V|GEO-1810|ajpcHWBuV18|Why Mount Everest's height keeps changing|Vox|8:12
+I|GEO-1840|Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 04.jpg|Victoria Falls from the air
+I|GEO-1840|David Livingstone by Thomas Annan.jpg|David Livingstone
+V|GEO-1840|LeYAP29-NZE|Mosi-oa-Tunya / Victoria Falls|UNESCO|3:07
+I|GEO-1870|JH Speke.jpg|John Hanning Speke
+I|GEO-1870|Speke-Grant-1864.jpg|Speke and Grant with the king of Buganda; an old drawing
+V|GEO-1870|Q_ecAtQQxM0|What Is The Source Of The River Nile?|IFLScience|3:07
+I|GEO-1880|Wallace-line1.jpg|The islands, on a map with Wallace's line
+I|GEO-1880|Alfred-Russel-Wallace-c1895.jpg|Alfred Russel Wallace
+V|GEO-1880|QTK_bC00ilg|The Invisible Barrier Keeping Two Worlds Apart|PBS Eons|9:25
+I|GEO-1885|Nicholas Chevalier - Memorandum of the Start of the Exploring Expedition, 1860.jpg|The expedition leaves Melbourne, painted in 1860
+I|GEO-1885|William Strutt - The Burial of Burke, 1911.jpg|The burial of Burke, painted in 1911
+V|GEO-1885|WdHicP5p8EA|150th anniversary of Burke and Wills|ABC News (Australia)|6:24
+I|GEO-1890|Nain Singh Rawat 2004 stamp of India.jpg|Nain Singh on an Indian stamp
+I|GEO-1890|Lhasa - Potála - panoramio.jpg|The Potala Palace in Lhasa
+I|GEO-1893|John powell camp.jpg|A camp of the Powell expedition
+I|GEO-1893|John Wesley Powell with Native American at Grand Canyon Arizona.jpg|John Wesley Powell with a Native American man
+I|GEO-1895|Nikolay Przhevalsky.jpg|Nikolay Przhevalsky
+I|GEO-1895|Przewalskis horse 02.jpg|A Przewalski's horse
+V|GEO-1895|Xj5nH5JtJAQ|The return of Mongolia's "wild" horses|TED-Ed|4:53
+I|GEO-1898|Aerial view of the Congo River near Kisangani.jpg|The Congo River near Kisangani
+V|GEO-1898|6UOkApfRs9A|Almanac: "Dr. Livingstone, I presume?"|CBS Sunday Morning|1:23
+I|GEO-1900|Tourists taking pictures at Prime Meridian monument, Greenwich Observatory, London.jpg|Visitors at the prime meridian in Greenwich
+I|GEO-1900|Greenwich observatory laser.jpg|A laser marks the prime meridian at night
+V|GEO-1900|DmvHZ4omB2A|Why The Prime Meridian Isn't At 0º|Tom Scott|3:14
+I|GEO-1905|National Geographic Society Administration Building.JPG|The society's building in Washington
+I|GEO-1905|The National Geographic Magazine Volume 1 Number 1 October 1888.jpg|The first issue of its magazine, 1888
+I|GEO-1910|Nellie Bly 2.jpg|Nellie Bly
+I|GEO-1910|Round the world with Nellie Bly 1890.jpg|A board game about her trip, 1890
+I|GEO-1915|Mary H Kingsley Wellcome L0046617.jpg|Mary Kingsley
+I|GEO-1920|Fram March 1894.jpg|The Fram in the ice, 1894
+I|GEO-1920|Fridtjof Nansen LOC 03377u-3.jpg|Fridtjof Nansen
+I|GEO-1923|Halford Mackinder (1).jpg|Halford Mackinder
+I|GEO-1923|Pivot area.png|Mackinder's idea on a map; the dark area is the "pivot"
+I|GEO-1927|Gjøa i 1903.jpg|The Gjøa in 1903
+I|GEO-1927|Northwest passage.jpg|Routes through the Northwest Passage
+I|GEO-1930|Matthew Henson 1910.jpg|Matthew Henson
+I|GEO-1930|Robert Peary self-portrait, 1909.jpg|Robert Peary in 1909
+V|GEO-1930|HNJCl3EtTtE|Who Was the First Person to Reach the North Pole?|National Geographic|2:50
+I|GEO-1960|Aan de Zuidpool - p1913-160.jpg|Amundsen's team at the South Pole
+I|GEO-1960|Amundsen in fur skins.jpg|Roald Amundsen in fur clothes
+V|GEO-1960|Ts3LIirgDbU|The dangerous race for the South Pole|TED-Ed|4:48
+I|GEO-1975|Mawson main base.jpg|Mawson's main base, with penguins
+I|GEO-1975|Antarctica wind Mawson Hurley.jpg|Leaning into the Antarctic wind to cut ice
+I|GEO-1975|Douglas Mawson 1914 1.jpeg|Douglas Mawson in 1914
+V|GEO-1975|FGKOs5gbabg|Mawson's landmark Antarctic expedition 100 years on|ABC News (Australia)|5:53
+I|GEO-1990|Endurance night 1915 SLNSW.jpg|The Endurance at night, 1915
+I|GEO-1990|Endurance Final Sinking.jpg|The Endurance sinking
+I|GEO-1990|Ernest Shackleton before 1909.jpg|Ernest Shackleton
+V|GEO-1990|OmIwipIhRq8|The Epic Journey of Shackleton and His Antarctic Trek|Weird History|11:01
+I|GEO-2000|Inside the Batad rice terraces.jpg|Rice terraces in the Philippines
+I|GEO-2000|Viñedos Cully-Lavaux.jpg|Vineyards above a lake in Switzerland
+I|GEO-2010|Richard Byrd in flight jacket, 1920s (exbt-iceberg-47).jpg|Richard Byrd in the 1920s
+I|GEO-2010|Fokker Universal Byrd Expedition Antarctica 1929.jpg|One of the expedition's planes in Antarctica, 1929
+I|GEO-2015|Underground sign at Westminster.jpg|An Underground sign in London
+I|GEO-2015|Beck Plaque.jpg|A plaque for Harry Beck
+V|GEO-2015|iBErp8qvWZg|The genius of the London Tube Map|TED|3:15
+I|GEO-2020|ISS-46 Glittering lights of the American Midwest.jpg|Towns of the American Midwest at night, from space
+I|GEO-2030|Kon-Tiki, Kon-Tiki Museum, 2019 (02).jpg|The Kon-Tiki in its museum in Oslo
+V|GEO-2030|BFcW-dCvO2A|Kon-Tiki Expedition (short)|The Kon-Tiki Museum|10:43
+I|GEO-2050|Edmund Hillary and Tenzing Norgay.jpg|Edmund Hillary and Tenzing Norgay
+I|GEO-2050|Statue of Tenzing Norgay at Himalayan Mountaineering Institute.jpg|Statue of Tenzing Norgay in Darjeeling
+V|GEO-2050|X4egTHmDYho|Edmund Hillary and Tenzing Norgay climb Everest|The Guardian|1:41
+I|GEO-2055|Chogori.jpg|K2
+I|GEO-2055|1954 Italian K2 team.jpg|The Italian team of 1954
+I|GEO-2057|Tractors in Antarctica (1957).JPG|Expedition tractors in Antarctica, 1957
+I|GEO-2057|Sir Vivian Fuchs, 1958 (cropped).jpg|Vivian Fuchs in 1958
+V|GEO-2057|N_SoBGtpT3Q|Trans-Antarctic Explorers Arrive In Wellington (1958)|British Pathé|4:11
+I|GEO-2060|USS Nautilus SSN-571 -underway.jpg|The submarine Nautilus
+I|GEO-2060|GWBridgeUSSNautilus.agr.jpg|The Nautilus passing a bridge in New York
+V|GEO-2060|YHfx8iT_1Qs|Historic Voyage Of The Nautilus (1958)|British Pathé|2:18
+I|GEO-2070|2014 NASA Earth Observatory image of Pearl River Delta.jpg|Cities around the Pearl River in China, from space
+I|GEO-2070|Lower Manhattan from Governors Island September 2016 panorama 1.jpg|New York, part of the first megalopolis
+V|GEO-2070|JDS_BqDeZ4k|Urbanisation and the rise of the megacity|The Economist|1:05
+I|GEO-2080|Gislayers.jpg|Many layers of information on one digital map
+I|GEO-2110|The Blue Marble, AS17-148-22727.jpg|The Blue Marble
+I|GEO-2140|Landsat 1.jpg|The first Landsat before launch
+I|GEO-2140|Large Kolkata Landsat.jpg|Kolkata seen by a Landsat satellite
+V|GEO-2140|nIdm0gQ8HOM|50 Years of Earth Exploration: NASA's Landsat Program|NASA News Now|2:39
+I|GEO-2145|Doreen Massey.jpg|Doreen Massey, one of these geographers
+I|GEO-2150|Junko Tabei 85 (3to4).jpg|Junko Tabei in 1985
+I|GEO-2150|Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg|Mount Everest
+V|GEO-2150|vmttzy1-MAI|Junko Tabei, first woman to climb Everest, dead at 77|CNN|0:58
+I|GEO-2155|Hokule'aSailing2009.jpg|The canoe Hōkūleʻa in 2009
+I|GEO-2155|Mau-star-compass.png|A star compass made of shells, as Mau Piailug taught it
+V|GEO-2155|m8bDCaPhOek|How did Polynesian wayfinders navigate the Pacific Ocean?|TED-Ed|5:32
+I|GEO-2170|Paisaje en Punta Pitt, isla de San Cristóbal, islas Galápagos, Ecuador, 2015-07-24, DD 75.JPG|The Galápagos Islands, first on the list
+I|GEO-2170|Taj Mahal, Agra, UP, India.jpg|The Taj Mahal, added in 1983
+V|GEO-2170|O4RI7_PfI_0|UNESCO's World Heritage Sites: Protecting the world's treasures|CBS Sunday Morning|6:28
+I|GEO-2180|Reinhold Messner 3.jpg|Reinhold Messner
+V|GEO-2180|lhs-5XjD2nI|He's One of the Best Mountain Climbers Ever|National Geographic|4:06
+I|GEO-2185|Aral Sea 1964 vs. August 25, 2026.png|The Aral Sea in 1964 and in 2026
+V|GEO-2185|UZwLTJroLpE|World of Change: the Shrinking Aral Sea|NASA Earth|2:11
+I|GEO-2190|Satellite image of Cape peninsula.jpg|Cape Town and its mountains, drawn from the shuttle's data
+I|GEO-2190|Shuttle Radar Topography Mission (SRTM) - 3732120691.jpg|The radar's long arm, in a museum
+I|GEO-2200|Steve Coast - OSM im Rheinland (0604) (cropped).jpg|Steve Coast, who started OpenStreetMap
+I|GEO-2200|Guagua ESSC-OSMPH Training field survey.jpg|Volunteers collect map details in the Philippines
+V|GEO-2200|UspVdwByRto|Solving the missing map problem with OpenStreetMap|TEDx Talks|19:36
+I|GEO-2230|Google was here.jpg|A map pin made as street art
+I|GEO-2240|Mir front.jpg|A Mir submarine, the kind that was used
+I|GEO-2260|South Sudan independence celebration - Flickr - Al Jazeera English.jpg|Independence celebrations in South Sudan
+V|GEO-2260|ofJVxrjBViU|South Sudan Independence - 2011|AP Archive|2:15
+I|GEO-2270|S.A. Algulhas II.jpg|The ship Agulhas II, which carried the search team
+I|GEO-2270|Endurance under full sail Frank Hurley State Library NSW a090012h.jpg|The Endurance under full sail
+V|GEO-2270|Syg1IxOvbqU|Underwater robots find Shackleton's Endurance shipwreck|BBC News|1:58
+I|GEO-2280|Global population cartogram.png|A map where each country's size shows its people
+V|GEO-2280|xuiUR-Qq8V8|World population reaches 8 billion people, U.N. says|CBS News|1:38
+I|GEO-2290|Mumbai 03-2016 30 Gateway of India.jpg|Visitors at the Gateway of India, Mumbai
+V|GEO-2290|hCA-Nydb8A0|India to overtake China as world's most populous country|BBC News|2:25
+I|GEO-2300|Artist's concept of NISAR over Earth.jpg|NISAR above Earth; an artist's picture
+V|GEO-2300|wwfvKO9LUnA|NISAR: Watching the Earth Move Under Our Feet|NASA Jet Propulsion Laboratory|4:03
+I|GEO-2310|Equal Earth projection SW.jpg|The Equal Earth map
+I|GEO-2310|Mercator projection Square.JPG|The Mercator map, where the north looks too big
+V|GEO-2310|uQ0DLSaIuUc|UN votes to adopt new world map to reflect Africa's true size|BBC News|7:33
