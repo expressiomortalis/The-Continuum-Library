@@ -1,0 +1,314 @@
+V|BIO-3815|CVML3Cjta5Y|Optogenetics Explained: The Science Behind the 2026 Nobel Prize|Stanford Medicine|4:14
+I|BIO-3815|Karl Deisseroth by Christopher Michel, December 16, 2025.jpg|Karl Deisseroth in 2025
+I|BIO-3815|Chlamydomonas EPA.jpg|A tiny green alga of the kind that gave the light switch
+I|MED-1000|A statue of Sushruta at RACS, Melbourne.jpg|Statue of Sushruta at a college of surgeons in Melbourne
+I|MED-1000|Ancient Hindu text Sushruta samhita yantra, surgical instruments 4 of 4.jpg|Tools described in the book, a later drawing
+I|MED-1030|Detail of a woodcut depicting Herophilus and Erasistratus Wellcome L0040791.jpg|Herophilus and Erasistratus, an old woodcut
+I|MED-1030|Zaragoza - Antigua Facultad de Medicina - Medallón - Herófilo.jpg|Herophilus on an old medical school in Zaragoza
+I|MED-1060|Koteidaikei Myodo.jpg|A page of an old Chinese text on points of the body, later copy
+I|MED-1060|Acupuncture Needles.jpg|Acupuncture needles today
+V|MED-1060|G87SfHPHj0A|Acupuncture and moxibustion of traditional Chinese medicine|UNESCO|8:48
+I|MED-1090|Charak.jpg|A monument to Charaka in India
+I|MED-1090|A section of the Carakasamhita - sutrasthana Wellcome L0040423.jpg|A page of the Charaka Samhita
+V|MED-1090|r4ejHER99I8|Ayurveda, explained.|UW-Madison College of Letters & Science|2:23
+I|MED-1120|Chinese woodcut, Famous medical figures; Zhang Zhongjing Wellcome L0039319.jpg|Zhang Zhongjing, an old woodcut
+I|MED-1135|Basil of Caesarea.jpg|Basil of Caesarea, a church picture
+I|MED-1142|Yersinia pestis.jpg|The bacterium that causes plague, seen through a microscope
+I|MED-1146|Zh pharmacopoeia 1.JPG|A modern successor: the first Chinese Pharmacopoeia, 1930
+I|MED-1146|Xi'an traditionnal medecine market (20).JPG|A medicine market in Xi'an, once the Tang capital
+I|MED-1150|The Arab hospital-Granada Bimarstan.jpg|Plan of a later hospital of this kind, in Granada
+I|MED-1150|Bimaristan of nur al-din, damascus, syria, easter 2004 (1524490934).jpg|A hospital of the 12th century in Damascus
+I|MED-1180|Al-RaziInGerardusCremonensis1250.JPG|Al-Razi as drawn in Europe about 1250
+V|MED-1180|c8HlFFDTBWQ|Science in a Golden Age: Al-Razi, Ibn Sina and the Canon of Medicine|Al Jazeera English|25:25
+I|MED-1210|Treatise on Surgery of al-Zahrawi (CBL Ar 3172, ff. 49b-50a).jpg|Surgical tools drawn in red in a copy of the 13th century
+I|MED-1210|Al-Zahrawi Stamp, Syria (1964).jpg|Al-Zahrawi on a stamp from Syria, 1964
+I|MED-1240|Avicenna canon 1597.jpg|A handwritten copy of 1597, in Arabic
+I|MED-1240|Canons of medicine.JPG|The Canon printed in Latin
+I|MED-1270|ScuolaMedicaMiniatura.jpg|The school at Salerno, in a copy of Ibn Sina's Canon
+I|MED-1270|Trotula of Salerno.jpg|Said to be Trota, in an old book
+I|MED-1300|The walls of the fortress and View of the old city. panorama.jpg|Ragusa today: Dubrovnik in Croatia
+I|MED-1330|Aureolus Theophrastus Bombastus von Hohenheim (Paracelsus). Wellcome V0004455.jpg|Paracelsus
+V|MED-1330|Uvvf4LcZceU|Paracelsus and Medicine During the Renaissance|Professor Dave Explains|16:58
+I|MED-1360|Portrait of Ambroise Paré.jpg|Ambroise Paré
+I|MED-1360|Title page of Ambroise Pare's Ouevres.jpg|Title page of his works
+V|MED-1375|jtqAqL3fn64|The Untold Story of the First Vaccine|SciShow|11:15
+I|MED-1390|Cinchona calisaya - Köhler–s Medizinal-Pflanzen-179.jpg|The tree that gives the bark
+I|MED-1390|Peru offers a branch of cinchona to Science (17th century engraving).jpg|Peru offers the plant to science, 17th century
+V|MED-1390|IrNL27eWKOI|Herbs And Empires: A Brief History Of Malaria Drugs|NPR|2:36
+I|MED-1420|Lady Mary Wortley Montagu with her son Edward by Jean Baptiste Vanmour.jpg|Lady Mary with her son, about 1717
+V|MED-1420|5mtucP2wkSI|From 'unnatural mother' to 'Mother of Inoculation'|Barnsley Museums|2:30
+I|MED-1435|Portrait de Pierre Fauchard par J. Le. Bel.jpg|Pierre Fauchard
+I|MED-1435|Diagramme de Pierre Fauchard sur la restauration des dents.jpg|False teeth drawn in his book
+I|MED-1450|James Lind by Chalmers.jpg|James Lind
+V|MED-1450|-vbeoGAUuEo|Scurvy: a brief history of clinical trials|University of Aberdeen|2:46
+I|MED-1480|Contemporary Portrait of Giovanni Battista Morgagni.jpg|Giovanni Battista Morgagni
+I|MED-1510|William Withering.jpg|William Withering with a foxglove
+I|MED-1510|An account of the foxglove. Wellcome L0000858.jpg|The plant, drawn in his book
+I|MED-1525|Edward Jenner by James Northcote.jpg|Edward Jenner
+I|MED-1525|The cow pock.jpg|A joke of 1802: people fear to turn into cows
+V|MED-1525|eXKThTSnot8|Edward Jenner and the Dawn of Immunology|Professor Dave Explains|13:34
+I|MED-1535|Francisco J. Balmis (49919701747).jpg|Francisco Javier de Balmis
+I|MED-1535|Monumento homenaxe expedición Balmis Coruña.JPG|Monument to the children in A Coruña, where they set out
+V|MED-1540|RNGfown7iys|Unsung Hero: Seishu Hanaoka|Al Jazeera English|1:58
+I|MED-1540|Seishu Hanaoka01n.jpg|Statue of Hanaoka
+I|MED-1540|Datura stramonium - Köhler–s Medizinal-Pflanzen-051.jpg|A plant related to the one in his drug
+I|MED-1570|Friedrich Wilhelm Adam Sertuerner.jpg|Friedrich Sertürner
+V|MED-1570|xnM2hTXd1vE|The Isolation of Natural Products: Morphine and Quinine|Professor Dave Explains|12:41
+I|MED-1600|Laennecs stethoscope, c 1820. (9660576833).jpg|One of Laennec's wooden stethoscopes, about 1820
+I|MED-1600|Rene-Theophile-Hyacinthe Laennec.jpg|René Laennec
+V|MED-1600|Ugm3wls2kxA|The Invention of the Stethoscope|Mütter Museum|10:09
+V|MED-1630|FmhQkZsyPVQ|Big Idea: Blood Transfusions|SciShow|4:37
+I|MED-1630|Blood bag 2020.jpg|A bag of blood today
+I|MED-1645|Wells Horace.jpg|Horace Wells
+I|MED-1645|Laughing gas Rumford Davy.jpg|A funny drawing of people trying laughing gas, 1830
+I|MED-1660|Ether Day, or The First Operation with Ether by Robert C. Hinckley.jpg|The first public operation with ether, painted later
+I|MED-1660|Inside the Ether Dome at Massachusetts General Hospital.jpg|The room in Boston today
+V|MED-1660|FBlcU4GdxCc|What did people do before anesthesia?|TED-Ed|5:27
+I|MED-1690|Borsos & Doctor Semmelweis Ignác cropped.jpg|Ignaz Semmelweis, 1860
+I|MED-1690|Monthly mortality rates 1841-1849.png|Deaths fell sharply when handwashing began in 1847
+V|MED-1690|w04gTXu1mHM|The surprising history of hand-washing|BBC|4:28
+I|MED-1705|Norman Macbeth - Sir James Young Simpson. Royal College of Physicians of Edinburgh.jpg|James Young Simpson
+I|MED-1705|James Young Simpson chloroform.png|Simpson and his friends after trying chloroform themselves
+I|MED-1720|Copy of a portrait of Elizabeth Blackwell seated in profile, ca. 1850-1860. (16223865345).jpg|Elizabeth Blackwell
+V|MED-1720|9A23aQZ_IIc|Who Says Women Can't Be Doctors|Upstate Medical University|6:00
+I|MED-1735|Ophthalmoscopy.JPG|A doctor uses an ophthalmoscope
+I|MED-1735|Fundus photograph of normal right eye.jpg|The back of a healthy eye
+I|MED-1750|Alexander Wood b.1817.jpg|Alexander Wood
+I|MED-1750|SyringeAllGlass.jpg|A glass syringe of later times
+I|MED-1780|John Snow.jpg|John Snow
+I|MED-1780|Pump Handle - John Snow .jpg|A copy of the pump, in London
+V|MED-1780|VJ86D_DtyWg|The 1850s map that changed how we fight outbreaks|Vox|6:57
+I|MED-1810|Florence Nightingale (H Hering NPG x82368).jpg|Florence Nightingale, about 1860
+I|MED-1810|Mary Jane Seacole.jpeg|Mary Seacole
+V|MED-1810|yhX0OR1_Vfc|Florence Nightingale: Joy of Stats|The Open University|3:42
+I|MED-1840|Henry Dunant-young.jpg|Henry Dunant
+I|MED-1840|Original Geneva Conventions.jpg|The first Geneva Convention, 1864
+I|MED-1870|Joseph Lister 1902.jpg|Joseph Lister, 1902
+I|MED-1880|Gerhard Henrik Armauer Hansen.jpg|Gerhard Armauer Hansen
+I|MED-1880|Mycobacterium leprae in Magnification of 2000X.jpg|The bacteria that cause leprosy
+V|MED-1880|n6SKQXuQ43w|What is leprosy (a.k.a. Hansen's disease)?|Emerging Pathogens Institute|1:45
+I|MED-1885|Bacillus anthracis.png|The bacteria of anthrax, the disease Koch studied
+V|MED-1885|N9LC-3ZKiok|How a few scientists transformed the way we think about disease|TED-Ed|4:39
+I|MED-1900|RobertKoch cropped.jpg|Robert Koch
+I|MED-1900|Aetiologie der Tuberkulose.jpg|His drawings of the bacteria
+V|MED-1900|pEDN_0fQrVY|Pasteur vs Koch: The Rivalry That Changed Medicine|SLICE History|11:21
+I|MED-1915|Karl Koller.jpg|Carl Koller
+I|MED-1930|Joseph Meister.jpg|Joseph Meister
+I|MED-1945|Anandibai joshi.jpg|Anandibai Joshee
+I|MED-1945|Anandibai Joshee, Kei Okami, and Tabat M. Islambooly.jpg|Joshee (left) with fellow students from Japan and Syria, 1885
+I|MED-1952|William Stewart Halsted.jpg|William Halsted
+I|MED-1952|Surgical gloves 19.JPG|Surgical gloves today
+I|MED-1960|Emil von Behring sitzend.jpg|Emil von Behring
+I|MED-1960|Kitasato Shibasaburo.jpg|Kitasato Shibasaburō
+I|MED-1990|Petit-Yersin.jpg|Alexandre Yersin in front of his hut in Hong Kong, 1894
+V|MED-1990|-R8Jj-SpWZk|The Plague: Yersinia pestis|Professor Dave Explains|7:52
+I|MED-2010|Riva-Rocci's spygmomanometer in use. Wellcome M0018871.jpg|Riva-Rocci's cuff in use
+I|MED-2010|Sphygmomanometer.JPG|A device of later times
+V|MED-2010|Ab9OZsDECZw|How blood pressure works|TED-Ed|4:32
+I|MED-2020|Crookes tube xray experiment.jpg|Taking an X-ray picture in 1896
+V|MED-2020|gsV7SJDDCY4|How X-rays see through your skin|TED-Ed|4:42
+I|MED-2050|Old Package of Aspirin.jpg|An old package of aspirin
+I|MED-2050|Felix Hoffman.jpg|Felix Hoffmann
+V|MED-2050|uRhkDN2WjzI|How aspirin was discovered|TED-Ed|5:45
+I|MED-2065|Christiaan Eijkman.jpg|Christiaan Eijkman
+I|MED-2065|Reis - Sorte C voll.jpg|Brown rice, with its thin skin
+I|MED-2065|Reis - Sorte C weiss.jpg|White rice, without the skin
+I|MED-2080|Sir R. Ross on steps of laboratory in Calcutta, 1898 Wellcome L0011943.jpg|Ronald Ross and his wife at the laboratory in Calcutta, 1898
+I|MED-2080|Anopheles stephensi.jpeg|A mosquito of the kind that carries malaria
+I|MED-2110|WalterReed.jpeg|Walter Reed
+I|MED-2110|Finlay Carlos 1833-1915.jpg|Carlos Finlay
+I|MED-2110|Aedes aegypti E-A-Goeldi 1905.jpg|The mosquito that carries yellow fever
+I|MED-2140|Alexis Carrel 02.jpg|Alexis Carrel
+I|MED-2170|Willem Einthoven ECG.jpg|Early recorder: hands and a foot stand in salt water
+I|MED-2170|Willem Einthoven.jpg|Willem Einthoven
+V|MED-2170|qsrBlkESI18|What's an electrocardiogram (ECG)?|British Heart Foundation|1:50
+I|MED-2190|Carlos Chagas, sem data.tif|Carlos Chagas
+I|MED-2190|Rp-nymphs-adult.JPG|The kind of insect that carries the disease
+V|MED-2190|ob95Ekj7Ivg|What to know about the potentially deadly 'kissing bugs'|PBS NewsHour|5:49
+I|MED-2200|Portrait of Paul Ehrlich and Sahachiro Hata Wellcome M0013258.jpg|Paul Ehrlich and Sahachiro Hata
+I|MED-2200|Salvarsan treatment kit for syphilis, Germany, 1909-1912 Wellcome L0057814.jpg|A package of the drug, about 1910
+V|MED-2215|dymJcBkGlbs|The 22 Year-Old Chemist Who Changed Leprosy Treatment|SciShow|5:21
+I|MED-2215|Garudaphala (Kannada- ಗರುಡಫಲ) (5662074766).jpg|Fruits of a tree that gives such an oil
+I|MED-2215|Kalaupapa penninsula.jpg|The place in Hawaii where people with leprosy had to live
+I|MED-2230|Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603.jpg|Emergency hospital in Kansas, 1918
+V|MED-2230|DZD95Lp7ikU|The Spanish Flu Was Deadlier Than WWI|HISTORY|5:55
+I|MED-2250|Scientist Sir Upendra Nath Brahmachari.png|Upendranath Brahmachari
+I|MED-2260|Albert Calmette 1930.jpg|Albert Calmette, 1930
+I|MED-2260|BCG apparatus ja2.jpg|Small tubes with needles for giving the vaccine, Japan
+I|MED-2290|C. H. Best and F. G. Banting ca. 1924 Insulin P10103 0001.jpg|Best and Banting, about 1924
+I|MED-2290|Leonard Thomson patient Insulin P10046 0001.jpg|Leonard Thompson, the boy who got the first insulin
+V|MED-2290|LhNaIS41eRA|Insulin's impact: The story behind the 1923 Nobel Prize|Nobel Prize|7:21
+I|MED-2320|Iron lung CDC.jpg|An iron lung
+V|MED-2320|-0L8mHUHzPk|What is the iron lung and how does it work?|BBC News|2:03
+I|MED-2335|Cathlab.jpg|A room for looking at the heart with thin tubes, today
+V|MED-2335|8ApuR1zjH60|What is an angiogram?|British Heart Foundation|1:42
+I|MED-2350|Tube of Prontosil tablets, Germany, 1935-1950 Wellcome L0057805.jpg|A tube of Prontosil tablets
+V|MED-2350|iGphAx8pdVM|The Antibiotics Revolution Part 1: Sulfa Drugs|Professor Dave Explains|10:58
+I|MED-2365|Barros inaugura linha de produção da vacina de febre amarela (28118409009).jpg|Bottles of the vaccine, Brazil
+I|MED-2365|Soviet International Certificate of Vaccination or Revaccination Against Yellow Fever.jpg|A travel certificate for the vaccine, Soviet Union
+I|MED-2380|Bernard M. Fantus.jpg|Bernard Fantus
+I|MED-2380|Blood transfusion ww2 poster.jpg|Bristol asks for blood in the Second World War
+V|MED-2380|vFddM7p2zH4|The life and legacy of Charles Drew|CBS Mornings|5:03
+I|MED-2410|Sir Howard Florey.jpg|Howard Florey
+I|MED-2410|Penicillin Past, Present and Future- the Development and Production of Penicillin, England, 1943 D16965.jpg|Making penicillin in England, 1943
+V|MED-2410|q7igpUWGHS0|Howard Florey's Oxford: Producing Penicillin|Rob's Oxford|16:28
+V|MED-2425|Bn0pTG9JmJ8|The Birth of Chemotherapy|Yale University|2:20
+V|MED-2425|RgWQCGX3MOk|How does chemotherapy work?|TED-Ed|5:26
+I|MED-2425|Mechlorethamine 3D spacefill.png|The first drug: atoms of carbon, hydrogen, nitrogen and chlorine
+I|MED-2440|Selman Waksman NYWTS.jpg|Selman Waksman
+V|MED-2440|QZP5HQulZP0|Rutgers and Streptomycin: First Tuberculosis Treatment|Rutgers University|3:02
+I|MED-2455|Gnpapanikolaou.jpg|George Papanicolaou
+I|MED-2455|Pap test normal.jpg|Healthy cells in a Pap test
+V|MED-2455|r1xIuRHidQM|The love story behind the Pap smear test|BBC World Service|2:14
+I|MED-2470|Hemodialysismachine.jpg|A dialysis machine of today
+V|MED-2470|9KZHowze7lg|Kidney Disease and Dialysis|FuseSchool|3:20
+I|MED-2485|Glass-half-full.jpeg|Drinking water
+V|MED-2485|4PJO_Hxo7eA|The History of Water Fluoridation|Oral Health Foundation|36:50
+I|MED-2495|1947 defibrillator.jpg|Beck's machine of 1947
+I|MED-2495|AED Oimachi 06z1399sv.jpg|A machine for everyone to use, at a station in Japan
+V|MED-2495|H4FjPn48aG0|What is a defibrillator?|British Heart Foundation|2:17
+I|MED-2500|World Health Organization @ Pregny-Chambésy (50636746028).jpg|The WHO's main office in Geneva
+I|MED-2530|Austin Bradford Hill.jpg|Austin Bradford Hill
+I|MED-2540|Sidney Farber nci-vol-1926-300.jpg|Sidney Farber
+V|MED-2540|bMjyZnsRXp0|Siddhartha Mukherjee on Sidney Farber|Dana-Farber Cancer Institute|2:57
+I|MED-2560|1818 The Adrenal Glands.jpg|The adrenal gland and the hormones it makes
+I|MED-2560|MayoClinicPlummerBldg16floor.JPG|A building of the Mayo Clinic, where it was tried
+I|MED-2590|Richard Doll.jpg|Richard Doll
+I|MED-2620|Henrietta Lacks statue, Bristol, RHS.jpg|Statue of Henrietta Lacks in Bristol
+I|MED-2620|HeLa-I.jpg|Her cells dividing
+V|MED-2620|22lGbAVWhro|The immortal cells of Henrietta Lacks|TED-Ed|4:27
+I|MED-2650|Thorazine advert.jpg|An advert for the drug from the 1960s
+V|MED-2650|tvlT97dQkW0|How Doctors Accidentally Discovered Psychiatric Drugs|SciShow Psych|7:04
+I|MED-2665|Virginia-Apgar-July-6-1959.jpg|Virginia Apgar, 1959
+I|MED-2680|John H. Gibbon Jr..jpg|John Gibbon
+I|MED-2680|1955 heart lung machine.jpg|A heart-lung machine of 1955
+V|MED-2680|-8pZ74zdZ3Q|How Philadelphia revolutionized open heart surgery|CBS Philadelphia|2:04
+V|MED-2710|gzCDOSQ6Cio|What was the first successful organ transplant?|Harvard University|1:55
+V|MED-2710|al_H8f1cG-I|How does kidney transplant surgery work?|TED-Ed|5:18
+I|MED-2710|Kidney Transplant.png|Where the new kidney is placed
+I|MED-2710|Bwh-longwood.jpg|The Boston hospital today
+I|MED-2740|Jonas Salk candid.jpg|Jonas Salk
+I|MED-2740|Polio vaccine poster.jpg|A poster of 1963 for the later vaccine, taken by mouth
+I|MED-2760|KM Transplantat.JPEG|Bone marrow ready to be given to a patient
+I|MED-2770|Senning, Elmqvist & Crafoord 1954.jpg|Senning, Elmqvist and a colleague, 1954
+I|MED-2770|St Jude Medical pacemaker with ruler.jpg|A pacemaker of today
+V|MED-2770|SMXBR_YFocs|How pacemakers work|The Economist|2:53
+V|MED-2785|4JLNb8-LOB0|How to see with sound|TED-Ed|5:16
+I|MED-2785|Obsteric ultrasonograph.jpg|A baby in the womb at 16 weeks
+V|MED-2800|vXSu68PmbKQ|A Brief History of Birth Control|SciShow|9:36
+I|MED-2800|Package of Lutera Birth Control Pills.jpg|A month's pack of pills
+I|MED-2800|Margaret Sanger talks about birth control, Los Angeles, 1936.jpg|Margaret Sanger, 1936
+I|MED-2815|CPR training-03.jpg|Practising on a dummy, with a defibrillator
+V|MED-2815|lgeBdGqoBUs|Learn how to Save a Life in 5 minutes!|Disque Foundation|4:44
+I|MED-2830|Frances Oldham Kelsey and John F. Kennedy.jpg|Frances Kelsey kept it out of the USA; with President Kennedy, 1962
+I|MED-2830|Pack of Thalidomide tablets.jpg|A later pack: today it treats some other diseases, under strict rules
+V|MED-2830|4wIBCoxuOJ0|How one scientist averted a national health crisis|TED-Ed|5:32
+I|MED-2845|Phenylketonuria testing.jpg|A drop of blood is taken from a baby's heel
+V|MED-2845|i5FgGrMQGkI|The Guthrie Test|The Royal Institution|1:54
+I|MED-2860|X-ray of pelvis with total arthroplasty.jpg|A new hip in an X-ray picture
+I|MED-2860|Lathe used by Sir John Charnley to make cups for hip replacements.jpg|The machine on which Charnley made parts for hips
+V|MED-2860|FtS4CZjZ0ks|OrthoPioneers: John Charnley|Orthopaedic Academy|1:23
+I|MED-2890|Measles US 1938-2019.png|Cases in the USA fell after the vaccine came in 1963
+V|MED-2890|FDB2woHfBoI|Mission, Measles: The Story of a Vaccine|National Library of Medicine|19:55
+I|MED-2920|Baruch Samuel Blumberg by Tom Trower (NASA).jpg|Baruch Blumberg
+I|MED-2935|St. Christopher's Hospice.jpg|St Christopher's Hospice in London
+V|MED-2935|gBfSP8C7A3w|1984: Dame Cicely Saunders, Hospice Pioneer|BBC Archive|8:27
+I|MED-2940|Arvid Carlsson 2011a (3x4 cropped).jpg|Arvid Carlsson in 2011
+V|MED-2940|cRLB7WqX0fU|What is Parkinson's?|The Michael J. Fox Foundation|5:16
+I|MED-2950|Christiaan Barnard 1968.jpg|Christiaan Barnard, 1968
+V|MED-2950|Ki68k4eX2Qg|Prof. Barnard performed world's first heart transplant|SABC News|2:03
+I|MED-2965|Japur foot production.jpg|Making a Jaipur Foot
+V|MED-2965|lK2FjGquyeo|India charity gets amputees back on their feet|Al Jazeera English|2:24
+I|MED-2980|Godfrey Hounsfield.jpg|Godfrey Hounsfield
+I|MED-2980|Computed tomography of human brain - large.png|A brain in thin slices, by CT
+I|MED-3010|Cholera rehydration nurses.jpg|Nurses give the drink to cholera patients
+I|MED-3010|ORT saches.JPG|Packets of salts and sugar
+I|MED-3040|D810 4987 Tu Youyou, medicine (22945001843) (cropped).jpg|Tu Youyou in 2015
+I|MED-3040|Artemisia annua.jpg|The plant that gave the drug
+V|MED-3040|JZQc9S12ZvM|How an Ancient Remedy Became a Modern Cure for Malaria|SciShow|5:25
+I|MED-3070|Paul C. Lauterbur with a magnetic resonance imaging (MRI) machine - DPLA - 4114afc3fdfcbb6da5706c8fe95c480d (page 2) (cropped).jpg|Paul Lauterbur with an MRI machine
+I|MED-3070|Siemens Magnetom Aera MRI scanner.jpg|An MRI scanner of today
+V|MED-3070|nFkBhUYynUw|How does an MRI machine work?|Science Museum|3:11
+I|MED-3100|Ebola virus virion.jpg|The Ebola virus, made visible with electrons
+V|MED-3100|XuK87joZ1y0|The Ebola Outbreak of 1976|National Geographic|5:35
+I|MED-3115|Aravind eye hospital madurai1.JPG|The hospital in Madurai
+I|MED-3115|Chief in desk.jpg|Govindappa Venkataswamy
+V|MED-3115|MhhvNLztZKI|Aravind Eye Care Model: High Volume, High Quality Eye Care|TEDx Talks|16:28
+V|MED-3130|koyo1hpDwW8|How do statins prevent heart attacks and strokes?|British Heart Foundation|2:30
+I|MED-3130|PSM V09 D428 Penicillium crustaceum.jpg|A mould of the same family, an old drawing
+I|MED-3130|Atorvastatin binding.png|A statin (centre) blocks the protein that helps make cholesterol
+I|MED-3160|Blausen 0034 Angioplasty Stent 01.png|How a balloon opens an artery
+V|MED-3160|UwpUaZuOIVw|Coronary angioplasty|Geneva University Hospitals|0:55
+I|MED-3190|Bourn Hall, Cambridgeshire.jpg|Bourn Hall near Cambridge, the first clinic for such births
+V|MED-3190|Voy-l403ynE|Louise Joy Brown: The world's first IVF baby|Science Museum|1:52
+I|MED-3220|Inzulín.jpg|Insulin today
+V|MED-3220|DVy3Y-0F5bQ|Diabetes and Insulin: A Triumph for Recombinant DNA|Professor Dave Explains|12:43
+I|MED-3225|Cochlear implant user.jpg|The outer part of an implant
+I|MED-3225|Blausen 0244 CochlearImplant 01.png|How the implant sends signals to the nerve
+V|MED-3225|XZF72p1H1FA|How Cochlear Implants Work|Yale Medicine|1:48
+I|MED-3230|Almaty Kök Töbe.jpg|Almaty today
+I|MED-3250|Directors of Global Smallpox Eradication Program.jpg|Three leaders of the campaign read that smallpox is gone, 1980
+I|MED-3250|Smallpox eradication team.jpg|Donald Henderson (left) and other smallpox experts, 1966
+V|MED-3250|yqUFy-t4MlQ|How we conquered the deadly smallpox virus|TED-Ed|4:34
+I|MED-3280|EMpylori.jpg|The bacterium Helicobacter pylori
+I|MED-3280|Barry J Marshall.jpg|Barry Marshall
+V|MED-3280|HP6Zf1ff7Sw|The Man Who Tried to Give Himself An Ulcer... For Science|SciShow|4:17
+I|MED-3295|Sir Roy Caine bronze bust by Laurence Broderick.jpg|Roy Calne, a bronze bust
+V|MED-3295|o1z2DfFZBS4|How does heart transplant surgery work?|TED-Ed|5:09
+I|MED-3310|HIV-budding-Color.jpg|HIV (green) leaving a blood cell
+V|MED-3310|YD8NGKqstrY|Discovering HIV|Nature Portfolio|5:02
+I|MED-3325|Laparoscopic Hand Instruments 001 JPN.jpg|Long tools for keyhole surgery
+I|MED-3325|Blausen 0602 Laparoscopy 02.png|A camera looks in through a small hole
+I|MED-3330|Satoshi Ōmura 5040-2015.jpg|Satoshi Omura in 2015
+V|MED-3330|tD8cqvlC0BE|Ivermectin Actually IS a Miracle Drug|SciShow|9:14
+I|MED-3340|Prof Michael Houghton.jpg|Michael Houghton
+V|MED-3340|Bc61-nzuZSo|Michael Houghton recounts his discovery of the hepatitis C virus|University of Alberta|1:36
+I|MED-3370|Dr. W. French Anderson at Gene therapy press conference (cropped).jpg|French Anderson
+I|MED-3370|Gene therapy.jpg|How a virus carries a gene into a cell
+V|MED-3370|19fSG4Skvws|Gene Therapy|Professor Dave Explains|5:45
+I|MED-3400|Ho photo (cropped 3x4).jpg|David Ho
+V|MED-3400|0TipTogQT3E|Why it's so hard to cure HIV/AIDS|TED-Ed|4:31
+I|MED-3430|Preparing a measles vaccine in Ethiopia.jpg|A health worker prepares a vaccine in Ethiopia
+V|MED-3430|mg9dYnmFrpo|Gavi, the Vaccine Alliance|Lasker Foundation|4:54
+I|MED-3445|Glivec 400mg.jpg|A pack of the drug
+I|MED-3445|Druker Brian.jpg|Brian Druker
+V|MED-3445|_rr1jWEGPe4|American Cancer Society Legends: Dr. Brian Druker|American Cancer Society|2:23
+I|MED-3460|Coronaviruses 004 lores.jpg|Coronaviruses, the family to which SARS belongs
+V|MED-3460|Hy5gplP0JVw|Covid-19 and Sars: How the world battled a deadly respiratory disease|BBC World Service|9:05
+V|MED-3480|engFRe9WWQg|First public appearance of woman with partial face transplant|AP Archive|3:09
+I|MED-3480|Jim Maki & Bohdan Pomahac.jpg|A later patient, Jim Maki (left), with his surgeon
+I|MED-3490|Gardasil vaccine and box new.jpg|HPV vaccine
+V|MED-3490|pxVCJ65t25I|HPV vaccine can help prevent cervical cancer|The University of Kansas Cancer Center|2:44
+I|MED-3505|Harvard Alumni Day 2025 - Atul Gawande 04.jpg|Atul Gawande in 2025
+V|MED-3505|L3QkaS249Bc|How do we heal medicine?|TED|19:20
+I|MED-3520|James P. Allison EM1B5525 (46207775441).jpg|James Allison in 2018
+I|MED-3520|Tasuku Honjo EM1B5529 (46157227432).jpg|Tasuku Honjo in 2018
+V|MED-3520|bzxmzcQ-6pA|Jim Allison: Journey to the Nobel Prize|Prostate Cancer Foundation|2:34
+I|MED-3530|Pulse Polio Day, Gwalior, January 2014.jpg|A child gets polio drops in Gwalior, January 2014
+I|MED-3535|Study Participant Receives NIAID-GSK Candidate Ebola Vaccine (3).jpg|A volunteer tries out another Ebola vaccine, 2014
+V|MED-3535|7zbVclCSHF4|The story behind the Ebola virus vaccine|CGTN|3:45
+V|MED-3540|wwN_hxzhDp0|The girl whose T cells beat cancer|CBS Sunday Morning|6:29
+V|MED-3540|qmaYBpYD4dk|Dr. Carl June: Pioneer in CAR T Cell Immunotherapy|Penn Medicine|3:48
+I|MED-3540|J. P. Allison & C. H. June (2015) (June cropped).JPG|Carl June in 2015
+V|MED-3550|-3x4IMdeFdI|Nobel Prize Winners Dr. Katalin Karikó and Dr. Drew Weissman|Penn Medicine|5:06
+I|MED-3550|Katalin Karikó by Christopher Michel in 2024 02.jpg|Katalin Karikó in 2024
+I|MED-3550|Drew Weissman, 2023 Nobel Laureate in Medicine (cropped).jpg|Drew Weissman
+I|MED-3558|Ozempic® 3ml.jpg|A pen for the weekly injection
+V|MED-3558|laPaezEsteI|Ozempic is a game-changer. Here's how it works.|Vox|7:12
+I|MED-3562|RTS,S bring your child for malaria vaccination.jpg|A poster asks parents to bring their children
+V|MED-3562|4ueeg0_4rDk|WHO: malaria vaccine will 'change the course of history'|Guardian News|1:42
+V|MED-3568|42bwa85g1DM|Man gets pig heart in world-first transplant|BBC News|2:12
+I|MED-3568|Large White sow 2014-03-06 12-36.jpg|A pig, but not one with changed genes
+I|MED-3580|Sickle cells.jpg|Sickle-shaped red blood cells among round ones
+V|MED-3580|RqWJHmxXM2E|Creating the World's First CRISPR Medicine|Harvard Medical School|3:09
+V|MED-3590|ZCSlUEENOKg|World's first successful tailor-made gene therapy saves baby|CBS Mornings|4:01
+I|MED-3590|Kiran Musunuru at AAAS 2025.jpg|Kiran Musunuru, one of the two leaders, in 2025
+V|MED-3595|V_DQ_GsDczk|South Africa launches HIV prevention drug lenacapavir|Associated Press|1:17
+I|MED-3595|Lenacapavir 3D.png|The drug, atom by atom
+V|MED-3605|oRgjPiShACA|Pioneering gene therapy restores deaf toddler's hearing|BBC News|3:32
+I|MED-3605|Gray931.png|Cells of the inner ear that sense sound
+I|MED-3605|Stereocilia of frog inner ear.01.jpg|The fine hairs, here in a frog
+V|MED-3610|s31Ise1TscE|FDA approves new drug for pancreatic cancer|CBS Boston|0:52
+I|MED-3610|Blausen 0698 PancreasAnatomy.png|The pancreas
+V|MED-3615|YzrHHTTkLTc|The Truth about Hepatitis B|Stanford Health Care|3:30
+I|MED-3615|Hepatitis B virus 01.jpg|Hepatitis B viruses, made visible with electrons
