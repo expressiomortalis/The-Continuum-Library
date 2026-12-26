@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "New Estonian ID card (2021)(front).jpg",
+   "w": 9999,
+   "caption": "A sample identity card, which is needed for voting",
+   "credit": "Government of Estonia, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YjXx8U6rMXc",
+   "title": "Estonia is the first country to use internet voting in parliamentary elections",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 266
+  }
+ ]
+}

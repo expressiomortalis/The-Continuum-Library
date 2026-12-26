@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bill of Rights - DPLA - a65f6d0b6210c18d17c596908ebcf270 (page 1).jpg",
+   "w": 9999,
+   "caption": "The Bill of Rights",
+   "credit": "US National Archives, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "James Madison.jpg",
+   "w": 9999,
+   "caption": "James Madison, who wrote the first version",
+   "credit": "John Vanderlyn, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yYEfLm5dLMQ",
+   "title": "A 3-minute guide to the Bill of Rights",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 215
+  }
+ ]
+}

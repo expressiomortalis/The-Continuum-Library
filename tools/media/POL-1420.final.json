@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "ElizabethCadyStanton-1848-Daniel-Henry.jpg",
+   "w": 9999,
+   "caption": "Elizabeth Cady Stanton with two of her sons, 1848",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mott Lucretia Painting Kyle 1841.jpg",
+   "w": 9999,
+   "caption": "Lucretia Mott",
+   "credit": "Joseph Kyle, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TcYhuG1y3bc",
+   "title": "What Happened at the Seneca Falls Convention?",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 268
+  }
+ ]
+}

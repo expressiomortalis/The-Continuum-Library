@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Selassie and Nasser, 1963.jpg",
+   "w": 9999,
+   "caption": "Haile Selassie of Ethiopia and Nasser of Egypt, 1963",
+   "credit": "Not credited, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Kwame Nkrumah Portrait in Colour, The National Archives UK.jpg",
+   "w": 9999,
+   "caption": "Kwame Nkrumah of Ghana",
+   "credit": "The National Archives UK, Wikimedia Commons, OGL v1.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ofcgw2Wum6Y",
+   "title": "Conference Towards African Unity (1963)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 121
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "1968 TNP NPT.jpg",
+   "w": 9999,
+   "caption": "A copy of the treaty in a museum",
+   "credit": "Marc Baronnet, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Vienna International Center.jpg",
+   "w": 9999,
+   "caption": "In Vienna, experts check that the rules are kept",
+   "credit": "IAEA Imagebank, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "P4XYMoSGsBM",
+   "title": "Who has nuclear weapons and how did they get them?",
+   "credit": "BBC World Service on YouTube",
+   "start": 0,
+   "end": 853
+  }
+ ]
+}

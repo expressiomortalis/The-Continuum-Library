@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Color photograph of judges' bench at IMT.jpg",
+   "w": 9999,
+   "caption": "The judges, from four countries",
+   "credit": "Raymond D'Addario, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Prosecutor Robert Jackson at Nuremberg Trials.jpg",
+   "w": 9999,
+   "caption": "Robert Jackson speaks for the prosecution",
+   "credit": "Charles W. Alexander, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "APyioYJISXI",
+   "title": "What Were the Nuremberg Trials?",
+   "credit": "United States Holocaust Memorial Museum on YouTube",
+   "start": 0,
+   "end": 240
+  }
+ ]
+}

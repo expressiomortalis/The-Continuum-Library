@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alice paul.jpg",
+   "w": 9999,
+   "caption": "Alice Paul",
+   "credit": "Harris & Ewing, Inc., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Carrie Chapman Catt - National Woman's Party Records.jpg",
+   "w": 9999,
+   "caption": "Carrie Chapman Catt",
+   "credit": "National Woman's Party Records, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XcrGQ0npuCw",
+   "title": "19th Amendment: 'A Start, Not A Finish' For Suffrage",
+   "credit": "NPR on YouTube",
+   "start": 0,
+   "end": 365
+  }
+ ]
+}

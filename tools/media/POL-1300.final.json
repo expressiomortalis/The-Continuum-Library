@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Declaration of the Rights of Man and of the Citizen in 1789.jpg",
+   "w": 9999,
+   "caption": "The declaration, painted in 1789",
+   "credit": "Jean-Jacques-François Le Barbier, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Berthault - Le serment de Jeu de Paume.jpg",
+   "w": 9999,
+   "caption": "Members of the new assembly swear to stay together, June 1789",
+   "credit": "Pierre-Gabriel Berthault, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lTTvKwCylFY",
+   "title": "The French Revolution: Crash Course World History #29",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 714
+  }
+ ]
+}

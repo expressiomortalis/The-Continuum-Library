@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mosaic of Justinianus I - Basilica San Vitale (Ravenna).jpg",
+   "w": 9999,
+   "caption": "Justinian in a mosaic in Ravenna, Italy",
+   "credit": "Petar Milošević, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Corpus Iuris Civilis - Dionísio Godofredo - 1583.jpg",
+   "w": 9999,
+   "caption": "The laws printed in 1583",
+   "credit": "IusRomanum, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "klq84Z9O4GU",
+   "title": "Justinian and Theodora: The Reforms of Justinian",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 581
+  }
+ ]
+}

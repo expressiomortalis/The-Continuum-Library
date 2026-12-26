@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jody Williams 2001.jpg",
+   "w": 9999,
+   "caption": "Jody Williams, 2001",
+   "credit": "John Mathew Smith, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Mines 501556 fh000026.jpg",
+   "w": 9999,
+   "caption": "Landmines on show in Paris, 2005",
+   "credit": "David Monniaux, Wikimedia Commons, CC BY-SA 2.0 fr"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1uyuyOokt1g",
+   "title": "Jody Williams on the landmine situation then vs now",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 230
+  }
+ ]
+}

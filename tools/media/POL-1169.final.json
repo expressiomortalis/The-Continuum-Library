@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Fray Bartolomé de las Casas.jpg",
+   "w": 9999,
+   "caption": "Bartolomé de las Casas",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "San Gregorio VA (6).jpg",
+   "w": 9999,
+   "caption": "Stone figures at the door of the college in Valladolid",
+   "credit": "Queninosta, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vH65erzQBkY",
+   "title": "Bartolomé de las Casas: Changing Your Mind",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 613
+  }
+ ]
+}

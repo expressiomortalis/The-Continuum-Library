@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Michiel Jansz van Mierevelt - Hugo de Groot.jpg",
+   "w": 9999,
+   "caption": "Hugo Grotius",
+   "credit": "Michiel van Mierevelt, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "WLANL - Pachango - Slot Loevestein - Boekenkist van Hugo de Groot.jpg",
+   "w": 9999,
+   "caption": "A book chest like the one in which he fled from prison",
+   "credit": "Niels, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "teP9F4Cq-dU",
+   "title": "Grotius at the Peace Palace Library",
+   "credit": "Peace Palace Library on YouTube",
+   "start": 0,
+   "end": 207
+  }
+ ]
+}

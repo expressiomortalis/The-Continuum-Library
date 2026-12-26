@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ming-Beamtenprüfungen1.jpg",
+   "w": 9999,
+   "caption": "People look for their names in the results, a later painting",
+   "credit": "Qiu Ying, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Prüfungszellen-Nanking.jpg",
+   "w": 9999,
+   "caption": "Small cells for the exam in Nanjing",
+   "credit": "Dr. Meierhofer, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "F6Su3rBxea8",
+   "title": "Medieval China: Crash Course History of Science #8",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 755
+  }
+ ]
+}

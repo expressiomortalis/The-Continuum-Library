@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lyndon Johnson and Martin Luther King, Jr. - Voting Rights Act.jpg",
+   "w": 9999,
+   "caption": "President Johnson and Martin Luther King at the signing",
+   "credit": "Yoichi Okamoto, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Abernathy Children on front line leading the SELMA TO MONTGOMERY MARCH for the RIGHT TO VOTE.JPG",
+   "w": 9999,
+   "caption": "The march from Selma, March 1965",
+   "credit": "Abernathy Family, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MdjcTLeSz9I",
+   "title": "50 years ago, President Johnson signed the Voting Rights Act",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 157
+  }
+ ]
+}
