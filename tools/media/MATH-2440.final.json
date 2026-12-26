@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Georg Friedrich Bernhard Riemann.jpeg",
+   "w": 9999,
+   "caption": "Bernhard Riemann, around 1863",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HJlhBPci_Bg",
+   "title": "The Maths of General Relativity: Curvature",
+   "credit": "ScienceClic English on YouTube",
+   "start": 0,
+   "end": 639
+  }
+ ]
+}

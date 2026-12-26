@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Liber abbaci magliab f124r.jpg",
+   "w": 9999,
+   "caption": "The sequence in the margin of a manuscript of the Liber Abaci",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Leonardo Fibonacci.JPG",
+   "w": 9999,
+   "caption": "Statue of Fibonacci in Pisa, 1863",
+   "credit": "Taty2007, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SjSHVDfXHQ4",
+   "title": "The magic of Fibonacci numbers",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 385
+  }
+ ]
+}

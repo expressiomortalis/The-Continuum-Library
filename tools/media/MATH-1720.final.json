@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Frans Hals - Portret van René Descartes.jpg",
+   "w": 9999,
+   "caption": "René Descartes, after Frans Hals",
+   "credit": "After Frans Hals, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "GeometryDescartes.JPG",
+   "w": 9999,
+   "caption": "First page of Descartes' Geometry",
+   "credit": "René Descartes, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "N4nrdf0yYfM",
+   "title": "Introduction to the coordinate plane",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 682
+  }
+ ]
+}

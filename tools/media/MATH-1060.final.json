@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "YBC-7289-OBV-REV.jpg",
+   "w": 9999,
+   "caption": "A much older Babylonian tablet with a very good value for the square root of 2",
+   "credit": "A. Urcia, Yale Peabody Museum, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Bronnikov gimnpifagoreizev.jpg",
+   "w": 9999,
+   "caption": "Pythagoreans greeting the sunrise, painted in 1869",
+   "credit": "Fyodor Bronnikov, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "sbGjr_awePE",
+   "title": "Making sense of irrational numbers",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 281
+  },
+  {
+   "id": "5sKah3pJnHI",
+   "title": "Root 2",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 529
+  }
+ ]
+}

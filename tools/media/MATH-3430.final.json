@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Mandel zoom 00 mandelbrot set.jpg",
+   "w": 9999,
+   "caption": "The Mandelbrot set",
+   "credit": "Wolfgang Beyer, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Mandel zoom 08 satellite antenna.jpg",
+   "w": 9999,
+   "caption": "A small part of the set, much enlarged",
+   "credit": "Wolfgang Beyer, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Benoit Mandelbrot, TED 2010 (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "Benoit Mandelbrot in 2010",
+   "credit": "Steve Jurvetson, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NGMRB4O922I",
+   "title": "The Mandelbrot Set",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 551
+  }
+ ]
+}

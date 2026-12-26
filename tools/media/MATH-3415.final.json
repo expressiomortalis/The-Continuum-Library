@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "John H Conway 2005 (cropped).jpg",
+   "w": 9999,
+   "caption": "John Horton Conway in 2005",
+   "credit": "Thane Plambeck, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "R9Plq-D1gEk",
+   "title": "Inventing Game of Life",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 665
+  }
+ ]
+}

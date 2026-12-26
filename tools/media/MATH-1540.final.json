@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Girolamo Cardano. Stipple engraving by R. Cooper. Wellcome V0001004.jpg",
+   "w": 9999,
+   "caption": "Gerolamo Cardano",
+   "credit": "R. Cooper, Wellcome Collection, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Portret van Niccolo Tartaglia Nicolavs Tartaglia Brixianvs (titel op object) Portretten van beroemde Europese geleerden (serietitel) Virorum doctorum de Disciplinis benemerentium effigies (serietitel), RP-P-1909-4459.jpg",
+   "w": 9999,
+   "caption": "Niccolò Tartaglia, engraving by Philip Galle",
+   "credit": "Rijksmuseum, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cUzklzVXJwo",
+   "title": "How Imaginary Numbers Were Invented",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 1409
+  }
+ ]
+}

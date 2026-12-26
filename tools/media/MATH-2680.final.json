@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Georg Cantor (Porträt).jpg",
+   "w": 9999,
+   "caption": "Georg Cantor, around 1910",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UPA3bwVVzGI",
+   "title": "How big is infinity?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 433
+  },
+  {
+   "id": "elvOZm0d4H0",
+   "title": "Infinity is bigger than you think",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 480
+  }
+ ]
+}

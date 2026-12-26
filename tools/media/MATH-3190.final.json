@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "JohnvonNeumann-LosAlamos.gif",
+   "w": 9999,
+   "caption": "John von Neumann",
+   "credit": "Los Alamos National Laboratory, Wikimedia Commons, free use with credit"
+  }
+ ],
+ "videos": [
+  {
+   "id": "emyi4z-O0ls",
+   "title": "How to outsmart the Prisoner's Dilemma",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 345
+  }
+ ]
+}

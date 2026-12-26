@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "C.E. Shannon. Tekniska museet 43069 (2x3 crop).jpg",
+   "w": 9999,
+   "caption": "Claude Shannon, around 1956",
+   "credit": "Bell Telephone Laboratories, Tekniska museet, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Theseus Maze by Claude Shannon, 1952 - MIT Museum - DSC03702.JPG",
+   "w": 9999,
+   "caption": "Shannon's maze of 1952 with a mouse that learned the way",
+   "credit": "Daderot, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "d9alWZRzBWk",
+   "title": "What is information theory?",
+   "credit": "Khan Academy Labs on YouTube",
+   "start": 0,
+   "end": 206
+  }
+ ]
+}

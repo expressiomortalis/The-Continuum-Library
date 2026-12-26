@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bernoulli - Ars conjectandi, 1713 - 058.tif",
+   "w": 9999,
+   "caption": "First page of Bernoulli's book of 1713",
+   "credit": "Fondazione Mansutti, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jakob Bernoulli.jpg",
+   "w": 9999,
+   "caption": "Jacob Bernoulli",
+   "credit": "Niklaus Bernoulli, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VpuN8vCQ--M",
+   "title": "Law of large numbers",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 540
+  }
+ ]
+}

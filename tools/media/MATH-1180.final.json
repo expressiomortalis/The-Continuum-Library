@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Conica of Apollonius of Perga fol. 162b and 164a.jpg",
+   "w": 9999,
+   "caption": "Pages from an Arabic copy of the Conics",
+   "credit": "Apollonius of Perga, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Table of Conics, Cyclopaedia, volume 1, p 304, 1728.jpg",
+   "w": 9999,
+   "caption": "Cone cuts in an encyclopedia of 1728",
+   "credit": "Chambers's Cyclopaedia, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0A7RR0oy2ho",
+   "title": "Introduction to conic sections",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 658
+  }
+ ]
+}

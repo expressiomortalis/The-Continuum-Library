@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Josiah Willard Gibbs -from MMS-.jpg",
+   "w": 9999,
+   "caption": "Josiah Willard Gibbs",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Oheaviside.jpg",
+   "w": 9999,
+   "caption": "Oliver Heaviside, around 1900",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ml4NSzCQobk",
+   "title": "What is a vector?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 281
+  }
+ ]
+}

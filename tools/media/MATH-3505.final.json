@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Collège de France, place Marcelin-Berthelot, Paris 5e.jpg",
+   "w": 9999,
+   "caption": "The Collège de France in Paris, where the problems were announced",
+   "credit": "Celette, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "f251NkeDVB8",
+   "title": "The Million Dollar Equations",
+   "credit": "The Royal Institution on YouTube",
+   "start": 0,
+   "end": 4300
+  }
+ ]
+}

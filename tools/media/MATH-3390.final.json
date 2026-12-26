@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "IBM 7094 console3.agr.jpg",
+   "w": 9999,
+   "caption": "An IBM 7094, a large computer of the 1960s",
+   "credit": "ArnoldReinhold, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nmgFG7PUHfo",
+   "title": "The Most Underrated Algorithm",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 1593
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "GrhLean ComparitorJson.png",
+   "w": 9999,
+   "caption": "Settings of a program that checked the proof",
+   "credit": "Claude and Luke Sernau, Anthropic, Wikimedia Commons, Apache License 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "sMZMpsHeFKc",
+   "title": "The Riemann Hypothesis Falls",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 813
+  },
+  {
+   "id": "prYaTrZUces",
+   "title": "\"Lean\" and Automating Mathematical Proofs",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 1082
+  }
+ ]
+}

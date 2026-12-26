@@ -1,0 +1,279 @@
+I|TR-1622|AMK - Bronzezeit Käsesieb.jpg|A cheese strainer from the Bronze Age, younger than the pots from Poland
+I|TR-2080|YBC-7289-OBV-labeled.jpg|A younger tablet, about 1800 to 1600 BCE, with its base-60 numbers marked
+I|PHY-2090|Clutch with Hall Effect sensor.jpg|A small Hall sensor beside the hub of a fan
+I|PHY-3340|John Robert Schrieffer 1972.jpg|John Robert Schrieffer in 1972
+I|PHY-3340|Nobel Laureate Leon Cooper in 2007.jpg|Leon Cooper in 2007
+I|PHY-3340|Bardeen plaque uiuc.jpg|A plaque for John Bardeen at the University of Illinois
+I|MATH-1000|ചിതിയുടെയും-ഉപകരണങ്ങളുടെയും മാതൃക.jpg|A model of an altar and the tools for its ritual
+I|MATH-1000|ശ്യേന-ചിതി‌-നിർമ്മാണം.jpg|Building a bird-shaped altar in modern Kerala
+V|MATH-1000|mL9Q9pm96Qw|Visualize Pythagoras Theorem|Khan Academy India|9:01
+I|MATH-1015|Arte romana, testa di talete di mileto, II sec..JPG|Roman bust said to be Thales, 2nd century CE
+I|MATH-1030|Zeno Achilles Paradox.png|Achilles and the tortoise
+I|MATH-1030|Zeno Arrow Paradox.png|The flying arrow
+V|MATH-1030|EfqVnj-sgcc|What is Zeno's Dichotomy Paradox?|TED-Ed|4:12
+V|MATH-1030|u7Z9UnWOJNY|Zeno's Paradox|Numberphile|12:05
+I|MATH-1060|YBC-7289-OBV-REV.jpg|A much older Babylonian tablet with a very good value for the square root of 2
+I|MATH-1060|Bronnikov gimnpifagoreizev.jpg|Pythagoreans greeting the sunrise, painted in 1869
+V|MATH-1060|sbGjr_awePE|Making sense of irrational numbers|TED-Ed|4:41
+V|MATH-1060|5sKah3pJnHI|Root 2|Numberphile|8:49
+I|MATH-1090|P.Penn. Museum inv. E02748 Euclid's Elements 2.5.jpg|A piece of Euclid's Elements on papyrus
+I|MATH-1095|Mysterium Cosmographicum solar system model.jpg|Kepler's model of the planets with the five solids, 1596
+I|MATH-1095|Pentagon-dodecaëder in brons, 150 tot 400 NC, vindplaats- Tongeren, Leopoldwal, 1939, collectie Gallo-Romeins Museum Tongeren, 4002.jpg|A Roman bronze dodecahedron, 150 to 400 CE
+V|MATH-1095|gVzu1_12FUc|5 Platonic Solids|Numberphile|6:38
+I|MATH-1120|A page from Archimedes' Measurement of a Circle.jpg|A page from a printed copy of Measurement of a Circle
+I|MATH-1120|Domenico-Fetti Archimedes 1620.jpg|Archimedes, imagined by Domenico Fetti in 1620
+V|MATH-1120|2IZh-KIAQLE|The Volume of a Sphere|Numberphile|4:14
+I|MATH-1150|Eratosthenes Teaching in Alexandria (Bernardo Strozzi, Montreal).jpg|Eratosthenes teaching, imagined by Bernardo Strozzi around 1635
+V|MATH-1150|klcIklsWzrY|Sieve of Eratosthenes|Khan Academy Labs|4:12
+I|MATH-1180|Conica of Apollonius of Perga fol. 162b and 164a.jpg|Pages from an Arabic copy of the Conics
+I|MATH-1180|Table of Conics, Cyclopaedia, volume 1, p 304, 1728.jpg|Cone cuts in an encyclopedia of 1728
+V|MATH-1180|0A7RR0oy2ho|Introduction to conic sections|Khan Academy|10:58
+I|MATH-1210|Hippaque a l'observatoire d'Alexandrie, 1866 (by Louis Sargent, Gallica bpt6k96842754).png|Hipparchus observing the sky, imagined in 1866
+I|MATH-1240|九章算術細草圖說.jpg|A page of the Nine Chapters, edition of 1820
+I|MATH-1240|Toán trù 算籌.jpg|Counting-rod numbers in an old Vietnamese book
+I|MATH-1255|Heron Alexandrie.jpg|Heron in a Greek manuscript of the 9th century
+V|MATH-1255|-YI6UC4qVEY|Heron's formula|Khan Academy|4:43
+I|MATH-1270|Diophantus-cover-Fermat.jpg|Title page of a 1670 edition of the Arithmetica
+I|MATH-1300|Sun Zi Suanjing.JPG|A page of Sun Zi's book
+V|MATH-1300|l9dXo5f3zDc|Chinese Remainder Theorem and Cards|Numberphile|11:13
+I|MATH-1305|Letter of Synesius to Hypatia b2.jpg|A letter from her student Synesius to Hypatia
+V|MATH-1305|n1mwZrVJ-TI|The murder of ancient Alexandria's greatest scholar|TED-Ed|5:05
+I|MATH-1330|祖冲之铜像.jpg|A modern statue of Zu Chongzhi
+I|MATH-1360|Aryabhatta of Bihar.jpg|A modern statue of Aryabhata
+I|MATH-1375|Muhammad al karaji 01.jpg|Drawings of instruments from al-Karaji's book on hidden waters
+I|MATH-1390|Khayyam-paper-1stpage.png|First page of a copy of a work by Khayyam
+I|MATH-1390|Mausoleum of Omar Khayyám.jpg|Khayyam's tomb in Nishapur, Iran
+I|MATH-1420|Page from Lilavati, the first volume of Siddhānta Śiromaṇī. Use of the Pythagorean theorem in the corner.jpg|A page of the Lilavati, by the same author
+V|MATH-1420|a7BVL1MOCl4|A simple equation that behaves weirdly|Numberphile|11:15
+I|MATH-1435|Liber abbaci magliab f124r.jpg|The sequence in the margin of a manuscript of the Liber Abaci
+I|MATH-1435|Leonardo Fibonacci.JPG|Statue of Fibonacci in Pisa, 1863
+V|MATH-1435|SjSHVDfXHQ4|The magic of Fibonacci numbers|TED|6:25
+I|MATH-1450|Yanghui triangle.gif|The triangle in a Chinese book of 1303
+I|MATH-1450|Yang Hui suan fa.jpg|Title page of a book by Yang Hui
+V|MATH-1450|XMriWTvPXHI|The mathematical secrets of Pascal's triangle|TED-Ed|4:50
+V|MATH-1450|0iMtlus-afo|Pascal's Triangle|Numberphile|12:33
+I|MATH-1480|Pages from Yuktibhasa.jpg|Palm-leaf pages of the Yuktibhasa, a later book that proves these series
+I|MATH-1510|Resaleye mohitiye end.jpg|End of al-Kashi's treatise on the circle
+I|MATH-1510|Jamshid bin Mas'ud bin Mahmud al-Tabib al-Kashi, known as Ghiyath (d. 1429); Miftah al-Hisab signed ibn Muhammad Mu'min Taj al-Din al-Shirazi, Iran, dated 31 May 1656.jpg|A copy of al-Kashi's Key to Arithmetic, made in 1656
+I|MATH-1525|Johannes Widmann-Mercantile Arithmetic 1489.jpg|The signs in Widman's book of 1489
+V|MATH-1525|eVm063xmnow|Where do math symbols come from?|TED-Ed|4:30
+I|MATH-1530|First square root.jpg|The root sign in Rudolff's book
+I|MATH-1540|Girolamo Cardano. Stipple engraving by R. Cooper. Wellcome V0001004.jpg|Gerolamo Cardano
+I|MATH-1540|Portret van Niccolo Tartaglia Nicolavs Tartaglia Brixianvs (titel op object) Portretten van beroemde Europese geleerden (serietitel) Virorum doctorum de Disciplinis benemerentium effigies (serietitel), RP-P-1909-4459.jpg|Niccolò Tartaglia, engraving by Philip Galle
+V|MATH-1540|cUzklzVXJwo|How Imaginary Numbers Were Invented|Veritasium|23:29
+I|MATH-1555|Recorde - The Whetstone of Witte - equals.jpg|The equals sign in Recorde's book of 1557
+V|MATH-1555|eVm063xmnow|Where do math symbols come from?|TED-Ed|4:30
+I|MATH-1570|Bombelli - Algebra, 1572 - 56656.jpg|Bombelli's Algebra
+V|MATH-1570|cUzklzVXJwo|How Imaginary Numbers Were Invented|Veritasium|23:29
+I|MATH-1600|Simon-stevin.jpeg|Simon Stevin
+I|MATH-1630|François Viète MET DP813249.jpg|François Viète
+I|MATH-1660|John Napier of Merchiston, 1616.jpg|John Napier in 1616
+I|MATH-1660|Logarithms book Napier.jpg|Title page of Napier's book of 1614
+V|MATH-1660|zzu2POfYv0Y|Logarithms, Explained|TED-Ed|3:34
+V|MATH-1660|AGCUm_jWtt4|How does math guide our ships at sea?|TED-Ed|4:19
+I|MATH-1690|Diophantus-II-8-Fermat.jpg|Fermat's note, printed in the 1670 edition of Diophantus
+I|MATH-1690|Pierre de Fermat3.jpg|Pierre de Fermat
+V|MATH-1690|qiNcEguuFSA|Fermat's Last Theorem|Numberphile|9:31
+I|MATH-1695|Slide rule scales front.jpg|The scales of a modern slide rule
+V|MATH-1695|xRpR1rmPbJE|The iPhone of Slide Rules|Numberphile|8:39
+I|MATH-1720|Frans Hals - Portret van René Descartes.jpg|René Descartes, after Frans Hals
+I|MATH-1720|GeometryDescartes.JPG|First page of Descartes' Geometry
+V|MATH-1720|N4nrdf0yYfM|Introduction to the coordinate plane|Khan Academy|11:22
+I|MATH-1750|Bosse - Pratique du trait a preuves, 1643 - 1219339.jpg|A book of 1643 that taught Desargues's methods
+V|MATH-1750|wujEE3PRVUo|The mathematics of sidewalk illusions|TED-Ed|4:55
+I|MATH-1780|Blaise Pascal Versailles, circa 1690.JPG|Blaise Pascal, around 1690
+I|MATH-1780|Pierre de Fermat3.jpg|Pierre de Fermat
+I|MATH-1810|GodfreyKneller-IsaacNewton-1689.jpg|Isaac Newton in 1689
+V|MATH-1810|gMlf1ELvRzc|The Discovery That Transformed Pi|Veritasium|18:40
+I|MATH-1840|Hatsubi Sanpou.jpg|Seki's book Hatsubi Sanpo
+I|MATH-1840|Seki.jpeg|Seki Takakazu
+I|MATH-1870|Christoph Bernhard Francke - Bildnis des Philosophen Leibniz (ca. 1695).jpg|Gottfried Wilhelm Leibniz, around 1695
+V|MATH-1870|9UKGPOwR-iw|Newton and Leibniz|CrashCourse|13:50
+I|MATH-1885|Synopsis Palmariorum Matheseos pi.jpg|The letter pi in Jones's book of 1706
+I|MATH-1885|William Jones by William Hogarth.jpg|William Jones, painted by William Hogarth in 1740
+I|MATH-1900|Bernoulli - Ars conjectandi, 1713 - 058.tif|First page of Bernoulli's book of 1713
+I|MATH-1900|Jakob Bernoulli.jpg|Jacob Bernoulli
+V|MATH-1900|VpuN8vCQ--M|Law of large numbers|Khan Academy|9:00
+I|MATH-1930|Hans Hysing (1678-1753) (attributed to studio of) - Brook Taylor (1685–1731) - RS.9685 - Royal Society.jpg|Brook Taylor, around 1720
+I|MATH-1930|Taylor - Methodus incrementorum directa et inversa, 1715 - 811460.tif|Taylor's book of 1715
+V|MATH-1930|8SsC5st4LnI|Taylor Polynomials|Khan Academy|18:06
+I|MATH-1960|Bridges of Konigsberg.png|The seven bridges on an old map
+V|MATH-1960|nZwSo4vfw6c|How the Königsberg bridge problem changed mathematics|TED-Ed|4:39
+V|MATH-1960|W18FDEA1jRQ|The Seven Bridges of Königsberg|Numberphile|14:42
+I|MATH-1990|Letter Goldbach-Euler.jpg|Goldbach's letter to Euler, 7 June 1742
+V|MATH-1990|MxiTG96QOxw|Goldbach Conjecture|Numberphile|9:59
+I|MATH-2020|Houghton GC7 Eu536 748i - Introductio in analysin infinitorum.jpg|A page of Euler's book of 1748
+I|MATH-2020|Leonhard Euler - Jakob Emanuel Handmann (Kunstmuseum Basel).jpg|Leonhard Euler in 1753
+V|MATH-2020|CRj-sbi2i2I|Euler's Formula|Numberphile|21:23
+I|MATH-2022|Agnesi - Instituzioni analitiche ad uso della gioventù italiana, 1748 - 52440.jpg|Agnesi's textbook of 1748
+I|MATH-2022|5407 - Palazzo di Brera, Milano - Busto a Gaetana Agnesi - Foto Giovanni Dall'Orto, 1-Oct-2011.jpg|A bust of Agnesi in Milan
+I|MATH-2050|Richard Price West.jpg|Richard Price, who published the work after Bayes died, in 1784
+I|MATH-2050|Bayes-Cotton Tomb at Bunhill Fields - geograph.org.uk - 702746.jpg|The tomb of Thomas Bayes in London
+V|MATH-2050|R13BD8qKeTg|The Bayesian Trap|Veritasium|10:37
+I|MATH-2055|JHLambert.jpg|Johann Heinrich Lambert
+V|MATH-2055|9a5vHXsUvUw|The infinite life of pi|TED-Ed|3:45
+I|MATH-2080|Carl Friedrich Gauss 1840 by Jensen.jpg|Carl Friedrich Gauss, many years later
+V|MATH-2080|shEk8sz1oOw|Fundamental Theorem of Algebra|Numberphile|15:26
+I|MATH-2085|Gedenkplakette für Caspar Wessel.JPG|A plaque in Germany for his work as a surveyor
+V|MATH-2085|f079K1f2WQk|Necessity of complex numbers|MIT OpenCourseWare|7:39
+I|MATH-2110|Disqvisitiones-800.jpg|Title page of Gauss's book
+I|MATH-2140|Legendre and Fourier (1820).jpg|Legendre, left, and Fourier in a caricature of 1820
+V|MATH-2140|VqD-nf1YUks|Introduction to residuals and least-squares regression|Khan Academy|4:49
+I|MATH-2170|Fourier2 - restoration1.jpg|Joseph Fourier
+V|MATH-2170|UKHBWzoOKsY|Fourier Series introduction|Khan Academy|5:12
+I|MATH-2200|Galton box.jpg|Falling balls pile up in the shape of a bell curve
+I|MATH-2200|Bendixen - Carl Friedrich Gauß, 1828.jpg|Carl Friedrich Gauss in 1828
+I|MATH-2230|Pierre-Simon de Laplace by Johann Ernst Heinsius (1775).jpg|Pierre-Simon Laplace in 1775
+I|MATH-2245|Germain - Œuvres philosophiques, 1896 (Illustration page 4).jpg|Sophie Germain, drawn after a bust
+V|MATH-2245|yq4zHsdOy54|Sophie Germain and prime numbers|Oxford Mathematics|48:03
+I|MATH-2260|French School - Portrait of Augustin-Louis Cauchy (1789-1857).jpg|Augustin-Louis Cauchy, around 1840
+V|MATH-2260|w70af5Ou70M|Epsilon-delta definition of limits|Khan Academy|6:59
+I|MATH-2290|Abel-kladd.jpg|Notes by Niels Henrik Abel
+I|MATH-2320|Lobachevsky 03 crop.jpg|Nikolai Lobachevsky, around 1839
+I|MATH-2320|Kazan University, 1832.jpg|Kazan University in 1832, where he worked
+V|MATH-2320|LPET_HhN0VM|Euclid's puzzling parallel postulate|TED-Ed|3:37
+V|MATH-2320|nkvVR-sKJT8|The History of Non-Euclidean Geometry|Extra History|7:17
+I|MATH-2350|Evariste galois.jpg|Évariste Galois at about 15
+V|MATH-2350|FW2Hvs5WaRY|Group theory 101: How to play a Rubik's Cube like a piano|TED-Ed|4:37
+I|MATH-2355|Adolphe Quételet by Joseph-Arnold Demannez.jpg|Adolphe Quetelet
+I|MATH-2365|Régua e compasso.jpg|Compass and ruler, the tools of the old puzzles
+V|MATH-2365|SL2lYcggGpc|How to Trisect an Angle with Origami|Numberphile|7:42
+I|MATH-2380|Inscription on Broom Bridge (Dublin) regarding the discovery of Quaternions multiplication by Sir William Rowan Hamilton.jpg|The plaque on the bridge in Dublin where the idea came to him
+V|MATH-2380|3BR8tK-LuB0|Fantastic Quaternions|Numberphile|12:25
+I|MATH-2410|Portrait of George Boole.png|George Boole, printed in 1865
+V|MATH-2410|LZF5xf-_H7s|The deceptively simple power of Boolean logic|BBC Ideas|5:15
+V|MATH-2410|gI-qXk7XojA|Boolean Logic and Logic Gates|CrashCourse|10:07
+I|MATH-2440|Georg Friedrich Bernhard Riemann.jpeg|Bernhard Riemann, around 1863
+V|MATH-2440|HJlhBPci_Bg|The Maths of General Relativity: Curvature|ScienceClic English|10:39
+I|MATH-2470|Arthur Cayley.jpg|Arthur Cayley
+V|MATH-2470|kT4Mp9EdVqs|Matrix multiplication introduction|Khan Academy|6:26
+I|MATH-2500|Möbius Strip.jpg|A Möbius strip made of paper
+I|MATH-2500|Aion mosaic Glyptothek Munich W504.jpg|A twisted band in a Roman mosaic, long before it was studied
+V|MATH-2500|wKV0GYvR2X8|Unexpected Shapes|Numberphile|7:36
+I|MATH-2530|Riemann zeta function absolute value.png|The size of the zeta function, drawn in colour
+V|MATH-2530|d6c6uIyieoo|Riemann Hypothesis|Numberphile|17:03
+I|MATH-2560|ETH-BIB-Dedekind, Julius Wilhelm Richard (1831-1916)-Portrait-Portr 11953.tif (cropped).jpg|Richard Dedekind
+I|MATH-2590|Karl Weierstrass.jpg|Karl Weierstrass
+I|MATH-2620|Max Liebermann Felix Klein 1912.png|Felix Klein, painted by Max Liebermann in 1912
+I|MATH-2650|Portrett av Sophus Lie.jpg|Sophus Lie in 1896
+I|MATH-2650|Lie-2.jpg|Title page of Lie's book on these groups, 1888
+I|MATH-2680|Georg Cantor (Porträt).jpg|Georg Cantor, around 1910
+V|MATH-2680|UPA3bwVVzGI|How big is infinity?|TED-Ed|7:13
+V|MATH-2680|elvOZm0d4H0|Infinity is bigger than you think|Numberphile|8:00
+I|MATH-2690|Sofya Kovalevskaya at 18.jpg|Sofya Kovalevskaya at 18
+I|MATH-2710|Young frege.jpg|Gottlob Frege, around 1879
+I|MATH-2710|Begriffsschrift Titel.png|Title page of Frege's book of 1879
+I|MATH-2740|John Venn 2.jpg|John Venn
+I|MATH-2740|Venn-stainedglass-gonville-caius.jpg|A window for Venn at his college in Cambridge
+I|MATH-2742|Josiah Willard Gibbs -from MMS-.jpg|Josiah Willard Gibbs
+I|MATH-2742|Oheaviside.jpg|Oliver Heaviside, around 1900
+V|MATH-2742|ml4NSzCQobk|What is a vector?|TED-Ed|4:41
+V|MATH-2745|CMP9a2J4Bqw|Squaring the Circle|Numberphile|7:34
+V|MATH-2745|seUU2bZtfgM|Transcendental Numbers|Numberphile|13:41
+I|MATH-2755|Sir Francis Galton, 1890s.jpg|Francis Galton in the 1890s
+V|MATH-2755|1tSqSMOyNFE|How We're Fooled By Statistics|Veritasium|7:38
+I|MATH-2770|Giuseppe Peano.jpg|Giuseppe Peano, around 1910
+V|MATH-2770|3gBoP8jZ1Is|What Does It Mean to Be a Number?|PBS Infinite Series|11:19
+I|MATH-2800|PSM V82 D416 Henri Poincare.png|Henri Poincaré
+V|MATH-2800|sxxbG1j8bz4|Why Topologists Can't Tell a Donut From a Coffee Cup|Fields Institute|2:13
+I|MATH-2830|De La Vallée Poussin.jpg|Charles-Jean de la Vallée Poussin, around 1900
+V|MATH-2830|l8ezziaEeNE|Primes are like Weeds|Numberphile|8:41
+I|MATH-2850|Hilbert.jpg|David Hilbert in 1912
+I|MATH-2860|David Hilbert, 1907.jpg|David Hilbert in 1907
+I|MATH-2865|Karl Pearson; Sir Francis Galton.jpg|Karl Pearson and Francis Galton
+V|MATH-2865|7_cs1YlZoug|Chi-Square Tests|CrashCourse|11:04
+I|MATH-2870|Ricci, Gregorio – Lezioni sulla teoria delle superficie, 1898 – BEIC 6572138.jpg|A book by Ricci-Curbastro, 1898
+I|MATH-2870|Levi-civita2.jpg|Tullio Levi-Civita
+V|MATH-2870|bpG3gqDM80w|What the HECK is a Tensor?|The Science Asylum|11:47
+I|MATH-2890|Bertrand Russell in 1936.jpg|Bertrand Russell in 1936
+V|MATH-2890|FK3kifY-geM|Barber and Russell Paradoxes|Computerphile|10:40
+I|MATH-2920|Lebesgue - Leçons sur l'integration et la recherche des fonctions primitives, 1904 - 3900788.tif|Lebesgue's book on integration, 1904
+I|MATH-2945|William Sealy Gosset.jpg|William Sealy Gosset in 1908
+I|MATH-2945|William Gosset plaque in Guinness storehouse tour, Ireland.jpg|A plaque for Gosset at the Guinness brewery in Dublin
+V|MATH-2945|Ea4_eX--mIY|The Brewer Who Secretly Revolutionized Statistics|SciShow|5:47
+I|MATH-2950|Ernst Zermelo 1900s.jpg|Ernst Zermelo in the 1900s
+V|MATH-2950|_cr46G2K5Fo|The Most Controversial Idea In Math|Veritasium|33:01
+I|MATH-2980|Srinivasa Ramanujan-Add. MS a94 version2 (cropped).jpg|Srinivasa Ramanujan
+V|MATH-2980|LzjaDKVC4iY|1729 and Taxi Cabs|Numberphile|3:32
+I|MATH-2985|Hausdorff 1913-1921.jpg|Felix Hausdorff, between 1913 and 1921
+I|MATH-3010|Emmy Noether (3x4 cropped).jpg|Emmy Noether, between 1900 and 1910
+V|MATH-3010|vLA4Ms8_nMo|Noether's Theorem explained for kids|Perimeter Institute|3:31
+I|MATH-3040|Emmy noether postcard 1915.jpg|A postcard from Emmy Noether to a colleague about algebra, 1915
+V|MATH-3040|1oqqpqaDgfI|Lord of the Commutative Rings|Numberphile|31:47
+I|MATH-3070|Nice Cup of Tea.jpg|Fisher used a test with cups of tea to explain his method
+I|MATH-3070|Fisher-stainedglass-gonville-caius.jpg|A window for Fisher in Cambridge, with a pattern he used to plan experiments
+V|MATH-3070|8ERFV7rV0vg|The Tea Lady Experiment|Numberphile|17:07
+I|MATH-3100|Young Kurt Gödel as a student in 1925.jpg|Kurt Gödel in 1925
+V|MATH-3100|I4pQbo5MQOs|The paradox at the heart of mathematics: Gödel's Incompleteness Theorem|TED-Ed|5:20
+I|MATH-3115|Lwow - Kawiarnia Szkocka.jpg|The former café in Lviv where Banach and his friends did mathematics
+I|MATH-3115|KsiegaSzkocka1.JPG|The book in which they wrote down problems
+I|MATH-3130|Kolmogoroff Grundbegriffe.png|Kolmogorov's book of 1933
+I|MATH-3130|Kolm complexity lect.jpg|Andrey Kolmogorov at the blackboard
+I|MATH-3160|Turing Machine Model Davey 2012.jpg|A modern working model of a Turing machine
+I|MATH-3160|Alan turing header.jpg|Alan Turing in 1951
+V|MATH-3160|dNRDvLACg5Q|Turing Machines Explained|Computerphile|5:25
+I|MATH-3165|FieldsMedalFront.jpg|The front of the medal shows Archimedes
+I|MATH-3165|FieldsMedalBack.jpg|The back of the medal
+V|MATH-3165|Vp3sgYKULp0|The Fields Medal|Numberphile|9:53
+I|MATH-3190|JohnvonNeumann-LosAlamos.gif|John von Neumann
+V|MATH-3190|emyi4z-O0ls|How to outsmart the Prisoner's Dilemma|TED-Ed|5:45
+I|MATH-3205|Eilenberg and Mac Lane at the Isle of Thorns.jpg|Eilenberg and Mac Lane
+V|MATH-3205|eXBwU9ieLL0|What is category theory?|Topos Institute|10:32
+I|MATH-3215|STAN ULAM HOLDING THE FERMIAC.jpg|Stanislaw Ulam with the FERMIAC
+V|MATH-3215|7TqhmX92P6U|What is Monte Carlo Simulation?|IBM Technology|4:35
+I|MATH-3220|George B. Dantzig at National Medal of Science Awards Ceremony, 1976 2.webp|George Dantzig receives the National Medal of Science from President Ford, 1976
+I|MATH-3250|C.E. Shannon. Tekniska museet 43069 (2x3 crop).jpg|Claude Shannon, around 1956
+I|MATH-3250|Theseus Maze by Claude Shannon, 1952 - MIT Museum - DSC03702.JPG|Shannon's maze of 1952 with a mouse that learned the way
+V|MATH-3250|d9alWZRzBWk|What is information theory?|Khan Academy Labs|3:26
+I|MATH-3280|John Forbes Nash, Jr. by Peter Badge.jpg|John Nash in the 2000s
+V|MATH-3280|UkXI-zPcDIM|Prisoners' dilemma and Nash equilibrium|Khan Academy|9:21
+I|MATH-3310|IHES main building.jpg|The institute near Paris where Grothendieck worked
+V|MATH-3340|ZC7wglkBWMM|W. Hugh Woodin Explains the Continuum Hypothesis|World Science Festival|6:18
+I|MATH-3370|EdwardLorenz.jpg|Edward Lorenz
+I|MATH-3370|3D Lorenz Chaotic Attactor.png|The path traced by Lorenz's equations
+V|MATH-3370|fDek6cYijxI|Chaos: The Science of the Butterfly Effect|Veritasium|12:51
+I|MATH-3390|IBM 7094 console3.agr.jpg|An IBM 7094, a large computer of the 1960s
+V|MATH-3390|nmgFG7PUHfo|The Most Underrated Algorithm|Veritasium|26:33
+I|MATH-3400|Langlands2 (cropped).jpg|Robert Langlands
+V|MATH-3400|4dyytPboqvE|The Langlands Program|Numberphile|1:03:27
+I|MATH-3415|John H Conway 2005 (cropped).jpg|John Horton Conway in 2005
+V|MATH-3415|R9Plq-D1gEk|Inventing Game of Life|Numberphile|11:05
+I|MATH-3420|Yuri Matiyasevich. Portrait 1969.jpg|Yuri Matiyasevich in 1969
+I|MATH-3430|Mandel zoom 00 mandelbrot set.jpg|The Mandelbrot set
+I|MATH-3430|Mandel zoom 08 satellite antenna.jpg|A small part of the set, much enlarged
+I|MATH-3430|Benoit Mandelbrot, TED 2010 (3x4 cropped).jpg|Benoit Mandelbrot in 2010
+V|MATH-3430|NGMRB4O922I|The Mandelbrot Set|Numberphile|9:11
+I|MATH-3460|Postal Meter Strip Honoring the Solution of the Four Color Problem.jpg|The university stamped its letters "Four colors suffice"
+I|MATH-3460|Kenneth appel 1970.jpg|Kenneth Appel in 1970
+I|MATH-3460|Wolfgang Haken.jpg|Wolfgang Haken
+V|MATH-3460|NgbK43jB4rQ|The Four Color Map Theorem|Numberphile|14:18
+I|MATH-3475|Tabela de nós matemáticos 01, crop.jpg|A table of knots
+I|MATH-3475|Vaughan Jones 2018 (cropped).JPG|Vaughan Jones in 2018
+V|MATH-3475|8DBhTXM_Br4|The Insane Math Of Knot Theory|Veritasium|35:21
+I|MATH-3490|Andrew wiles1-3.jpg|Andrew Wiles in 2005
+I|MATH-3490|Isaac Newton Institute building.jpg|The institute in Cambridge where Wiles first announced his proof
+V|MATH-3490|nUN4NDVIfVI|The Bridges to Fermat's Last Theorem|Numberphile|27:53
+I|MATH-3505|Collège de France, place Marcelin-Berthelot, Paris 5e.jpg|The Collège de France in Paris, where the problems were announced
+V|MATH-3505|f251NkeDVB8|The Million Dollar Equations|The Royal Institution|1:11:40
+I|MATH-3520|Grigori Perelman, 1993 (re-scanned) (cropped).jpg|Grigori Perelman in 1993
+V|MATH-3520|GItmC9lxeco|Poincaré Conjecture|Numberphile|8:52
+I|MATH-3550|Robert Griess.jpg|Robert Griess, who built the largest of the special groups
+V|MATH-3550|jsSeoGpiWsw|Monster Group|Numberphile|15:54
+I|MATH-3580|Yitang Zhang.jpg|Yitang Zhang in 2014
+V|MATH-3580|vkMXdShDdtY|Gaps between Primes|Numberphile|8:59
+I|MATH-3610|FieldsMedalFront.jpg|The Fields Medal
+V|MATH-3610|LxuVSW4VZ78|Fields Medal: Maryam Mirzakhani|Simons Foundation|2:51
+I|MATH-3640|Kanonenkugeln in der Burg von Burghausen.jpg|Stacked cannonballs: the best packing in three dimensions
+V|MATH-3640|CROeIGfr3gs|The Best Way to Pack Spheres|Numberphile|12:11
+I|MATH-3670|Aperiodic monotile tiling.png|A tiling with the single shape
+V|MATH-3670|_ZS3Oqg1AX0|Discovery of the Aperiodic Monotile|Numberphile|31:04
+I|MATH-3700|Airplane vortex edit.jpg|Air swirling behind a plane, shown with red smoke
+V|MATH-3700|3geDF-DAwpg|SOLVED: Navier-Stokes cracked by AI|Numberphile|29:45
+V|MATH-3700|-cc1C_UGvjU|How the new era of math arrived faster than anyone expected|Science Magazine|11:15
+I|MATH-3730|GrhLean ComparitorJson.png|Settings of a program that checked the proof
+V|MATH-3730|sMZMpsHeFKc|The Riemann Hypothesis Falls|Numberphile|13:33
+V|MATH-3730|prYaTrZUces|"Lean" and Automating Mathematical Proofs|Computerphile|18:02
+V|TR-1622|jVx-O9ZYa3A|How to make prehistoric cheese|English Heritage|3:42|
+V|TR-2080|R9m2jck1f90|Counting in base 60|Numberphile|3:51|
+V|PHY-2090|jdgU49ne4gA|Sensors that use the Hall effect|Ludic Science|6:51|
+V|PHY-3340|681nX33wfLI|Superconductivity in simple words|Science ABC|4:53|

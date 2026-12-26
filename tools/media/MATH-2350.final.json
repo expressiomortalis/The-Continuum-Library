@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Evariste galois.jpg",
+   "w": 9999,
+   "caption": "Évariste Galois at about 15",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FW2Hvs5WaRY",
+   "title": "Group theory 101: How to play a Rubik's Cube like a piano",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 277
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Grigori Perelman, 1993 (re-scanned) (cropped).jpg",
+   "w": 9999,
+   "caption": "Grigori Perelman in 1993",
+   "credit": "George M. Bergman, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GItmC9lxeco",
+   "title": "Poincaré Conjecture",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 532
+  }
+ ]
+}

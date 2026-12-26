@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Ernst Zermelo 1900s.jpg",
+   "w": 9999,
+   "caption": "Ernst Zermelo in the 1900s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_cr46G2K5Fo",
+   "title": "The Most Controversial Idea In Math",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 1981
+  }
+ ]
+}

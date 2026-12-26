@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tabela de nós matemáticos 01, crop.jpg",
+   "w": 9999,
+   "caption": "A table of knots",
+   "credit": "Matemateca (IME USP), Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Vaughan Jones 2018 (cropped).JPG",
+   "w": 9999,
+   "caption": "Vaughan Jones in 2018",
+   "credit": "George M. Bergman, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8DBhTXM_Br4",
+   "title": "The Insane Math Of Knot Theory",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 2121
+  }
+ ]
+}

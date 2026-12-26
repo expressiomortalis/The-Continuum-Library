@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "FieldsMedalFront.jpg",
+   "w": 9999,
+   "caption": "The front of the medal shows Archimedes",
+   "credit": "Stefan Zachow, International Mathematical Union, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "FieldsMedalBack.jpg",
+   "w": 9999,
+   "caption": "The back of the medal",
+   "credit": "Stefan Zachow, International Mathematical Union, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Vp3sgYKULp0",
+   "title": "The Fields Medal",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 593
+  }
+ ]
+}

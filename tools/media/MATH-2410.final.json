@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of George Boole.png",
+   "w": 9999,
+   "caption": "George Boole, printed in 1865",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LZF5xf-_H7s",
+   "title": "The deceptively simple power of Boolean logic",
+   "credit": "BBC Ideas on YouTube",
+   "start": 0,
+   "end": 315
+  },
+  {
+   "id": "gI-qXk7XojA",
+   "title": "Boolean Logic and Logic Gates",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 607
+  }
+ ]
+}

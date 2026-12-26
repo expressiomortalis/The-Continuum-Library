@@ -31,7 +31,7 @@ else:
             au=ex.get(a[0]) or d['a'] or 'Unknown author';au=re.sub(r'^(Unknown ?(author|artist|photographer)?)( .*)?$','Unknown author',au);au=clean(au);au=re.sub(r'\s*\(\s*talk.*?\)|^User:|\bUploaded by.*','',au).strip()
             x=dict(commons=a[0],w=9999,caption=a[1],credit=f'{au[:70].strip(" ,;")}, Wikimedia Commons, {l}')
             if len(a)>2 and a[2]: x['crop']=[float(q) for q in a[2].split(',')]
-            im.append(x)
+            x['credit']=x['credit'].replace(', Attribution',', free use with credit').replace(', Copyrighted free use',', free use').replace(', No restrictions',', no known restrictions');im.append(x)
         vi=[dict(id=v[0],title=v[1],credit=v[2]+' on YouTube',start=int(v[4]) if len(v)>4 and v[4] else 0,end=S(v[3])) for v in V.get(i,[])]
         if not im and not vi: continue
         json.dump(dict(images=im,videos=vi),open(M+i+'.final.json','w'),ensure_ascii=False,indent=1)

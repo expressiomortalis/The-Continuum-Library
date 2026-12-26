@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Postal Meter Strip Honoring the Solution of the Four Color Problem.jpg",
+   "w": 9999,
+   "caption": "The university stamped its letters \"Four colors suffice\"",
+   "credit": "Smithsonian National Museum of American History, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Kenneth appel 1970.jpg",
+   "w": 9999,
+   "caption": "Kenneth Appel in 1970",
+   "credit": "ActiviaYogurt, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Wolfgang Haken.jpg",
+   "w": 9999,
+   "caption": "Wolfgang Haken",
+   "credit": "Tori Egherman, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NgbK43jB4rQ",
+   "title": "The Four Color Map Theorem",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 858
+  }
+ ]
+}

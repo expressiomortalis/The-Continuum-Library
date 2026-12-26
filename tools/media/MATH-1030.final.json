@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Zeno Achilles Paradox.png",
+   "w": 9999,
+   "caption": "Achilles and the tortoise",
+   "credit": "Martin Grandjean, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Zeno Arrow Paradox.png",
+   "w": 9999,
+   "caption": "The flying arrow",
+   "credit": "Martin Grandjean, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EfqVnj-sgcc",
+   "title": "What is Zeno's Dichotomy Paradox?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 252
+  },
+  {
+   "id": "u7Z9UnWOJNY",
+   "title": "Zeno's Paradox",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 725
+  }
+ ]
+}
