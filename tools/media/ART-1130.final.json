@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Front views of the Venus de Milo.jpg",
+   "w": 9999,
+   "caption": "The Venus de Milo in the Louvre",
+   "credit": "Livioandronico2013, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Venus de Milo hand 2023.jpg",
+   "w": 9999,
+   "caption": "A marble hand found with the statue",
+   "credit": "Caeciliusinhorto, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gs1VWuQEd7Y",
+   "title": "The conspiracy behind this famous statue",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 334
+  }
+ ]
+}

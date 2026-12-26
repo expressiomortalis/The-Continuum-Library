@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jewish Museum (48059132236).jpg",
+   "w": 9999,
+   "caption": "The Jewish Museum in New York, where the show was held",
+   "credit": "Ajay Suresh, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Chinati foundation.jpg",
+   "w": 9999,
+   "caption": "Judd's art place in Marfa, Texas",
+   "credit": "Jgc3, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "G37C5vKCwH4",
+   "title": "Donald Judd, Untitled",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 230
+  }
+ ]
+}

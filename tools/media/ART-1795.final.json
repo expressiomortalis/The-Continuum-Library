@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Louvre Museum Wikimedia Commons.jpg",
+   "w": 9999,
+   "caption": "The Louvre today",
+   "credit": "Benh LIEU SONG ( Flickr ), Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "MG-Paris-Aphrodite of Milos edited.jpg",
+   "w": 9999,
+   "caption": "The Venus de Milo, one of its treasures",
+   "credit": "Mattgirling, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JkPcA8dngB4",
+   "title": "The Louvre: 800 years of history",
+   "credit": "Musée du Louvre on YouTube",
+   "start": 0,
+   "end": 165
+  }
+ ]
+}

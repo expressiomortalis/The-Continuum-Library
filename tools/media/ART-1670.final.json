@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Self-portrait as the Allegory of Painting (La Pittura) - Artemisia Gentileschi.jpg",
+   "w": 9999,
+   "caption": "Gentileschi, painted by herself",
+   "credit": "Artemisia Gentileschi, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Artemisia Gentileschi Judith Maidservant DIA.jpg",
+   "w": 9999,
+   "caption": "Judith and her maid",
+   "credit": "Artemisia Gentileschi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TrIZbGcZFZA",
+   "title": "Quiet violence, Artemisia Gentileschi's Judith",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 307
+  }
+ ]
+}

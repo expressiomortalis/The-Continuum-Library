@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lions painting, Chauvet Cave (museum replica).jpg",
+   "w": 9999,
+   "caption": "Lions from Chauvet, in a museum copy",
+   "credit": "HTO, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Rhinos Chauvet Cave.jpg",
+   "w": 9999,
+   "caption": "Rhinos and bison from Chauvet, in a copy",
+   "credit": "Old cave painting, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3OLaNtKoJFk",
+   "title": "Chauvet cave: Preserving prehistoric art",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 165
+  }
+ ]
+}

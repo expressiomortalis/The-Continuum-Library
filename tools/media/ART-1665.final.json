@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Peter Paul Rubens - Raising of the Cross (Antwerp Cathedral).JPG",
+   "w": 9999,
+   "caption": "The Raising of the Cross in Antwerp",
+   "credit": "Peter Paul Rubens, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Peter Paul Rubens - Self-portrait - RH.S.180 - Rubenshuis (after restoration).jpg",
+   "w": 9999,
+   "caption": "Rubens, painted by himself",
+   "credit": "Peter Paul Rubens, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2LncQ2vY3B0",
+   "title": "Peter Paul Rubens, Elevation of the Cross",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 483
+  }
+ ]
+}

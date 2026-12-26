@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg",
+   "w": 9999,
+   "caption": "The Scream",
+   "credit": "Edvard Munch, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Edvard Munch 1921.jpg",
+   "w": 9999,
+   "caption": "Edvard Munch in 1921",
+   "credit": "Anders Beer Wilse, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "teJAmgiMVIo",
+   "title": "Why is \"The Scream\" screaming?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 323
+  }
+ ]
+}

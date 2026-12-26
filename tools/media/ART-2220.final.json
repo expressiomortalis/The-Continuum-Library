@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ghent altarpiece at Altaussee.jpg",
+   "w": 9999,
+   "caption": "Experts with the Ghent Altarpiece at the mine, 1945",
+   "credit": "US Army, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Monuments Men Congressional Gold Medal (front).jpg",
+   "w": 9999,
+   "caption": "A medal for the Monuments Men",
+   "credit": "United States Mint, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "i3dxex9jERE",
+   "title": "\"The Monuments Men\" recovered WWII masterpieces hit auction block",
+   "credit": "CBS Mornings on YouTube",
+   "start": 0,
+   "end": 192
+  }
+ ]
+}

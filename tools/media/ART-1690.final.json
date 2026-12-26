@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "La ronda de noche, por Rembrandt van Rijn.jpg",
+   "w": 9999,
+   "caption": "The Night Watch",
+   "credit": "Rembrandt, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Operation Night Watch.jpg",
+   "w": 9999,
+   "caption": "Experts study the painting in Amsterdam",
+   "credit": "Tastenlöwe, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0D_rc92g27w",
+   "title": "Rembrandt, The Night Watch",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 398
+  }
+ ]
+}

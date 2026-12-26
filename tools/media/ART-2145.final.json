@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edward Steichen - Brancusi.jpg",
+   "w": 9999,
+   "caption": "Constantin Brancusi in 1922",
+   "credit": "Edward Steichen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Edward Steichen - Brancusi's studio, 1920.jpeg",
+   "w": 9999,
+   "caption": "His studio in Paris, 1920",
+   "credit": "Edward Steichen, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xWTzH7RV80g",
+   "title": "Brancusi, Bird in Space",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 159
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pollock-barn.jpg",
+   "w": 9999,
+   "caption": "Pollock's barn, where he worked",
+   "credit": "Dmadeo, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Pollock-Krasner House studio floor 2.jpg",
+   "w": 9999,
+   "caption": "The floor of the barn, still covered with paint",
+   "credit": "Rhododendrites, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EncR_T0faKM",
+   "title": "How to paint like Jackson Pollock",
+   "credit": "The Museum of Modern Art on YouTube",
+   "start": 0,
+   "end": 242
+  }
+ ]
+}

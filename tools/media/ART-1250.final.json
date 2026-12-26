@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Shiva as the Lord of Dance LACMA edit.jpg",
+   "w": 9999,
+   "caption": "Dancing Shiva, from Tamil Nadu",
+   "credit": "Los Angeles County Museum of Art, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Shiva Nataraja (BM).JPG",
+   "w": 9999,
+   "caption": "Another dancing Shiva, in the British Museum",
+   "credit": "Jononmac46, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "poT6NfxH93k",
+   "title": "Living with gods: Shiva lord of the dance",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 171
+  }
+ ]
+}

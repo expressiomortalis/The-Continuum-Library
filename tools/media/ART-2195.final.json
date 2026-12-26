@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Archives of American Art - Augusta Savage - 2371 CROPPED.jpg",
+   "w": 9999,
+   "caption": "Savage with one of her sculptures",
+   "credit": "Archives of American Art, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Augusta Savage, H-HNE-20-87.jpg",
+   "w": 9999,
+   "caption": "Augusta Savage",
+   "credit": "US Gov., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wMuK47mZkMc",
+   "title": "Searching for Augusta Savage",
+   "credit": "American Masters PBS on YouTube",
+   "start": 0,
+   "end": 1328
+  }
+ ]
+}

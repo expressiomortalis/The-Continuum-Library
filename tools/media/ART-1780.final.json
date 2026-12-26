@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Young Man Playing Flute, by Suzuki Harunobu, Edo period, 18th century - Tokyo National Museum - DSC06267.JPG",
+   "w": 9999,
+   "caption": "A young man plays the flute, by Harunobu",
+   "credit": "Daderot, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "The Kagura Dancer, by Suzuki Harunobu, circa 1766.jpg",
+   "w": 9999,
+   "caption": "A dancer, by Harunobu",
+   "credit": "Suzuki Harunobu (鈴木春信), Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vH0M2Wzqxz8",
+   "title": "The Origins of Japanese Woodblock Printmaking",
+   "credit": "Honolulu Museum of Art on YouTube",
+   "start": 0,
+   "end": 505
+  }
+ ]
+}

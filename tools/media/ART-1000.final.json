@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nofretete Neues Museum.jpg",
+   "w": 9999,
+   "caption": "The bust of Nefertiti in Berlin",
+   "credit": "Philip Pikart, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Akhenaten, Nefertiti and their children.jpg",
+   "w": 9999,
+   "caption": "Nefertiti with King Akhenaten and their daughters",
+   "credit": "myself ( Gerbil from de.wikipedia), Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cZuYdIRAIAs",
+   "title": "Thutmose, Bust of Nefertiti",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 241
+  }
+ ]
+}

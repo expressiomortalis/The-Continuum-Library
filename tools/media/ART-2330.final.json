@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Leonardo da Vinci, Salvator Mundi, c.1500, oil on walnut, 45.4 × 65.6 cm.jpg",
+   "w": 9999,
+   "caption": "Salvator Mundi after cleaning",
+   "credit": "Leonardo da Vinci, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Leonardo da Vinci, Salvator Mundi, 2005 auction catalogue (cropped).jpg",
+   "w": 9999,
+   "caption": "An old photograph of the picture",
+   "credit": "Leonardo da Vinci, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_3mLhkijkOw",
+   "title": "Moment Leonardo da Vinci's Salvator Mundi sells for record-breaking price",
+   "credit": "Guardian News on YouTube",
+   "start": 0,
+   "end": 62
+  }
+ ]
+}

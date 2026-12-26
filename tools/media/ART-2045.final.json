@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hugo Ball Cabaret Voltaire.jpg",
+   "w": 9999,
+   "caption": "Hugo Ball in his costume, 1916",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cabaretvoltaire.jpg",
+   "w": 9999,
+   "caption": "The Cabaret Voltaire today",
+   "credit": "myself, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Fx0Z6y2HmlM",
+   "title": "Dada, Surrealism, and Symbolism",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 746
+  }
+ ]
+}

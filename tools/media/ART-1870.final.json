@@ -1,0 +1,17 @@
+{
+ "images": [
+  {
+   "commons": "Claude Monet, Impression, soleil levant.jpg",
+   "w": 9999,
+   "caption": "Monet's Impression, Sunrise",
+   "credit": "Claude Monet, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Atelier Nadar 35BoulevardDesCapucines 1860 Nadar.jpg",
+   "w": 9999,
+   "caption": "The house in Paris where the show was held",
+   "credit": "Nadar, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": []
+}

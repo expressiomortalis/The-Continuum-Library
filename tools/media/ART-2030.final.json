@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Mona Lisa stolen-1911.jpg",
+   "w": 9999,
+   "caption": "The empty place on the wall, 1911",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Monalisa uffizi 1913.jpg",
+   "w": 9999,
+   "caption": "The painting is shown in Florence, 1913",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Vincenzo peruggia.jpg",
+   "w": 9999,
+   "caption": "Vincenzo Peruggia",
+   "credit": "Paris police, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yeHMCIuPxpg",
+   "title": "When Mona Lisa was stolen from the Louvre",
+   "credit": "CBS Evening News on YouTube",
+   "start": 0,
+   "end": 75
+  }
+ ]
+}

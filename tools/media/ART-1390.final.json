@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "The Arnolfini portrait (1434).jpg",
+   "w": 9999,
+   "caption": "The Arnolfini Portrait",
+   "credit": "Jan van Eyck, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Arnolfini Portrait, détail (2).jpg",
+   "w": 9999,
+   "caption": "The mirror at the back of the room",
+   "credit": "Jan van Eyck, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jan van Eyck - Portrait of a Man (Self Portrait?) 1433.jpg",
+   "w": 9999,
+   "caption": "Van Eyck, probably painted by himself",
+   "credit": "Jan van Eyck, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wAg7NQ0akkQ",
+   "title": "Jan van Eyck, The Arnolfini Portrait",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 549
+  }
+ ]
+}

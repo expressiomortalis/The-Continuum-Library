@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Yayoi Kusama in 2005.jpg",
+   "w": 9999,
+   "caption": "Yayoi Kusama in 2005",
+   "credit": "Muriel Guingand, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "YAYOI KUSAMA MUSEUM 草間彌生美術館2018sideCIMG3596.jpg",
+   "w": 9999,
+   "caption": "Her museum in Tokyo",
+   "credit": "Bject, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8VwJMw_fLvI",
+   "title": "Yayoi Kusama: Infinity Mirrors",
+   "credit": "NPR on YouTube",
+   "start": 0,
+   "end": 114
+  }
+ ]
+}

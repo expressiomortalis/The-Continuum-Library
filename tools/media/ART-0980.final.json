@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lascaux painting.jpg",
+   "w": 9999,
+   "caption": "Aurochs, horses and deer at Lascaux",
+   "credit": "X, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Lascaux-IV 01.jpg",
+   "w": 9999,
+   "caption": "Inside a copy of the cave",
+   "credit": "Traumrune, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZjejoT1gFOc",
+   "title": "Cave Art 101",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 199
+  }
+ ]
+}

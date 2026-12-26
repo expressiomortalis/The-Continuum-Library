@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aboriginal rock art on the Barnett River, Mount Elizabeth Station.jpg",
+   "w": 9999,
+   "caption": "Younger rock paintings in the same region, the Kimberley",
+   "credit": "Graeme Churchard, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Wandjina rock art.jpg",
+   "w": 9999,
+   "caption": "Another younger rock painting from the region",
+   "credit": "Claire Taylor, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Zdm-6P6AdcA",
+   "title": "How Ancient Art Captured Australian Megafauna",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 639
+  }
+ ]
+}

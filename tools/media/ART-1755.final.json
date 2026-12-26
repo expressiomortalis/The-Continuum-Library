@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "L'Embarquement pour Cythère, by Antoine Watteau, from C2RMF retouched.jpg",
+   "w": 9999,
+   "caption": "Watteau's Pilgrimage to Cythera",
+   "credit": "Antoine Watteau, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "(Treviso) The painter Antoine Watteau by Rosalba Carriera - Museo civico di Santa Caterina.jpg",
+   "w": 9999,
+   "caption": "Antoine Watteau, by Rosalba Carriera",
+   "credit": "Didier Descouens, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8ZlH2JswO3Q",
+   "title": "Antoine Watteau, Pilgrimage to Cythera",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 319
+  }
+ ]
+}

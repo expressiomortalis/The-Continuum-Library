@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Armory Show, International Exhibition of Modern Art, Chicago, 1913. The Cubist room.jpg",
+   "w": 9999,
+   "caption": "The Cubist room, when the show moved to Chicago",
+   "credit": "Art Institute of Chicago, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "69th-regiment-armory.JPG",
+   "w": 9999,
+   "caption": "The hall in New York",
+   "credit": "Dmadeo, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wAnsGBN8P7E",
+   "title": "Almanac: When modern art shook New York",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 128
+  }
+ ]
+}

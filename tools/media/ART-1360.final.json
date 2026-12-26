@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Masaccio, cappella brancacci, san pietro in cattedra. ritratto di filippo brunelleschi-184.jpg",
+   "w": 9999,
+   "caption": "Filippo Brunelleschi, painted by Masaccio",
+   "credit": "Masaccio, photo by Sailko, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Railroad-Tracks-Perspective.jpg",
+   "w": 9999,
+   "caption": "Railway lines seem to meet far away: perspective in real life",
+   "credit": "MikKBDFJKGeMalak, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bkNMM8uiMww",
+   "title": "Linear Perspective: Brunelleschi's Experiment",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 256
+  }
+ ]
+}

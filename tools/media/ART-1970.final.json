@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ernst Ludwig Kirchner - Selbstporträt in der Atelierwohnung in Berlin-Friedenau (1913-15).jpg",
+   "w": 9999,
+   "caption": "Kirchner, photographed by himself",
+   "credit": "Ernst Ludwig Kirchner, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Programm der Brücke.jpg",
+   "w": 9999,
+   "caption": "The group's programme, cut in wood",
+   "credit": "Ernst Ludwig Kirchner, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zfZu--psur8",
+   "title": "Kirchner, Street, Dresden",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 596
+  }
+ ]
+}

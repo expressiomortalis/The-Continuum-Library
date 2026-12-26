@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "2007-06-04-Gothic House.jpg",
+   "w": 9999,
+   "caption": "The house in Iowa",
+   "credit": "Jessica Strom, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Grant Wood - American Gothic - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "American Gothic",
+   "credit": "Grant Wood, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9kUA2gAlCZY",
+   "title": "Grant Wood's American Gothic",
+   "credit": "The Art Institute of Chicago on YouTube",
+   "start": 0,
+   "end": 132
+  },
+  {
+   "id": "Lf3ER5Ope_s",
+   "title": "How American Gothic became an icon",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 371
+  }
+ ]
+}

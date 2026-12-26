@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Het treurende ouderpaar - Käthe Kolwitz.JPG",
+   "w": 9999,
+   "caption": "The Grieving Parents, at the war cemetery where Peter is buried",
+   "credit": "Käthe Kollwitz, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Käthe Kollwitz by Hugo Erfurth, 1927.jpg",
+   "w": 9999,
+   "caption": "Käthe Kollwitz in 1927",
+   "credit": "Hugo Erfurth, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Neue Wache innen Berlin.jpg",
+   "w": 9999,
+   "caption": "A mother with her dead son, in Berlin",
+   "credit": "Musican 67, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "S-f4Sbd3txk",
+   "title": "Kollwitz",
+   "credit": "Städel Museum on YouTube",
+   "start": 0,
+   "end": 374
+  }
+ ]
+}

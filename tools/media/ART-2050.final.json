@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Five-Way Portrait of Marcel Duchamp, 21 June 1917, New York City.jpg",
+   "w": 9999,
+   "caption": "Duchamp five times, in a trick photograph",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Marcel Duchamp, 1917, Fountain, photograph by Alfred Stieglitz.jpg",
+   "w": 9999,
+   "caption": "Fountain, photographed by Alfred Stieglitz",
+   "credit": "Alfred Stieglitz, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FmjSUyyc-3M",
+   "title": "Duchamp, Fountain",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 192
+  }
+ ]
+}

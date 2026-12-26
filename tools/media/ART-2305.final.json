@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Brooklyn Museum - Entrance (52302265063).jpg",
+   "w": 9999,
+   "caption": "The Brooklyn Museum, home of the work",
+   "credit": "ajay_suresh, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Judy Chicago with flight hood.jpg",
+   "w": 9999,
+   "caption": "Judy Chicago",
+   "credit": "Donald Woodman, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4amoxcedL_0",
+   "title": "Judy Chicago, The Dinner Party",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 453
+  }
+ ]
+}

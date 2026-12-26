@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Frank Gehry, Viljo Revell Centenary reception, 2010 (S2311 fl2969 it0089) (cropped).jpg",
+   "w": 9999,
+   "caption": "Frank Gehry",
+   "credit": "City of Toronto Archives, Wikimedia Commons, free use with credit"
+  },
+  {
+   "commons": "Al Jubail Saadiyat Island aerial view.jpg",
+   "w": 9999,
+   "caption": "Saadiyat Island, where the museum stands",
+   "credit": "Slywire, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "h9XHxuoPiMg",
+   "title": "Guggenheim Abu Dhabi opens to the public",
+   "credit": "CGTN on YouTube",
+   "start": 0,
+   "end": 206
+  }
+ ]
+}

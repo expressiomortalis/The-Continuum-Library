@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gandhara Buddha (tnm).jpeg",
+   "w": 9999,
+   "caption": "A Buddha from Gandhara",
+   "credit": "World Imaging, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Inscribed Seated Buddha Image in Abhaya Mudra - Kushan Period - Katra Keshav Dev - ACCN A-1 - Government Museum - Mathura 2013-02-24 5972.JPG",
+   "w": 9999,
+   "caption": "A Buddha from Mathura",
+   "credit": "Biswarup Ganguly, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mvDnUhA-1Uk",
+   "title": "How to recognize the Buddha",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 335
+  }
+ ]
+}

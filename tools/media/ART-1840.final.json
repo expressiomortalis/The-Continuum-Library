@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tsunami by hokusai 19th century.jpg",
+   "w": 9999,
+   "caption": "The Great Wave",
+   "credit": "Katsushika Hokusai, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hokusai as an old man.jpg",
+   "w": 9999,
+   "caption": "Hokusai as an old man, drawn by himself",
+   "credit": "missing name, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "U_025NB8alw",
+   "title": "Hokusai's 'The Great Wave'",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 1191
+  }
+ ]
+}

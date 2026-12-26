@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William Hogarth - A Rake's Progress - Plate 2 - Surrounded By Artists And Professors.jpg",
+   "w": 9999,
+   "caption": "A print from A Rake's Progress",
+   "credit": "William Hogarth, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Painter and His Pug by William Hogarth.jpg",
+   "w": 9999,
+   "caption": "Hogarth and his dog, painted by himself",
+   "credit": "William Hogarth, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "W6EVj6Ls_K0",
+   "title": "A Rake's Progress By William Hogarth",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 197
+  }
+ ]
+}

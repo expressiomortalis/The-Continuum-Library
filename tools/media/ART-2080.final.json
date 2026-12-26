@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "6265 Dessau.JPG",
+   "w": 9999,
+   "caption": "The school's later building in Dessau",
+   "credit": "Spyrosdrakopoulos, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "WalterGropius-1919.jpg",
+   "w": 9999,
+   "caption": "Walter Gropius",
+   "credit": "Louis Held, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rA3cgvBpfAU",
+   "title": "How Bauhaus Still Shapes Your Life",
+   "credit": "DW History on YouTube",
+   "start": 0,
+   "end": 915
+  }
+ ]
+}

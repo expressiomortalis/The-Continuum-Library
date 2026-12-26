@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Kazimir Malevich, 1915, Black Suprematic Square, oil on linen canvas, 79.5 x 79.5 cm, Tretyakov Gallery, Moscow.jpg",
+   "w": 9999,
+   "caption": "Black Square",
+   "credit": "Kazimir Malevich, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "0.10 Exhibition.jpg",
+   "w": 9999,
+   "caption": "Malevich's pictures in 1915, with the square in the corner",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZY5PtopO-LI",
+   "title": "Why is this painting of a black square famous?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 336
+  }
+ ]
+}

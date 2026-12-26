@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jacques-Louis David - Oath of the Horatii - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "The Oath of the Horatii, a second version from 1786",
+   "credit": "Jacques-Louis David, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "David Self Portrait.jpg",
+   "w": 9999,
+   "caption": "David, painted by himself",
+   "credit": "Jacques-Louis David, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qfAga9DAuU4",
+   "title": "David, Oath of the Horatii",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 384
+  }
+ ]
+}

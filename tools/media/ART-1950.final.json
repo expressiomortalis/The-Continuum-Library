@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Stieglitz, Terminal, 1892.jpg",
+   "w": 9999,
+   "caption": "The Terminal, a photograph by Stieglitz",
+   "credit": "Alfred Stieglitz, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "291 exterior view, before 1913.jpg",
+   "w": 9999,
+   "caption": "The house of the gallery in New York",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Stieglitz 1907c autochrome self-portrait.jpg",
+   "w": 9999,
+   "caption": "Alfred Stieglitz, taken by himself in colour",
+   "credit": "Alfred Stieglitz, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uWcPi8Iwf08",
+   "title": "The first modern photograph? Alfred Stieglitz, The Steerage",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 337
+  }
+ ]
+}

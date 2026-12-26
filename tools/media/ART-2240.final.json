@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Consuelo Kanaga, Mark Rothko, Yorktown Heights, ca. 1949.jpg",
+   "w": 9999,
+   "caption": "Mark Rothko in about 1949",
+   "credit": "Consuelo Kanaga, Wikimedia Commons, no known restrictions"
+  },
+  {
+   "commons": "Rothko Chapel - 1 August 2010.jpg",
+   "w": 9999,
+   "caption": "The Rothko Chapel in Houston",
+   "credit": "David Van Horn, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FnkATpF4O2Q",
+   "title": "Mark Rothko's No. 3/No. 13, 1949",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 312
+  }
+ ]
+}

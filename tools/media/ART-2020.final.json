@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Georges Braque, 1908, photograph published in Gelett Burgess, The Wild Men of Paris, Architectural Record, May 1910.jpg",
+   "w": 9999,
+   "caption": "Georges Braque in 1908",
+   "credit": "Photographer non-identified, anonymous, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Le Bateau-Lavoir, circa 1910.jpg",
+   "w": 9999,
+   "caption": "The house in Paris where Picasso had his studio",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GRTsMJNcHFw",
+   "title": "Pablo Picasso and the new language of Cubism",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 288
+  }
+ ]
+}

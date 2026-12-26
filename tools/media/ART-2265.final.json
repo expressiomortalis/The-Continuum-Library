@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Paik Nam June (cropped).jpg",
+   "w": 9999,
+   "caption": "Nam June Paik",
+   "credit": "김언호, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sony AV-3400 Porta Pak Camera.jpg",
+   "w": 9999,
+   "caption": "An early video camera to carry around",
+   "credit": "Mwf95, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tPNkTBwVaAw",
+   "title": "Nam June Paik: Electronic Superhighway",
+   "credit": "San Francisco Museum of Modern Art on YouTube",
+   "start": 0,
+   "end": 203
+  }
+ ]
+}

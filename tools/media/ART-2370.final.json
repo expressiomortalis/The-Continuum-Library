@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Galerie d'Apollon (Louvre).jpg",
+   "w": 9999,
+   "caption": "The gallery with the jewels",
+   "credit": "Wilfredo Rodríguez (Wilfredor), Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Balcon de Charles IX (Paris).jpg",
+   "w": 9999,
+   "caption": "The balcony where the thieves got in",
+   "credit": "Tangopaso, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Diadème de la parure de la reine Marie-Amélie et de la Reine Hortense - Musée du Louvre Objets d'art OA 11030.jpg",
+   "w": 9999,
+   "caption": "A stolen tiara with sapphires",
+   "credit": "Shonagon, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "d8-33M2wJ7o",
+   "title": "The story behind the Louvre crown jewel heist",
+   "credit": "Associated Press on YouTube",
+   "start": 0,
+   "end": 324
+  }
+ ]
+}

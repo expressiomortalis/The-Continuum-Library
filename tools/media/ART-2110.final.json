@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Diego Rivera 1932.jpg",
+   "w": 9999,
+   "caption": "Diego Rivera in 1932",
+   "credit": "Carl Van Vechten, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Wikimania 2015 15.07.2015 17-00-11.JPG",
+   "w": 9999,
+   "caption": "The National Palace in Mexico City, where Rivera painted",
+   "credit": "Dirk Ingo Franke, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6_eMmicft6Y",
+   "title": "How Diego Rivera Made His Murals",
+   "credit": "San Francisco Museum of Modern Art on YouTube",
+   "start": 0,
+   "end": 279
+  }
+ ]
+}

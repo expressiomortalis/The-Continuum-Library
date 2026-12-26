@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Andy Warhol by Bernard Gotfryd 1980.png",
+   "w": 9999,
+   "caption": "Andy Warhol in 1980",
+   "credit": "Bernard Gotfryd, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "20231006 723 La Cienega Boulevard (Former Ferus Gallery) 01.jpg",
+   "w": 9999,
+   "caption": "The house of the gallery in Los Angeles",
+   "credit": "TonyTheTiger, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "J2CtQD3OLRI",
+   "title": "Andy Warhol's Soup Cans: Why Is This Art?",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 429
+  }
+ ]
+}

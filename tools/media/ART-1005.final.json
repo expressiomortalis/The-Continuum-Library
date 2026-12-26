@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+   "w": 9999,
+   "caption": "The mask of Tutankhamun",
+   "credit": "Roland Unger, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Tutankhamun's mask, Burton photograph P0744, 1922.jpg",
+   "w": 9999,
+   "caption": "The mask still on the mummy, photographed by Harry Burton",
+   "credit": "Harry Burton, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UmL4uPn6xe0",
+   "title": "The Truth About King Tut's Golden Mask",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 2665
+  }
+ ]
+}

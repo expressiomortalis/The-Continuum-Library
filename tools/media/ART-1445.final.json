@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Four Horsemen (CBL WEp 0021).jpg",
+   "w": 9999,
+   "caption": "The Four Horsemen",
+   "credit": "Albrecht Dürer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Dürer Alte Pinakothek.jpg",
+   "w": 9999,
+   "caption": "Dürer, painted by himself in 1500",
+   "credit": "Albrecht Dürer, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "C3DmiEsvs6U",
+   "title": "Dürer's woodcuts and engravings",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 294
+  }
+ ]
+}

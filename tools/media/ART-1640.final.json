@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "El Greco - The Burial of the Count of Orgaz.JPG",
+   "w": 9999,
+   "caption": "The Burial of the Count of Orgaz",
+   "credit": "El Greco, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "El Greco - Portrait of a Man - WGA10554.jpg",
+   "w": 9999,
+   "caption": "Perhaps El Greco himself",
+   "credit": "El Greco, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "N09QNm3XKW4",
+   "title": "El Greco, The Burial of the Count of Orgaz",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 627
+  }
+ ]
+}

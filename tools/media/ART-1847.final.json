@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Totem RMBC 1.jpg",
+   "w": 9999,
+   "caption": "Totem poles in Victoria, Canada",
+   "credit": "H, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Wrangell totem poles.JPG",
+   "w": 9999,
+   "caption": "Totem poles in Wrangell, Alaska",
+   "credit": "James Crippen, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dPAkrXfMD7c",
+   "title": "Reading a Haida clan crest totem pole",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 280
+  },
+  {
+   "id": "-Zz-XMAEujg",
+   "title": "Watch artists carve and raise a Haida memorial pole in Prince Rupert",
+   "credit": "CBC Arts on YouTube",
+   "start": 0,
+   "end": 343
+  }
+ ]
+}

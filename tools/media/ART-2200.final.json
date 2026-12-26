@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Frida Kahlo, by Guillermo Kahlo.jpg",
+   "w": 9999,
+   "caption": "Frida Kahlo in 1932",
+   "credit": "Guillermo Kahlo, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Museo Frida Kahlo.JPG",
+   "w": 9999,
+   "caption": "Her blue house in Mexico City, now a museum",
+   "credit": "Nachtwächter, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "B9XYtPqWLB4",
+   "title": "Frida Kahlo: The woman behind the legend",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 247
+  }
+ ]
+}

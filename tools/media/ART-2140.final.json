@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "André Breton 1924.jpg",
+   "w": 9999,
+   "caption": "André Breton in 1924",
+   "credit": "André Breton, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6mp-fBJNQmU",
+   "title": "Dali, The Persistence of Memory",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 388
+  }
+ ]
+}

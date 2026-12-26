@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Clasm Chludov detail 9th century.jpg",
+   "w": 9999,
+   "caption": "A man paints over a picture of Christ, in a book from the 800s",
+   "credit": "Chludov 9th century, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Triumph orthodoxy.jpg",
+   "w": 9999,
+   "caption": "The return of the icons, on an icon from about 1400",
+   "credit": "British Museum, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZH0P0uBY3PY",
+   "title": "Icon of the Triumph of Orthodoxy",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 381
+  }
+ ]
+}

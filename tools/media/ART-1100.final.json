@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Cnidus Aphrodite Altemps Inv8619.jpg",
+   "w": 9999,
+   "caption": "A Roman copy of the statue from Knidos",
+   "credit": "Museo Nazionale Romano, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Aphrodite head Kaufmann Louvre.jpg",
+   "w": 9999,
+   "caption": "Head of Aphrodite, a copy after Praxiteles",
+   "credit": "Sting, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nI07zaDpnJU",
+   "title": "Capitoline Venus",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 237
+  }
+ ]
+}

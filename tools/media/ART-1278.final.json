@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sainte Chapelle - Upper level 1.jpg",
+   "w": 9999,
+   "caption": "Windows of the Sainte-Chapelle in Paris",
+   "credit": "Didier B ( Sam67fr ), Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Chartres - Vitrail de la Parabole du bon samaritain-2.jpg",
+   "w": 9999,
+   "caption": "The Good Samaritan, in a window at Chartres",
+   "credit": "MOSSOT, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vigjJih8Pn4",
+   "title": "Sainte-Chapelle, Paris",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 354
+  }
+ ]
+}

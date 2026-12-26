@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Terracotta Army-China2.jpg",
+   "w": 9999,
+   "caption": "Rows of clay soldiers",
+   "credit": "see source, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "51714-Terracota-Army.jpg",
+   "w": 9999,
+   "caption": "The biggest pit, under its hall",
+   "credit": "xiquinhosilva, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mP5p4QbvPtc",
+   "title": "The incredible history of China's terracotta warriors",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 272
+  },
+  {
+   "id": "RsUE-ZtcUFg",
+   "title": "The Terra-Cotta Warriors",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 251
+  }
+ ]
+}

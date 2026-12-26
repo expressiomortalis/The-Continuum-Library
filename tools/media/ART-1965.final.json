@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Henri Matisse, 1913, photograph by Alvin Langdon Coburn.jpg",
+   "w": 9999,
+   "caption": "Henri Matisse in 1913",
+   "credit": "Alvin Langdon Coburn, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "André Derain, 1905, Le séchage des voiles (The Drying Sails), oil on canvas, 82 x 101 cm, Pushkin Museum, Moscow. Exhibited at the 1905 Salon d'Automne.jpg",
+   "w": 9999,
+   "caption": "Boats drying their sails, by André Derain, 1905",
+   "credit": "André Derain, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "maRY3SyDzMA",
+   "title": "Vertigo of Color: Matisse, Derain, and the Origins of Fauvism",
+   "credit": "The Met on YouTube",
+   "start": 0,
+   "end": 1266
+  }
+ ]
+}

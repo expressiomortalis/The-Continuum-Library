@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "VanGogh-starry night ballance1.jpg",
+   "w": 9999,
+   "caption": "The Starry Night",
+   "credit": "Vincent van Gogh, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Vincent van Gogh - Self-Portrait - Google Art Project (454045).jpg",
+   "w": 9999,
+   "caption": "Van Gogh, painted by himself",
+   "credit": "Vincent van Gogh, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chambre van Gogh 1.JPG",
+   "w": 9999,
+   "caption": "A room like Van Gogh's in the hospital",
+   "credit": "Saint-Rémy Tourisme, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PMerSm2ToFY",
+   "title": "The unexpected math behind Van Gogh's \"Starry Night\"",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 279
+  },
+  {
+   "id": "ndwOgL3ZgCQ",
+   "title": "Vincent van Gogh, The Starry Night",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 308
+  }
+ ]
+}

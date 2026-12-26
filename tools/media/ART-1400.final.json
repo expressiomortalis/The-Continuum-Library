@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Florence - David by Donatello.jpg",
+   "w": 9999,
+   "caption": "Donatello's bronze David",
+   "credit": "Patrick A. Rodgers, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Donatello, miracolo della mula, 1446-49 ca. (pd, museo antoniano) 37 uomo che si allontana, forse autoritratto (cropped).jpg",
+   "w": 9999,
+   "caption": "An old man, perhaps Donatello himself",
+   "credit": "Francesco Bini, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0_p8USD0fjY",
+   "title": "Donatello, David",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 483
+  }
+ ]
+}

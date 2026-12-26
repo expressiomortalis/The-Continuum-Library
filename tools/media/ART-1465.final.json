@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Garden of earthly delights.jpg",
+   "w": 9999,
+   "caption": "The three panels",
+   "credit": "Hieronymus Bosch, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hieronymus Bosch - The Garden of Earthly Delights - Hell.jpg",
+   "w": 9999,
+   "caption": "The right panel, hell",
+   "credit": "Hieronymus Bosch, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SMOEKQtPsY4",
+   "title": "Hieronymus Bosch, The Garden of Earthly Delights",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 887
+  }
+ ]
+}

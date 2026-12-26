@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Discobolus in National Roman Museum Palazzo Massimo alle Terme.JPG",
+   "w": 9999,
+   "caption": "A Roman copy of Myron's statue",
+   "credit": "Livioandronico2013, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Discobolus red figure Louvre G292 full.jpg",
+   "w": 9999,
+   "caption": "A discus thrower on a Greek cup",
+   "credit": "Louvre Museum, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "OhJKDqZgNXg",
+   "title": "Myron, Discobolus (Discus Thrower)",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 226
+  }
+ ]
+}

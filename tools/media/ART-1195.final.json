@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sanvitale03.jpg",
+   "w": 9999,
+   "caption": "Emperor Justinian with his court",
+   "credit": "Roger Culos, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Basilica di San Vitale WLM23 006-edit.jpg",
+   "w": 9999,
+   "caption": "Mosaics around the altar of San Vitale",
+   "credit": "Mentnafunangann , edited by MenkinAlRire, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KTJi1jqimCw",
+   "title": "Paradise and power, San Vitale",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 705
+  }
+ ]
+}

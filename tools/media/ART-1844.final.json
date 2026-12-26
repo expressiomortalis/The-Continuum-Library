@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John Everett Millais - Ophelia - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Ophelia, by Millais",
+   "credit": "John Everett Millais, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "William Holman Hunt - The Hireling Shepherd.jpg",
+   "w": 9999,
+   "caption": "The Hireling Shepherd, by Hunt",
+   "credit": "William Holman Hunt, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "I2M7U8eCeHA",
+   "title": "Sir John Everett Millais, Ophelia",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 327
+  }
+ ]
+}

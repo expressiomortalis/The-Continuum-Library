@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Odo bayeux tapestry.png",
+   "w": 9999,
+   "caption": "Bishop Odo in the Battle of Hastings",
+   "credit": "Bayeux Museum, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bayeux Tapestry scene1 Edward.jpg",
+   "w": 9999,
+   "caption": "King Edward with Harold",
+   "credit": "Myrabella, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VCeydlr3Nww",
+   "title": "What's the story in the Bayeux Tapestry?",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 128
+  }
+ ]
+}

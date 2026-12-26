@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Porte de l'enfer Musée d'Orsay 01.jpg",
+   "w": 9999,
+   "caption": "The Gates of Hell in Paris",
+   "credit": "Deror Avi, Wikimedia Commons, free use with credit"
+  },
+  {
+   "commons": "Le Penseur by Rodin (Kunsthalle Bielefeld) 2014-04-10.JPG",
+   "w": 9999,
+   "caption": "The Thinker",
+   "credit": "Kaisching, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Auguste Rodin by George Charles Beresford (NPG x6573).jpg",
+   "w": 9999,
+   "caption": "Auguste Rodin in 1902",
+   "credit": "George Charles Beresford, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bfv9T1lSO2U",
+   "title": "Rodin, The Gates of Hell",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 218
+  },
+  {
+   "id": "dOqqBQ5Ha6Q",
+   "title": "What is \"The Thinker\" actually thinking about?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 356
+  }
+ ]
+}

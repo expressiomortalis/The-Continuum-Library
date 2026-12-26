@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Piet Mondriaan.jpg",
+   "w": 9999,
+   "caption": "Piet Mondrian in 1899",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Piet Mondrian, 1908-10, Evening; Red Tree (Avond; De rode boom), oil on canvas, 70 x 99 cm, Gemeentemuseum Den Haag.jpg",
+   "w": 9999,
+   "caption": "An early Mondrian: The Red Tree",
+   "credit": "Piet Mondrian, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "RietveldSchroederhuis.jpg",
+   "w": 9999,
+   "caption": "A house in the style of De Stijl, in Utrecht",
+   "credit": "Steinbach, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "O4eFB-VCIyI",
+   "title": "Modernism: De Stijl",
+   "credit": "Minneapolis Institute of Art on YouTube",
+   "start": 0,
+   "end": 122
+  },
+  {
+   "id": "NpWxl4C0OWU",
+   "title": "Mondrian, Composition No. II, with Red and Blue",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 363
+  }
+ ]
+}

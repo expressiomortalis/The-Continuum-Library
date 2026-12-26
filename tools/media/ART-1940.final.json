@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "1895 poster.jpg",
+   "w": 9999,
+   "caption": "Poster of the first show",
+   "credit": "Cyril S, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "La Biennale di Venezia 2019.jpg",
+   "w": 9999,
+   "caption": "The Biennale in 2019",
+   "credit": "Naturpuur, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IfRADh0uiwo",
+   "title": "What is the Venice Biennale and why should we care?",
+   "credit": "CBC Arts on YouTube",
+   "start": 0,
+   "end": 243
+  }
+ ]
+}

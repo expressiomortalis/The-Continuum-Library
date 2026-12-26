@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tizian 041.jpg",
+   "w": 9999,
+   "caption": "The Assumption of the Virgin",
+   "credit": "Titian, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Titian - Self-portrait (Museo del Prado).jpg",
+   "w": 9999,
+   "caption": "Titian, painted by himself",
+   "credit": "Titian, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2MzPOrcsWB0",
+   "title": "Titian, Assumption of the Virgin",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 205
+  }
+ ]
+}

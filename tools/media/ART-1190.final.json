@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Iziko Lydenburg Heads 1.JPG",
+   "w": 9999,
+   "caption": "One of the Lydenburg heads",
+   "credit": "Nkansahrexford, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Castle of Good Hope - Lydenburg Head.jpg",
+   "w": 9999,
+   "caption": "Another of the heads",
+   "credit": "Mike Peel, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KyrQTbyodO0",
+   "title": "Looking A Head: an online introduction to the Lydenburg Heads",
+   "credit": "Iziko Museums on YouTube",
+   "start": 0,
+   "end": 567
+  }
+ ]
+}

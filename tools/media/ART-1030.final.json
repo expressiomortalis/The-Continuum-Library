@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nok sculpture Louvre 70-1998-11-1.jpg",
+   "w": 9999,
+   "caption": "A seated Nok figure",
+   "credit": "Marie-Lan Nguyen, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Africa Nok Male Figure Kimbell.jpg",
+   "w": 9999,
+   "caption": "A Nok figure of a man",
+   "credit": "FA2010, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tEiM-9iTVAU",
+   "title": "Male Head, Nok culture",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 240
+  }
+ ]
+}

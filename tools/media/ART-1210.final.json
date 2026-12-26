@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "KellsFol292rIncipJohn.jpg",
+   "w": 9999,
+   "caption": "The first words of John's Gospel",
+   "credit": "Trinity College Dublin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "KellsFol032vChristEnthroned.jpg",
+   "w": 9999,
+   "caption": "Christ on a throne",
+   "credit": "Unattributed, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QWxIE-SwxQo",
+   "title": "The astonishing Book of Kells",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 396
+  }
+ ]
+}

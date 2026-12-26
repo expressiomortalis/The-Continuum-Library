@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ecstasy of St. Teresa HDR.jpg",
+   "w": 9999,
+   "caption": "Saint Teresa and the angel",
+   "credit": "Livioandronico2013, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Gian Lorenzo Bernini, self-portrait, c1623.jpg",
+   "w": 9999,
+   "caption": "Bernini, painted by himself",
+   "credit": "Gian Lorenzo Bernini, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "whU0UxlRmGA",
+   "title": "Bernini, The Ecstasy of Saint Teresa",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 358
+  }
+ ]
+}

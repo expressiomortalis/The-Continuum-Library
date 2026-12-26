@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "MoMa NY USA 1.jpg",
+   "w": 9999,
+   "caption": "The museum and its garden",
+   "credit": "hibino, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Mngjs-QsaPM",
+   "title": "Introduction to Modern Art & Ideas",
+   "credit": "The Museum of Modern Art on YouTube",
+   "start": 0,
+   "end": 88
+  }
+ ]
+}

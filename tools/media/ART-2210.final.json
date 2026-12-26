@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edward Hopper, New York artist LCCN2016871478 (cropped).jpg",
+   "w": 9999,
+   "caption": "Edward Hopper in 1937",
+   "credit": "Harris & Ewing, photographer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Edward Hopper House.JPG",
+   "w": 9999,
+   "caption": "The house where he was born, in Nyack",
+   "credit": "Alexisrael, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "--hoDMroROw",
+   "title": "Edward Hopper's Nighthawks",
+   "credit": "The Art Institute of Chicago on YouTube",
+   "start": 0,
+   "end": 155
+  }
+ ]
+}

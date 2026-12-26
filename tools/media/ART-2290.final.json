@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Spiral-jetty-from-rozel-point.png",
+   "w": 9999,
+   "caption": "Spiral Jetty from above",
+   "credit": "Soren Harward, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Approaching the the dry Spiral Jetty on June 18th, 2018.jpg",
+   "w": 9999,
+   "caption": "The dry jetty in 2018",
+   "credit": "Matthew.kowal, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vrbNsHs7ptE",
+   "title": "Robert Smithson, Spiral Jetty",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 411
+  }
+ ]
+}

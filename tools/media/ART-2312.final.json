@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jean-Claude and Christo, May 2009 (4) (cropped).jpg",
+   "w": 9999,
+   "caption": "Jeanne-Claude and Christo",
+   "credit": "Peabody Awards, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Reichstagchristo010.jpg",
+   "w": 9999,
+   "caption": "The roof while the cloth is put on",
+   "credit": "dontworry, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xhJvxkuwJXI",
+   "title": "From 1995: Christo & Jeanne-Claude put Berlin's Reichstag under wraps",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 510
+  }
+ ]
+}

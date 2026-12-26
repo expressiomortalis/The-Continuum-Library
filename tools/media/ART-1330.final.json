@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Giotto - Scrovegni - -31- - Kiss of Judas.jpg",
+   "w": 9999,
+   "caption": "The Kiss of Judas",
+   "credit": "Giotto, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "View looking towards entrance - Capella degli Scrovegni - Padua 2016 (2).jpg",
+   "w": 9999,
+   "caption": "Inside the chapel in Padua",
+   "credit": "José Luiz, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZPJ9g-GPa2s",
+   "title": "Giotto, Arena Chapel, part 1",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 269
+  }
+ ]
+}

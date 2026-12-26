@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Hunters in the Snow",
+   "credit": "Pieter Bruegel, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pieter Bruegel the Elder - The Painter and the Buyer, ca. 1566 - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "A painter and his buyer, perhaps Bruegel himself",
+   "credit": "Pieter Bruegel, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Pj3HdzOR2pY",
+   "title": "Bruegel, Hunters in the Snow (Winter)",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 267
+  }
+ ]
+}

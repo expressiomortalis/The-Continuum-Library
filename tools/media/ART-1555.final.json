@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hans Holbein the Younger - The Ambassadors - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "The Ambassadors, painted in London in 1533",
+   "credit": "Hans Holbein, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hans Holbein the Younger, self-portrait.jpg",
+   "w": 9999,
+   "caption": "Holbein, drawn by himself",
+   "credit": "Hans Holbein, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qOvxK_3HEco",
+   "title": "Hans Holbein the Younger, The Ambassadors",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 389
+  }
+ ]
+}

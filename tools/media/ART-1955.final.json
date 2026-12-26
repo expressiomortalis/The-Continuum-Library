@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Paul Cézanne - Montagne Saint-victoire - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Mont Sainte-Victoire, painted by Cézanne",
+   "credit": "Paul Cézanne, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mont Sainte-Victoire with Large Pine, by Paul Cézanne.jpg",
+   "w": 9999,
+   "caption": "The same mountain with a large pine",
+   "credit": "Paul Cézanne, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KJuYXFHvRaY",
+   "title": "Cézanne, Mont Sainte-Victoire",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 328
+  }
+ ]
+}

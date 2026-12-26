@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aj Wej-wej I (2017).jpg",
+   "w": 9999,
+   "caption": "Ai Weiwei",
+   "credit": "Jindřich Nosek (NoJin), Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Tate Modern - Bankside Power Station.jpg",
+   "w": 9999,
+   "caption": "The Tate Modern in London",
+   "credit": "Acabashi, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hD2V57Pdt6E",
+   "title": "Chinese artist Ai Weiwei's \"Sunflower Seeds\"",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 149
+  }
+ ]
+}

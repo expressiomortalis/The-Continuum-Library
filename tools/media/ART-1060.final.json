@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Euphronios Krater Antikensammlung Berlin.jpg",
+   "w": 9999,
+   "caption": "A bowl for mixing wine, painted by Euphronios",
+   "credit": "Picture taken by Marcus Cyron, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Athena Herakles Staatliche Antikensammlungen 2301 A.jpg",
+   "w": 9999,
+   "caption": "Herakles resting, with the goddess Athena",
+   "credit": "Bibi Saint-Pol, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KTl2Qz1Q7rM",
+   "title": "Figures in Red: Red-figure technique in ancient vase painting",
+   "credit": "Museum of Fine Arts, Boston on YouTube",
+   "start": 0,
+   "end": 331
+  },
+  {
+   "id": "WhPW50r07L8",
+   "title": "Making Greek Vases",
+   "credit": "Getty Museum on YouTube",
+   "start": 0,
+   "end": 260
+  }
+ ]
+}

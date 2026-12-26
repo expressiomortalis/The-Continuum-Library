@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Last Supper - Leonardo Da Vinci - High Resolution 32x16.jpg",
+   "w": 9999,
+   "caption": "The Last Supper",
+   "credit": "Leonardo da Vinci, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Santa Maria delle Grazie with Leonardo's The Last Supper.jpg",
+   "w": 9999,
+   "caption": "The dining hall in Milan with the painting",
+   "credit": "AI coolTIM, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XCg7o4onjxs",
+   "title": "Leonardo and the Last Supper",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 401
+  }
+ ]
+}

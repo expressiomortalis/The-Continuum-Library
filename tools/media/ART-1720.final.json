@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg",
+   "w": 9999,
+   "caption": "Las Meninas",
+   "credit": "Diego Velázquez, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Las Meninas mirror detail.jpg",
+   "w": 9999,
+   "caption": "The king and queen in the mirror",
+   "credit": "Diego Velázquez, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "loMy3sbW64g",
+   "title": "Why is this painting so captivating?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 233
+  },
+  {
+   "id": "_IBntk3Oj24",
+   "title": "Diego Velázquez, Las Meninas",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 658
+  }
+ ]
+}

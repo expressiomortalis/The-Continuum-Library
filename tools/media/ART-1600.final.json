@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Benin brass plaque 03 (cropped).jpg",
+   "w": 9999,
+   "caption": "A plaque from Benin",
+   "credit": "British Museum, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Benin Bronzes.jpg",
+   "w": 9999,
+   "caption": "Plaques in the British Museum",
+   "credit": "Warofdreams, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rp8flCwvoAU",
+   "title": "Western reactions to Benin bronzes",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 260
+  }
+ ]
+}

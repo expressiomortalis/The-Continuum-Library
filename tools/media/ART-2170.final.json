@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bundesarchiv Bild 183-H25224, Guernica, Ruinen.jpg",
+   "w": 9999,
+   "caption": "The town of Guernica after the bombs",
+   "credit": "Bundesarchiv, Wikimedia Commons, CC BY-SA 3.0 de"
+  },
+  {
+   "commons": "Edificio Sabatini. Museo Nacional Centro de Arte Reina Sofía.jpg",
+   "w": 9999,
+   "caption": "The museum in Madrid where the painting hangs",
+   "credit": "Museoreinasofia, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DJnH5CPCImY",
+   "title": "Why is this painting so shocking?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Self-portrait in a Straw Hat by Elisabeth-Louise Vigée-Lebrun.jpg",
+   "w": 9999,
+   "caption": "Vigée Le Brun, painted by herself",
+   "credit": "Élisabeth Vigée Le Brun, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Marie Antoinette and her Children by Élisabeth Vigée-Lebrun.jpg",
+   "w": 9999,
+   "caption": "Marie Antoinette with her children",
+   "credit": "Élisabeth Vigée Le Brun, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "kboppTV-SqM",
+   "title": "Vigée Le Brun, Self-Portrait with her Daughter, Julie",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 243
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "A Sunday on La Grande Jatte, Georges Seurat, 1884.jpg",
+   "w": 9999,
+   "caption": "A Sunday on La Grande Jatte",
+   "credit": "Georges Seurat, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Georges Seurat 1888.jpg",
+   "w": 9999,
+   "caption": "Georges Seurat in 1888",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wNB9Vm6MoDQ",
+   "title": "Seurat, A Sunday on La Grande Jatte",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 402
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hilma af Klint, 1915, Svanen, No. 17.jpg",
+   "w": 9999,
+   "caption": "The Swan, by Hilma af Klint, 1915",
+   "credit": "Hilma af Klint, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hilma af Klint, portrait photograph published in 1901.jpg",
+   "w": 9999,
+   "caption": "Hilma af Klint",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CHdud9km7bQ",
+   "title": "Hilma af Klint",
+   "credit": "Guggenheim Museum on YouTube",
+   "start": 0,
+   "end": 420
+  }
+ ]
+}

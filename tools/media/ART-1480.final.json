@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
+   "w": 9999,
+   "caption": "The Mona Lisa",
+   "credit": "Leonardo da Vinci, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yRK_uCMwZPY",
+   "title": "Why is the Mona Lisa so famous?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 337
+  },
+  {
+   "id": "B06PK4yZwvY",
+   "title": "Leonardo da Vinci, The Mona Lisa",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 288
+  }
+ ]
+}

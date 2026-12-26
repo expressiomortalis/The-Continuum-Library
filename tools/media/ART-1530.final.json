@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Raffael Stanza della Segnatura.jpg",
+   "w": 9999,
+   "caption": "The room in the Vatican with the painting",
+   "credit": "Lure, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sanzio 01 Plato Aristotle.jpg",
+   "w": 9999,
+   "caption": "Plato and Aristotle in the middle",
+   "credit": "Raphael, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Raffaello Sanzio.jpg",
+   "w": 9999,
+   "caption": "Raphael, painted by himself",
+   "credit": "Raphael, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Smd-q44ysoM",
+   "title": "Raphael, School of Athens",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 642
+  }
+ ]
+}

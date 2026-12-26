@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Amrita Sher-Gil 2.jpg",
+   "w": 9999,
+   "caption": "Amrita Sher-Gil",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Amrita Sher-Gil with 3 paintings.jpg",
+   "w": 9999,
+   "caption": "Sher-Gil with three of her paintings",
+   "credit": "Umrao Singh Sher-Gil, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ErT7rmlHMOU",
+   "title": "Amrita Sher-Gil: A Family Album",
+   "credit": "Sher-Gil Sundaram Arts Foundation on YouTube",
+   "start": 0,
+   "end": 2212
+  }
+ ]
+}

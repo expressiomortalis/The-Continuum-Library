@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Arsenale di Venezia towers.jpg",
+   "w": 9999,
+   "caption": "The Arsenale, where India showed its art",
+   "credit": "Pieter van Eekeren, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Venezia - Giardini della Biennale, padiglione italiano - Foto di Paolo Steffan.jpg",
+   "w": 9999,
+   "caption": "The main house in the Biennale park",
+   "credit": "Vaghestelledellorsa , Paolo Steffan, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7SYdCxoWZgI",
+   "title": "2026 Venice Art Biennale plunges into chaos",
+   "credit": "CGTN Europe on YouTube",
+   "start": 0,
+   "end": 119
+  }
+ ]
+}

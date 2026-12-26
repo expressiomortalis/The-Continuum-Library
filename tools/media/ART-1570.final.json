@@ -1,0 +1,17 @@
+{
+ "images": [
+  {
+   "commons": "Vite.jpg",
+   "w": 9999,
+   "caption": "The first page of Vasari's book, from 1568",
+   "credit": "Giorgio Vasari, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Zucchi, Jacopo - Vasari, Giorgio - Uffizi ICCD.jpg",
+   "w": 9999,
+   "caption": "Giorgio Vasari",
+   "credit": "Jacopo Zucchi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": []
+}
