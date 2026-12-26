@@ -2283,5 +2283,17 @@ LIBRARY["links"] = [
   {"from": "BIO-1660", "to": "BIO-3630", "why": "The experiment measures the natural selection that Darwin described.", "source": "https://the-ltee.org/about/"},
   {"from": "BIO-2830", "to": "BIO-3780", "why": "The double helix holds the code; the ribosome pictures show how it is turned into proteins.", "source": "https://www.nobelprize.org/prizes/chemistry/2009/popular-information/"},
   {"from": "BIO-3880", "to": "BIO-3890", "why": "Pääbo compared the bone's DNA with the Neanderthal DNA his team had read.", "source": "https://www.nobelprize.org/prizes/medicine/2022/press-release/"},
-  {"from": "BIO-2380", "to": "BIO-3990", "why": "The links between the nerve cells were found in electron microscope pictures.", "source": "https://www.nih.gov/news-events/nih-research-matters/complete-wiring-map-adult-fruit-fly-brain"}
+  {"from": "BIO-2380", "to": "BIO-3990", "why": "The links between the nerve cells were found in electron microscope pictures.", "source": "https://www.nih.gov/news-events/nih-research-matters/complete-wiring-map-adult-fruit-fly-brain"},
+  {"from": "EARTH-1340", "to": "LIT-1960", "why": "Mary Shelley wrote Frankenstein in the cold, dark summer that Tambora caused.", "source": "https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer"},
+  {"from": "EARTH-1730", "to": "EARTH-2260", "why": "The stripes make sense because Earth's magnetism had flipped, as Brunhes first saw.", "source": "https://pubs.usgs.gov/gip/dynamic/developing.html"},
+  {"from": "EARTH-1910", "to": "EARTH-2050", "why": "Charney's team did with a computer what Richardson had tried by hand.", "source": "https://history.aip.org/climate/GCM.htm"},
+  {"from": "EARTH-1840", "to": "EARTH-1920", "why": "Holmes gave an answer to what could move Wegener's continents.", "source": "https://pubs.usgs.gov/gip/dynamic/unanswered.html"},
+  {"from": "EARTH-1920", "to": "EARTH-2230", "why": "Holmes's idea of slow currents in the Earth influenced Hess.", "source": "https://pubs.usgs.gov/gip/dynamic/unanswered.html"},
+  {"from": "EARTH-2230", "to": "EARTH-2330", "why": "The ship tested whether the sea floor really spreads, and it does.", "source": "https://pubs.usgs.gov/gip/dynamic/developing.html"},
+  {"from": "EARTH-2210", "to": "EARTH-2575", "why": "The warning system set up after 1960 saved lives across the Pacific in 2011.", "source": "https://www.ncei.noaa.gov/news/day-2011-japan-earthquake-and-tsunami"},
+  {"from": "EARTH-2140", "to": "EARTH-2390", "why": "Broecker's warning built on the rise in carbon dioxide that Keeling had measured.", "source": "https://daily.jstor.org/remembering-climate-pioneer-dr-wallace-broecker"},
+  {"from": "EARTH-2020", "to": "EARTH-2400", "why": "The mud confirmed the timing that Milanković had calculated.", "source": "https://earthobservatory.nasa.gov/features/Milankovitch/milankovitch_3.php"},
+  {"from": "CHEM-3340", "to": "EARTH-2455", "why": "Molina and Rowland's warning about CFC gases led to the agreement.", "source": "https://ozone.unep.org/ozone-timeline"},
+  {"from": "EARTH-2440", "to": "EARTH-2455", "why": "Two years after the hole was reported, countries signed the agreement.", "source": "https://ozone.unep.org/ozone-timeline"},
+  {"from": "POL-2320", "to": "EARTH-2620", "why": "The Paris agreement set the 1.5 °C goal that the year is measured against.", "source": "https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"}
 ];
