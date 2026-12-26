@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Joshua Lederberg lab.jpg",
+   "w": 9999,
+   "caption": "Joshua Lederberg in his laboratory",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bacterial conjugation.png",
+   "w": 9999,
+   "caption": "Bacteria joined by thin threads, ready to pass on genes",
+   "credit": "Jonasz Patkowski, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7Q9Eg1GV6WI",
+   "title": "Bacterial Conjugation: Transfer of the F Plasmid",
+   "credit": "Life Sciences & Applications LSA on YouTube",
+   "start": 0,
+   "end": 94
+  }
+ ]
+}

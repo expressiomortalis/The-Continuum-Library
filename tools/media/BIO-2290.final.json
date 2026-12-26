@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Xenopus laevis 02.jpg",
+   "w": 9999,
+   "caption": "A frog, one of the animals later used to study the organiser",
+   "credit": "Brian Gratwicke, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "00L05Aqh7_0",
+   "title": "Hilde Mangold and the Organizer of Life",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 371
+  }
+ ]
+}

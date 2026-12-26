@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aristotle Altemps Inv8575.jpg",
+   "w": 9999,
+   "caption": "Aristotle, a Roman copy of a Greek bust",
+   "credit": "After Lysippos, photo Jastrow, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Octopus macropus.jpg",
+   "w": 9999,
+   "caption": "An octopus: Aristotle watched and described such sea animals",
+   "credit": "SUBnormali Team Original uploader was Yoruno at it.wikipedia, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WbeGLoeO5JA",
+   "title": "Aristotle: The First Scientist",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 590
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Marjorie Courtenay-Latimer and Coelacanth.jpg",
+   "w": 9999,
+   "caption": "Marjorie Courtenay-Latimer with the fish",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png",
+   "w": 9999,
+   "caption": "A living coelacanth near South Africa, 2019",
+   "credit": "Bruce A.S. Henderson, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ujKL1pUHDfo",
+   "title": "The coelacanth: A living fossil of a fish",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 257
+  }
+ ]
+}

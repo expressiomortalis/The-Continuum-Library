@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Melvin Calvin 1960s.jpg",
+   "w": 9999,
+   "caption": "Melvin Calvin in the 1960s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0UzMaoaXKaM",
+   "title": "Nature's smallest factory: The Calvin cycle",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 338
+  }
+ ]
+}

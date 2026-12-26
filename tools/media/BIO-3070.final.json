@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Rachel-Carson.jpg",
+   "w": 9999,
+   "caption": "Rachel Carson in 1943",
+   "credit": "U.S. Fish and Wildlife Service, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "DDT Powder.jpg",
+   "w": 9999,
+   "caption": "A pack of DDT, the pesticide she warned about",
+   "credit": "Xanthis, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ezVEzCmiXM4",
+   "title": "How one scientist took on the chemical industry",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 323
+  }
+ ]
+}

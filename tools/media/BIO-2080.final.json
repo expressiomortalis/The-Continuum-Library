@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ernest Starling portrait.jpg",
+   "w": 9999,
+   "caption": "Ernest Starling",
+   "credit": "Images from the History of Medicine (NLM), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "William Bayliss 1918b.jpg",
+   "w": 9999,
+   "caption": "William Bayliss in 1918",
+   "credit": "Unknown author, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-SPRPkLoKp8",
+   "title": "How do your hormones work?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 304
+  }
+ ]
+}

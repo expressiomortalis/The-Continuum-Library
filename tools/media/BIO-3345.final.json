@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Dr. Peter Grant measures bill length (2459195735).jpg",
+   "w": 9999,
+   "caption": "Peter Grant measures a bird's beak in 2007",
+   "credit": "David Craig from Salem, Oregon, USA, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Daphne Major - L.jpg",
+   "w": 9999,
+   "caption": "Daphne Major, the small island where they work",
+   "credit": "Sam L., Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Darwin's finches by Gould.jpg",
+   "w": 9999,
+   "caption": "Beaks of four Galápagos finches, drawn in 1845",
+   "credit": "John Gould (14.Sep.1804 - 3.Feb.1881), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0G2uDKYBX-c",
+   "title": "Environmental change and adaptation in Galápagos finches",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 141
+  }
+ ]
+}

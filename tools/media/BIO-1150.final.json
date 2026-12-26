@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Vesalius Fabrica fronticepiece.jpg",
+   "w": 9999,
+   "caption": "Title page of Vesalius's book, 1543",
+   "credit": "Andreas Vesalius, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Vesalius Fabrica p190.jpg",
+   "w": 9999,
+   "caption": "The muscles, from the same book",
+   "credit": "user:Rubén Grassi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ghb_6KfqRCI",
+   "title": "Vesalius' De Humani Corporis Fabrica",
+   "credit": "Royal College of Physicians and Surgeons of Glasgow on YouTube",
+   "start": 0,
+   "end": 85
+  }
+ ]
+}

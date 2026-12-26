@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Elizabeth Blackburn in 2024 by Christopher Michel.jpg",
+   "w": 9999,
+   "caption": "Elizabeth Blackburn in 2024",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Carol Greider by Chris Michel 1s946948-11-23.jpg",
+   "w": 9999,
+   "caption": "Carol Greider in 2021",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0zfpfD_ILF0",
+   "title": "Elizabeth Blackburn: Discovery of Telomeric DNA and Telomerase",
+   "credit": "iBiology Science Stories on YouTube",
+   "start": 0,
+   "end": 1200
+  },
+  {
+   "id": "2wseM6wWd74",
+   "title": "The science of cells that never get old",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1127
+  }
+ ]
+}

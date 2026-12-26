@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Casimir Funk 01.jpg",
+   "w": 9999,
+   "caption": "Casimir Funk, who invented the word \"vitamine\" in 1912",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ISZLTJH5lYg",
+   "title": "How do vitamins work?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 284
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Batesplate ArM.jpg",
+   "w": 9999,
+   "caption": "Butterflies that look alike, from Bates's paper",
+   "credit": "Henry Walter Bates, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Naturalist on the River Amazons figure 32.png",
+   "w": 9999,
+   "caption": "Bates among curious birds, from his book about the Amazon",
+   "credit": "Josiah Wood Whymper, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ORWvDfNTAZU",
+   "title": "Butterfly Mimicry",
+   "credit": "California Academy of Sciences on YouTube",
+   "start": 0,
+   "end": 154
+  }
+ ]
+}

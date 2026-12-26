@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Jennifer Doudna by Christopher Michel in 2023 01.jpg",
+   "w": 9999,
+   "caption": "Jennifer Doudna in 2023",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Emmanuelle Charpentier.jpg",
+   "w": 9999,
+   "caption": "Emmanuelle Charpentier in 2015",
+   "credit": "Bianca Fioretti, Hallbauer & Fioretti, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6tw_JVz_IEc",
+   "title": "How CRISPR lets you edit DNA",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 329
+  },
+  {
+   "id": "2pp17E4E-O8",
+   "title": "Genome Editing with CRISPR-Cas9",
+   "credit": "McGovern Institute on YouTube",
+   "start": 0,
+   "end": 253
+  }
+ ]
+}

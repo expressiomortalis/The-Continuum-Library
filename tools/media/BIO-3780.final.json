@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ribosome shape.png",
+   "w": 9999,
+   "caption": "The two parts of a ribosome",
+   "credit": "Vossman, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Ada Yonath Weizmann Institute of Science.jpg",
+   "w": 9999,
+   "caption": "Ada Yonath",
+   "credit": "English: Miki Koren, Weizmann Institute of Science עברית: מיקי קורן, מ, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RYVdDJ1cFrM",
+   "title": "The Story of Deciphering the Ribosome",
+   "credit": "The Royal Institution on YouTube",
+   "start": 0,
+   "end": 4003
+  }
+ ]
+}

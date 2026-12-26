@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Известная на весь Мир Денисова пещера. 01.jpg",
+   "w": 9999,
+   "caption": "Denisova Cave in 2008",
+   "credit": "Демин Алексей Барнаул, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Denisova Phalanx distalis.jpg",
+   "w": 9999,
+   "caption": "Copy of the tiny finger bone",
+   "credit": "Thilo Parg, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3DiCT5BDIGw",
+   "title": "Neanderthals and Denisovans",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 454
+  }
+ ]
+}

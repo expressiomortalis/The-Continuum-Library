@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Michael Rosbash EM1B8756 (38847326642).jpg",
+   "w": 9999,
+   "caption": "Michael Rosbash in 2017",
+   "credit": "Bengt Nyman from Vaxholm, Sweden, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Michael W. Young D81 4345 (38162439194).jpg",
+   "w": 9999,
+   "caption": "Michael Young in 2017",
+   "credit": "Bengt Nyman from Vaxholm, Sweden, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UbQ0RxQu2gM",
+   "title": "Circadian Rhythm and Your Brain's Clock",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 250
+  },
+  {
+   "id": "OAsDkCs6Td4",
+   "title": "Why is the circadian clock important?",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 490
+  }
+ ]
+}

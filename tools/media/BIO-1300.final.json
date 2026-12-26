@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Anthonie van Leeuwenhoek (1632-1723). Natuurkundige te Delft Rijksmuseum SK-A-957.jpeg",
+   "w": 9999,
+   "caption": "Antonie van Leeuwenhoek",
+   "credit": "Jan Verkolje, Rijksmuseum, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Animalcules observed by anton van leeuwenhoek c1795 1228575.jpg",
+   "w": 9999,
+   "caption": "The tiny creatures he saw, in a picture from about 1795",
+   "credit": "Daniel Dodd (or his son D P Dodd?) and John Pass, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Leeuwenhoek Microscope.png",
+   "w": 9999,
+   "caption": "A copy of one of his small microscopes",
+   "credit": "Jeroen Rouwkema, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YlETYpbQaqY",
+   "title": "The Gadget That Changed How We See The World",
+   "credit": "BBC Earth Science on YouTube",
+   "start": 0,
+   "end": 276
+  }
+ ]
+}

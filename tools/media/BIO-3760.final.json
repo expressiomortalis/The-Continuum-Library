@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Human embryonic stem cell colony phase.jpg",
+   "w": 9999,
+   "caption": "A group of human embryonic stem cells",
+   "credit": "Id711, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jamie Thomson.jpg",
+   "w": 9999,
+   "caption": "James Thomson in 2008",
+   "credit": "Jane Gitschier, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "evH0I7Coc54",
+   "title": "What are stem cells?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 251
+  }
+ ]
+}

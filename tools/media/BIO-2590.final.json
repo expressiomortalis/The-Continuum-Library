@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Bee waggle dance.png",
+   "w": 9999,
+   "caption": "The angle of the dance shows the way to the flowers",
+   "credit": "(Figure design: J. Tautz and M. Kleinhenz, Beegroup Würzburg.), Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Apis mellifera carnica worker honeycomb 3.jpg",
+   "w": 9999,
+   "caption": "Honeybees on their comb",
+   "credit": "Richard Bartz, Munich Makro Freak & Beemaster Hubert Seibring, Munich, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "12Q8FfyLLso",
+   "title": "The Waggle Dance: Inside the Animal Mind",
+   "credit": "BBC Earth on YouTube",
+   "start": 0,
+   "end": 159
+  },
+  {
+   "id": "aUCoLeI5Qxg",
+   "title": "The Waggle Dance",
+   "credit": "NOVA PBS Official on YouTube",
+   "start": 0,
+   "end": 206
+  }
+ ]
+}

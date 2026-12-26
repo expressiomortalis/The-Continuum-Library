@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Francis Crick crop.jpg",
+   "w": 9999,
+   "caption": "Francis Crick",
+   "credit": "Francis_Crick.png : Photo: Marc Lieberman, per ticket:2015100910022707, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bKIpDtJdK8Q",
+   "title": "Transcription and Translation: From DNA to Protein",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 387
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Svalbard Global Seed Vault February 2025.jpg",
+   "w": 9999,
+   "caption": "The door of the vault in 2025",
+   "credit": "Michael Major for Crop Trust, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Storage containers in Svalbard Global Seed Vault 01.jpg",
+   "w": 9999,
+   "caption": "Boxes of seeds inside",
+   "credit": "NordGen/Dag Terje Filip Endresen Dag Endresen, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2_OEsf-1qgY",
+   "title": "Inside the Svalbard Seed Vault",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 557
+  },
+  {
+   "id": "QHw4AxJX5Wo",
+   "title": "See inside the 'Doomsday' seed vault",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 203
+  }
+ ]
+}

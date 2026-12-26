@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Rudolf Virchow NLM3.jpg",
+   "w": 9999,
+   "caption": "Rudolf Virchow",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Virchow-cell.jpg",
+   "w": 9999,
+   "caption": "Drawings of cells from his book",
+   "credit": "unknown (Rudolf Virchow?), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4OpBylwH9DU",
+   "title": "The wacky history of cell theory",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 372
+  }
+ ]
+}

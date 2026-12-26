@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Santiago Ramón y Cajal (1852-1934) portrait (restored).jpg",
+   "w": 9999,
+   "caption": "Santiago Ramón y Cajal in 1899",
+   "credit": "Original photo is anonymous although published by Clark University in, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Purkinje cell by Cajal.png",
+   "w": 9999,
+   "caption": "One of his drawings of a nerve cell",
+   "credit": "The original uploader was PNG crusade bot ., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XKjAnNFMfhE",
+   "title": "Beautiful, Surreal Drawings of the Brain by the Father of Modern Neuroscience",
+   "credit": "New York University on YouTube",
+   "start": 0,
+   "end": 128
+  }
+ ]
+}

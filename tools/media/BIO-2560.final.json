@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Oswald T. Avery portrait 1937.jpg",
+   "w": 9999,
+   "caption": "Oswald Avery in 1937",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "DNA in water.jpg",
+   "w": 9999,
+   "caption": "DNA in water looks like white threads",
+   "credit": "Bbkkk, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6AxaamiNH5g",
+   "title": "How 3 Scientists Found that DNA is the Molecule of Heredity",
+   "credit": "YourekaScience on YouTube",
+   "start": 0,
+   "end": 305
+  }
+ ]
+}

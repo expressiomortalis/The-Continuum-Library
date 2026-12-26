@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jan Ingenhousz.jpg",
+   "w": 9999,
+   "caption": "Jan Ingenhousz",
+   "credit": "Unknnown, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Plagiomnium affine laminazellen.jpeg",
+   "w": 9999,
+   "caption": "Plant cells: the green parts catch light",
+   "credit": "Kristian Peters -- Fabelfroh, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Uiuct-2yAxA",
+   "title": "\"Photosynthesis\" experiment (How to make oxygen at home)",
+   "credit": "MEL Science on YouTube",
+   "start": 0,
+   "end": 74
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Blacksmoker in Atlantic Ocean.jpg",
+   "w": 9999,
+   "caption": "A hot spring on the sea floor",
+   "credit": "P. Rona / OAR/National Undersea Research Program (NURP); NOAA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Riftia tube worm colony Galapagos 2011.jpg",
+   "w": 9999,
+   "caption": "Giant tube worms at a vent near the Galápagos",
+   "credit": "NOAA Okeanos Explorer Program, Galapagos Rift Expedition 2011, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "ALVIN submersible.jpg",
+   "w": 9999,
+   "caption": "The diving vessel Alvin in 1978",
+   "credit": "The original uploader was Jholman . Later versions were uploaded by A, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xFAu8CqCtR8",
+   "title": "What are hydrothermal vents?",
+   "credit": "Woods Hole Oceanographic Institution on YouTube",
+   "start": 0,
+   "end": 145
+  }
+ ]
+}

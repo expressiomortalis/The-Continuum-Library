@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Craig Mello 01 (cropped).jpg",
+   "w": 9999,
+   "caption": "Craig Mello in 2014",
+   "credit": "Bengt Oberger, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tzlGU5EI9rU",
+   "title": "RNAi: Slicing, dicing and serving your cells",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 248
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Christiane Nüsslein-Volhard mg 4383.jpg",
+   "w": 9999,
+   "caption": "Christiane Nüsslein-Volhard",
+   "credit": "Rama, Wikimedia Commons, CC BY-SA 2.0 fr"
+  },
+  {
+   "commons": "Wieschaus ecal2011.jpg",
+   "w": 9999,
+   "caption": "Eric Wieschaus in 2011",
+   "credit": "Matthias Kubisch, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "k29TkLnFMts",
+   "title": "How the Fruit Fly Revolutionized Biology",
+   "credit": "NOVA PBS Official on YouTube",
+   "start": 0,
+   "end": 738
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Phillip A Sharp.jpg",
+   "w": 9999,
+   "caption": "Phillip Sharp with US president George W. Bush",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Roberts, Richard John (1943).jpg",
+   "w": 9999,
+   "caption": "Richard Roberts in 2007",
+   "credit": "paloma.cl, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YgmoHtLGb5c",
+   "title": "mRNA splicing",
+   "credit": "Oxford Academic on YouTube",
+   "start": 0,
+   "end": 333
+  }
+ ]
+}

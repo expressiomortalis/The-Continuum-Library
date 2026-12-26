@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Theodor Schwann Litho.jpg",
+   "w": 9999,
+   "caption": "Theodor Schwann in 1857",
+   "credit": "Rudolph Hoffmann, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "PSM V22 D156 Matthias Jacob Schleiden.jpg",
+   "w": 9999,
+   "caption": "Matthias Schleiden",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4OpBylwH9DU",
+   "title": "The wacky history of cell theory",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 372
+  }
+ ]
+}

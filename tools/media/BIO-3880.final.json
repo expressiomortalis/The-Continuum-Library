@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Professor Svante Paabo ForMemRS (cropped) (cropped).jpg",
+   "w": 9999,
+   "caption": "Svante Pääbo in 2016",
+   "credit": "The Royal Society, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Neanderthal at AMNH (cropped).jpg",
+   "w": 9999,
+   "caption": "A Neanderthal skeleton, put together for a museum",
+   "credit": "Ryan Schwark, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "kU0ei9ApmsY",
+   "title": "DNA clues to our inner neanderthal",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1022
+  }
+ ]
+}

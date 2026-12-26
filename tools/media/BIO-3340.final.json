@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Harold E. Varmus 01.jpg",
+   "w": 9999,
+   "caption": "Harold Varmus",
+   "credit": "Pundit, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Nci-vol-8172-300 j michael bishop.jpg",
+   "w": 9999,
+   "caption": "J. Michael Bishop",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "C9F3LPlmSJA",
+   "title": "Oncogenes: What is Cancer?",
+   "credit": "National Cancer Institute on YouTube",
+   "start": 0,
+   "end": 39
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Walther flemming 2.jpg",
+   "w": 9999,
+   "caption": "Walther Flemming",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Zellsubstanz-Kern-Kerntheilung.jpg",
+   "w": 9999,
+   "caption": "Dividing cells, drawn by Flemming in 1882",
+   "credit": "Walther Flemming, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gaoClYzS3Fw",
+   "title": "Mitosis: How One Cell Becomes Two",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 381
+  }
+ ]
+}

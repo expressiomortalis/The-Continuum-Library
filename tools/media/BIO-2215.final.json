@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Martha last passenger pigeon 1912.jpg",
+   "w": 9999,
+   "caption": "Martha in the zoo in 1912",
+   "credit": "Enno Meyer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pigeon-of-passage.jpg",
+   "w": 9999,
+   "caption": "Passenger pigeons, in an old picture",
+   "credit": "Mark Catesby, George Edwards, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wx-cGnvKsvo",
+   "title": "This Is Martha, the World's Last-Known Passenger Pigeon",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 169
+  },
+  {
+   "id": "twr53QVGh0E",
+   "title": "What Caused the Mass Extinction of Billions of Passenger Pigeons?",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 346
+  }
+ ]
+}

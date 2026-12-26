@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ernst Haeckel 1860.jpg",
+   "w": 9999,
+   "caption": "Ernst Haeckel in 1860",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Haeckel Actiniae.jpg",
+   "w": 9999,
+   "caption": "Sea anemones, drawn by Haeckel",
+   "credit": "Ernst Haeckel, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "izRvPaAWgyw",
+   "title": "Ecology: Rules for Living on Earth",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 626
+  }
+ ]
+}

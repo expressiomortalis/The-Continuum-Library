@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 7 (cropped).jpg",
+   "w": 9999,
+   "caption": "Demis Hassabis in 2024",
+   "credit": "John Sears, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "John Jumper Nobel Week 2026 (cropped).jpg",
+   "w": 9999,
+   "caption": "John Jumper in 2026",
+   "credit": "Marlene Landu, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "P_fHJIYENdI",
+   "title": "AlphaFold: The Most Useful Thing AI Has Ever Done",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 1492
+  }
+ ]
+}

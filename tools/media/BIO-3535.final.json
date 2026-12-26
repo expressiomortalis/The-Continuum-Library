@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tim Hunt at UCSF 05 2009 (4).jpg",
+   "w": 9999,
+   "caption": "Tim Hunt in 2009",
+   "credit": "Masur, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Paracentrotus lividus profil.JPG",
+   "w": 9999,
+   "caption": "A sea urchin",
+   "credit": "Frédéric Ducarme, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eqJqhA8HSJ0",
+   "title": "The Cell Cycle and its Regulation",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 760
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alec Jeffreys.jpg",
+   "w": 9999,
+   "caption": "Alec Jeffreys in 2009",
+   "credit": "Jane Gitschier, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "CBP chemist reads a DNA profile.jpg",
+   "w": 9999,
+   "caption": "A chemist reads a DNA profile",
+   "credit": "James Tourtellotte, photo editor of CBP Today, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QxCoG5vuinc",
+   "title": "The first use of DNA fingerprinting in a criminal case",
+   "credit": "University of Leicester on YouTube",
+   "start": 0,
+   "end": 198
+  }
+ ]
+}

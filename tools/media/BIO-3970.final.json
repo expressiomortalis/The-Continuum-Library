@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "NHGRI human male karyotype.png",
+   "w": 9999,
+   "caption": "The chromosomes of a man, in pairs",
+   "credit": "Courtesy: National Human Genome Research Institute, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SZpcOy63lWw",
+   "title": "Fully Sequencing the Human Genome",
+   "credit": "National Human Genome Research Institute on YouTube",
+   "start": 0,
+   "end": 67
+  }
+ ]
+}

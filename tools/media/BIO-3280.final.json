@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "SJ Gould 1985 Flamingos Smile Jacket Photo by Eric Taylor.png",
+   "w": 9999,
+   "caption": "Stephen Jay Gould, about 1985",
+   "credit": "Eric Taylor, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "PunctuatedEquilibrium.png",
+   "w": 9999,
+   "caption": "Change in bursts (above) and slow, steady change (below)",
+   "credit": "Miguel Chavez, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9uqpcKWuhrU",
+   "title": "Niles Eldredge: Trilobites and Punctuated Equilibria",
+   "credit": "American Museum of Natural History on YouTube",
+   "start": 0,
+   "end": 286
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Scientist Alfred Hershey and Martha Chase.jpg",
+   "w": 9999,
+   "caption": "Martha Chase and Alfred Hershey",
+   "credit": "Rohit Kumar Sengupta, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Enterobacteria phage T2 transmission electron micrograph.jpg",
+   "w": 9999,
+   "caption": "The kind of virus they used, in an electron microscope",
+   "credit": "SnaxMikn, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZtSfFqqhEIY",
+   "title": "The Hershey and Chase Experiment",
+   "credit": "YourekaScience on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

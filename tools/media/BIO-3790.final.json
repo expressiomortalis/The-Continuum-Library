@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Wellcome genome bookcase.png",
+   "w": 9999,
+   "caption": "The human genome printed as books, in London",
+   "credit": "Russ London, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AhsIF-cmoQQ",
+   "title": "The race to sequence the human genome",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 300
+  },
+  {
+   "id": "qOW5e4BgEa4",
+   "title": "Lessons from the Human Genome Project",
+   "credit": "National Human Genome Research Institute on YouTube",
+   "start": 0,
+   "end": 447
+  }
+ ]
+}

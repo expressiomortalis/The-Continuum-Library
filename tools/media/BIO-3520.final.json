@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Thomas Robert Cech.jpg",
+   "w": 9999,
+   "caption": "Thomas Cech in 2005",
+   "credit": "Jane Gitschier, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Full length hammerhead ribozyme.png",
+   "w": 9999,
+   "caption": "Model of an RNA that works like an enzyme",
+   "credit": "Wgscott, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WAChisSiW3o",
+   "title": "Tom Cech: Discovering Ribozymes",
+   "credit": "iBiology Science Stories on YouTube",
+   "start": 0,
+   "end": 607
+  },
+  {
+   "id": "VYQQD0KNOis",
+   "title": "The RNA Origin of Life",
+   "credit": "NOVA PBS Official on YouTube",
+   "start": 0,
+   "end": 190
+  }
+ ]
+}

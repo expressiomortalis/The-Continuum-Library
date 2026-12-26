@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Frederick Sanger2.jpg",
+   "w": 9999,
+   "caption": "Frederick Sanger",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Radioactive Fluorescent Seq.jpg",
+   "w": 9999,
+   "caption": "DNA read by the old method (left) and by a later, automatic one",
+   "credit": "Abizar, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MvuYATh7Y74",
+   "title": "How to sequence the human genome",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 305
+  }
+ ]
+}

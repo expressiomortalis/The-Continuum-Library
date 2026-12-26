@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "DNA Model Crick-Watson.jpg",
+   "w": 9999,
+   "caption": "The model that Crick and Watson built, in a museum",
+   "credit": "Alkivar, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Rosalind Franklin (retouched).jpg",
+   "w": 9999,
+   "caption": "Rosalind Franklin in 1955; her X-ray pictures showed the way",
+   "credit": "MRC Laboratory of Molecular Biology, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BIP0lYrdirI",
+   "title": "Rosalind Franklin: DNA's unsung hero",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 250
+  },
+  {
+   "id": "VHcPLIccT34",
+   "title": "How Three Scientists 'Found the Secret of Life'",
+   "credit": "BBC Earth Science on YouTube",
+   "start": 0,
+   "end": 282
+  }
+ ]
+}

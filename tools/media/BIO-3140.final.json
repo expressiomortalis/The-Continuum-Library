@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ochre sea stars.jpg",
+   "w": 9999,
+   "caption": "The kind of starfish that Paine removed",
+   "credit": "D. Gordon E. Robertson, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "California Mussels 002.jpg",
+   "w": 9999,
+   "caption": "Mussels, which take over when the starfish are gone",
+   "credit": "Sharon Mollerus, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rN5KzBVxNl4",
+   "title": "How Starfish Changed Modern Ecology",
+   "credit": "Nature on PBS on YouTube",
+   "start": 0,
+   "end": 176
+  }
+ ]
+}

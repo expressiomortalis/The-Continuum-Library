@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Gregor Mendel 2.jpg",
+   "w": 9999,
+   "caption": "Gregor Mendel, about 1862",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Dominant-recessive inheritance - flowers of pea plants.png",
+   "w": 9999,
+   "caption": "How the colour of pea flowers is passed on",
+   "credit": "Sciencia58, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Mehz7tCxjSE",
+   "title": "How Mendel's pea plants helped us understand genetics",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 187
+  },
+  {
+   "id": "GTiOETaZg4w",
+   "title": "The Man Who Discovered Dominant & Recessive Genes: Meet Gregor Mendel",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 655
+  }
+ ]
+}

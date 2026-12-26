@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Jane Goodall at TEDGlobal 2007-cropped.jpg",
+   "w": 9999,
+   "caption": "Jane Goodall in 2007",
+   "credit": "Erik (HASH) Hersman from Orlando, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "015 Chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg",
+   "w": 9999,
+   "caption": "A wild chimpanzee in Uganda",
+   "credit": "© Giles Laurent , gileslaurent.com , License CC BY-SA, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bimP-sptjQc",
+   "title": "The Discovery that Started It All",
+   "credit": "Jane Goodall Institute USA on YouTube",
+   "start": 0,
+   "end": 169
+  },
+  {
+   "id": "inFkERO30oM",
+   "title": "Termite Fishing",
+   "credit": "Jane Goodall Institute USA on YouTube",
+   "start": 0,
+   "end": 127
+  }
+ ]
+}

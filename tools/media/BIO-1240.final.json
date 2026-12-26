@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "RobertHookeMicrographia1665.jpg",
+   "w": 9999,
+   "caption": "Hooke's drawing of cells in cork",
+   "credit": "Robert Hooke, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "HookeFlea01.jpg",
+   "w": 9999,
+   "caption": "A flea from the same book",
+   "credit": "Robert Hooke, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hooke-microscope.png",
+   "w": 9999,
+   "caption": "Hooke's microscope",
+   "credit": "Robert Hooke, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "a7M40Yo0R2E",
+   "title": "Micrographia: turning the pages of Robert Hooke's masterpiece",
+   "credit": "The Royal Society on YouTube",
+   "start": 0,
+   "end": 757
+  },
+  {
+   "id": "4OpBylwH9DU",
+   "title": "The wacky history of cell theory",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 372
+  }
+ ]
+}

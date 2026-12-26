@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Urease 3LA4.png",
+   "w": 9999,
+   "caption": "Computer picture of the enzyme from jack beans",
+   "credit": "Boghog, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Canavalia ensiformis MHNT.BOT.2013.22.55.jpg",
+   "w": 9999,
+   "caption": "Jack beans",
+   "credit": "Roger Culos, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "H_1ULIKzwfA",
+   "title": "Enzymes: Nature's Factory Workers",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 437
+  }
+ ]
+}
