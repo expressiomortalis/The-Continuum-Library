@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Albert Camus, gagnant de prix Nobel, portrait en buste, posé au bureau, faisant face à gauche, cigarette de tabagisme.jpg",
+   "w": 9999,
+   "caption": "Albert Camus, 1957",
+   "credit": "Photograph by United Press International, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Nekyia Staatliche Antikensammlungen 1494 n2.jpg",
+   "w": 9999,
+   "caption": "Sisyphus pushes his stone, on a Greek vase",
+   "credit": "Bibi Saint-Pol, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "q4pDUxth5fQ",
+   "title": "The myth of Sisyphus",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 297
+  }
+ ]
+}

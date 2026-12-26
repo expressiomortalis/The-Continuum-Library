@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "David - The Death of Socrates.jpg",
+   "w": 9999,
+   "caption": "Socrates takes the poison, painted in 1787",
+   "credit": "Jacques-Louis David, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Socrates Louvre.jpg",
+   "w": 9999,
+   "caption": "A Roman bust of Socrates",
+   "credit": "Sting, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NpV4DWL0bSw",
+   "title": "Classical Greek Philosophy: Socrates and Plato",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 555
+  }
+ ]
+}

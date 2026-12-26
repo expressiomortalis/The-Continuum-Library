@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Busto di Parmenide (cropped).jpg",
+   "w": 9999,
+   "caption": "A bust said to show Parmenides",
+   "credit": "Sergio Spolti, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Greek street - III century BC - Porta Rosa - Velia - Italy.JPG",
+   "w": 9999,
+   "caption": "An ancient street in Elea, Italy, his home town",
+   "credit": "Heinz-Josef Lücking, Wikimedia Commons, CC BY-SA 3.0 de"
+  }
+ ],
+ "videos": [
+  {
+   "id": "epCOGAa7tRQ",
+   "title": "The Presocratics: Crash Course History of Science #2",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 752
+  }
+ ]
+}

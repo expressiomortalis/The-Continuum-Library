@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "David Hume Ramsay.jpg",
+   "w": 9999,
+   "caption": "David Hume, 1766",
+   "credit": "Allan Ramsay, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "A Treatise of Human Nature by David Hume.jpg",
+   "w": 9999,
+   "caption": "His Treatise, 1739",
+   "credit": "David Hume, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BQ2qjVkMj6s",
+   "title": "David Hume and his theory on knowledge",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 264
+  }
+ ]
+}

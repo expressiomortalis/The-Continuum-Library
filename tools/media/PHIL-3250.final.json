@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Schlick sitting.jpg",
+   "w": 9999,
+   "caption": "Moritz Schlick, who led the circle",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Otto Neurath.jpg",
+   "w": 9999,
+   "caption": "Otto Neurath",
+   "credit": "Heinrich Hoffmann, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DYahtF5weHI",
+   "title": "Analytic Philosophy Part 2: The Vienna Circle",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 604
+  }
+ ]
+}

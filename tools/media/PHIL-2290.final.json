@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Blaise Pascal Versailles.JPG",
+   "w": 9999,
+   "caption": "Blaise Pascal",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Masque mortuaire original de Blaise Pascal (Société de Port-Royal).jpg",
+   "w": 9999,
+   "caption": "Mask made of his face after his death, 1662",
+   "credit": "Clermont Auvergne Métropole, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "S93jMOqF-oE",
+   "title": "Indiana Jones & Pascal's Wager: Crash Course Philosophy #15",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 553
+  }
+ ]
+}

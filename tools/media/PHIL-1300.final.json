@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aristotle Altemps Inv8575.jpg",
+   "w": 9999,
+   "caption": "Aristotle, a Roman copy of a Greek bust",
+   "credit": "Jastrow, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Aristotelis De Moribus ad Nicomachum.jpg",
+   "w": 9999,
+   "caption": "A page of his ethics in Greek and Latin",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PrvtOWEXDIQ",
+   "title": "Aristotle & Virtue Theory: Crash Course Philosophy #38",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 562
+  }
+ ]
+}

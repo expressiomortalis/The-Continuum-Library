@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Duck-Rabbit illusion.jpg",
+   "w": 9999,
+   "caption": "A duck or a rabbit? A picture he discusses in the book",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zmwgmt7wcv8",
+   "title": "Language & Meaning: Crash Course Philosophy #26",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 572
+  }
+ ]
+}

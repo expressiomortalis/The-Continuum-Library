@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Plato Silanion Musei Capitolini MC1377.png",
+   "w": 9999,
+   "caption": "Plato, a Roman copy of a Greek bust",
+   "credit": "Marie-Lan Nguyen, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Platon Cave Sanraedam 1604.jpg",
+   "w": 9999,
+   "caption": "Plato's cave, in which people take shadows for the real world, 1604",
+   "credit": "Jan Saenredam, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1RWOpQXTltA",
+   "title": "Plato's Allegory of the Cave",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 273
+  }
+ ]
+}

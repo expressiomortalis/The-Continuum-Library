@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Frans Hals - Portret van René Descartes.jpg",
+   "w": 9999,
+   "caption": "René Descartes",
+   "credit": "After Frans Hals, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Meditationes de prima philosophia 1641.jpg",
+   "w": 9999,
+   "caption": "His Meditations, 1641",
+   "credit": "Bibliothèque Nationale de France, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MLKrmw906TM",
+   "title": "Cartesian Skepticism: Crash Course Philosophy #5",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 601
+  }
+ ]
+}

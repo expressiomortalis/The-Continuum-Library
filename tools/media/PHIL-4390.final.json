@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Prof Nick Bostrom 324-1.jpg",
+   "w": 9999,
+   "caption": "Nick Bostrom",
+   "credit": "Future of Humanity Institute, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MnT1xgZgkpk",
+   "title": "What happens when our computers get smarter than we are?",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 992
+  }
+ ]
+}

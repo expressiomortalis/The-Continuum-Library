@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Duble herma of Socrates and Seneca Antikensammlung Berlin 07.jpg",
+   "w": 9999,
+   "caption": "A Roman bust of Seneca",
+   "credit": "Calidius, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Seneca the Younger, Letters, Florence, Plut. 45.33.jpg",
+   "w": 9999,
+   "caption": "His letters, copied by hand",
+   "credit": "Seneca, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Yhn1Fe8cT0Q",
+   "title": "Stoicism as a philosophy for an ordinary life",
+   "credit": "TEDx Talks on YouTube",
+   "start": 0,
+   "end": 1119
+  }
+ ]
+}

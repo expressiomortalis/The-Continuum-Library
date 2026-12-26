@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "St-thomas-aquinasFXD.jpg",
+   "w": 9999,
+   "caption": "Thomas Aquinas, painted in 1476",
+   "credit": "Carlo Crivelli, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "SummaTheologiae.jpg",
+   "w": 9999,
+   "caption": "A page of his Summa",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "r_UfYY7aWKo",
+   "title": "Natural Law Theory: Crash Course Philosophy #34",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 579
+  }
+ ]
+}

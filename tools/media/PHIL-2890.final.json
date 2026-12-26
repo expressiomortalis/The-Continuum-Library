@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Benjamin D. Maxham - Henry David Thoreau - Restored.jpg",
+   "w": 9999,
+   "caption": "Thoreau, 1856",
+   "credit": "Benjamin D. Maxham active 1848 - 1858, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Replica of Thoreau's cabin near Walden Pond and his statue.jpg",
+   "w": 9999,
+   "caption": "A copy of his cabin, with his statue",
+   "credit": "RhythmicQuietude at en.wikipedia, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cav6kIEgJKs",
+   "title": "Henry David Thoreau's \"Civil Disobedience\"",
+   "credit": "PBS LearningMedia on YouTube",
+   "start": 0,
+   "end": 450
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "RWEmerson1859.jpg",
+   "w": 9999,
+   "caption": "Ralph Waldo Emerson, 1859",
+   "credit": "Photographer unidentified, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vjqWqcYgF8Y",
+   "title": "Henry David Thoreau, Ralph Waldo Emerson and Transcendentalism",
+   "credit": "PBS on YouTube",
+   "start": 0,
+   "end": 325
+  }
+ ]
+}

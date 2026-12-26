@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Karl Popper.jpg",
+   "w": 9999,
+   "caption": "Karl Popper",
+   "credit": "LSE Library, Wikimedia Commons, no known restrictions"
+  },
+  {
+   "commons": "Black swan (Cygnus atratus) Scottsdale.jpg",
+   "w": 9999,
+   "caption": "One black swan is enough to show that not all swans are white",
+   "credit": "Charles J. Sharp, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-X8Xfl0JdTQ",
+   "title": "Karl Popper, Science, & Pseudoscience: Crash Course Philosophy #8",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 537
+  }
+ ]
+}

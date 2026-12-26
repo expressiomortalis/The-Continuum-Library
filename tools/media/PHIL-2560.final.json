@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Kant-KdrV-1781.png",
+   "w": 9999,
+   "caption": "The Critique of Pure Reason, 1781",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Immanuel Kant - Gemaelde 1.jpg",
+   "w": 9999,
+   "caption": "Immanuel Kant",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7hHXYiCNkgE",
+   "title": "Idealism Part 1: Berkeley and Kant",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 509
+  }
+ ]
+}

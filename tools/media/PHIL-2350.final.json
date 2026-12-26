@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Godfrey Kneller - Portrait of John Locke (Hermitage).jpg",
+   "w": 9999,
+   "caption": "John Locke, 1697",
+   "credit": "Godfrey Kneller, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Locke Essay 1690.jpg",
+   "w": 9999,
+   "caption": "His Essay, 1690",
+   "credit": "John Locke, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5C-s4JrymKM",
+   "title": "Locke, Berkeley, & Empiricism: Crash Course Philosophy #6",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 592
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Harry Frankfurt at 2017 ACLS Annual Meeting.jpg",
+   "w": 9999,
+   "caption": "Harry Frankfurt in 2017",
+   "credit": "ACLS, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KETTtiprINU",
+   "title": "Compatibilism: Crash Course Philosophy #25",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 535
+  }
+ ]
+}

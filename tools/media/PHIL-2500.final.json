@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Adam Smith The Muir portrait.jpg",
+   "w": 9999,
+   "caption": "Adam Smith",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Adam Smith Moral Sentiments 1759.jpg",
+   "w": 9999,
+   "caption": "His book, 1759",
+   "credit": "Adam Smith, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DTDUzd6_6Vw",
+   "title": "Adam Smith, Theory of Moral Sentiments",
+   "credit": "Marginal Revolution University on YouTube",
+   "start": 0,
+   "end": 502
+  }
+ ]
+}
