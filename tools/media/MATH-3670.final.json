@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Aperiodic monotile tiling.png",
+   "w": 9999,
+   "caption": "A tiling with the single shape",
+   "credit": "Smith, Myers, Kaplan and Goodman-Strauss, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_ZS3Oqg1AX0",
+   "title": "Discovery of the Aperiodic Monotile",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 1864
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "John Napier of Merchiston, 1616.jpg",
+   "w": 9999,
+   "caption": "John Napier in 1616",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Logarithms book Napier.jpg",
+   "w": 9999,
+   "caption": "Title page of Napier's book of 1614",
+   "credit": "John Napier, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zzu2POfYv0Y",
+   "title": "Logarithms, Explained",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 214
+  },
+  {
+   "id": "AGCUm_jWtt4",
+   "title": "How does math guide our ships at sea?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 259
+  }
+ ]
+}

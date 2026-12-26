@@ -1,5 +1,24 @@
 {
- "images": [],
+ "images": [
+  {
+   "commons": "John Robert Schrieffer 1972.jpg",
+   "w": 9999,
+   "caption": "John Robert Schrieffer in 1972",
+   "credit": "Dutch National Archives, Anefo, Wikimedia Commons, CC BY-SA 3.0 nl"
+  },
+  {
+   "commons": "Nobel Laureate Leon Cooper in 2007.jpg",
+   "w": 9999,
+   "caption": "Leon Cooper in 2007",
+   "credit": "Kenneth C. Zirkel, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Bardeen plaque uiuc.jpg",
+   "w": 9999,
+   "caption": "A plaque for John Bardeen at the University of Illinois",
+   "credit": "Ragib, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
  "videos": [
   {
    "id": "681nX33wfLI",

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nice Cup of Tea.jpg",
+   "w": 9999,
+   "caption": "Fisher used a test with cups of tea to explain his method",
+   "credit": "Vanderdecken, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Fisher-stainedglass-gonville-caius.jpg",
+   "w": 9999,
+   "caption": "A window for Fisher in Cambridge, with a pattern he used to plan experiments",
+   "credit": "Schutz, window by Maria McClafferty, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8ERFV7rV0vg",
+   "title": "The Tea Lady Experiment",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 1027
+  }
+ ]
+}

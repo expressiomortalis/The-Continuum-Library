@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Richard Price West.jpg",
+   "w": 9999,
+   "caption": "Richard Price, who published the work after Bayes died, in 1784",
+   "credit": "Benjamin West, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bayes-Cotton Tomb at Bunhill Fields - geograph.org.uk - 702746.jpg",
+   "w": 9999,
+   "caption": "The tomb of Thomas Bayes in London",
+   "credit": "John Bayes, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "R13BD8qKeTg",
+   "title": "The Bayesian Trap",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 637
+  }
+ ]
+}

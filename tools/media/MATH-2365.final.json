@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Régua e compasso.jpg",
+   "w": 9999,
+   "caption": "Compass and ruler, the tools of the old puzzles",
+   "credit": "Teodomiro, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SL2lYcggGpc",
+   "title": "How to Trisect an Angle with Origami",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 462
+  }
+ ]
+}

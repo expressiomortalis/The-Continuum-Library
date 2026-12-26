@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Riemann zeta function absolute value.png",
+   "w": 9999,
+   "caption": "The size of the zeta function, drawn in colour",
+   "credit": "Conscious, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "d6c6uIyieoo",
+   "title": "Riemann Hypothesis",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 1023
+  }
+ ]
+}

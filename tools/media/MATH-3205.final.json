@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Eilenberg and Mac Lane at the Isle of Thorns.jpg",
+   "w": 9999,
+   "caption": "Eilenberg and Mac Lane",
+   "credit": "SixWingedSeraph, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eXBwU9ieLL0",
+   "title": "What is category theory?",
+   "credit": "Topos Institute on YouTube",
+   "start": 0,
+   "end": 632
+  }
+ ]
+}

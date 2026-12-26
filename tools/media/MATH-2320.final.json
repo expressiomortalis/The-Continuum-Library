@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Lobachevsky 03 crop.jpg",
+   "w": 9999,
+   "caption": "Nikolai Lobachevsky, around 1839",
+   "credit": "Lev Kryukov, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Kazan University, 1832.jpg",
+   "w": 9999,
+   "caption": "Kazan University in 1832, where he worked",
+   "credit": "V. S. Turin, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LPET_HhN0VM",
+   "title": "Euclid's puzzling parallel postulate",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 217
+  },
+  {
+   "id": "nkvVR-sKJT8",
+   "title": "The History of Non-Euclidean Geometry",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 437
+  }
+ ]
+}

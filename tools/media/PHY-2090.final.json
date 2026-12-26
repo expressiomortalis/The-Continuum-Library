@@ -1,5 +1,12 @@
 {
- "images": [],
+ "images": [
+  {
+   "commons": "Clutch with Hall Effect sensor.jpg",
+   "w": 9999,
+   "caption": "A small Hall sensor beside the hub of a fan",
+   "credit": "figushki, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
  "videos": [
   {
    "id": "jdgU49ne4gA",

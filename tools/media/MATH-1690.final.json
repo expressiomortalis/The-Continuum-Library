@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Diophantus-II-8-Fermat.jpg",
+   "w": 9999,
+   "caption": "Fermat's note, printed in the 1670 edition of Diophantus",
+   "credit": "Diophantus and Pierre de Fermat, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pierre de Fermat3.jpg",
+   "w": 9999,
+   "caption": "Pierre de Fermat",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qiNcEguuFSA",
+   "title": "Fermat's Last Theorem",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 571
+  }
+ ]
+}

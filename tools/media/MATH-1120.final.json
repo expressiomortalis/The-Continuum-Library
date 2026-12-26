@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "A page from Archimedes' Measurement of a Circle.jpg",
+   "w": 9999,
+   "caption": "A page from a printed copy of Measurement of a Circle",
+   "credit": "Paulus Manutius and Aldi F., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Domenico-Fetti Archimedes 1620.jpg",
+   "w": 9999,
+   "caption": "Archimedes, imagined by Domenico Fetti in 1620",
+   "credit": "Domenico Fetti, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2IZh-KIAQLE",
+   "title": "The Volume of a Sphere",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 254
+  }
+ ]
+}

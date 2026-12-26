@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William Sealy Gosset.jpg",
+   "w": 9999,
+   "caption": "William Sealy Gosset in 1908",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "William Gosset plaque in Guinness storehouse tour, Ireland.jpg",
+   "w": 9999,
+   "caption": "A plaque for Gosset at the Guinness brewery in Dublin",
+   "credit": "Tim bates, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ea4_eX--mIY",
+   "title": "The Brewer Who Secretly Revolutionized Statistics",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 347
+  }
+ ]
+}

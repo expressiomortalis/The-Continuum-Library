@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ricci, Gregorio – Lezioni sulla teoria delle superficie, 1898 – BEIC 6572138.jpg",
+   "w": 9999,
+   "caption": "A book by Ricci-Curbastro, 1898",
+   "credit": "Gregorio Ricci-Curbastro, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Levi-civita2.jpg",
+   "w": 9999,
+   "caption": "Tullio Levi-Civita",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bpG3gqDM80w",
+   "title": "What the HECK is a Tensor?",
+   "credit": "The Science Asylum on YouTube",
+   "start": 0,
+   "end": 707
+  }
+ ]
+}

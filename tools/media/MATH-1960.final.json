@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Bridges of Konigsberg.png",
+   "w": 9999,
+   "caption": "The seven bridges on an old map",
+   "credit": "Twotwos, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nZwSo4vfw6c",
+   "title": "How the Königsberg bridge problem changed mathematics",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 279
+  },
+  {
+   "id": "W18FDEA1jRQ",
+   "title": "The Seven Bridges of Königsberg",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 882
+  }
+ ]
+}

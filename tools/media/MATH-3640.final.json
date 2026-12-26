@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Kanonenkugeln in der Burg von Burghausen.jpg",
+   "w": 9999,
+   "caption": "Stacked cannonballs: the best packing in three dimensions",
+   "credit": "Chattus, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CROeIGfr3gs",
+   "title": "The Best Way to Pack Spheres",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 731
+  }
+ ]
+}

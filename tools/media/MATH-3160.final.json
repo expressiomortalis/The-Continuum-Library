@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Turing Machine Model Davey 2012.jpg",
+   "w": 9999,
+   "caption": "A modern working model of a Turing machine",
+   "credit": "Rocky Acosta, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Alan turing header.jpg",
+   "w": 9999,
+   "caption": "Alan Turing in 1951",
+   "credit": "Elliott & Fry, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dNRDvLACg5Q",
+   "title": "Turing Machines Explained",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 325
+  }
+ ]
+}

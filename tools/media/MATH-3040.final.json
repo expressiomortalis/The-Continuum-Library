@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Emmy noether postcard 1915.jpg",
+   "w": 9999,
+   "caption": "A postcard from Emmy Noether to a colleague about algebra, 1915",
+   "credit": "Emmy Noether, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1oqqpqaDgfI",
+   "title": "Lord of the Commutative Rings",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 1907
+  }
+ ]
+}

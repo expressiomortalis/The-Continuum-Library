@@ -1,5 +1,12 @@
 {
- "images": [],
+ "images": [
+  {
+   "commons": "YBC-7289-OBV-labeled.jpg",
+   "w": 9999,
+   "caption": "A younger tablet, about 1800 to 1600 BCE, with its base-60 numbers marked",
+   "credit": "A. Urcia, Yale Peabody Museum, Wikimedia Commons, CC0"
+  }
+ ],
  "videos": [
   {
    "id": "R9m2jck1f90",

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mysterium Cosmographicum solar system model.jpg",
+   "w": 9999,
+   "caption": "Kepler's model of the planets with the five solids, 1596",
+   "credit": "Johannes Kepler, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pentagon-dodecaëder in brons, 150 tot 400 NC, vindplaats- Tongeren, Leopoldwal, 1939, collectie Gallo-Romeins Museum Tongeren, 4002.jpg",
+   "w": 9999,
+   "caption": "A Roman bronze dodecahedron, 150 to 400 CE",
+   "credit": "Gallo-Roman Museum Tongeren, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gVzu1_12FUc",
+   "title": "5 Platonic Solids",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 398
+  }
+ ]
+}

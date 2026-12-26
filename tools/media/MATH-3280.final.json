@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "John Forbes Nash, Jr. by Peter Badge.jpg",
+   "w": 9999,
+   "caption": "John Nash in the 2000s",
+   "credit": "Peter Badge, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UkXI-zPcDIM",
+   "title": "Prisoners' dilemma and Nash equilibrium",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 561
+  }
+ ]
+}

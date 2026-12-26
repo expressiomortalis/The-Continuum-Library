@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Möbius Strip.jpg",
+   "w": 9999,
+   "caption": "A Möbius strip made of paper",
+   "credit": "David Benbennick, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Aion mosaic Glyptothek Munich W504.jpg",
+   "w": 9999,
+   "caption": "A twisted band in a Roman mosaic, long before it was studied",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wKV0GYvR2X8",
+   "title": "Unexpected Shapes",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 456
+  }
+ ]
+}

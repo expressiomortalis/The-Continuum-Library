@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Yanghui triangle.gif",
+   "w": 9999,
+   "caption": "The triangle in a Chinese book of 1303",
+   "credit": "Zhu Shijie, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Yang Hui suan fa.jpg",
+   "w": 9999,
+   "caption": "Title page of a book by Yang Hui",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XMriWTvPXHI",
+   "title": "The mathematical secrets of Pascal's triangle",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 290
+  },
+  {
+   "id": "0iMtlus-afo",
+   "title": "Pascal's Triangle",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 753
+  }
+ ]
+}

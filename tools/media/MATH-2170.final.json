@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Fourier2 - restoration1.jpg",
+   "w": 9999,
+   "caption": "Joseph Fourier",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UKHBWzoOKsY",
+   "title": "Fourier Series introduction",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 312
+  }
+ ]
+}

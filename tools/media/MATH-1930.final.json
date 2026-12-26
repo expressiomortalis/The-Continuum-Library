@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hans Hysing (1678-1753) (attributed to studio of) - Brook Taylor (1685–1731) - RS.9685 - Royal Society.jpg",
+   "w": 9999,
+   "caption": "Brook Taylor, around 1720",
+   "credit": "Studio of Hans Hysing, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Taylor - Methodus incrementorum directa et inversa, 1715 - 811460.tif",
+   "w": 9999,
+   "caption": "Taylor's book of 1715",
+   "credit": "Brook Taylor, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8SsC5st4LnI",
+   "title": "Taylor Polynomials",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 1086
+  }
+ ]
+}

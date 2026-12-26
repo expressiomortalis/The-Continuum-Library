@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Giuseppe Peano.jpg",
+   "w": 9999,
+   "caption": "Giuseppe Peano, around 1910",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3gBoP8jZ1Is",
+   "title": "What Does It Mean to Be a Number?",
+   "credit": "PBS Infinite Series on YouTube",
+   "start": 0,
+   "end": 679
+  }
+ ]
+}

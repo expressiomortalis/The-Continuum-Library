@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Bertrand Russell in 1936.jpg",
+   "w": 9999,
+   "caption": "Bertrand Russell in 1936",
+   "credit": "Bassano Ltd, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FK3kifY-geM",
+   "title": "Barber and Russell Paradoxes",
+   "credit": "Computerphile on YouTube",
+   "start": 0,
+   "end": 640
+  }
+ ]
+}

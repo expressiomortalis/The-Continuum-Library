@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Heron Alexandrie.jpg",
+   "w": 9999,
+   "caption": "Heron in a Greek manuscript of the 9th century",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-YI6UC4qVEY",
+   "title": "Heron's formula",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 283
+  }
+ ]
+}

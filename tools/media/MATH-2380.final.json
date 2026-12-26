@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Inscription on Broom Bridge (Dublin) regarding the discovery of Quaternions multiplication by Sir William Rowan Hamilton.jpg",
+   "w": 9999,
+   "caption": "The plaque on the bridge in Dublin where the idea came to him",
+   "credit": "Cone83, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3BR8tK-LuB0",
+   "title": "Fantastic Quaternions",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 745
+  }
+ ]
+}

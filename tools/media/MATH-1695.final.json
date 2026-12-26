@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Slide rule scales front.jpg",
+   "w": 9999,
+   "caption": "The scales of a modern slide rule",
+   "credit": "ArnoldReinhold, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xRpR1rmPbJE",
+   "title": "The iPhone of Slide Rules",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 519
+  }
+ ]
+}

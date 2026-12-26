@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "EdwardLorenz.jpg",
+   "w": 9999,
+   "caption": "Edward Lorenz",
+   "credit": "American Institute of Physics, Wikimedia Commons, free use with credit"
+  },
+  {
+   "commons": "3D Lorenz Chaotic Attactor.png",
+   "w": 9999,
+   "caption": "The path traced by Lorenz's equations",
+   "credit": "Lorepenoten, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fDek6cYijxI",
+   "title": "Chaos: The Science of the Butterfly Effect",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 771
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Houghton GC7 Eu536 748i - Introductio in analysin infinitorum.jpg",
+   "w": 9999,
+   "caption": "A page of Euler's book of 1748",
+   "credit": "Leonhard Euler, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Leonhard Euler - Jakob Emanuel Handmann (Kunstmuseum Basel).jpg",
+   "w": 9999,
+   "caption": "Leonhard Euler in 1753",
+   "credit": "Jakob Emanuel Handmann, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CRj-sbi2i2I",
+   "title": "Euler's Formula",
+   "credit": "Numberphile on YouTube",
+   "start": 0,
+   "end": 1283
+  }
+ ]
+}

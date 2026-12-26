@@ -12,7 +12,7 @@ while idle<720:
     idle=0
     for q in todo[:8]:
         n=q.replace(' ','_');out=M+'raw/'+n.replace('/','_')
-        L=[x for x in S if x<WD.get(q,9999)];w=L[at.get(q,0)%len(L)]
+        L=[x for x in S if x<WD.get(q,9999)] or [330];w=L[at.get(q,0)%len(L)]
         h=hashlib.md5(n.encode()).hexdigest();x=urllib.parse.quote(n)
         u=f'https://thumb.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{x}/{w}px-{x}' if not n.lower().endswith(('.tif','.tiff')) and tries.get(q,0)%4<3 else 'https://commons.wikimedia.org/wiki/Special:FilePath/'+x+f'?width={w}'
         c=subprocess.run(['curl','-sS','-L','-m','60','-A',UA,'-o',out+'.part','-w','%{http_code} %{content_type}',u],capture_output=True,text=True).stdout
