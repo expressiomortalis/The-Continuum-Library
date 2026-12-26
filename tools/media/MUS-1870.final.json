@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Emile Berliner with phonograph.jpg",
+   "w": 9999,
+   "caption": "Emile Berliner in his laboratory",
+   "credit": "Library of Congress, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Schellackplatte 1908.jpg",
+   "w": 9999,
+   "caption": "Two early gramophone records",
+   "credit": "Mediatus, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bw4YmbAKocM",
+   "title": "How Do Vinyl Records Work?",
+   "credit": "BBC Earth Science on YouTube",
+   "start": 0,
+   "end": 287
+  }
+ ]
+}

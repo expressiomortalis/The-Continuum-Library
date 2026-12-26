@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Midi ports and cable.jpg",
+   "w": 9999,
+   "caption": "Cables and sockets for MIDI",
+   "credit": "Pretzelpaws, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Dave Smith at Sequential booth - 2 - 2015 NAMM Show (cropped).jpg",
+   "w": 9999,
+   "caption": "Dave Smith, 2015",
+   "credit": "Pete Brown, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JNS-R473_WA",
+   "title": "Dave Smith on The Instruments That Shaped Electronic Music",
+   "credit": "Red Bull Music Academy on YouTube",
+   "start": 0,
+   "end": 5043
+  }
+ ]
+}

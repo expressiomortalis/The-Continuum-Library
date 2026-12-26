@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Karaoke Booth.jpg",
+   "w": 9999,
+   "caption": "Boxes for karaoke singers",
+   "credit": "w:User:FoxLad, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "カラオケ館 (44208255041).jpg",
+   "w": 9999,
+   "caption": "A karaoke place in Japan",
+   "credit": "flarthurhu, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fgUEcDLHOJU",
+   "title": "Let's all sing the praises of karaoke",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 234
+  }
+ ]
+}

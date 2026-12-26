@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pilgrim Baptist HABS ILL-1054.jpg",
+   "w": 9999,
+   "caption": "Dorsey's church in Chicago",
+   "credit": "Harold Allen, photographer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "MahaliaJackson.jpg",
+   "w": 9999,
+   "caption": "Mahalia Jackson, who made his songs famous",
+   "credit": "Dave Brinkman (ANEFO), Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dGxiQMLVYss",
+   "title": "Gospel Music and the Civil Rights Movement",
+   "credit": "PBS on YouTube",
+   "start": 0,
+   "end": 117
+  }
+ ]
+}

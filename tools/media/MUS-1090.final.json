@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "湖北博物館曾侯乙編鐘.jpg",
+   "w": 9999,
+   "caption": "The bells in the museum in Wuhan",
+   "credit": "YouTable, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "VM 4737 Hubei Provincial Museum - bianzhong performance.jpg",
+   "w": 9999,
+   "caption": "Musicians play copies of the bells",
+   "credit": "Vmenkov, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eXyeY7gD4qo",
+   "title": "Every Treasure Tells a Story: The Chime-bells of Marquis Yi of Zeng",
+   "credit": "CGTN on YouTube",
+   "start": 0,
+   "end": 307
+  }
+ ]
+}

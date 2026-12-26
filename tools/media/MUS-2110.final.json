@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "John Cage (1988).jpg",
+   "w": 9999,
+   "caption": "John Cage, 1988",
+   "credit": "Rob Bogaerts for Anefo, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WTCVnKROlos",
+   "title": "Is John Cage's 4'33'' music?",
+   "credit": "TEDx Talks on YouTube",
+   "start": 0,
+   "end": 902
+  }
+ ]
+}

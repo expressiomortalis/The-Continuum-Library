@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of George Gershwin LCCN2004662906.jpg",
+   "w": 9999,
+   "caption": "George Gershwin, 1937",
+   "credit": "Carl Van Vechten, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Whitemanband1921.jpg",
+   "w": 9999,
+   "caption": "Paul Whiteman's band, 1921",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7-MJZJjJs4A",
+   "title": "Academy Symphony Orchestra performs Gershwin's Rhapsody in Blue",
+   "credit": "Royal Academy of Music on YouTube",
+   "start": 0,
+   "end": 1084
+  }
+ ]
+}

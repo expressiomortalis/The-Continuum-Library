@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Elektrofryingpan.jpg",
+   "w": 9999,
+   "caption": "The 'frying pan', one of the first electric guitars",
+   "credit": "Museum of Making Music, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "RickenbackerFryingpanPatentDiagram.png",
+   "w": 9999,
+   "caption": "The drawing for its patent",
+   "credit": "George D. Beauchamp, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zPRDPWQ7etY",
+   "title": "The History of the Electric Guitar",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Taylor Swift The Eras Tour - Singapore National Stadium - 9 Mar 2024(1).jpeg",
+   "w": 9999,
+   "caption": "The tour in Singapore, 2024",
+   "credit": "TenthAvenueFreezeOut, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Taylor-Swift-Eras01.jpg",
+   "w": 9999,
+   "caption": "Taylor Swift on stage",
+   "credit": "SaffaGuy, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rZJgedd2Fk4",
+   "title": "How Taylor Swift created an economic juggernaut with her Eras Tour",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 376
+  }
+ ]
+}

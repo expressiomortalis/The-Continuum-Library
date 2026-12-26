@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Vivaldi.jpg",
+   "w": 9999,
+   "caption": "This is probably Vivaldi",
+   "credit": "Museo della Musica, Bologna, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Xcpc8VDsv3c",
+   "title": "Why should you listen to Vivaldi's Four Seasons?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 260
+  }
+ ]
+}

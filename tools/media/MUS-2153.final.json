@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "The Beatles arrive at JFK Airport.jpg",
+   "w": 9999,
+   "caption": "The Beatles arrive in New York",
+   "credit": "United Press International, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ehNn4v9QxB0",
+   "title": "CBS News reports on the Beatles in 1964",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 171
+  }
+ ]
+}

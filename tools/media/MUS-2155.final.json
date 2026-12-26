@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bob Moog3.jpg",
+   "w": 9999,
+   "caption": "Robert Moog with his instruments",
+   "credit": "Moog Music / Norlin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Moog Modular 55 img2.jpg",
+   "w": 9999,
+   "caption": "A Moog synthesizer",
+   "credit": "Kimi95, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RpuV-kpXZRI",
+   "title": "1969: Introducing the Moog Synthesiser",
+   "credit": "BBC Archive on YouTube",
+   "start": 0,
+   "end": 267
+  }
+ ]
+}

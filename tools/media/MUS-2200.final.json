@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ravi Shankar 2009 crop.jpg",
+   "w": 9999,
+   "caption": "Ravi Shankar, 2009",
+   "credit": "Alexandra Ignatenko, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Sitar MET MIDP89.4.190.jpg",
+   "w": 9999,
+   "caption": "A sitar",
+   "credit": "Metropolitan Museum of Art, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HS8rwRwmwRE",
+   "title": "Lifetime Achievement Award: Ravi Shankar",
+   "credit": "CBS on YouTube",
+   "start": 0,
+   "end": 191
+  }
+ ]
+}

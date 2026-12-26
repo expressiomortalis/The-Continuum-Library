@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sex Pistols in Paradiso.jpg",
+   "w": 9999,
+   "caption": "The Sex Pistols in Amsterdam, 1977",
+   "credit": "Koen Suyk, Nationaal Archief, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Ramones Toronto 1976.jpg",
+   "w": 9999,
+   "caption": "The Ramones, an American punk band, 1976",
+   "credit": "Plismo, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EpQq_3D-IgM",
+   "title": "1976: Who are the Sex Pistols?",
+   "credit": "BBC Archive on YouTube",
+   "start": 0,
+   "end": 260
+  }
+ ]
+}

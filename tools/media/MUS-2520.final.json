@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bulgaria - Dara - Eurovision Song Contest 2026 by TheTokl - 82 (cropped).jpg",
+   "w": 9999,
+   "caption": "Dara of Bulgaria with the trophy",
+   "credit": "Tobias Kleinlercher / Wikipedia, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Wiener Stadthalle before Eurovision 2026 – BT0A9051.jpg",
+   "w": 9999,
+   "caption": "The hall in Vienna before the contest",
+   "credit": "Nurken, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TP6s-LAv1zI",
+   "title": "Eurovision boycott over Israel participation",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 256
+  }
+ ]
+}

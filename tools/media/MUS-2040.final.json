@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Norma Terris as Magnolia in Show Boat.png",
+   "w": 9999,
+   "caption": "Norma Terris in the first Show Boat",
+   "credit": "Fox Film Corporation, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jerome-Kern-1918.jpg",
+   "w": 9999,
+   "caption": "Jerome Kern, 1918",
+   "credit": "Musical Courier Company Inc., New York, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4kxzD4ASioI",
+   "title": "Broadway Book Musicals",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 785
+  }
+ ]
+}

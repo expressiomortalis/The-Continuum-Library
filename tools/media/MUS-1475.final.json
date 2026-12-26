@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Henry Purcell by John Closterman.jpg",
+   "w": 9999,
+   "caption": "Henry Purcell",
+   "credit": "After John Closterman, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sir Nathaniel Dance-Holland - The Meeting of Dido and Aeneas - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Dido meets Aeneas, painted in the 1700s",
+   "credit": "Nathaniel Dance-Holland, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "idhouYQdrJU",
+   "title": "Didon et Énée, Purcell (whole opera)",
+   "credit": "Opéra Royal du Château de Versailles on YouTube",
+   "start": 0,
+   "end": 5124
+  }
+ ]
+}

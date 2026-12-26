@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Theramin-Alexandra-Stepanoff-1930.jpg",
+   "w": 9999,
+   "caption": "Alexandra Stepanoff plays a theremin, 1930",
+   "credit": "What's On the Air Company, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Theremin in Musical Instrument Museum.jpg",
+   "w": 9999,
+   "caption": "An early theremin in a museum",
+   "credit": "Andrevan, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hUgNkROotp0",
+   "title": "Theremin at Stanford, 1991",
+   "credit": "Stanford Archive of Recorded Sound on YouTube",
+   "start": 0,
+   "end": 321
+  }
+ ]
+}

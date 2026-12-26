@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Дмитрий Дмитриевич Шостакович.jpg",
+   "w": 9999,
+   "caption": "Dmitri Shostakovich",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RccrJX9AN54",
+   "title": "Shostakovich: Symphony No. 5. Analysis by Gerard Schwarz",
+   "credit": "Khan Academy Partners on YouTube",
+   "start": 0,
+   "end": 987
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mendelssohn Bartholdy 1821FXD.jpg",
+   "w": 9999,
+   "caption": "Mendelssohn at the age of twelve",
+   "credit": "Carl Begas, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Leipzig Thomaskirche interior 07.JPG",
+   "w": 9999,
+   "caption": "The organ in St Thomas Church in Leipzig, where Bach worked",
+   "credit": "Ad Meskens, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZwVW1ttVhuQ",
+   "title": "Bach - St Matthew Passion",
+   "credit": "Netherlands Bach Society on YouTube",
+   "start": 0,
+   "end": 9872
+  }
+ ]
+}

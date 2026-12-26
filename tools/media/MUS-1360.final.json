@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Andrea Amati violin - Met Museum NY.jpg",
+   "w": 9999,
+   "caption": "A violin by Andrea Amati",
+   "credit": "Jaime Ardiles-Arce, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Gaudenzio Ferrari 002.jpg",
+   "w": 9999,
+   "caption": "Angels with early violins, painted in the 1530s",
+   "credit": "Gaudenzio Ferrari, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "X8f367GIA0E",
+   "title": "Demonstration of the Andrea Amati cello, The King",
+   "credit": "National Music Museum on YouTube",
+   "start": 0,
+   "end": 20
+  }
+ ]
+}

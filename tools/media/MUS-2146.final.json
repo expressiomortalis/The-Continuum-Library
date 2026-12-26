@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Elvis Presley promoting Jailhouse Rock.jpg",
+   "w": 9999,
+   "caption": "Elvis Presley, 1957",
+   "credit": "Metro-Goldwyn-Mayer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sun studio memphis.jpg",
+   "w": 9999,
+   "caption": "Sun Studio in Memphis, where he first recorded",
+   "credit": "ant gorman, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "owYkW2MpspQ",
+   "title": "Elvis and the Colonel",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 487
+  }
+ ]
+}

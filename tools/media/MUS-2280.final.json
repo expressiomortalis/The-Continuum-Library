@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Disco Ball.JPG",
+   "w": 9999,
+   "caption": "A disco ball",
+   "credit": "Tbuckley89, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Bee Gees 1977.JPG",
+   "w": 9999,
+   "caption": "The Bee Gees, 1977",
+   "credit": "NBC Television, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "o3epEnJAyu4",
+   "title": "Why disco made pop songs longer",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 592
+  }
+ ]
+}

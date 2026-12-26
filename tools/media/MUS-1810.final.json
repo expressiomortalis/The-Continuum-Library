@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Richard Wagner, Paris, 1861.jpg",
+   "w": 9999,
+   "caption": "Richard Wagner, 1861",
+   "credit": "Pierre Petit, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bayreuth Festspielhaus 2006-07-16.jpg",
+   "w": 9999,
+   "caption": "The opera house that Wagner built at Bayreuth",
+   "credit": "Rico Neitzel, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PO462OkqbFs",
+   "title": "An introduction to The Royal Opera's Die Walküre",
+   "credit": "Royal Ballet and Opera on YouTube",
+   "start": 0,
+   "end": 377
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Joseph Karl Stieler's Beethoven mit dem Manuskript der Missa solemnis.jpg",
+   "w": 9999,
+   "caption": "Beethoven, 1820",
+   "credit": "Joseph Karl Stieler, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Kärntnertortheater 1830.jpg",
+   "w": 9999,
+   "caption": "The theatre in Vienna where the Ninth was first played",
+   "credit": "Old print, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RJ7SmbIlVoc",
+   "title": "Why people all over the world love Beethoven's 9th Symphony",
+   "credit": "DW Classical Music on YouTube",
+   "start": 0,
+   "end": 305
+  }
+ ]
+}

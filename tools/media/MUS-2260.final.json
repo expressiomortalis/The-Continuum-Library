@@ -1,0 +1,17 @@
+{
+ "images": [
+  {
+   "commons": "Bob-Marley.jpg",
+   "w": 9999,
+   "caption": "Bob Marley",
+   "credit": "Eddie Mallin, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "PeterToshWithRobbieShakespeare1978.jpg",
+   "w": 9999,
+   "caption": "Peter Tosh, who had played with Marley, 1978",
+   "credit": "TimDuncan, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": []
+}

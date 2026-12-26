@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Metronome Mälzel 1.jpg",
+   "w": 9999,
+   "caption": "A Maelzel metronome",
+   "credit": "Myself, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HuldBzWXxoE",
+   "title": "Dr. Alexander Bonus on the history of the metronome",
+   "credit": "Oxford Academic on YouTube",
+   "start": 0,
+   "end": 113
+  }
+ ]
+}

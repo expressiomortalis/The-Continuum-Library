@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Fela Kuti circa 1986.jpg",
+   "w": 9999,
+   "caption": "Fela Kuti",
+   "credit": "Distributed by Celluloid Records, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Fela New Shrine, Lagos 02.jpg",
+   "w": 9999,
+   "caption": "The New Afrika Shrine, a music hall in Lagos kept by his children",
+   "credit": "Kaizenify, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ryTTHmUYc2o",
+   "title": "The Genius of Fela Kuti and Afrobeat",
+   "credit": "Sound Field on YouTube",
+   "start": 0,
+   "end": 996
+  }
+ ]
+}

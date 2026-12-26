@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Machaut 1.jpg",
+   "w": 9999,
+   "caption": "Machaut, on the right, in a picture from his own time",
+   "credit": "National Library of France, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "33yR2-vXblo",
+   "title": "Messe de Nostre Dame: Kyrie",
+   "credit": "Oxford Camerata on YouTube",
+   "start": 0,
+   "end": 520
+  }
+ ]
+}

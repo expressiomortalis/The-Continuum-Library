@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Frankie Knuckles @ ADE 2012.jpg",
+   "w": 9999,
+   "caption": "Frankie Knuckles, 2012",
+   "credit": "deepstereo, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Roland TR-909 (large).png",
+   "w": 9999,
+   "caption": "A drum machine often used in house music",
+   "credit": "Brandon Daniel, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "OM0fga9HdIE",
+   "title": "Frankie Knuckles on the Birth of House Music",
+   "credit": "Red Bull Music Academy on YouTube",
+   "start": 0,
+   "end": 78
+  }
+ ]
+}

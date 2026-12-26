@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Daniel Ek EC 2025 (cropped).jpg",
+   "w": 9999,
+   "caption": "Daniel Ek, 2025",
+   "credit": "© European Union, 2026, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Spotify HK Stockholm.jpg",
+   "w": 9999,
+   "caption": "Spotify's office in Stockholm",
+   "credit": "Goombah, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tKJxibf12Sc",
+   "title": "Spotify CEO explains issue of artists' pay",
+   "credit": "CBS Mornings on YouTube",
+   "start": 0,
+   "end": 633
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Dvorak.jpg",
+   "w": 9999,
+   "caption": "Antonín Dvořák",
+   "credit": "Old photograph, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wtSmdb4_Ks4",
+   "title": "Dvořák in Iowa",
+   "credit": "Iowa PBS on YouTube",
+   "start": 0,
+   "end": 279
+  }
+ ]
+}

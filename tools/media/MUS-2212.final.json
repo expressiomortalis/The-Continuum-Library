@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Celia Cruz 1.jpg",
+   "w": 9999,
+   "caption": "Celia Cruz",
+   "credit": "Lionel Decoster, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Tito Puentes.jpg",
+   "w": 9999,
+   "caption": "Tito Puente",
+   "credit": "Kingkongphoto & www.celebrity-photos.com, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BsreFfyiMA4",
+   "title": "Why Is Celia Cruz Called the Queen of Salsa?",
+   "credit": "Smithsonian on YouTube",
+   "start": 0,
+   "end": 163
+  }
+ ]
+}

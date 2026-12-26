@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Pierre Schaeffer (1960) (cropped).jpg",
+   "w": 9999,
+   "caption": "Pierre Schaeffer",
+   "credit": "Marquis, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KsLZlQ9tT94",
+   "title": "1979: The Radiophonic Workshop at 21",
+   "credit": "BBC Archive on YouTube",
+   "start": 0,
+   "end": 535
+  }
+ ]
+}

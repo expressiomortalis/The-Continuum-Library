@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Frederic Chopin photo.jpeg",
+   "w": 9999,
+   "caption": "Frédéric Chopin, about 1849",
+   "credit": "Louis-Auguste Bisson, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chopin concert.jpg",
+   "w": 9999,
+   "caption": "Chopin plays for a noble family; painted later",
+   "credit": "Henryk Siemiradzki, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "s_ST3hzMsVE",
+   "title": "Bruce Liu - Chopin: Nocturne in C Sharp Minor",
+   "credit": "Deutsche Grammophon on YouTube",
+   "start": 0,
+   "end": 280
+  }
+ ]
+}

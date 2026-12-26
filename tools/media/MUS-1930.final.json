@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Roerich Rite of Spring.jpg",
+   "w": 9999,
+   "caption": "A stage design for The Rite of Spring",
+   "credit": "Nicholas Roerich, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Igor Stravinsky LOC 32392u.jpg",
+   "w": 9999,
+   "caption": "Igor Stravinsky",
+   "credit": "George Grantham Bain Collection, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8FXA_8LR2IM",
+   "title": "The ballet that incited a riot",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 303
+  }
+ ]
+}

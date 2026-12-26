@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Live Aid at JFK Stadium, Philadelphia, PA.jpg",
+   "w": 9999,
+   "caption": "The stage in Philadelphia",
+   "credit": "Squelle, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Bob Geldof, October 1985 (cropped).jpg",
+   "w": 9999,
+   "caption": "Bob Geldof, 1985",
+   "credit": "© European Union, Wikimedia Commons, European Parliament"
+  }
+ ],
+ "videos": [
+  {
+   "id": "k_coZzz2dPs",
+   "title": "Bob Geldof on the 1980s Ethiopian famine",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 1453
+  }
+ ]
+}

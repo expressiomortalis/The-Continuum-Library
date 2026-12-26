@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Piano forte Cristofori 1722.JPG",
+   "w": 9999,
+   "caption": "A piano by Cristofori from 1722",
+   "credit": "LPLT, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "BartolomeoCristofori.jpg",
+   "w": 9999,
+   "caption": "Bartolomeo Cristofori",
+   "credit": "Old portrait, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iz1SAa1JEaA",
+   "title": "Phenomenon",
+   "credit": "The Met on YouTube",
+   "start": 0,
+   "end": 155
+  }
+ ]
+}

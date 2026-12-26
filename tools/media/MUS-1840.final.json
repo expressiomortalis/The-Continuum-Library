@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tchaikovsky by Reutlinger (cropped).jpg",
+   "w": 9999,
+   "caption": "Pyotr Tchaikovsky",
+   "credit": "Reutlinger, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Swanlakedecor.jpg",
+   "w": 9999,
+   "caption": "A stage design for the first Swan Lake, 1877",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "s3vR1GYuVSY",
+   "title": "Why Swan Lake is one of the best loved ballets",
+   "credit": "Royal Ballet and Opera on YouTube",
+   "start": 0,
+   "end": 344
+  }
+ ]
+}

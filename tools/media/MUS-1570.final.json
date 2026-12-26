@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "George Frideric Handel by Balthasar Denner.jpg",
+   "w": 9999,
+   "caption": "George Frideric Handel",
+   "credit": "Balthasar Denner, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Musick-hall-dublin.jpg",
+   "w": 9999,
+   "caption": "The music hall in Dublin where Messiah was first heard",
+   "credit": "Old drawing, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4YQo_pgxl8g",
+   "title": "The story of Handel's Messiah",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 463
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "CD autolev crop new.jpg",
+   "w": 9999,
+   "caption": "A compact disc",
+   "credit": "Ubern00b, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_Tx6TYnPat8",
+   "title": "Introducing The Amazing Compact Disc, 1982",
+   "credit": "ABC Science on YouTube",
+   "start": 0,
+   "end": 515
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Joan Baez Bob Dylan.jpg",
+   "w": 9999,
+   "caption": "Bob Dylan with Joan Baez, 1963",
+   "credit": "Rowland Scherman, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Bi3Ws2Qm8ck",
+   "title": "Bob Dylan speech at the 2016 Nobel Banquet",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 501
+  }
+ ]
+}

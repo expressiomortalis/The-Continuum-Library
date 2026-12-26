@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bernardo Strozzi - Claudio Monteverdi (c.1630).jpg",
+   "w": 9999,
+   "caption": "Claudio Monteverdi",
+   "credit": "Bernardo Strozzi, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Frontispiece of L'Orfeo.jpg",
+   "w": 9999,
+   "caption": "The title page of Orfeo, 1609",
+   "credit": "Claudio Monteverdi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1X7F3cUUupk",
+   "title": "Monteverdi's Orfeo: a collaboration between the Roundhouse and The Royal Opera",
+   "credit": "Royal Ballet and Opera on YouTube",
+   "start": 0,
+   "end": 91
+  }
+ ]
+}

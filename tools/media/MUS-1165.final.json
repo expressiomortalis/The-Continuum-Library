@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gamelan Player 1.JPG",
+   "w": 9999,
+   "caption": "A gamelan player",
+   "credit": "Gunawan Kartapranata, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Musician Borobudur.jpg",
+   "w": 9999,
+   "caption": "Musicians on the wall of Borobudur, from about 800",
+   "credit": "Gunawan Kartapranata, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xVHhCIQO57w",
+   "title": "Gamelan",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 631
+  }
+ ]
+}

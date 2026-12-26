@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hitsville USA.jpg",
+   "w": 9999,
+   "caption": "Hitsville USA, the first home of Motown",
+   "credit": "Blob4000, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Supremes 1966.JPG",
+   "w": 9999,
+   "caption": "The Supremes, 1966",
+   "credit": "CBS Television, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Gq8zwEt6p88",
+   "title": "Inside the Motown Museum's massive makeover",
+   "credit": "CBS Detroit on YouTube",
+   "start": 0,
+   "end": 154
+  }
+ ]
+}

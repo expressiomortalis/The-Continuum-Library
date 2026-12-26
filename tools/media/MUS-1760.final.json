@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Franz Liszt by Herman Biow- 1843.png",
+   "w": 9999,
+   "caption": "Franz Liszt, 1843",
+   "credit": "Hermann Biow, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Liszt koncertteremben Theodor Hosemann 1842.jpg",
+   "w": 9999,
+   "caption": "A cartoon of Liszt and his fans, 1842",
+   "credit": "Theodor Hosemann, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FZ651tNXp0Y",
+   "title": "Khatia Buniatishvili plays Liebestraum No. 3 by Franz Liszt",
+   "credit": "DW Classical Music on YouTube",
+   "start": 0,
+   "end": 333
+  }
+ ]
+}

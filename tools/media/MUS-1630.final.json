@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Mozart Family - Wolfgang Amadeus Mozart headshot.jpg",
+   "w": 9999,
+   "caption": "Mozart, about 1780",
+   "credit": "Johann Nepomuk della Croce, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ramberg figaro 1.jpg",
+   "w": 9999,
+   "caption": "A scene from the third act",
+   "credit": "Johann Heinrich Ramberg, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "h00YBvXt4Vs",
+   "title": "An introduction to The Marriage of Figaro",
+   "credit": "Royal Ballet and Opera on YouTube",
+   "start": 0,
+   "end": 366
+  }
+ ]
+}

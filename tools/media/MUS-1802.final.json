@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Atelier Nadar - Galli-Marié in Bizet's Carmen.jpg",
+   "w": 9999,
+   "caption": "Célestine Galli-Marié, the first Carmen",
+   "credit": "Atelier Nadar, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Georges bizet.jpg",
+   "w": 9999,
+   "caption": "Georges Bizet, 1875",
+   "credit": "Étienne Carjat, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LMJFchI1wlo",
+   "title": "An introduction to The Royal Opera's Carmen",
+   "credit": "Royal Ballet and Opera on YouTube",
+   "start": 0,
+   "end": 361
+  }
+ ]
+}

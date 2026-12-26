@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ernesto Santos (Donga) 2 (1972).jpg",
+   "w": 9999,
+   "caption": "Donga in 1972",
+   "credit": "Arquivo Nacional, Brazil, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Batuque.jpg",
+   "w": 9999,
+   "caption": "Dancing in Brazil in the 1800s, one of the roots of samba",
+   "credit": "Johann Moritz Rugendas, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YJ2lHjUy0_g",
+   "title": "Rio Postcard: Samba, explained",
+   "credit": "CBC News on YouTube",
+   "start": 0,
+   "end": 87
+  }
+ ]
+}

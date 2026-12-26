@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Chuck Berry 1957.jpg",
+   "w": 9999,
+   "caption": "Chuck Berry, 1957",
+   "credit": "Universal Attractions (management), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bill Haley and the Comets1956.jpg",
+   "w": 9999,
+   "caption": "Bill Haley and the Comets, 1956",
+   "credit": "James Kriegsmann, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vOeXi7uSTvM",
+   "title": "How Chuck Berry defined a generation of rock 'n' roll",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 406
+  }
+ ]
+}

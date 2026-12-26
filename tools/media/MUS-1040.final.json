@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jiu Xiao Huan Pei.jpg",
+   "w": 9999,
+   "caption": "A guqin",
+   "credit": "CharlieHuang, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Songhuizong8.jpg",
+   "w": 9999,
+   "caption": "Listening to the Qin, a painting from about 1100",
+   "credit": "Emperor Huizong, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "S5FMTyYOgEs",
+   "title": "The Guqin and its Music",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 245
+  }
+ ]
+}

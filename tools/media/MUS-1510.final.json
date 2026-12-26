@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Johann Sebastian Bach.jpg",
+   "w": 9999,
+   "caption": "Johann Sebastian Bach, 1748",
+   "credit": "Elias Gottlob Haussmann, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bach-wtc1-title-ms.jpg",
+   "w": 9999,
+   "caption": "The title page in Bach's own handwriting",
+   "credit": "Johann Sebastian Bach, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "J7Q5pHfAHaE",
+   "title": "Johann Sebastian Bach: The Fifth Evangelist",
+   "credit": "DW Classical Music on YouTube",
+   "start": 0,
+   "end": 1557
+  }
+ ]
+}

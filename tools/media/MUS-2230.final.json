@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "1520 Sedwick Ave., Bronx, New York1.JPG",
+   "w": 9999,
+   "caption": "The house in the Bronx where the party was held",
+   "credit": "Bigtimepeace, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Dj Kool Herc-03.jpg",
+   "w": 9999,
+   "caption": "DJ Kool Herc",
+   "credit": "Mika Väisänen, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "sdypmSRNsLQ",
+   "title": "The Birth of Hip Hop",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 73
+  }
+ ]
+}

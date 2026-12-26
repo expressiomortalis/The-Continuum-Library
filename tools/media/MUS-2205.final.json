@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Woodstock redmond stage.JPG",
+   "w": 9999,
+   "caption": "The crowd at Woodstock",
+   "credit": "Derek Redmond and Paul Campbell, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "1969 Woodstock Monument.jpg",
+   "w": 9999,
+   "caption": "A stone marks the place today",
+   "credit": "Marc Holstein, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YV1QKaNMQRI",
+   "title": "What Was the Original Woodstock Really Like",
+   "credit": "Weird History on YouTube",
+   "start": 0,
+   "end": 730
+  }
+ ]
+}

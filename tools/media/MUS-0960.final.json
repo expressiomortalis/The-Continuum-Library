@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bone Flute.jpg",
+   "w": 9999,
+   "caption": "A bone flute from Jiahu",
+   "credit": "Cangminzho, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Neolithic bone flute.jpg",
+   "w": 9999,
+   "caption": "Another flute; the holes were drilled with care",
+   "credit": "asgitner, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yVqdtd7a8Bs",
+   "title": "Every treasure tells a story: The Jiahu Bone Flutes",
+   "credit": "CGTN on YouTube",
+   "start": 0,
+   "end": 307
+  }
+ ]
+}

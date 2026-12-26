@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Giuseppe Verdi by Ferdinand Mulnier BW.jpg",
+   "w": 9999,
+   "caption": "Giuseppe Verdi",
+   "credit": "Ferdinand Mulnier, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Teatro alla Scala interior Milan.jpg",
+   "w": 9999,
+   "caption": "La Scala in Milan, where Nabucco was first performed",
+   "credit": "Wolfgang Moroder, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JLP-1L0NGes",
+   "title": "Rigoletto: What makes it such a powerful opera?",
+   "credit": "Royal Ballet and Opera on YouTube",
+   "start": 0,
+   "end": 363
+  }
+ ]
+}

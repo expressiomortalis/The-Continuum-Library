@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of Charlie Parker in 1947.jpg",
+   "w": 9999,
+   "caption": "Charlie Parker, 1947",
+   "credit": "William P. Gottlieb, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Portrait of Dizzy Gillespie, Famous Door, New York, N.Y., ca. June 1946 (cropped).jpg",
+   "w": 9999,
+   "caption": "Dizzy Gillespie, 1946",
+   "credit": "William P. Gottlieb, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Thelonious Monk, Minton's Playhouse, New York, N.Y., ca. Sept. 1947 (William P. Gottlieb 06191).jpg",
+   "w": 9999,
+   "caption": "Thelonious Monk, 1947",
+   "credit": "William P. Gottlieb, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "q6_kbDGIBdc",
+   "title": "The Genius of Charlie Parker",
+   "credit": "Sound Field on YouTube",
+   "start": 0,
+   "end": 713
+  }
+ ]
+}
