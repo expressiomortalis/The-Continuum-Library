@@ -1,0 +1,334 @@
+I|PSY-1000|Aristoteles Louvre.jpg|Aristotle, a Roman copy of a Greek bust
+I|PSY-1000|Aristotelis De anima.jpg|A medieval handwritten book about his On the Soul
+V|PSY-1000|_qqwq8EmTY4|A Brief History of Psychology: From Plato to Pavlov|Professor Dave Explains|11:34
+I|PSY-1030|Galenus.jpg|Galen, a picture made much later
+I|PSY-1030|Lavater1792.jpg|The four temperaments, drawn in the 18th century
+V|PSY-1030|VwajwD_-Z7E|Hippocrates, Galen and the 4 Humours|CLCA History|4:22
+I|PSY-1037|Bala Hissar and the Ancient City Walls of Balkh.jpg|Old walls of Balkh, in today's Afghanistan, where he came from
+I|PSY-1045|Plan of the first Bethlem Hospital.png|Plan of the first hospital building
+I|PSY-1045|BethlemRoyalHospital.jpeg|The later building of the hospital
+V|PSY-1045|pgJEzOpdGZg|The Dark History of Bethlem Royal Hospital|Zendor's Nexus|2:35
+I|PSY-1052|LuisVives.jpg|Juan Luis Vives
+I|PSY-1052|Luis Vives (Pere Carbonell) Madrid 01.jpg|Statue of Vives in Madrid
+V|PSY-1052|B18CK9M_glg|Juan Luis Vives|The Anne Boleyn Files and Tudor Society|6:52
+I|PSY-1056|Robert Burton by Gilbert Jackson.jpg|Robert Burton, 1635
+I|PSY-1056|Robert Burton's Anatomy of Melancholy, 1626, 2nd edition.jpg|Title page of an early edition
+V|PSY-1056|Tjl2EOWePdM|Unveiling Robert Burton|Apophenia Archives|11:58
+I|PSY-1060|Franz Anton Mesmer, MRF - Vizille.jpg|Franz Mesmer
+I|PSY-1060|Traitement baquet.jpg|People around Mesmer's tub, which was said to hold the healing force
+V|PSY-1060|KQyAnKjD6W4|The phony health craze that inspired hypnotism|Vox|9:09
+I|PSY-1075|RetreatOriginalBuildingssm.jpg|The first building of the Retreat
+I|PSY-1075|William Tuke. Etching by C. Callet. Wellcome V0005922.jpg|William Tuke
+I|PSY-1075|The Retreat York 02.jpg|The Retreat today
+I|PSY-1080|Phrenological skull, European, 19th century CE. On display at the Wellcome Collection, London.jpg|A skull marked with the supposed places of abilities
+I|PSY-1080|Franz Josef Gall3.jpg|Franz Joseph Gall
+I|PSY-1080|1895-Dictionary-Phrenolog.png|A drawing from a dictionary of 1895
+V|PSY-1080|SCDXmf_KWNY|Just Bumps (1936)|British Pathé|2:52
+I|PSY-1090|Philippe Pinel (1745 - 1826).jpg|Philippe Pinel
+I|PSY-1090|Philippe Pinel à la Salpêtrière.jpg|A later painting that gave Pinel the credit
+I|PSY-1120|Ernst Heinrich Weber.jpg|Ernst Heinrich Weber
+V|PSY-1120|hHG8io5qIU8|Weber's Law|Numberphile|9:03
+I|PSY-1135|Dorothea Lynde Dix c1850-55.png|Dorothea Dix, about 1850
+I|PSY-1135|New Jersey state lunatic asylum, Trenton - Engraving.jpg|The hospital in Trenton, one that she helped to found
+V|PSY-1135|nSYM4IS_jiA|Dorothea Dix and Prison Reform in the U.S.|Kentucky Historical Society|10:00
+I|PSY-1140|James Braid, portrait.jpg|James Braid, 1854
+I|PSY-1140|Hypnotic Séance (Richard Bergh) - Nationalmuseum - 18855.tif|A hypnosis session, painted in 1887
+V|PSY-1140|KQyAnKjD6W4|The phony health craze that inspired hypnotism|Vox|9:09
+I|PSY-1150|Phineas Gage Cased Daguerreotype WilgusPhoto2008-12-19 EnhancedRetouched Color.jpg|Phineas Gage with the iron bar
+V|PSY-1150|IDTufQsee9o|The strange story of Phineas Gage|The Royal Society|5:06
+I|PSY-1165|Helmholtz 1848.jpg|Helmholtz, 1848
+V|PSY-1165|g12bxfYVhMk|How fast is the speed of thought?|TED-Ed|5:16
+I|PSY-1180|Gustav Fechner.jpg|Gustav Fechner
+V|PSY-1180|hHG8io5qIU8|Weber's Law|Numberphile|9:03
+I|PSY-1210|Paul broca.jpg|Paul Broca
+I|PSY-1210|Broca's area - lateral view.png|Broca's area, shown in red
+V|PSY-1210|kjwIgKa560s|What We Often Get Wrong About the Brain's "Language Centers"|SciShow Psych|7:58
+I|PSY-1225|Eduard Hitzig (1898).jpg|Eduard Hitzig, 1898
+I|PSY-1225|Motor Cortex monkey.jpg|The areas of movement on a monkey's brain, a later map
+V|PSY-1225|M0PEXquyhA4|The Sensorimotor System and Human Reflexes|Professor Dave Explains|9:43
+I|PSY-1240|Expression of the Emotions in Man and Animals title page.jpg|Title page of the book
+I|PSY-1240|Expression of the Emotions Figure 4.png|A dog, drawn for the book
+I|PSY-1240|Expression of the Emotions Figure 21.png|A man in terror, drawn for the book
+V|PSY-1240|-hr58Yu0yDs|Are there universal expressions of emotion?|TED-Ed|4:52
+I|PSY-1270|C. Wernicke.jpg|Carl Wernicke
+V|PSY-1270|-GsVhbmecJA|Aphasia: The disorder that makes you lose your words|TED-Ed|5:11
+I|PSY-1300|Wundt-research-group.jpg|Wundt, seated, with his colleagues in the laboratory
+I|PSY-1300|Wilhelm Wundt.jpg|Wilhelm Wundt, 1902
+V|PSY-1300|P9PGfyJelTM|The Wundt Experiment: Birth of Psychology|PsycAcademy|1:35
+I|PSY-1330|Ebbinghaus2.jpg|Hermann Ebbinghaus
+I|PSY-1330|Ebbinghaus curve.png|We forget fast at first, then slowly
+V|PSY-1330|bSycdIx-C48|How We Make Memories|CrashCourse|9:55
+I|PSY-1360|William James b1842c.jpg|William James, 1903
+I|PSY-1360|Principles of Psychology (James) v1 pi.jpg|Title page of the first edition
+V|PSY-1360|vo4pMVb0R6M|Intro to Psychology|CrashCourse|10:54
+I|PSY-1380|Pappenheim 1882.jpg|Bertha Pappenheim, 1882
+I|PSY-1380|Jozef Breuer, 1877.jpg|Josef Breuer, 1877
+V|PSY-1380|8RYKGrwiXfg|A Talking Cure|Freud Museum London|1:37
+I|PSY-1390|College Hall, Penn Campus.jpg|The University of Pennsylvania, where the clinic opened
+V|PSY-1390|93UCR__hCTw|What is Clinical Psychology?|Social Science Explainer|2:57
+I|PSY-1420|Edward Thorndike 2 (cropped).jpg|Edward Thorndike
+I|PSY-1420|Puzzle box.jpg|How long a cat needed to get out of the box, from one try to the next
+V|PSY-1420|L8Zpy_31zXQ|The Law Of Effect|Social Science Explainer|3:25
+I|PSY-1435|Emil Kraepelin 1926.jpg|Emil Kraepelin, 1926
+V|PSY-1435|sqs-YA5qdPo|Emil Kraepelin|TEDx Talks|4:50
+I|PSY-1450|Die Traumdeutung (Congress scan).jpg|Title page of the first edition
+I|PSY-1450|Sigmund Freud, by Max Halberstadt (cropped).jpg|Sigmund Freud, about 1921
+I|PSY-1450|Freud's couch, London, 2004 (2).jpeg|Freud's couch, now in his London house
+V|PSY-1450|mKG-PEVYOR8|History vs. Sigmund Freud|TED-Ed|5:55
+I|PSY-1480|Ivan Pavlov NLM3.jpg|Ivan Pavlov
+I|PSY-1480|One of Pavlov's dogs.jpg|One of Pavlov's dogs, kept in a museum
+V|PSY-1480|qG2SwE_6uVM|How to Train a Brain|CrashCourse|11:49
+I|PSY-1495|Spearman, Charles 1945.jpg|Gravestone of Charles Spearman
+V|PSY-1495|9xTz3QjcloI|Controversy of Intelligence|CrashCourse|12:39
+I|PSY-1505|Mary Whiton Calkins in cap and gown, undated.jpg|Mary Whiton Calkins
+I|PSY-1505|Mary Whiton Calkins in a lab, undated.jpg|Calkins in a laboratory
+I|PSY-1510|Alfred Binet.jpg|Alfred Binet
+I|PSY-1510|Théodore Simon with a child (cropped).jpg|Théodore Simon with a child
+I|PSY-1510|Simon-Binet Ugly Face Item from 1911 journal.png|A task from the test: which face is prettier?
+V|PSY-1510|W2bKaw2AJxs|The dark history of IQ tests|TED-Ed|6:10
+I|PSY-1540|Alois Alzheimer 002.jpg|Alois Alzheimer
+I|PSY-1540|Alzheimers brain.jpg|A healthy brain, left, and one with the disease
+V|PSY-1540|AlVGF3vWVWU|Who was Dr. Alois Alzheimer?|Lama Science|4:54
+V|PSY-1570|-XkcRcgSS_I|The Yerkes-Dodson Law|PsycAcademy|2:03
+I|PSY-1585|Eugen Bleuler.png|Eugen Bleuler
+I|PSY-1585|Klinik Burghölzli.jpg|The hospital in Zurich that he led
+V|PSY-1585|K2sc_ck5BZU|What is schizophrenia?|TED-Ed|5:33
+I|PSY-1600|Kurt Koffka.jpg|Kurt Koffka
+V|PSY-1600|aPdQWNCnhwc|Gestalt Psychology: Principles of Perception|Learning the Social Sciences|3:52
+I|PSY-1630|John Broadus Watson.JPG|John B. Watson
+V|PSY-1630|rCKK6r15fro|Foundations: Skinner|YaleCourses|58:47
+V|PSY-1660|yrPb41hzYdw|"Genius" Chimp Outsmarts Tube|National Geographic|0:56
+I|PSY-1690|Little-albert.jpg|A picture of the experiment in a magazine
+V|PSY-1690|KJnJ1Q8PAJk|Finding Little Albert|BBC|5:23
+I|PSY-1720|Hermann Rorschach c.1910.JPG|Hermann Rorschach, about 1910
+I|PSY-1720|Rorschach blot 01.jpg|The first of his ten cards
+V|PSY-1720|LYi19-Vx6go|How does the Rorschach inkblot test work?|TED-Ed|4:58
+I|PSY-1750|ETH-BIB-Jung, Carl Gustav (1875-1961)-Portrait-Portr 14163 (cropped).tif|Carl Jung
+V|PSY-1750|gFeaoG1J91c|Carl Jung and the Hidden Power of Introverts|Academy of Ideas|13:23
+V|PSY-1765|aodpyLMcCCI|The Two Lives of Psychoanalysis in India|Science Gallery Bengaluru|1:06:31
+V|PSY-1780|8nz2dtv--ok|The Growth of Knowledge|CrashCourse|9:50
+I|PSY-1780|Professor Piaget en koningin Juliana tijdens de bijeenkomst, Bestanddeelnr 925-6521.jpg|Jean Piaget, sitting to the left of Queen Juliana of the Netherlands, 1972
+I|PSY-1810|Hawthorne, Illinois Works of the Western Electric Company, 1925.jpg|The Hawthorne factory near Chicago, 1925
+I|PSY-1810|Elton Mayo.jpeg|Elton Mayo
+V|PSY-1810|fw1N4ptQ8uk|How we act when we are seen|TED Archive|3:43
+I|PSY-1840|Bluma Zeigarnik, April 3, 1921.jpg|Bluma Zeigarnik, 1921
+I|PSY-1870|HansBerger Univ Jena.jpeg|Hans Berger
+I|PSY-1870|1st-eeg.png|The first published human brain waves; the lower line marks the time
+I|PSY-1870|EEG cap.jpg|A cap for measuring brain waves today
+V|PSY-1870|OkTs4ZdgvsM|Pioneers of the EEG: Hans Berger|The Brainclinics Foundation|3:24
+I|PSY-1885|Frederic Bartlett in 1948.jpg|Frederic Bartlett, 1948
+V|PSY-1885|6_BK5tcq9O0|Theory of Reconstructive Memory|Minerva Virtual Academy|4:28
+V|PSY-1900|AD72sFhGhTs|Zone of Proximal Development|Mometrix Academy|7:16
+I|PSY-1900|Lev-Semyonovich-Vygotsky-1896-1934.jpg|Lev Vygotsky
+I|PSY-1930|Stroop stimuli.png|Name the colours of the words: the middle row takes longer
+V|PSY-1930|reUic5tyVwo|The Stroop Task: The Psych Test You Cannot Beat|SciShow Psych|8:00
+I|PSY-1945|Moniz.jpg|Egas Moniz
+V|PSY-1945|w3d2DlLX7xw|One of the most controversial medical procedures in history|TED-Ed|6:31
+I|PSY-1960|Portrait Hans Selye.jpg|Hans Selye, 1970s
+I|PSY-1960|Cat and dog standoff (3926784260).jpg|Body ready to fight or run away
+V|PSY-1960|mV3sK7f7je4|Stress without Distress, Part 1|Concordia University Records Management & Archives|33:01
+I|PSY-1975|Sensory and motor homunculi.jpg|Models of the little man: the bigger the part, the more brain it uses
+I|PSY-1975|Penfield 2162928575 d9b28de2df o.jpg|Wilder Penfield as a young man
+V|PSY-1975|fxZWtc0mYpQ|Homunculus|CrashCourse|10:23
+I|PSY-1990|B.F. Skinner at Harvard circa 1950 (cropped).jpg|B. F. Skinner, about 1950
+I|PSY-1990|Skinner box photo 02.jpg|A box for such experiments
+V|PSY-1990|H6LEcM0E0io|The difference between classical and operant conditioning|TED-Ed|4:13
+I|PSY-1997|Macchina elettroshock Ugo Cerletti.jpg|The first machine, in a museum in Rome
+V|PSY-1997|AcmarVpo2xE|The truth about electroconvulsive therapy (ECT)|TED-Ed|4:24
+I|PSY-2005|Mogilno tablica pamiątkowa Kurta Lewina.jpg|A plaque for Kurt Lewin in Mogilno, Poland, his home town
+V|PSY-2005|E7k2sw9d2rk|Kurt Lewin's Leadership Styles|BusinessAcademyOnline|2:49
+I|PSY-2005|Kurt Lewin (The Cedar Rapids Gazette, 1937).jpg|Kurt Lewin in a newspaper, 1937
+I|PSY-2020|Photo of Abraham Harold Maslow by William Carter (cropped).jpg|Abraham Maslow
+I|PSY-2020|Maslow's Hierarchy of Needs Diagram.png|The needs, often drawn as a pyramid; Maslow himself drew none
+V|PSY-2020|pEpt20-gn9Q|Do Psychologists Still Use Maslow's Hierarchy of Needs?|SciShow Psych|4:31
+I|PSY-2050|Leo-Kanner.jpeg|Leo Kanner, about 1955
+V|PSY-2050|_MBiP3G2Pzc|The forgotten history of autism|TED|13:49
+I|PSY-2070|Viktor Frankl2.jpg|Viktor Frankl, 1965
+V|PSY-2070|okJ3KQ4S-ts|Viktor Frankl: Logotherapy and Man's Search for Meaning|Academy of Ideas|6:47
+I|PSY-2080|Mr. & Mrs. Kenneth Clark and children. 1958 (cropped).jpg|Kenneth and Mamie Clark with their children, 1958
+V|PSY-2080|EQACkg5i4AY|Study shows how children view race bias|CNN|5:19
+V|PSY-2110|kbZl_fa9ce4|What is Latent Learning?|Social Science Explainer|3:18
+I|PSY-2140|Synapse figure.png|A connection between two nerve cells, a synapse
+V|PSY-2140|-xyopWu3_34|How do brains wire up?|Cambridge University|1:45
+I|PSY-2170|John Cade 1971 (cropped).jpg|John Cade, 1971
+I|PSY-2170|Lithium300mg.jpg|Lithium capsules
+V|PSY-2170|AGNdOP4enKI|Pioneering Psychopharmacology: The research of John Cade|Medicine, Dentistry and Health Sciences|21:42
+V|PSY-2200|ZerZwRODFos|Erikson's Stages Of Development|Social Science Explainer|3:10
+I|PSY-2230|Carl R. Rogers (Becoming partners marriage and its alternatives, 1972).jpg|Carl Rogers, 1972
+V|PSY-2230|sUrV6oZ3zsk|Measuring Personality|CrashCourse|11:08
+I|PSY-2260|Psychology-asch-1951.png|The task: which line is as long as the one on the left?
+V|PSY-2260|0IJCXXTMrv8|Question the Herd: Brain Games|National Geographic|3:11
+I|PSY-2290|Statistical card for use in hospitals for mental illness.jpg|A card used in hospitals to count illnesses, before the DSM
+V|PSY-2290|UiY6wr--0dE|The DSM's Origin Story|SciShow Psych|6:26
+I|PSY-2320|Sleep EEG REM.png|Brain waves in dream sleep, in the red box
+V|PSY-2330|UtKt8YF7dgQ|The Invisible Gorilla|Beckman Institute at Illinois|4:46
+V|PSY-2350|DMcmrP-BWGk|The Reward Circuit|National Institute on Drug Abuse (NIDA/NIH)|1:49
+I|PSY-2380|Muzafer Sherif author photo (1967).png|Muzafer Sherif
+I|PSY-2380|Robbers Cave Trailhead.jpg|Robbers Cave State Park, where the camp was
+V|PSY-2380|Nu1HRSnGsY8|Robbers Cave Experiment|Sprouts Deutschland|6:36
+V|PSY-2410|TUoJc0NPajQ|How does your memory work?|BBC Earth Science|2:41
+I|PSY-2440|Gray739-emphasizing-hippocampus.png|The hippocampus, deep inside the brain
+I|PSY-2440|Brenda Milner.jpg|Brenda Milner, 2011
+V|PSY-2440|KkaXNvzE4pk|What happens when you remove the hippocampus?|TED-Ed|5:26
+I|PSY-2470|The Fox and the Grapes.jpg|An old fable: the fox cannot reach the grapes and calls them sour
+V|PSY-2470|9Y17YaZRRvY|Cognitive Dissonance Theory: A Crash Course|Opinion Science|6:57
+I|PSY-2470|Leon Festinger (Contemporary Psychology, 1958).jpg|Leon Festinger, 1958
+I|PSY-2475|Imipramine-3D-balls.png|Model of imipramine
+V|PSY-2475|ClPVJ25Ka4k|How do antidepressants work?|TED-Ed|4:51
+V|PSY-2480|HL3Hq5UwOnM|How a science experiment changed the course of gay rights|Fig. 1 by University of California|6:50
+I|PSY-2500|Scout Girl in Concentration.jpg|Attention keeps out most of what is around us
+V|PSY-2500|UtKt8YF7dgQ|The Invisible Gorilla|Beckman Institute at Illinois|4:46
+V|PSY-2510|d7RV0qHFTqg|VR Exposure Therapy Explained: How It Treats Phobias|NeuroScience Hub|2:33
+I|PSY-2530|Female and juvenile rhesus macaque at Galtaji, Jaipur, Rajasthan, India.jpg|A rhesus monkey with her child in Jaipur, the kind Harlow studied
+V|PSY-2530|qEEEu1HEtU0|Harlow's Horrifying Monkey Experiments|SciShow Psych|4:34
+V|PSY-2560|32qg7IGswIk|Kohlberg's Theory of Moral Development|Social Science Explainer|2:19
+I|PSY-2560|Kohlberg Model of Moral Development.png|The stages, one upon the other
+I|PSY-2590|Portrait photograph of Noam Chomsky by W. U. S. van Lessen Kloeke, c. 1969.jpg|Noam Chomsky, about 1969
+V|PSY-2590|s9shPouRWCs|Language|CrashCourse|10:02
+I|PSY-2600|DHUBEL.jpg|David Hubel, 1992
+I|PSY-2600|Nobel Laureate Torsten Wiesel in 2011 Photo by Markus Marcetic for Young Academy of Sweden (cropped).jpg|Torsten Wiesel, 2011
+V|PSY-2600|aqzWy-zALzY|Torsten Wiesel: Exploring the Visual Brain|iBiology Science Stories|24:05
+V|PSY-2620|TUoJc0NPajQ|How does your memory work?|BBC Earth Science|2:41
+V|PSY-2650|fQpBZLDax2k|Are Humans NATURALLY Afraid Of Heights?|ABC Science|1:50
+I|PSY-2680|Albert Bandura Psychologist.jpg|Albert Bandura, 2005
+V|PSY-2680|128Ts5r9NRE|The Bobo Beatdown|CrashCourse|9:35
+I|PSY-2680|Stehaufmann.jpg|A doll that stands up again when it is pushed over; the one in the study was large and full of air
+I|PSY-2710|Roger Wolcott Sperry.jpg|Roger Sperry
+I|PSY-2710|Gazzaniga.jpg|Michael Gazzaniga
+I|PSY-2710|Gray733.png|The bridge of nerves between the halves, seen from above
+V|PSY-2710|eHaJPk9RdKo|Does the Human Brain Actually Have Two Minds?|NOVA PBS Official|5:18
+I|PSY-2740|Milgram Experiment advertising.png|The newspaper advert that looked for volunteers
+I|PSY-2740|Stanley Milgram 1974.jpg|Stanley Milgram, about 1974
+I|PSY-2755|Classmate tests reaction to tuning fork on Randy Garner.jpg|A classmate tests Randy Gardner during the experiment
+V|PSY-2755|dqONk48l5vY|What would happen if you didn't sleep?|TED-Ed|4:35
+I|PSY-2770|Liber Brunensis 1942, Aaron T. Beck.jpg|Aaron Beck as a student, 1942
+V|PSY-2770|IlmaA5nToYM|What is Cognitive Behavior Therapy?|Beck Institute for Cognitive Behavior Therapy|4:29
+V|PSY-2800|8w-pWDkNIcg|What is Cognitive Psychology?|Social Science Explainer|2:58
+I|PSY-2830|Martin Seligman Philadelphia 2009.jpg|Martin Seligman, 2009
+I|PSY-2830|Shuttle Box Dog Orange.png|Drawing of the box used in the experiment
+V|PSY-2830|gzX-R16m9Ww|The Learned Helplessness Experiment|PsycAcademy|5:43
+I|PSY-2860|Site of the murder of Kitty Genovese in alleyway from Kew Gardens LIRR station to Lefferts Boulevard.jpg|Kew Gardens, New York: a crime here in 1964 led to the research
+V|PSY-2860|OBckLqe2c5Y|Kitty Genovese Case: What History Got Wrong|CNN|6:35
+V|PSY-2890|bSycdIx-C48|How We Make Memories|CrashCourse|9:55
+I|PSY-2900|Times Square (delgaudm).jpg|Advertisements in New York: we see them again and again
+V|PSY-2900|S3VB3G4UaAk|The Psychology of Influence: Mere Exposure Effect|Opinion Science|5:06
+V|PSY-2920|zEmWZlvt4kA|Pygmalion Effect|PsycAcademy|1:33
+V|PSY-2950|kwxjfuPlArY|Attachment Theory: Understanding the Essential Bond|American Museum of Natural History|8:22
+V|PSY-2980|kwxjfuPlArY|Attachment Theory: Understanding the Essential Bond|American Museum of Natural History|8:22
+I|PSY-2990|Włocławek-plaque of Henri Tajfel.jpg|A plaque for Henri Tajfel in Włocławek, Poland, his home town
+V|PSY-2990|fNUQ8RnuUFk|The sibling rivalry that divided a town|TED-Ed|5:27
+I|PSY-3000|Aplysia californica, dorsal.jpg|The sea slug that Kandel studied
+I|PSY-3000|Eric Kandel 1978.jpg|Eric Kandel, 1978
+V|PSY-3000|cvCXFp-jCDs|A Memorable Snail|NOVA PBS Official|4:02
+I|PSY-3010|White Marshmallows.jpg|Marshmallows: one now, or two later?
+V|PSY-3010|2y-KhIWRUgM|The Marshmallow Test|CBS News|2:44
+I|PSY-3040|Plaque Dedicated to the Location of the Stanford Prison Experiment.jpg|A plaque at the place of the experiment
+V|PSY-3040|IRR7CwdHxUE|The Stanford Prison Experiment|Weird History|10:33
+I|PSY-3040|Zimbardo in Warsaw 2009.jpg|Philip Zimbardo, 2009
+I|PSY-3070|Paul Ekman (cropped).jpg|Paul Ekman, 2013
+V|PSY-3070|-hr58Yu0yDs|Are there universal expressions of emotion?|TED-Ed|4:52
+I|PSY-3080|Psychologist Roger Shepard March 2019 ASU SciAPP conference.jpg|Roger Shepard, 2019
+V|PSY-3080|CMM3FE9AJ14|Roger Shepard: Principles of Cognition as Adaptations to the World|CITRIS and the Banatao Institute|53:23
+I|PSY-3100|John O'Keefe (neuroscientist) 2014 (cropped).jpg|John O'Keefe, 2014
+I|PSY-3100|Place Cell Spiking Activity Example.png|Seven place cells of a rat on a track, one colour for each
+V|PSY-3100|AYq0UygG_qs|"When I saw the place cells, I realized this may be important."|Nobel Prize|1:22
+V|PSY-3115|qVTUaeul2xE|Episodic Memory|TED|7:38
+I|PSY-3130|John E Fryer MD Historical Marker 13th and Locust Sts Philadelphia PA (DSC 4438).jpg|A sign for John Fryer, a psychiatrist who spoke up in a mask in 1972
+I|PSY-3130|Barbara Gittings at Willard Straight Hall (1969) (cropped).jpg|Barbara Gittings, one of the activists, 1969
+V|PSY-3130|4DNotZpJ8Ls|Activists Who Removed Homosexuality from the DSM|HISTORY|1:13
+I|PSY-3135|Center building at Saint Elizabeths, National Photo Company, circa 1909-1932.jpg|St Elizabeths in Washington, named as one of the hospitals
+V|PSY-3135|HdxobTZFKyo|Being Sane in Insane Places: Rosenhan Experiment|Bebar Science|8:39
+I|PSY-3140|LTP exemplar.jpg|After fast signals, the answer of the cells stays stronger
+V|PSY-3140|vso9jgfpI_c|Neuroscience: Long-Term Potentiation|Carleton University|8:00
+I|PSY-3160|Elizabeth Loftus-TAM 9-July 2011.JPG|Elizabeth Loftus, 2011
+V|PSY-3160|PB2OegI6wvI|How reliable is your memory?|TED|17:37
+I|PSY-3190|Daniel Kahneman (3283955327) (cropped).jpg|Daniel Kahneman, 2009
+V|PSY-3190|iVrLsN5zM_A|Daniel Kahneman On Cognitive Bias and Systems|Walton Family Foundation|3:30
+I|PSY-3220|Baddeley working memory.jpg|The parts of working memory in a later version of the model
+V|PSY-3220|UWKvpFZJwcE|How your "working memory" makes sense of the world|TED|9:30
+I|PSY-3250|Mihaly Csikszentmihalyi.jpg|Mihaly Csikszentmihalyi, 2010
+V|PSY-3250|fXIeFJCqsPs|Flow, the secret to happiness|TED|18:56
+I|PSY-3280|Albert Bandura Psychologist.jpg|Albert Bandura, 2005
+V|PSY-3280|agwsjYg9hJ8|Why Self-Efficacy Matters|TEDx Talks|15:09
+I|PSY-3310|015 Chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg|A chimpanzee in Uganda
+V|PSY-3310|1s0dO_h7q7Q|Humans aren't the only great apes that can 'read minds'|Science Magazine|3:38
+I|PSY-3340|Loss Aversion.png|The curve: a loss hurts more than an equal gain pleases
+V|PSY-3345|qSPDriVLxK4|Ecological Systems Theory|Social Science Explainer|2:54
+I|PSY-3345|Bronfenbrenner's Ecological Model.png|The circles around a child
+I|PSY-3350|Conjunctive based search task.png|Such searches are slow, as each item must be looked at
+V|PSY-3350|ntOTTjlObW4|Anne Treisman Lecture|Experimental Psychology Dept, University of Oxford|59:44
+I|PSY-3355|Vietnam War Memorial Washington DC Maya Lin-editA.jpg|Memorial for the Vietnam War, whose veterans helped to get the disorder recognised
+V|PSY-3355|b_n9qegR7C4|The psychology of post-traumatic stress disorder|TED-Ed|5:13
+I|PSY-3360|Jon Kabat-Zinn (2018).png|Jon Kabat-Zinn, 2018
+V|PSY-3360|gMnuPYOhFn8|How Mindfulness Based Practices Help the Brain|Omega Institute for Holistic Studies|3:57
+I|PSY-3370|Howard Gardner (2013) (cropped).png|Howard Gardner, 2013
+V|PSY-3370|lIiU5KXBjBE|Professor Howard Gardner on Multiple Intelligences|Harvard Graduate School of Education|2:03
+I|PSY-3400|Bereitschaftspotenzial fig1.jpg|Brain activity rises before the moment of moving
+V|PSY-3400|llM1ZR1htp8|The strange neuroscience of free will|BBC Global|8:39
+V|PSY-3430|uxyVYATX9-M|Your child's developing theory of mind|Lookit at MIT|3:43
+I|PSY-3430|Autism Theory of Mind.png|Thinking about what somebody else thinks
+I|PSY-3440|Uta Frith.jpg|Uta Frith, 2012
+I|PSY-3440|Simon Baron-Cohen.jpg|Simon Baron-Cohen, 2011
+V|PSY-3440|uxyVYATX9-M|Your child's developing theory of mind|Lookit at MIT|3:43
+I|PSY-3445|Edward L Deci.jpg|Edward Deci
+V|PSY-3445|VGrcets0E6I|Promoting Motivation, Health, and Excellence: Ed Deci|TEDx Talks|14:06
+I|PSY-3460|Seiji Ogawa 小川 誠二.jpg|Seiji Ogawa
+I|PSY-3460|1206 FMRI.jpg|Active areas of the brain, in yellow
+V|PSY-3460|P7EqyM1Ar_U|Biomedical Imaging Center: fMRI Demo|Beckman Institute at Illinois|10:31
+I|PSY-3465|Yale University President Peter Salovey at the Yale University Reserve Officers' Training Corps Commissioning Ceremony in New Haven, Conn, May 23, 2016 (cropped).jpg|Peter Salovey, 2016
+I|PSY-3465|Daniel Goleman - World Economic Forum Annual Meeting 2011.jpg|Daniel Goleman, whose bestseller spread the idea
+V|PSY-3465|0k8TcF-3ofY|Emotional Intelligence and Leadership|Yale University|19:38
+I|PSY-3490|Giacomo Rizzolatti.jpg|Giacomo Rizzolatti
+I|PSY-3490|Makak neonatal imitation.png|A baby macaque copies a face
+V|PSY-3490|pGYKcqzG_7M|What Do Mirror Neurons Really Do?|SciShow Psych|6:46
+V|PSY-3520|sUrV6oZ3zsk|Measuring Personality|CrashCourse|11:08
+I|PSY-3550|Elizabeth Loftus-TAM 9-July 2011.JPG|Elizabeth Loftus, 2011
+V|PSY-3550|D-2p86FvqF4|Are all of your memories real?|TED-Ed|5:18
+I|PSY-3560|US Navy 110613-N-YM336-079 Lynn Boulanger, an occupational therapy assistant and certified hand therapist, uses mirror therapy to help address phan.jpg|Mirror therapy in a US Navy hospital, 2011
+I|PSY-3560|Vilayanur S Ramachandran 2011 Shankbone.JPG|Vilayanur Ramachandran, 2011
+V|PSY-3560|Rl2LwnaUA-k|3 clues to understanding your brain|TED|25:32
+I|PSY-3570|Peter Dayan Royal Society.jpg|Peter Dayan, 2018
+I|PSY-3570|Dopamine 3D ball.png|Model of dopamine
+V|PSY-3570|ouv-J_iYYG0|The Rewarded Brain: Professor Wolfram Schultz|Cambridge Philosophical Society|53:19
+I|PSY-3580|Martin Seligman Philadelphia 2009.jpg|Martin Seligman, 2009
+V|PSY-3580|9FBxfd7DL3E|The new era of positive psychology|TED|23:43
+V|PSY-3610|Z72MHd0y-bs|This test reveals implicit biases you don't know you have|The Christian Science Monitor|6:20
+I|PSY-3610|Mahzarin Banaji 2010.jpg|Mahzarin Banaji, who made the test with Greenwald
+I|PSY-3620|ACEs Pyramid.png|How hard childhoods may lead to illness, step by step
+V|PSY-3620|95ovIJ3dsNk|How childhood trauma affects health across a lifetime|TED|16:03
+I|PSY-3640|Christopher Chabris, 2012 (cropped).jpg|Christopher Chabris, 2012
+V|PSY-3640|UtKt8YF7dgQ|The Invisible Gorilla|Beckman Institute at Illinois|4:46
+I|PSY-3645|David Dunning at LiliCon 2026.jpg|David Dunning, 2026
+V|PSY-3645|pOLmD_WVY-E|Why incompetent people think they're amazing|TED-Ed|5:08
+I|PSY-3650|Professor Eleanor Maguire FMedSci FRS (cropped).jpg|Eleanor Maguire, 2016
+V|PSY-3650|v6bjV99Fjvo|How brains of London taxi drivers could help shape AI|Associated Press|2:02
+I|PSY-3650|Cab rank.JPG|London taxis
+I|PSY-3655|Default mode network-WRNMMC.jpg|The resting network, in yellow
+I|PSY-3655|Marcus Raichle 2014.jpg|Marcus Raichle, 2014
+I|PSY-3670|May-Britt Moser 2014.jpg|May-Britt Moser, 2014
+I|PSY-3670|Edvard Moser 2015.jpg|Edvard Moser, 2015
+I|PSY-3670|Grid cell image V2.jpg|Where one grid cell fired as a rat walked about
+V|PSY-3670|CZ0shwhnyHg|Our brain's GPS system: Edvard Moser|Nobel Prize|5:55
+I|PSY-3700|Carol Dweck for Innovation documentary.jpg|Carol Dweck
+V|PSY-3700|_X0mgOOSpLU|The power of believing that you can improve|TED|10:25
+I|PSY-3715|Joseph Henrich at Mercatus Center.jpg|Joseph Henrich, 2016
+V|PSY-3715|Ho6OlPrD7sA|The Hidden Biases in WEIRD Psychology Research|SciShow Psych|4:36
+I|PSY-3730|Daniel Kahneman (3283955327) (cropped).jpg|Daniel Kahneman, 2009
+V|PSY-3730|iVrLsN5zM_A|Daniel Kahneman On Cognitive Bias and Systems|Walton Family Foundation|3:30
+I|PSY-3745|Susumu Tonegawa Photo.jpg|Susumu Tonegawa
+I|PSY-3745|Transgenic mouse hippocamus.jpg|The hippocampus of a mouse, with some cells made to glow
+V|PSY-3745|-JlLcua13H8|Scientists Implant False Memories into Mice|Newsy Science|2:06
+I|PSY-3760|Brian Nosek Headshot 2022.jpg|Brian Nosek, 2022
+V|PSY-3760|FpCrY7x5nEE|Is there a reproducibility crisis in science?|TED-Ed|4:46
+I|PSY-3790|WHO EN COVID-19-mental-health-inforgraphics 30Oct2020.jpg|Results of a WHO survey about mental health services in 2020
+V|PSY-3790|fFJrMJkbzMs|The mental health toll of COVID-19|CBS Sunday Morning|7:40
+V|PSY-3805|K2sc_ck5BZU|What is schizophrenia?|TED-Ed|5:33
+I|PSY-3805|Muscarinic receptor M1 coupled to protein G - 6OIJ.png|The receptor that the medicine acts on, in green
+I|PSY-3820|Stanislas Dehaene 2014.jpg|Stanislas Dehaene, who worked out one of the two theories
+V|PSY-3820|MASBIB7zPo4|What is consciousness?|TED-Ed|5:13
+V|PSY-3835|hsdfGBWOniw|Mapping the mouse brain|Howard Hughes Medical Institute (HHMI)|1:33
+V|PSY-3850|i60wwZDA1CI|The method that can "prove" almost anything|TED-Ed|5:06
+I|PSY-3865|Intracranial electrode grid for electrocorticography.png|A grid of electrodes that is laid on the brain
+V|PSY-3865|1HzEIbPWaOE|A Neuroprosthesis for Speech Decoding and Avatar Control|University of California Television (UCTV)|1:47
+I|PSY-3880|Johns Hopkins psilocybin session room-SessionRm 2176x.jpg|A treatment session in a study at Johns Hopkins University
+V|PSY-3880|86fuPcla1tA|Magic-mushroom drug can treat severe depression, trial suggests|BBC News|2:24
