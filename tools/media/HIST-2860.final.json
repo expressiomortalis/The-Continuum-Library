@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tokugawa Ieyasu2.JPG",
+   "w": 9999,
+   "caption": "Tokugawa Ieyasu",
+   "credit": "Kanō Tan'yū, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Edo P detail.jpg",
+   "w": 9999,
+   "caption": "Edo Castle in the 17th century; Edo is now Tokyo",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Nosq94oCl_M",
+   "title": "Samurai, Daimyo, Matthew Perry, and Nationalism",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 713
+  }
+ ]
+}

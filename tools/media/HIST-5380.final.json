@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Coronavirus. SARS-CoV-2.png",
+   "w": 9999,
+   "caption": "Model of the virus",
+   "credit": "Alexey Solodovnikov (Idea, Producer, CG, Editor), Valeria Arkhipova (S, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "2020-3-20 黄冈送别山东援鄂医疗队 黄梅戏大剧院.jpg",
+   "w": 9999,
+   "caption": "A Chinese city thanks doctors and nurses who came to help, March 2020",
+   "credit": "Walter Grassroot, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PiXPH0ObBNE",
+   "title": "1 million COVID deaths: A timeline of unprecedented milestones",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 727
+  }
+ ]
+}

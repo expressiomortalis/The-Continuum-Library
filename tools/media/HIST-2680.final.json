@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Conquista-de-México-por-Cortés-Tenochtitlan-Painting.png",
+   "w": 9999,
+   "caption": "The attack on Tenochtitlan, painted in the 17th century",
+   "credit": "Library of Congress, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Centro Historico Mexico.jpg",
+   "w": 9999,
+   "caption": "Ruins of the main Aztec temple in Mexico City",
+   "credit": "Minerva Castro, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "y0fFpNyNJsM",
+   "title": "The Rise and Fall of the Aztec Civilization",
+   "credit": "Smithsonian Magazine on YouTube",
+   "start": 0,
+   "end": 199
+  }
+ ]
+}

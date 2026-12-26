@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Rani of jhansi.jpg",
+   "w": 9999,
+   "caption": "A picture said to show Rani Lakshmibai of Jhansi",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bahadur Shah II of India.jpg",
+   "w": 9999,
+   "caption": "Bahadur Shah II, the last Mughal emperor",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7rKrYVjgWQg",
+   "title": "This Type of Bullet Caused an Entire Uprising!",
+   "credit": "Simple History on YouTube",
+   "start": 0,
+   "end": 808
+  }
+ ]
+}

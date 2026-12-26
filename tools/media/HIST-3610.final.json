@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Japanese 1854 print Commodore Perry.jpg",
+   "w": 9999,
+   "caption": "Commodore Perry in a Japanese print from 1854",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Commodore-Perry-Visit-Kanagawa-1854.jpg",
+   "w": 9999,
+   "caption": "Perry comes ashore near Yokohama in 1854",
+   "credit": "Wilhelm Heine, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FmRm--vRHCg",
+   "title": "End of the Samurai: Black Ships",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 573
+  }
+ ]
+}

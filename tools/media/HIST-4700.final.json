@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sztálin szobor Budapest 1956.jpg",
+   "w": 9999,
+   "caption": "What was left of the big Stalin statue in Budapest, 1956",
+   "credit": "Pesti srác2, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Imre Nagy portrait.jpg",
+   "w": 9999,
+   "caption": "Imre Nagy, who led the new government",
+   "credit": "ismeretlen szerző (Nagy Imre Emlékház tulajdona), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IPXi4DDLqLo",
+   "title": "Hungarian Uprising, Budapest (1956)",
+   "credit": "Simple History on YouTube",
+   "start": 0,
+   "end": 171
+  }
+ ]
+}

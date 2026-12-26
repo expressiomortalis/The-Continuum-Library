@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Spartacus statue by Denis Foyatier.jpg",
+   "w": 9999,
+   "caption": "A statue of Spartacus from 1830, in the Louvre",
+   "credit": "Urban, French Wikipedia, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "The Amphitheatre of Santa Maria Capua Vetere 001.jpg",
+   "w": 9999,
+   "caption": "The later arena at Capua, the town where the revolt began",
+   "credit": "Dom De Felice e Carla Nunziata, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8l1NyR6UvxU",
+   "title": "From enslavement to rebel gladiator: The life of Spartacus",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 315
+  }
+ ]
+}

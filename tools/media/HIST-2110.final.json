@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "YuanEmperorAlbumGenghisPortrait.jpg",
+   "w": 9999,
+   "caption": "Genghis Khan, painted after his death",
+   "credit": "National Palace Museum, Taipei, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Temüjin proclaimed as Genghis Khan in 1206 Jami' al-tawarikh manuscript.jpg",
+   "w": 9999,
+   "caption": "Temüjin becomes Genghis Khan, in a Persian book",
+   "credit": "Sayf al-Vâhidî. Hérât. Afghanistan, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wUVvTqvjUaM",
+   "title": "The rise and fall of the Mongol Empire",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 301
+  }
+ ]
+}

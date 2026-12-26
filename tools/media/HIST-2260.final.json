@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Catalan Atlas BNF Sheet 6 Mansa Musa (cropped).jpg",
+   "w": 9999,
+   "caption": "Mansa Musa with a piece of gold, on a map from 1375",
+   "credit": "Abraham Cresques, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Djingareiber cour.jpg",
+   "w": 9999,
+   "caption": "The Djinguereber Mosque in Timbuktu, built for him",
+   "credit": "KaTeznik, Wikimedia Commons, CC BY-SA 2.0 fr"
+  }
+ ],
+ "videos": [
+  {
+   "id": "O3YJMaL55TM",
+   "title": "Mansa Musa, one of the wealthiest people who ever lived",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 235
+  },
+  {
+   "id": "h-5cemOKkS8",
+   "title": "The richest person who ever lived",
+   "credit": "BBC Global on YouTube",
+   "start": 0,
+   "end": 298
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alexander Mosaic detail of Alexander the Great (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "Alexander on a Roman floor mosaic from Pompeii",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Darius close up.JPG",
+   "w": 9999,
+   "caption": "Darius III on the same mosaic",
+   "credit": "Hibernian, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DWyfS9kzalQ",
+   "title": "Alexander the Great conquers Persia",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 760
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lenin in 1920 (cropped).jpg",
+   "w": 9999,
+   "caption": "Vladimir Lenin in 1920",
+   "credit": "Unknown, presumably official, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "19170704 Riot on Nevsky prosp Petrograd.jpg",
+   "w": 9999,
+   "caption": "Soldiers shoot at a protest in Petrograd, July 1917",
+   "credit": "Viktor Bulla, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "U6KR4cLLVzQ",
+   "title": "Russian Revolution and Civil War",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 856
+  }
+ ]
+}

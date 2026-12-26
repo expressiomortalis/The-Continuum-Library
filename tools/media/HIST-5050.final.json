@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bhopal-Union Carbide 2.jpg",
+   "w": 9999,
+   "caption": "The old factory in Bhopal",
+   "credit": "Original uploader was Simone.lippi at it.wikipedia, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Ruth Waterman Memorial Statue of the Bhopal disaster in 1985.jpg",
+   "w": 9999,
+   "caption": "The memorial statue in Bhopal",
+   "credit": "Bhopal Medical Appeal, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fnVAPQ0Udkg",
+   "title": "India: Forty years on, Bhopal disaster still plagues local residents",
+   "credit": "FRANCE 24 English on YouTube",
+   "start": 0,
+   "end": 365
+  }
+ ]
+}

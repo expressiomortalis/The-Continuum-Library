@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pasargad Tomb Cyrus3.jpg",
+   "w": 9999,
+   "caption": "The tomb of Cyrus in Iran",
+   "credit": "Bernd81, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Cyrus stele in Pasagardae.jpg",
+   "w": 9999,
+   "caption": "A winged figure at his palace, once marked with his name",
+   "credit": "Wright, John Henry, 1852-1908 Photograph: Pentocelo, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iokGgmrOj4Q",
+   "title": "A new beginning for the Middle East: The Cyrus Cylinder and Ancient Persia",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 889
+  }
+ ]
+}

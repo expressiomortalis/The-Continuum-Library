@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Humayun and Babur (Late Shah Jahan Album) Babur detail.jpg",
+   "w": 9999,
+   "caption": "Babur, in a later painting",
+   "credit": "c.1650, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Vaki'at-i Baburi - The Battle of Panipat (1526) by Deo Gujarati.jpg",
+   "w": 9999,
+   "caption": "The Battle of Panipat, from a copy of Babur's own book",
+   "credit": "Deo Gujarati, British Library, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nbuM0aJjVgE",
+   "title": "The Mughal Empire and Historical Reputation",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 704
+  }
+ ]
+}

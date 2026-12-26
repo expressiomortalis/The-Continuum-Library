@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Liberation of Khorramshahr (Operation Beit al-Moqaddas) (118).jpg",
+   "w": 9999,
+   "caption": "A mosque in Khorramshahr after Iran took the city back, 1982",
+   "credit": "Fars Media Corporation, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "USS Stark edit.jpg",
+   "w": 9999,
+   "caption": "An American warship, hit by Iraqi missiles in 1987",
+   "credit": "Pharaoh Hound, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZuAJ35F235Q",
+   "title": "The Iran-Iraq War 1980-1988",
+   "credit": "Real Time History on YouTube",
+   "start": 0,
+   "end": 2465
+  }
+ ]
+}

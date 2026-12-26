@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Anonym Entsatz Wien 1683.jpg",
+   "w": 9999,
+   "caption": "The battle outside Vienna",
+   "credit": "Anonymer, zeitgenössischer Maler, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Schultz John III Sobieski.jpg",
+   "w": 9999,
+   "caption": "John III Sobieski, king of Poland",
+   "credit": "Daniel Schultz, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pE3QWKLaxMs",
+   "title": "The Siege of Vienna",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 2091
+  }
+ ]
+}

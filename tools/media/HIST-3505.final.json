@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Treatyofwaitangi.jpg",
+   "w": 9999,
+   "caption": "The sheet that was signed at Waitangi",
+   "credit": "William Hobson, James Freeman, and James Busby (English version); Henr, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Reconstruction of the Signing of the Treaty of Waitangi, Marcus King (16044258961).jpg",
+   "w": 9999,
+   "caption": "The signing, painted about 100 years later",
+   "credit": "Archives New Zealand from New Zealand, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Hw71JSPCRAc",
+   "title": "Māori sovereignty and the Treaty of Waitangi",
+   "credit": "Auckland University of Technology on YouTube",
+   "start": 0,
+   "end": 293
+  }
+ ]
+}

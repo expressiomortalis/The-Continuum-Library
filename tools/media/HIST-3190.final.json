@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Declaration of Independence (1819), by John Trumbull.jpg",
+   "w": 9999,
+   "caption": "The draft is handed over, painted by John Trumbull",
+   "credit": "John Trumbull, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "United States Declaration of Independence.jpg",
+   "w": 9999,
+   "caption": "The Declaration",
+   "credit": "original: w:Second Continental Congress ; reproduction: William Stone, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LKJMWHCUoiw",
+   "title": "What you might not know about the Declaration of Independence",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 218
+  }
+ ]
+}

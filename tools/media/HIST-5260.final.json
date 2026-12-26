@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "WTC smoking on 9-11.jpeg",
+   "w": 9999,
+   "caption": "The towers after the attack, 11 September 2001",
+   "credit": "Michael Foran, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WvwhtezFHEo",
+   "title": "The Events of September 11, 2001",
+   "credit": "9/11 Memorial & Museum on YouTube",
+   "start": 0,
+   "end": 167
+  }
+ ]
+}

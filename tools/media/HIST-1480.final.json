@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Vincenzo Camuccini - La morte di Cesare (cropped 3-2).jpg",
+   "w": 9999,
+   "caption": "The Death of Julius Caesar, painted by Vincenzo Camuccini in 1806",
+   "credit": "Vincenzo Camuccini, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Retrato de Julio César (26724093101) (cropped).jpg",
+   "w": 9999,
+   "caption": "Caesar, in a portrait probably made in his lifetime",
+   "credit": "Ángel M. Felicísimo from Mérida, España, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wgPymD-NBQU",
+   "title": "The great conspiracy against Julius Caesar",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 358
+  }
+ ]
+}

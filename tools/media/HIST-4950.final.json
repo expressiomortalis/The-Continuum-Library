@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Watergate complex.jpg",
+   "w": 9999,
+   "caption": "The Watergate buildings in Washington",
+   "credit": "U.S. District Court for the District of Columbia, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Nixon 30-0316a (cropped)(b).jpg",
+   "w": 9999,
+   "caption": "Richard Nixon in 1971",
+   "credit": "Oliver F. Atkins, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "OZSGMMUC7FQ",
+   "title": "Watergate: Inside the scandal that took down a presidency",
+   "credit": "ABC News on YouTube",
+   "start": 0,
+   "end": 614
+  }
+ ]
+}

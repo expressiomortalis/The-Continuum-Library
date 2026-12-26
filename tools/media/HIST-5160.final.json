@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "USAF F-16A F-15C F-15E Desert Storm edit2.jpg",
+   "w": 9999,
+   "caption": "US planes over burning oil wells in Kuwait, 1991",
+   "credit": "US Air Force, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Demolished vehicles line Highway 80 on 18 Apr 1991.jpg",
+   "w": 9999,
+   "caption": "Destroyed vehicles on the road out of Kuwait",
+   "credit": "TECH. SGT. JOE COLEMAN, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xl_lctDXHuQ",
+   "title": "What Happened in the Persian Gulf War?",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 254
+  }
+ ]
+}

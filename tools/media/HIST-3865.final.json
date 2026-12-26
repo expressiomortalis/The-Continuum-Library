@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Leopold II, King of the Belgians by Alexander Bassano (1889).jpg",
+   "w": 9999,
+   "caption": "Leopold II in 1889",
+   "credit": "Alexander Bassano, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Congostate00boul orig 0184 ergebnis.png",
+   "w": 9999,
+   "caption": "A soldier of the Congo Free State, in a book from 1898",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MU4vua2kNQY",
+   "title": "History's deadliest king",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 355
+  }
+ ]
+}

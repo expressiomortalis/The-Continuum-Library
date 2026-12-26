@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bombardment of Fort Sumter.jpg",
+   "w": 9999,
+   "caption": "The first shots at Fort Sumter, 1861",
+   "credit": "Currier & Ives., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tidball's Battery, near Fair Oaks, Va. - Lt. Robert Clarke, Capt. John C. Tidball, Lt. William N. Dennison, and Capt. Alexander C.M. Pennington.jpg",
+   "w": 9999,
+   "caption": "Northern soldiers in Virginia, 1862",
+   "credit": "James F. Gibson, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cUKA8jQQlkk",
+   "title": "What Caused the Civil War",
+   "credit": "Virginia Museum of History & Culture on YouTube",
+   "start": 0,
+   "end": 226
+  }
+ ]
+}

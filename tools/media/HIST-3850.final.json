@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Kongokonferenz.jpg",
+   "w": 9999,
+   "caption": "The conference in Berlin, 1884",
+   "credit": "Adalbert von Roessler Description German painter and illustrator, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Punch Rhodes Colossus.png",
+   "w": 9999,
+   "caption": "A cartoon from 1892: the British politician Cecil Rhodes stands across Africa",
+   "credit": "Edward Linley Sambourne, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DduN1cU2p9U",
+   "title": "What was the 'Scramble for Africa'?",
+   "credit": "BBC What's New on YouTube",
+   "start": 0,
+   "end": 180
+  },
+  {
+   "id": "cKgTf-_ouVI",
+   "title": "Why the conference that divided Africa still matters today",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 975
+  }
+ ]
+}

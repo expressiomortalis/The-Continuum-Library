@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Polish infantry marching -2 1939.jpg",
+   "w": 9999,
+   "caption": "Polish soldiers in 1939",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "MolotovRibbentropStalin.jpg",
+   "w": 9999,
+   "caption": "Germany and the Soviet Union sign a pact, a week before the invasion",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-HazLOy71Jg",
+   "title": "Germany Invades Poland in 1939",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 575
+  }
+ ]
+}

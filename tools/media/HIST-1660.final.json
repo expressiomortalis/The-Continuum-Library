@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Constantine I the Great.jpg",
+   "w": 9999,
+   "caption": "Head of a huge bronze statue of Constantine",
+   "credit": "Apaleutos25, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Archofconstantine.jpg",
+   "w": 9999,
+   "caption": "The Arch of Constantine in Rome",
+   "credit": "David Jones, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hZsZXHPDwsw",
+   "title": "Early Christian Schisms: The Woes of Constantine",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 535
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bundesarchiv Bild 183-H25224, Guernica, Ruinen.jpg",
+   "w": 9999,
+   "caption": "The town of Guernica after German planes bombed it, 1937",
+   "credit": "Bundesarchiv, Bild 183-H25224 / Unknown author, Wikimedia Commons, CC BY-SA 3.0 de"
+  },
+  {
+   "commons": "Mural del Gernika.jpg",
+   "w": 9999,
+   "caption": "A copy of Picasso's painting Guernica on a wall in the town",
+   "credit": "Papamanila, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "05_tghbhlfM",
+   "title": "Spanish Civil War",
+   "credit": "Feature History on YouTube",
+   "start": 0,
+   "end": 604
+  }
+ ]
+}

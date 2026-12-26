@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bayeux Tapestry scene51 Battle of Hastings Norman knights and archers.jpg",
+   "w": 9999,
+   "caption": "Norman knights at Hastings, on the Bayeux Tapestry",
+   "credit": "Myrabella, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Tower of London White Tower.jpg",
+   "w": 9999,
+   "caption": "The White Tower in London, built by the Normans",
+   "credit": "Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SjTbm0IHWJs",
+   "title": "Cooking for William the Conqueror's Army of 1066",
+   "credit": "Tasting History with Max Miller on YouTube",
+   "start": 0,
+   "end": 1516
+  }
+ ]
+}

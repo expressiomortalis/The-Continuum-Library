@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "13th Amendment Pg1of1 AC.jpg",
+   "w": 9999,
+   "caption": "The Thirteenth Amendment, which ended slavery",
+   "credit": "Nationalbdgf Archives of the Unites States, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Emancipation- the past and the future (20186657008).jpg",
+   "w": 9999,
+   "caption": "A picture about the end of slavery, drawn by Thomas Nast",
+   "credit": "Thomas Nast, Wikimedia Commons, no known restrictions"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lq8TNKZVEWs",
+   "title": "What is Juneteenth, and why is it important?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 330
+  }
+ ]
+}

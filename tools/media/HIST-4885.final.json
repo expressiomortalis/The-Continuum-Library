@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "10 Soviet Invasion of Czechoslovakia - Flickr - The Central Intelligence Agency.jpg",
+   "w": 9999,
+   "caption": "A burning tank in Prague, August 1968",
+   "credit": "The Central Intelligence Agency, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Portrait of Alexander Dubcek in August 23rd, 1968 (cropped).jpg",
+   "w": 9999,
+   "caption": "Alexander Dubček, August 1968",
+   "credit": "CTK, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NsGyohz558Q",
+   "title": "The end of the Prague Spring",
+   "credit": "DW History on YouTube",
+   "start": 0,
+   "end": 755
+  }
+ ]
+}

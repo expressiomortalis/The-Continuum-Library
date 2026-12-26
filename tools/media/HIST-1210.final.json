@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Greek Galleys.jpg",
+   "w": 9999,
+   "caption": "Greek warships, in a modern drawing",
+   "credit": "Tungsten, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Strait of Salamis.jpg",
+   "w": 9999,
+   "caption": "The narrow water where the fleets fought",
+   "credit": "Jona Lendering, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Hwz56hBW9KI",
+   "title": "Salamis 480 BC: The Battle for Greece",
+   "credit": "Epic History on YouTube",
+   "start": 0,
+   "end": 1604
+  }
+ ]
+}

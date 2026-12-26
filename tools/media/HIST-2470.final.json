@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Brooklyn Museum - Pachacuti, Tenth Inca, 1 of 14 Portraits of Inca Kings (cropped).jpg",
+   "w": 9999,
+   "caption": "Pachacuti, in an 18th-century painting",
+   "credit": "Brooklyn Museum, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Machu Picchu, Perú, 2015-07-30, DD 47.JPG",
+   "w": 9999,
+   "caption": "Machu Picchu, probably built for Pachacuti",
+   "credit": "Diego Delso, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UO5ktwPXsyM",
+   "title": "The rise and fall of the Inca Empire",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 346
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Shang dynasty inscribed scapula.jpg",
+   "w": 9999,
+   "caption": "A Shang bone with writing",
+   "credit": "BabelStone, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Oracle bones pit.JPG",
+   "w": 9999,
+   "caption": "A pit full of oracle bones, found at the last Shang capital",
+   "credit": "Chez Cåsver (Xuan Che), Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "MET DP219959.jpg",
+   "w": 9999,
+   "caption": "Bronze vessels for offerings, from the Shang and Zhou periods",
+   "credit": "The Metropolitan Museum of Art, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mSUYT0h0WJI",
+   "title": "Oracle Bones of the Ancient Chinese Shang Dynasty",
+   "credit": "World History Encyclopedia on YouTube",
+   "start": 0,
+   "end": 505
+  },
+  {
+   "id": "ZmpGLb5_K3g",
+   "title": "This 3000 Year-old 'Oracle Bone' Helps Pick a Shang Dynasty Queen",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 209
+  }
+ ]
+}

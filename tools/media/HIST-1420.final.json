@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Heinrich Leutemann - Hannibals Übergang über die Alpen (cropped).jpg",
+   "w": 9999,
+   "caption": "Hannibal's army in the Alps, drawn in the 19th century",
+   "credit": "Heinrich Leutemann, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hannibal Barca bust from Capua photo.jpg",
+   "w": 9999,
+   "caption": "A bust said to be Hannibal",
+   "credit": "Fratelli Alinari, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hfIe9P13X8s",
+   "title": "Barbarians Rising: Hannibal, A Campaign of Vengeance",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 286
+  }
+ ]
+}

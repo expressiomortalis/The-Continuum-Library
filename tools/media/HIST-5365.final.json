@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bombed out vehicles Aleppo.jpg",
+   "w": 9999,
+   "caption": "A street in Aleppo in 2012",
+   "credit": "Voice of America News: Scott Bobb reports from Aleppo, Syria, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Syrians celebrate the fall of Assad at the Umayyad mosque, 14 December 2024.jpg",
+   "w": 9999,
+   "caption": "Syrians celebrate the fall of Assad in Damascus, December 2024",
+   "credit": "Voice of America, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JFpanWNgfQY",
+   "title": "Syria's war: Who is fighting and why",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 406
+  }
+ ]
+}

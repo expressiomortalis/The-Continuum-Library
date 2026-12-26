@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "National Liberation Army Soldiers (7).jpg",
+   "w": 9999,
+   "caption": "Algerian fighters in the war",
+   "credit": "Zdravko Pečar, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Moudjahiddines algériens à la montagne.jpg",
+   "w": 9999,
+   "caption": "Fighters in the mountains",
+   "credit": "Fayeqalnatour, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MZC8C7_u0HM",
+   "title": "Algeria: France's War It Refused to Name",
+   "credit": "TimeGhost History on YouTube",
+   "start": 0,
+   "end": 1616
+  }
+ ]
+}

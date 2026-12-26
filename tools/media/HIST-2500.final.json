@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Le siège de Constantinople (1453) by Jean Le Tavernier after 1455.jpg",
+   "w": 9999,
+   "caption": "The siege, painted soon after 1455",
+   "credit": "Jean Le Tavernier, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bellini, Gentile - Sultan Mehmet II.jpg",
+   "w": 9999,
+   "caption": "Mehmed II, painted by Gentile Bellini in 1480",
+   "credit": "Gentile Bellini, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Okph9wt8I0A",
+   "title": "The rise and fall of the Byzantine Empire",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 321
+  }
+ ]
+}

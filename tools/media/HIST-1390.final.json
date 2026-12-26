@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "QinShiHuang19century.jpg",
+   "w": 9999,
+   "caption": "Qin Shi Huang, as imagined in the 19th century",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "51714-Terracota-Army.jpg",
+   "w": 9999,
+   "caption": "The clay army that guards his tomb",
+   "credit": "xiquinhosilva, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mP5p4QbvPtc",
+   "title": "The incredible history of China's terracotta warriors",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 272
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Capitoline Brutus Musei Capitolini MC1183 02.jpg",
+   "w": 9999,
+   "caption": "A bronze head said to be Brutus, the founder of the Republic",
+   "credit": "MatthiasKabel, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Foro Romano Musei Capitolini Roma.jpg",
+   "w": 9999,
+   "caption": "The Roman Forum, centre of public life",
+   "credit": "This Photo was taken by Wolfgang Moroder ., Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oPf27gAup9U",
+   "title": "The Roman Empire. Or Republic. Or...Which Was It?",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 746
+  }
+ ]
+}

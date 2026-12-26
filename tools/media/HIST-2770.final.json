@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Atahuallpa, Inca XIIII From Berlin Ethnologisches Museum, Staatliche Museen, Berlin, Germany.png",
+   "w": 9999,
+   "caption": "Atahualpa, in a painting from Cusco",
+   "credit": "Ethnological Museum of Berlin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "La Captura de Atahualpa - Juan Lepiani 1920s.png",
+   "w": 9999,
+   "caption": "The capture of Atahualpa, painted in the 1920s",
+   "credit": "Juan Lepiani, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UO5ktwPXsyM",
+   "title": "The rise and fall of the Inca Empire",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 346
+  }
+ ]
+}

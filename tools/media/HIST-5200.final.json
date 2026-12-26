@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nelson Mandela 1994.jpg",
+   "w": 9999,
+   "caption": "Nelson Mandela in 1994",
+   "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Durban Sign 1989 (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "A beach sign in Durban, 1989: only for white people",
+   "credit": "Guinnog, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ke4kVFycpYY",
+   "title": "How did South African Apartheid happen, and how did it finally end?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 412
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Monks Mound - Summer 2024.jpg",
+   "w": 9999,
+   "caption": "Monks Mound, the biggest mound at Cahokia",
+   "credit": "Skubasteve834, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Great River Road - An Aerial View of Monks Mound - NARA - 7718947.jpg",
+   "w": 9999,
+   "caption": "The mound from the air",
+   "credit": "US National Archives, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PS1TD6WFNeQ",
+   "title": "The Rise and Fall of Cahokia: North America's First City",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 754
+  }
+ ]
+}

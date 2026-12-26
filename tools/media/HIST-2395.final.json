@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Timur seated (earliest known portrait), Timurid genealogy, 1405-1409, Samarkand (TSMK, H2152).jpg",
+   "w": 9999,
+   "caption": "The oldest known picture of Timur, made soon after his death",
+   "credit": "1405-1409 artist, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Gur-e Amir 01.jpg",
+   "w": 9999,
+   "caption": "His tomb in Samarkand",
+   "credit": "Bgag, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "RegistanSquare Samarkand.jpg",
+   "w": 9999,
+   "caption": "The Registan square in Samarkand, built by later rulers",
+   "credit": "Registan_-_Gusjer.jpg : Gustavo Jeronimo from Aranjuez, Spain derivati, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0yL102ubTiw",
+   "title": "History vs. Tamerlane the Conqueror",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 355
+  }
+ ]
+}

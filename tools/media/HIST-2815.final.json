@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Siege-of-Busanjin-1592.jpg",
+   "w": 9999,
+   "caption": "The Japanese army attacks Busan in 1592, in a Korean painting",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "TurtleShip1795.jpg",
+   "w": 9999,
+   "caption": "A Korean turtle ship, drawn in 1795",
+   "credit": "PHGCOM, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3ieaDfD_h6s",
+   "title": "Korea: Admiral Yi, Keep Beating the Drum",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 472
+  }
+ ]
+}

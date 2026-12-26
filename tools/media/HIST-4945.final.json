@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Golpe de Estado 1973.jpg",
+   "w": 9999,
+   "caption": "The president's palace under attack, 11 September 1973",
+   "credit": "Biblioteca del Congreso Nacional, Wikimedia Commons, CC BY 3.0 cl"
+  },
+  {
+   "commons": "Salvador Allende Gossens-.jpg",
+   "w": 9999,
+   "caption": "Salvador Allende in 1970",
+   "credit": "Biblioteca del Congreso Nacional de Chile, Wikimedia Commons, CC BY 3.0 cl"
+  }
+ ],
+ "videos": [
+  {
+   "id": "j6QVgdL6Ruc",
+   "title": "Pinochet: How the West Backed a Ruthless Dictatorship in Chile",
+   "credit": "Free Documentary - History on YouTube",
+   "start": 0,
+   "end": 2697
+  }
+ ]
+}

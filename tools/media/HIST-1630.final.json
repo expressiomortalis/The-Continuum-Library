@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tikal 3.jpg",
+   "w": 9999,
+   "caption": "A Maya temple at Tikal in Guatemala",
+   "credit": "Mundo Maya, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "MA D293 Maya stone carving from Copan.jpg",
+   "w": 9999,
+   "caption": "Drawing of a Maya stone carving from Copán, Honduras",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ulHWR0Dp6Rk",
+   "title": "The rise and fall of the Maya Empire's most powerful city",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 332
+  }
+ ]
+}

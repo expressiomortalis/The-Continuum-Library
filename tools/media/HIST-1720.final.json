@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Romulus Augustulus and Odoacer.jpg",
+   "w": 9999,
+   "caption": "Romulus Augustulus gives up his crown, in a 19th-century drawing",
+   "credit": "Bernhard Mörlins (B. Moerlins), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Gold Solidus of Romulus Augustulus.jpg",
+   "w": 9999,
+   "caption": "A gold coin of the last emperor in the West",
+   "credit": "ANS, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3PszVWZNWVA",
+   "title": "Fall of The Roman Empire...in the 15th Century",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 764
+  }
+ ]
+}

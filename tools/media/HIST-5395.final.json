@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Evacuation at Hamid Karzai International Airport 210821-M-AU949-0155.jpg",
+   "w": 9999,
+   "caption": "People wait to leave from Kabul airport, August 2021",
+   "credit": "U.S. Marine Corps photo by Staff Sgt. Victor Mancilla, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lc-lATqryjI",
+   "title": "Kabul falls to Taliban",
+   "credit": "ABC News on YouTube",
+   "start": 0,
+   "end": 369
+  },
+  {
+   "id": "Y5yCbi4qcpk",
+   "title": "Taliban seize power in Afghanistan as President flees country",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 811
+  }
+ ]
+}

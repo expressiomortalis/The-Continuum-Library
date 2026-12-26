@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Song Taizu.jpg",
+   "w": 9999,
+   "caption": "Emperor Taizu, the first Song ruler",
+   "credit": "National Palace Museum, Taipei, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bianjing city gate.JPG",
+   "w": 9999,
+   "caption": "Life in the Song capital, on a famous painted scroll",
+   "credit": "Zhang Zeduan, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CBjLSRfqoAg",
+   "title": "Prosperity in Song China (960-1279)",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 276
+  }
+ ]
+}

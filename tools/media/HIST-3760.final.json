@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Meiji tenno3.jpg",
+   "w": 9999,
+   "caption": "Emperor Meiji in Japanese court dress, 1872",
+   "credit": "Uchida Kuichi, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Meiji Emperor (cropped)(b).jpg",
+   "w": 9999,
+   "caption": "One year later, in Western uniform",
+   "credit": "Uchida Kuichi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZS5qB4yZlIs",
+   "title": "The Meiji Restoration",
+   "credit": "Stanford SPICE on YouTube",
+   "start": 0,
+   "end": 586
+  }
+ ]
+}

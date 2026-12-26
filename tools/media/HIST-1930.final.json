@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lebedev baptism.jpg",
+   "w": 9999,
+   "caption": "The people of Kyiv are baptised, in a 19th-century painting",
+   "credit": "Klavdiy Lebedev, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Vasnetsov Bapt Vladimir.jpg",
+   "w": 9999,
+   "caption": "The baptism of Vladimir, painted by Viktor Vasnetsov in the 1890s",
+   "credit": "Viktor Vasnetsov, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "etmRI2_9Q_A",
+   "title": "Russia, the Kievan Rus, and the Mongols",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 647
+  }
+ ]
+}

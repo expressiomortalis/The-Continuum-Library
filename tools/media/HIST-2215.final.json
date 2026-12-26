@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Baybars, Medallion IV, Baptistère de Saint-Louis.jpg",
+   "w": 9999,
+   "caption": "A Mamluk ruler, perhaps Baybars, on a metal bowl",
+   "credit": "14th century artist, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "BattleOfHoms1299.JPG",
+   "w": 9999,
+   "caption": "Mongols fight Mamluks in a later battle, 1299",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "s5QQaQw0uQw",
+   "title": "Mongols vs. Mamluks: The Battle of Ain Jalut",
+   "credit": "Real Crusades History on YouTube",
+   "start": 0,
+   "end": 419
+  }
+ ]
+}

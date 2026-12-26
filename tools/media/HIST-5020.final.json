@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ruhollah Khomeini by Jamaran 1.jpg",
+   "w": 9999,
+   "caption": "Ruhollah Khomeini",
+   "credit": "Different, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Azadi Tower (29358497718).jpg",
+   "w": 9999,
+   "caption": "The Azadi Tower in Tehran, where huge crowds met",
+   "credit": "Blondinrikard Fröberg from Göteborg, Sweden, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8w4Ku6l7OEI",
+   "title": "Iran's Revolutions",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 821
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Govardhan. Akbar With Lion and Calf ca. 1630, Metmuseum (cropped).jpg",
+   "w": 9999,
+   "caption": "Akbar, painted about 1630",
+   "credit": "Govardhan, The Metropolitan Museum of Art, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Fatehput Sikiri Buland Darwaza gate 2010.jpg",
+   "w": 9999,
+   "caption": "The great gate at Fatehpur Sikri, a city he built",
+   "credit": "Marcin Białek, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fMsmCxIEQr4",
+   "title": "The rise and fall of the Mughal Empire",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 322
+  }
+ ]
+}

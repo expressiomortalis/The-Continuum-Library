@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "East India House by Thomas Malton the Younger.jpg",
+   "w": 9999,
+   "caption": "The company's head office in London, about 1800",
+   "credit": "Thomas Malton, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jahangir investing a courtier with a robe of honour watched by Sir Thomas Roe, English ambassador to the court of Jahangir at Agra from 1615-18, and others.jpg",
+   "w": 9999,
+   "caption": "An English envoy at the court of the Mughal emperor",
+   "credit": "Mughal Style, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "OxeTFB84e2k",
+   "title": "How one of the most profitable companies in history rose to power",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 305
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "ChristiansBeforeSaladin.jpg",
+   "w": 9999,
+   "caption": "Saladin with captured Christians, drawn by Alphonse de Neuville in the 19th century",
+   "credit": "Alphonse de Neuville, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gzLacGirWWQ",
+   "title": "Saladin & the 3rd Crusade: Siege of Jerusalem",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 581
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Execution of Charles I of England.jpg",
+   "w": 9999,
+   "caption": "The execution, in a painting from that time",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "King Charles I after original by van Dyck.jpg",
+   "w": 9999,
+   "caption": "Charles I",
+   "credit": "After Anthony van Dyck, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "899il5aiTBg",
+   "title": "Trial and Execution of King Charles I",
+   "credit": "Historic Royal Palaces on YouTube",
+   "start": 0,
+   "end": 400
+  }
+ ]
+}

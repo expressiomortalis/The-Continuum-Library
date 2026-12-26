@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Moorish Castle.jpg",
+   "w": 9999,
+   "caption": "The Moorish Castle on the Rock of Gibraltar, which is named after Tariq",
+   "credit": "James Cridland from London, UK, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Colonnes de la Mezquita (8281472877).jpg",
+   "w": 9999,
+   "caption": "The Great Mosque of Córdoba, begun later in the same century",
+   "credit": "Nicolas Vollmer from Munich [Allemagne], Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EQbY8xIAQuo",
+   "title": "Spain's Islamic legacy source of controversy",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 315
+  }
+ ]
+}

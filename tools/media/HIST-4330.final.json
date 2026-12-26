@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Auschwitz I (22 May 2010) b.jpg",
+   "w": 9999,
+   "caption": "Auschwitz, one of the camps, is now a memorial",
+   "credit": "File:Auschwitz I (22 May 2010).jpg : xiquinhosilva derivative work: Ge, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Haus der Wannsee-Konferenz 02-2014.jpg",
+   "w": 9999,
+   "caption": "The house near Berlin where Nazi officials planned the murder in 1942",
+   "credit": "A.Savin, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xjh0L2Km_cs",
+   "title": "The Holocaust",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 584
+  }
+ ]
+}

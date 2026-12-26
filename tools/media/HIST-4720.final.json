@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Kwame Nkrumah Portrait in Colour, The National Archives UK.jpg",
+   "w": 9999,
+   "caption": "Kwame Nkrumah",
+   "credit": "The National Archives UK, Wikimedia Commons, OGL v1.0"
+  },
+  {
+   "commons": "Independence Arch Accra Ghana.jpg",
+   "w": 9999,
+   "caption": "The Independence Arch in Accra",
+   "credit": "Flowizm, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_2DKHjZ-UA8",
+   "title": "President Of Ghana Addresses Crowds, 1957",
+   "credit": "HuntleyFilmArchives on YouTube",
+   "start": 0,
+   "end": 149
+  }
+ ]
+}

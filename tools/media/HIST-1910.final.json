@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Roulos Group - 005 Bakong (8587796725).jpg",
+   "w": 9999,
+   "caption": "Bakong, an early Khmer temple from the 9th century",
+   "credit": "Photo Dharma from Penang, Malaysia, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Angkor Wat.jpg",
+   "w": 9999,
+   "caption": "Angkor Wat, built by a later king",
+   "credit": "Bjørn Christian Tørrissen, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MSpPUFdYpJI",
+   "title": "In Cambodia, a City of Towering Temples in the Forest",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 203
+  },
+  {
+   "id": "oumxCLy_N9k",
+   "title": "Building Angkor: Monsoon Metropolis",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 631
+  }
+ ]
+}

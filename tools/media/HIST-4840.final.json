@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Civil rights march on Washington, D.C. from Lincoln (cropped).jpg",
+   "w": 9999,
+   "caption": "About 250,000 people in Washington, 28 August 1963",
+   "credit": "Warren K. Leffler, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Civil Rights March on Washington, D.C. (Dr. Martin Luther King, Jr. and Mathew Ahmann in a crowd.) - NARA - 542015 - Restoration.jpg",
+   "w": 9999,
+   "caption": "Martin Luther King Jr. in the crowd",
+   "credit": "US National Archives, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Pv1LAEJLK70",
+   "title": "March on Washington",
+   "credit": "Bill of Rights Institute on YouTube",
+   "start": 0,
+   "end": 320
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Расчет советской 76,2-мм пушки ЗиС-3 ведет огонь в Сталинграде. Ноябрь 1942 г.jpg",
+   "w": 9999,
+   "caption": "Soviet soldiers fire a gun in Stalingrad, November 1942",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Motherland Calls, 2019.jpg",
+   "w": 9999,
+   "caption": "A giant statue remembers the battle; the city is now called Volgograd",
+   "credit": "Duma.gov.ru, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "F679phS3xT0",
+   "title": "The Battle of Stalingrad was doomed from the start, and here's why",
+   "credit": "Imperial War Museums on YouTube",
+   "start": 0,
+   "end": 1029
+  },
+  {
+   "id": "gHkELWFqGKQ",
+   "title": "Battle of Stalingrad (1942-43)",
+   "credit": "Simple History on YouTube",
+   "start": 0,
+   "end": 308
+  }
+ ]
+}
