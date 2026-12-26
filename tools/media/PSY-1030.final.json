@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Galenus.jpg",
+   "w": 9999,
+   "caption": "Galen, a picture made much later",
+   "credit": "Georg Paul Busch (engraver), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lavater1792.jpg",
+   "w": 9999,
+   "caption": "The four temperaments, drawn in the 18th century",
+   "credit": "Johann Kaspar Lavater, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VwajwD_-Z7E",
+   "title": "Hippocrates, Galen and the 4 Humours",
+   "credit": "CLCA History on YouTube",
+   "start": 0,
+   "end": 262
+  }
+ ]
+}

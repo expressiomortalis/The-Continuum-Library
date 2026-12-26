@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Eduard Hitzig (1898).jpg",
+   "w": 9999,
+   "caption": "Eduard Hitzig, 1898",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Motor Cortex monkey.jpg",
+   "w": 9999,
+   "caption": "The areas of movement on a monkey's brain, a later map",
+   "credit": "Brodmann1, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "M0PEXquyhA4",
+   "title": "The Sensorimotor System and Human Reflexes",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 583
+  }
+ ]
+}

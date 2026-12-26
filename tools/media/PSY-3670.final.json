@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "May-Britt Moser 2014.jpg",
+   "w": 9999,
+   "caption": "May-Britt Moser, 2014",
+   "credit": "Foto: Henrik Fjørtoft/NTNU Komm.avd., Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Edvard Moser 2015.jpg",
+   "w": 9999,
+   "caption": "Edvard Moser, 2015",
+   "credit": "Bengt Oberger, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Grid cell image V2.jpg",
+   "w": 9999,
+   "caption": "Where one grid cell fired as a rat walked about",
+   "credit": "Khardcastle, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CZ0shwhnyHg",
+   "title": "Our brain's GPS system: Edvard Moser",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 355
+  }
+ ]
+}

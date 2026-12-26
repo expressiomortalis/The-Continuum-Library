@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Plaque Dedicated to the Location of the Stanford Prison Experiment.jpg",
+   "w": 9999,
+   "caption": "A plaque at the place of the experiment",
+   "credit": "Eric. E. Castro, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Zimbardo in Warsaw 2009.jpg",
+   "w": 9999,
+   "caption": "Philip Zimbardo, 2009",
+   "credit": "Jdec, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IRR7CwdHxUE",
+   "title": "The Stanford Prison Experiment",
+   "credit": "Weird History on YouTube",
+   "start": 0,
+   "end": 633
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Martin Seligman Philadelphia 2009.jpg",
+   "w": 9999,
+   "caption": "Martin Seligman, 2009",
+   "credit": "D. Myles Cullen, US Army, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Shuttle Box Dog Orange.png",
+   "w": 9999,
+   "caption": "Drawing of the box used in the experiment",
+   "credit": "Rose M. Spielman, PhD, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gzX-R16m9Ww",
+   "title": "The Learned Helplessness Experiment",
+   "credit": "PsycAcademy on YouTube",
+   "start": 0,
+   "end": 343
+  }
+ ]
+}

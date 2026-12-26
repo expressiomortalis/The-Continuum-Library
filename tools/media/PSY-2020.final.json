@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Photo of Abraham Harold Maslow by William Carter (cropped).jpg",
+   "w": 9999,
+   "caption": "Abraham Maslow",
+   "credit": "William Carter, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Maslow's Hierarchy of Needs Diagram.png",
+   "w": 9999,
+   "caption": "The needs, often drawn as a pyramid; Maslow himself drew none",
+   "credit": "Hamish.croker, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pEpt20-gn9Q",
+   "title": "Do Psychologists Still Use Maslow's Hierarchy of Needs?",
+   "credit": "SciShow Psych on YouTube",
+   "start": 0,
+   "end": 271
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Imipramine-3D-balls.png",
+   "w": 9999,
+   "caption": "Model of imipramine",
+   "credit": "Jynto, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ClPVJ25Ka4k",
+   "title": "How do antidepressants work?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 291
+  }
+ ]
+}

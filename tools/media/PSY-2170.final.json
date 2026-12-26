@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John Cade 1971 (cropped).jpg",
+   "w": 9999,
+   "caption": "John Cade, 1971",
+   "credit": "Australian Information Service, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lithium300mg.jpg",
+   "w": 9999,
+   "caption": "Lithium capsules",
+   "credit": "James Heilman, MD, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AGNdOP4enKI",
+   "title": "Pioneering Psychopharmacology: The research of John Cade",
+   "credit": "Medicine, Dentistry and Health Sciences on YouTube",
+   "start": 0,
+   "end": 1302
+  }
+ ]
+}

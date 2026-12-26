@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hawthorne, Illinois Works of the Western Electric Company, 1925.jpg",
+   "w": 9999,
+   "caption": "The Hawthorne factory near Chicago, 1925",
+   "credit": "Western Electric Company, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Elton Mayo.jpeg",
+   "w": 9999,
+   "caption": "Elton Mayo",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fw1N4ptQ8uk",
+   "title": "How we act when we are seen",
+   "credit": "TED Archive on YouTube",
+   "start": 0,
+   "end": 223
+  }
+ ]
+}

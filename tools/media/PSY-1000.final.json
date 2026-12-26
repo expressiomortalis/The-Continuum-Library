@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aristoteles Louvre.jpg",
+   "w": 9999,
+   "caption": "Aristotle, a Roman copy of a Greek bust",
+   "credit": "Sting, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Aristotelis De anima.jpg",
+   "w": 9999,
+   "caption": "A medieval handwritten book about his On the Soul",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_qqwq8EmTY4",
+   "title": "A Brief History of Psychology: From Plato to Pavlov",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 694
+  }
+ ]
+}

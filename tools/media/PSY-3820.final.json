@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Stanislas Dehaene 2014.jpg",
+   "w": 9999,
+   "caption": "Stanislas Dehaene, who worked out one of the two theories",
+   "credit": "Per Henning/NTNU, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MASBIB7zPo4",
+   "title": "What is consciousness?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 313
+  }
+ ]
+}

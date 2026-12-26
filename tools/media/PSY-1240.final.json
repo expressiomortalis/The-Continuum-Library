@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Expression of the Emotions in Man and Animals title page.jpg",
+   "w": 9999,
+   "caption": "Title page of the book",
+   "credit": "Charles Darwin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Expression of the Emotions Figure 4.png",
+   "w": 9999,
+   "caption": "A dog, drawn for the book",
+   "credit": "Photograph by Oscar Gustave Rejlander, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Expression of the Emotions Figure 21.png",
+   "w": 9999,
+   "caption": "A man in terror, drawn for the book",
+   "credit": "Guillaume Duchenne, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-hr58Yu0yDs",
+   "title": "Are there universal expressions of emotion?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 292
+  }
+ ]
+}

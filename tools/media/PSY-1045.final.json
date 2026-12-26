@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Plan of the first Bethlem Hospital.png",
+   "w": 9999,
+   "caption": "Plan of the first hospital building",
+   "credit": "Daniel Hack Tuke, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "BethlemRoyalHospital.jpeg",
+   "w": 9999,
+   "caption": "The later building of the hospital",
+   "credit": "Mtiedemann, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pgJEzOpdGZg",
+   "title": "The Dark History of Bethlem Royal Hospital",
+   "credit": "Zendor's Nexus on YouTube",
+   "start": 0,
+   "end": 155
+  }
+ ]
+}

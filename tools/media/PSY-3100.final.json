@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John O'Keefe (neuroscientist) 2014 (cropped).jpg",
+   "w": 9999,
+   "caption": "John O'Keefe, 2014",
+   "credit": "Per Henning/NTNU, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Place Cell Spiking Activity Example.png",
+   "w": 9999,
+   "caption": "Seven place cells of a rat on a track, one colour for each",
+   "credit": "Stuartlayton, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AYq0UygG_qs",
+   "title": "\"When I saw the place cells, I realized this may be important.\"",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 82
+  }
+ ]
+}

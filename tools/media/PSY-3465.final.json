@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Yale University President Peter Salovey at the Yale University Reserve Officers' Training Corps Commissioning Ceremony in New Haven, Conn, May 23, 2016 (cropped).jpg",
+   "w": 9999,
+   "caption": "Peter Salovey, 2016",
+   "credit": "Ash Carter, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Daniel Goleman - World Economic Forum Annual Meeting 2011.jpg",
+   "w": 9999,
+   "caption": "Daniel Goleman, whose bestseller spread the idea",
+   "credit": "World Economic Forum, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0k8TcF-3ofY",
+   "title": "Emotional Intelligence and Leadership",
+   "credit": "Yale University on YouTube",
+   "start": 0,
+   "end": 1178
+  }
+ ]
+}

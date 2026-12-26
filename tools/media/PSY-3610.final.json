@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Mahzarin Banaji 2010.jpg",
+   "w": 9999,
+   "caption": "Mahzarin Banaji, who made the test with Greenwald",
+   "credit": "Edmond J. Safra Center for Ethics, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Z72MHd0y-bs",
+   "title": "This test reveals implicit biases you don't know you have",
+   "credit": "The Christian Science Monitor on YouTube",
+   "start": 0,
+   "end": 380
+  }
+ ]
+}

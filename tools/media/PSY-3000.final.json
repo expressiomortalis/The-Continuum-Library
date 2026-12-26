@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Aplysia californica, dorsal.jpg",
+   "w": 9999,
+   "caption": "The sea slug that Kandel studied",
+   "credit": "Jerry Kirkhart, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Eric Kandel 1978.jpg",
+   "w": 9999,
+   "caption": "Eric Kandel, 1978",
+   "credit": "National Institutes of Health, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cvCXFp-jCDs",
+   "title": "A Memorable Snail",
+   "credit": "NOVA PBS Official on YouTube",
+   "start": 0,
+   "end": 242
+  }
+ ]
+}

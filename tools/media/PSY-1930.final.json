@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Stroop stimuli.png",
+   "w": 9999,
+   "caption": "Name the colours of the words: the middle row takes longer",
+   "credit": "Wikipedia editors, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "reUic5tyVwo",
+   "title": "The Stroop Task: The Psych Test You Cannot Beat",
+   "credit": "SciShow Psych on YouTube",
+   "start": 0,
+   "end": 480
+  }
+ ]
+}

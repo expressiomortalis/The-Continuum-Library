@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Alfred Binet.jpg",
+   "w": 9999,
+   "caption": "Alfred Binet",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Théodore Simon with a child (cropped).jpg",
+   "w": 9999,
+   "caption": "Théodore Simon with a child",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Simon-Binet Ugly Face Item from 1911 journal.png",
+   "w": 9999,
+   "caption": "A task from the test: which face is prettier?",
+   "credit": "J. E. Wallace Wallin, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "W2bKaw2AJxs",
+   "title": "The dark history of IQ tests",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 370
+  }
+ ]
+}

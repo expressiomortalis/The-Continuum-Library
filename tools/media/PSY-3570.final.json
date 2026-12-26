@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Peter Dayan Royal Society.jpg",
+   "w": 9999,
+   "caption": "Peter Dayan, 2018",
+   "credit": "The Royal Society, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Dopamine 3D ball.png",
+   "w": 9999,
+   "caption": "Model of dopamine",
+   "credit": "Jynto, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ouv-J_iYYG0",
+   "title": "The Rewarded Brain: Professor Wolfram Schultz",
+   "credit": "Cambridge Philosophical Society on YouTube",
+   "start": 0,
+   "end": 3199
+  }
+ ]
+}

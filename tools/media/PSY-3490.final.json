@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Giacomo Rizzolatti.jpg",
+   "w": 9999,
+   "caption": "Giacomo Rizzolatti",
+   "credit": "Festival della Scienza, Cirone-Musi, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Makak neonatal imitation.png",
+   "w": 9999,
+   "caption": "A baby macaque copies a face",
+   "credit": "see Source, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pGYKcqzG_7M",
+   "title": "What Do Mirror Neurons Really Do?",
+   "credit": "SciShow Psych on YouTube",
+   "start": 0,
+   "end": 406
+  }
+ ]
+}

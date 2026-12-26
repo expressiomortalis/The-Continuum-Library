@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "White Marshmallows.jpg",
+   "w": 9999,
+   "caption": "Marshmallows: one now, or two later?",
+   "credit": "John Morgan, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2y-KhIWRUgM",
+   "title": "The Marshmallow Test",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 164
+  }
+ ]
+}

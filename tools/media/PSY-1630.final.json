@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "John Broadus Watson.JPG",
+   "w": 9999,
+   "caption": "John B. Watson",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rCKK6r15fro",
+   "title": "Foundations: Skinner",
+   "credit": "YaleCourses on YouTube",
+   "start": 0,
+   "end": 3527
+  }
+ ]
+}

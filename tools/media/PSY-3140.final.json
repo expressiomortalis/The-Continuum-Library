@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "LTP exemplar.jpg",
+   "w": 9999,
+   "caption": "After fast signals, the answer of the cells stays stronger",
+   "credit": "Synaptidude, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vso9jgfpI_c",
+   "title": "Neuroscience: Long-Term Potentiation",
+   "credit": "Carleton University on YouTube",
+   "start": 0,
+   "end": 480
+  }
+ ]
+}

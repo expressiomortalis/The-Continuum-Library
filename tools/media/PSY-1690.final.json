@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Little-albert.jpg",
+   "w": 9999,
+   "caption": "A picture of the experiment in a magazine",
+   "credit": "John B Watson, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KJnJ1Q8PAJk",
+   "title": "Finding Little Albert",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 323
+  }
+ ]
+}

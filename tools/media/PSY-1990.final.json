@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "B.F. Skinner at Harvard circa 1950 (cropped).jpg",
+   "w": 9999,
+   "caption": "B. F. Skinner, about 1950",
+   "credit": "Silly rabbit, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Skinner box photo 02.jpg",
+   "w": 9999,
+   "caption": "A box for such experiments",
+   "credit": "Bd008, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "H6LEcM0E0io",
+   "title": "The difference between classical and operant conditioning",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 253
+  }
+ ]
+}
