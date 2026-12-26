@@ -1,0 +1,422 @@
+I|CHEM-0940|Egyptian blue.jpg|Egyptian blue powder
+I|CHEM-0940|Egyptian blue Altes Museum.JPG|An ancient container made of Egyptian blue
+V|CHEM-0940|yX_VaS0CQFQ|Egyptian Painting: Making Egyptian Blue|The Fitzwilliam Museum|2:57
+V|CHEM-0940|K2Bwmdl61Sw|Egyptian Blue: How an Ancient Pigment Could Save Lives|SciShow|3:47
+I|CHEM-0985|Lily perfume Louvre E11162.jpg|Making lily perfume, on an ancient Egyptian stone relief
+V|CHEM-0985|baHU3GL2J-Y|Tapputi-Belatekallim: The First Chemical Engineer|SciShow|5:34
+I|CHEM-1000|Empedocles four elements.jpg|The four elements in an old printed book
+I|CHEM-1000|Empedocles in Thomas Stanley History of Philosophy.jpg|Empedocles, as imagined in the 17th century
+V|CHEM-1000|xazQRcSCRaY|The 2,400-year search for the atom|TED-Ed|5:23
+I|CHEM-1015|Mary the jewess by Michael Maier.jpg|Maria the Jewess, as imagined in 1617
+I|CHEM-1015|Man Paris, Grec 2327 fol 83v.jpg|A still from an old Greek alchemy book
+I|CHEM-1015|Bain-marie.jpg|A bain-marie keeps food warm in hot water
+V|CHEM-1015|E0U_YieHMvg|Distilling Rose Water with a 17th Century Alembic|JYF Museums|7:30
+I|CHEM-1030|Man Florence, Ashburnham 1166 fol 12r.jpg|Jabir, imagined in a 15th-century European book
+V|CHEM-1030|uFAFZbrrCjA|Science in a Golden Age: Chemistry|Al Jazeera English|25:05
+I|CHEM-1060|Chinese Gunpowder Formula.JPG|A gunpowder recipe in a Chinese book first written in 1044
+I|CHEM-1060|Black Powder-1.JPG|Black powder, as used in muzzle-loading guns
+V|CHEM-1060|mqHVRgCkCDE|The deadly irony of gunpowder|TED-Ed|3:25
+V|CHEM-1060|j6hO1MCWKAg|Contains Loud Bangs|Periodic Videos|5:56
+I|CHEM-1075|Florentinus Thaddaeus (Taddeo Alderotti). Line engraving by Wellcome V0005765.jpg|Taddeo Alderotti, engraved in 1770
+I|CHEM-1075|Hieronymus Brunschwig Liber de arte Distillandi CHF AQ13x3.jpg|Distilling, from a book of 1512
+V|CHEM-1075|RMiGiSzAqKs|Separating Solutions: Distillation|Next Generation Science|3:38
+I|CHEM-1082|Dissolution of gold in aqua regia (I).JPG|Gold starts to dissolve in aqua regia
+I|CHEM-1082|Dissolution of gold in aqua regia (III).JPG|The gold has dissolved
+V|CHEM-1082|iwnKU89CCdI|Aqua Regia dissolves Gold|Periodic Videos|5:16
+V|CHEM-1082|100Bk580mPY|Sulfuric Acid|Periodic Videos|7:42
+I|CHEM-1086|ALCHEMIA. ANDREAE LIBAVII.png|Title page of Alchemia, 1597
+I|CHEM-1086|Andreas Libavius.jpg|Andreas Libavius
+V|CHEM-1086|maQ_Gd7TapI|How Alchemy Led to Modern-Day Chemistry & Medicine|SciShow|11:34
+I|CHEM-1088|Portrait of J.B. van Helmont, Aufgang...1683 Wellcome L0003194.jpg|Jan Baptist van Helmont
+I|CHEM-1088|Title page of Ortus medicinae (cropped).jpg|His book Ortus medicinae
+V|CHEM-1088|2KZb2_vcNTg|Where Do Trees Get Their Mass?|Veritasium|4:10
+I|CHEM-1090|Sceptical chymist 1661 Boyle Title page AQ18 (3).jpg|Title page of The Sceptical Chymist, 1661
+I|CHEM-1090|Robert Boyle by Johann Kerseboom.jpg|Robert Boyle, about 1689
+V|CHEM-1090|QiiyvzZBKT8|The Creation of Chemistry: The Fundamental Laws|CrashCourse|10:59
+I|CHEM-1120|Boyle air pump.jpg|Boyle's air pump and its parts
+V|CHEM-1120|N5xft2fIqQU|Boyle's Law Demonstrations|North Carolina School of Science and Mathematics|1:32
+V|CHEM-1120|BY9VGS2eXas|The ABC's of gas: Avogadro, Boyle, Charles|TED-Ed|2:50
+I|CHEM-1150|Joseph Wright of Derby The Alchemist.jpg|The Alchemist Discovering Phosphorus, painted by Joseph Wright in 1771
+I|CHEM-1150|Weißer Phosphor.JPG|White phosphorus, which can catch fire by itself in air
+V|CHEM-1150|LSYLUat03A4|Phosphorus|Periodic Videos|3:49
+V|CHEM-1150|ZTb640Rbq74|Urine = Philosopher's Stone? The Story of Science|BBC|1:53
+I|CHEM-1165|Georg Ernst Stahl. Line engraving, 1715. Wellcome V0005595.jpg|Georg Ernst Stahl, 1715
+V|CHEM-1165|QiiyvzZBKT8|The Creation of Chemistry: The Fundamental Laws|CrashCourse|10:59
+I|CHEM-1180|Teapot, Meissen, c. 1710, reddish brown Bottger stoneware - Germanisches Nationalmuseum - Nuremberg, Germany - DSC02620.jpg|A red stoneware teapot from Meissen, about 1710
+I|CHEM-1180|Meissen, 1720-1731 circa, servito da tè con cineserie 02.JPG|A white porcelain tray from Meissen, 1720s
+V|CHEM-1180|OJFQ_XJ6XyY|Meissen: the white gold maker has a birthday|DW News|4:16
+I|CHEM-1210|Joseph Black b1728.jpg|Joseph Black
+I|CHEM-1210|Dry Ice Pellets Subliming.jpg|Dry ice is frozen carbon dioxide
+V|CHEM-1210|trhXiCxvzu4|Carbon Dioxide (Part I)|Periodic Videos|7:21
+V|CHEM-1210|2cWa5ENWxAg|How to make Carbon Dioxide (The Old-Fashioned Way)|Periodic Videos|7:30
+I|CHEM-1240|Cavendish hydrogen.jpg|Cavendish's equipment for making and collecting hydrogen
+I|CHEM-1240|Henry Cavendish NPG cropped.png|Henry Cavendish
+V|CHEM-1240|6rdmpx39PRk|Hydrogen|Periodic Videos|7:16
+I|CHEM-1255|Daniel Rutherford (1749-1819).jpg|Daniel Rutherford
+I|CHEM-1255|Fluessiger Stickstoff.jpg|Liquid nitrogen, colder than -196 °C
+V|CHEM-1255|H8XNdqA18-M|Nitrogen|Periodic Videos|12:53
+I|CHEM-1270|Joseph Priestley (NPG).jpg|Joseph Priestley, about 1797
+I|CHEM-1270|Liquid oxygen in a beaker (cropped and retouched).jpg|Liquid oxygen is pale blue
+V|CHEM-1270|WuG5WTId-IY|Oxygen|Periodic Videos|6:17
+I|CHEM-1300|Chlorine liquid in an ampoule.jpg|Yellow liquid chlorine in a small glass tube
+I|CHEM-1300|Carl Wilhelm Scheele by Johann Gottfried Scheffner (cropped).png|Carl Wilhelm Scheele
+V|CHEM-1300|BXCfBl4rmh0|Chlorine|Periodic Videos|8:41
+I|CHEM-1330|David - Portrait of Monsieur Lavoisier and His Wife.jpg|Antoine and Marie-Anne Lavoisier, painted in 1788
+I|CHEM-1330|Lavoisier humanexp.jpg|An experiment on breathing, drawn by Marie-Anne Lavoisier, who sits at the right
+V|CHEM-1330|2S6e11NBwiw|The law of conservation of mass|TED-Ed|4:37
+I|CHEM-1360|Lavoisier-7.jpg|Title page of Lavoisier's textbook, 1789
+I|CHEM-1360|Lavoisier-10.jpg|Its table of contents
+V|CHEM-1360|0RRVV4Diomg|The Periodic Table|CrashCourse|11:22
+I|CHEM-1375|StRolloxChemical 1831.jpg|A Scottish chemical works in 1831, one of the largest of its time
+I|CHEM-1375|Widnes Smoke.jpg|Smoke over Widnes in the late 19th century, an English town of soda factories
+I|CHEM-1375|Nicolas Leblanc - CNAM.jpg|Statue of Nicolas Leblanc in Paris
+I|CHEM-1390|Portrait of Louis Proust. Wellcome L0006972.jpg|Joseph Proust
+I|CHEM-1390|Malachite, Zaire.jpg|Malachite, a copper mineral that always has the same make-up
+V|CHEM-1390|IKbOoCrXXIk|Law of definite proportions|Khan Academy India - English|2:19
+I|CHEM-1420|Sir Humphry Davy, Bt by Thomas Phillips.jpg|Humphry Davy, 1821
+I|CHEM-1420|Na (Sodium).jpg|Sodium, a soft silvery metal
+V|CHEM-1420|7IT2I3LtlNE|Sodium|Periodic Videos|4:42
+V|CHEM-1420|pPdevJTGAYY|Potassium|Periodic Videos|4:33
+I|CHEM-1450|Dalton's symbols of the elements. 1806 Wellcome M0004592.jpg|Dalton's signs for atoms, about 1806
+I|CHEM-1450|John Dalton by Thomas Phillips, 1835.jpg|John Dalton, 1835
+V|CHEM-1450|thnDxFdkzZs|The History of Atomic Chemistry|CrashCourse|9:42
+I|CHEM-1480|Early flight 02561u (5).jpg|Gay-Lussac and Biot study the air from a balloon in 1804
+I|CHEM-1480|Gaylussac.jpg|Joseph Louis Gay-Lussac
+V|CHEM-1480|y77n1r8V_t0|Gay-Lussac's Law|Khan Academy India - English|7:56
+I|CHEM-1510|Amadeo Avogadro.png|Amedeo Avogadro
+V|CHEM-1510|TEl4jeETVmg|How big is a mole? (Not the animal, the other one.)|TED-Ed|4:33
+V|CHEM-1510|2dzS_LXvYA0|Avogadro's Number (Mole)|Numberphile|9:57
+I|CHEM-1540|Jöns Jacob Berzelius 1826.jpg|Jöns Jacob Berzelius, 1826
+I|CHEM-1540|Dalton's Element List.jpg|The older signs of John Dalton, which were harder to print
+V|CHEM-1540|wDXUDq2KLM4|Berzelius Day|Periodic Videos|7:50
+I|CHEM-1570|Benzene sample.jpg|Benzene
+I|CHEM-1570|Benzene-3D-vdW.png|Model of a benzene molecule
+V|CHEM-1570|dmqcnlaRA68|Benzene|Periodic Videos|9:10
+I|CHEM-1585|Friction d'une allumette.jpg|A match catches fire
+I|CHEM-1585|Phosphorus bottle pocket matches, 1828 - Joseph Allen Skinner Museum - DSC07746.JPG|Another early kind: pocket matches with a phosphorus bottle, 1828
+V|CHEM-1585|y2ErAPODA6U|How Do Matches Work?|Reactions|2:03
+I|CHEM-1600|Sample of Urea.jpg|Urea
+I|CHEM-1600|Friedrich Wöhler Litho.jpg|Friedrich Wöhler, about 1856
+V|CHEM-1600|WkpoL-aQbdI|Diesel and Urea|Periodic Videos|7:06
+I|CHEM-1630|M Faraday Th Phillips oil 1842.jpg|Michael Faraday, 1842
+V|CHEM-1630|7uIIq_Ofzgw|What Is Electrolysis|FuseSchool|5:11
+I|CHEM-1660|Verbrennung eines Zuckerwürfels.png|A sugar cube burns when ash on it works as a catalyst
+I|CHEM-1660|Pot catalytique vue de la structure.jpg|Inside a car's catalytic converter
+V|CHEM-1660|m_9bpZep1QM|What Are Catalysts?|FuseSchool|3:34
+I|CHEM-1690|Southworth and Hawes - Charles Goodyear (Zeno Fotografie) crop.png|Charles Goodyear
+I|CHEM-1690|Assorted stacked automotive tires.jpg|Car tyres are made of vulcanised rubber
+V|CHEM-1690|rHhD6YhsGk0|A Brief History of Rubber|Akron Global Polymer Academy|7:14
+I|CHEM-1720|Justus von Liebigs Labor, 1840.jpg|Liebig's laboratory in Giessen, about 1840
+I|CHEM-1720|Compound fertiliser.jpg|Mineral fertiliser
+V|CHEM-1720|jJSUN-r3ZXo|What Are Fertilisers?|FuseSchool|1:37
+I|CHEM-1750|Tartaric-acid-3D-balls.png|Model of a tartaric acid molecule
+I|CHEM-1750|Louis Pasteur, foto av Paul Nadar, Crisco edit.jpg|Louis Pasteur, 1895
+V|CHEM-1750|71GjsRnsoL8|What is chirality and how did it get in my molecules?|TED-Ed|5:05
+V|CHEM-1750|0h960rrdvPI|Tartaric Acid (12 Days of Christmas)|Periodic Videos|3:57
+I|CHEM-1780|Edward Frankland.jpg|Edward Frankland
+V|CHEM-1780|NgD9yHSJ29I|How atoms bond|TED-Ed|3:34
+I|CHEM-1795|Bunsen burner flame types.jpg|More air makes the flame hotter and less bright, from left to right
+I|CHEM-1795|Robert Wilhelm Bunsen (HeidICON 53016) (cropped).jpg|Robert Bunsen
+V|CHEM-1795|ZmtbMKJLUJo|Bunsen Burner|Periodic Videos|6:17
+I|CHEM-1810|Mauv2.jpg|A letter from Perkin with a piece of silk dyed with his mauve
+I|CHEM-1810|William Henry Perkin.jpg|William Henry Perkin in 1906
+V|CHEM-1810|cuAF_3XFYDc|Mauve and William Henry Perkin|McGill Office for Science and Society|4:15
+I|CHEM-1840|Friedrich August Kekulé von Stradonitz (1890er).jpg|August Kekulé in the 1890s
+I|CHEM-1840|Coupers-molecule.jpg|Molecules as Couper drew them in 1858
+V|CHEM-1840|QnQe0xW_JY4|Carbon... SO SIMPLE|CrashCourse|11:57
+I|CHEM-1870|Stanislao Cannizzaro 01 (cropped).jpg|Stanislao Cannizzaro
+I|CHEM-1870|Kekule acetic acid formulae.jpg|Nineteen formulas for the same acid, 1861: chemists did not agree on atomic weights
+V|CHEM-1870|EPvd-3712U8|Calculating atomic weight|Khan Academy|4:26
+I|CHEM-1900|Flame test.jpg|A flame test
+I|CHEM-1900|Bunsen-Kirchhoff.jpg|Kirchhoff (left) and Bunsen
+I|CHEM-1900|Rb&Cs crystals.jpg|Rubidium and caesium, the two metals they discovered this way
+V|CHEM-1900|cBGTskrLn18|Flame Tests of Metals|Harvard Natural Sciences Lecture Demonstrations|5:07
+V|CHEM-1900|5aD6HwUE2c0|Caesium or Cesium|Periodic Videos|7:17
+I|CHEM-1930|SolvayPlant-NY-ErieCanal.jpg|A Solvay soda factory in the state of New York
+I|CHEM-1930|Ernest Solvay 1900s.jpg|Ernest Solvay, about 1900
+I|CHEM-1945|Guldberg und Waage 01.jpg|Cato Guldberg (left) and Peter Waage, 1891
+V|CHEM-1945|g5wNg_dKsYY|Equilibrium|CrashCourse|10:56
+I|CHEM-1960|Historic Benzene Formulae Kekulé (original).png|Benzene drawings by Kekulé
+I|CHEM-1960|Stamps of Germany (BRD) 1964, MiNr 440.jpg|German stamp for 100 years of the ring formula, 1964
+V|CHEM-1960|dmqcnlaRA68|Benzene|Periodic Videos|9:10
+I|CHEM-1990|Alfred Nobel3.jpg|Alfred Nobel
+I|CHEM-1990|Women mixing dynamite at Nobel’s Ardeer Factory in 1897.jpg|Women mix dynamite by hand at Nobel's factory in Scotland, 1897
+V|CHEM-1990|pWuYtvzxuLE|Dynamite and TNT|Periodic Videos|8:58
+I|CHEM-2020|Periodensystem Mendelejews.jpg|Mendeleev's table, with gaps for elements not yet found
+I|CHEM-2020|Dmitri Mendeleev.jpg|Dmitri Mendeleev
+V|CHEM-2020|fPnwBITSmgU|The genius of Mendeleev's periodic table|TED-Ed|4:25
+V|CHEM-2020|-wu0LixSBpk|Mendeleev's Periodic Table|SciShow|3:52
+I|CHEM-2050|Seth Thomas Clock Company mantle clock 1880.jpg|A clock covered with celluloid
+I|CHEM-2050|J W Hyatt.jpg|John Wesley Hyatt in the 1890s
+V|CHEM-2050|nFFoMsFbX0g|The Chemical Compound You Can Thank For Billiard Balls And False Teeth|Science Channel|2:49
+I|CHEM-2080|Jacobus van 't Hoff by Perscheid 1904.jpg|Jacobus van 't Hoff in 1904
+I|CHEM-2080|L- and d- alanine scheme and 3d representation.png|The two mirror forms of one molecule
+V|CHEM-2080|tk-SNvCPLCE|Introduction to chirality|Khan Academy|6:46
+I|CHEM-2110|Josiah Willard Gibbs -from MMS-.jpg|Josiah Willard Gibbs
+I|CHEM-2110|Maxwell's thermodynamic surface, commentary book figures 1,2.jpg|A plaster model that Maxwell made from the ideas of Gibbs
+V|CHEM-2110|_ikwCBn8wLE|Introduction to Gibbs free energy|Khan Academy|5:39
+I|CHEM-2140|Arrhenius2.jpg|Svante Arrhenius in 1909
+V|CHEM-2140|87K8QsMl8nc|Electrolysis Of Molten Compounds|FuseSchool|4:04
+I|CHEM-2155|Recherches sur l’isolement du fluor, Fig. 5.PNG|The equipment that Moissan used, drawn in 1887
+I|CHEM-2155|Fluoro liquido a -196°C 1.jpg|Liquid fluorine at a very low temperature
+I|CHEM-2155|3192M-fluorite1.jpg|Fluorite, the mineral that gave fluorine its name
+V|CHEM-2155|vtWp45Eewtw|Fluorine|Periodic Videos|6:42
+I|CHEM-2170|Charles Martin Hall 1880s.jpg|Charles Martin Hall in the 1880s
+I|CHEM-2170|Lingot aluminium.jpg|A block of aluminium
+V|CHEM-2170|4AhZ8503WPs|Aluminium (or Aluminum)|Periodic Videos|11:52
+V|CHEM-2170|6P90li2PHfA|Extraction Of Aluminium Using Electrolysis|FuseSchool|3:11
+I|CHEM-2200|Hermann Emil Fischer berlin.jpg|A statue of Emil Fischer in Berlin
+I|CHEM-2200|Alpha-D-glucose-from-xtal-1979-3D-balls.png|Model of a glucose molecule
+V|CHEM-2200|wFYsufJ9XMM|Simple Sugars and Fischer Projections|Professor Dave Explains|8:59
+I|CHEM-2215|Viscose Rayon spinning machine.JPG|A machine that spins viscose thread
+I|CHEM-2215|Viscose Dope 1.jpg|Viscose, the thick liquid
+V|CHEM-2215|-HE23QvF0gE|Fake Silk: The Lethal History of Viscose Rayon|University of California Television (UCTV)|59:07
+I|CHEM-2230|Alfred Werner ETH-Bib Portr 09965.jpg|Alfred Werner, about 1915
+I|CHEM-2230|Cis-dichlorotetraamminecobalt(III).png|A cobalt complex: six neighbours around one metal atom
+V|CHEM-2230|Zm-J06Cq2IY|Alfred Werner: Nobel Prize in Chemistry 1913|Universität Zürich|4:23
+I|CHEM-2260|William Ramsay.jpg|William Ramsay
+I|CHEM-2260|NeTube.jpg|Neon glows when electricity passes through it
+I|CHEM-2260|Lord Rayleigh Vanity Fair 21 December 1899.jpg|Lord Rayleigh, drawn for a magazine in 1899
+V|CHEM-2260|N0Gw6-xMLlo|Argon|Periodic Videos|8:07
+I|CHEM-2275|Wilhelm Ostwald by Nicola Perscheid.jpg|Wilhelm Ostwald, about 1913
+I|CHEM-2275|Van 't Hoff und Ostwald 01.jpg|Jacobus van 't Hoff (left) and Wilhelm Ostwald
+V|CHEM-2275|D0ZyjpAin_Y|Activation energy: Kickstarting chemical reactions|TED-Ed|3:23
+I|CHEM-2290|Hermann Emil Fischer. Photograph by Atelier Victoria, 1895. Wellcome V0027668 (cropped).jpg|Emil Fischer in 1895
+I|CHEM-2290|Glucosidase enzyme.png|An enzyme holds a sugar, maltose, and splits it into two glucose molecules
+V|CHEM-2290|dRV1IFKVV78|Lock and Key Theory of Enzymes Explained|KayScience|2:42
+I|CHEM-2320|Eduardbuchner.jpg|Eduard Buchner
+I|CHEM-2320|S cerevisiae under DIC microscopy.jpg|Yeast cells under a microscope
+V|CHEM-2320|-ntbeRiQ0cg|How We Figured Out Fermentation|PBS Eons|9:53
+I|CHEM-2350|Pierre and Marie Curie.jpg|Pierre and Marie Curie in their laboratory
+I|CHEM-2350|Pitchblende schlema-alberoda.JPG|Pitchblende, the ore in which they found the new elements
+V|CHEM-2350|w6JFRi0Qm_s|The genius of Marie Curie|TED-Ed|5:04
+V|CHEM-2350|5_I6vj-lXNM|Radium|Periodic Videos|2:22
+I|CHEM-2380|Viktor-grignard (cropped).jpg|Victor Grignard in 1912
+I|CHEM-2390|Triphenylmethyl radical ball.png|Model of Gomberg's radical, with the odd carbon in the middle
+V|CHEM-2390|n6JhsN0XYIU|Free Radicals|Professor Dave Explains|8:14
+I|CHEM-2400|Ultramicroscope, Eotvos Lorand University North Block, 2016 Ujbuda.jpg|An ultramicroscope at a university in Budapest
+I|CHEM-2400|Gold Colloid of varying size.jpg|Tiny gold particles in water: the colour depends on their size
+I|CHEM-2400|Goldrubinglas Schatzkammer München.jpg|Ruby glass owes its red to tiny gold particles
+V|CHEM-2400|mq_2WN0s6L0|Solution Suspension Colloid|MooMooMath and Science|2:17
+I|CHEM-2410|Mikhail Tsvet.jpg|Mikhail Tsvet
+I|CHEM-2410|TLC black ink.jpg|Black ink splits into several colours
+V|CHEM-2410|ByJ6lzD2Vbg|Paper & Thin Layer Chromatography|FuseSchool|4:02
+I|CHEM-2440|Leo Baekeland ca 1906.jpg|Leo Baekeland
+I|CHEM-2440|Bakelite Buttons 2007.068 (66948).jpg|Bakelite buttons
+V|CHEM-2440|gx7XEeIAv78|The Bakelite Breakthrough: How plastics came of age|Science History Institute|3:24
+I|CHEM-2470|Ammoniak-Reaktor 1913 Oppau (retuschiert).jpg|An early ammonia reactor from Oppau in Germany
+I|CHEM-2470|Portret van Professor Fritz Haber, een chemicus uit Duitsland (foto 1918- 1934), SFA002023057.jpg|Fritz Haber
+V|CHEM-2470|o1_D4FscMnU|The chemical reaction that feeds the world|TED-Ed|5:19
+I|CHEM-2500|PH indicator paper.jpg|Paper strips that show pH by their colour
+I|CHEM-2500|SPL Sorensen.jpg|Søren Sørensen
+V|CHEM-2500|75j1b1l6PWU|The pH scale|Khan Academy|8:49
+I|CHEM-2515|Nernst, Walther 1912.jpg|Walther Nernst in 1912
+V|CHEM-2515|kswiDQ2aAKA|What is the Third Law of Thermodynamics?|The Royal Institution|3:17
+I|CHEM-2530|Henry Moseley (1887-1915).jpg|Henry Moseley
+I|CHEM-2530|Moseley step ladder.jpg|His X-ray lines move by one regular step for each element
+V|CHEM-2530|Crut4GvgU6g|Moseley's Law|MIT OpenCourseWare|9:15
+I|CHEM-2560|Frederick Soddy.jpg|Frederick Soddy
+V|CHEM-2560|ShC3VoxxW3g|Isotopes|Khan Academy|5:28
+I|CHEM-2575|Flanders WWI gas attack.jpg|A gas attack in the First World War, seen from the air
+I|CHEM-2575|William Roberts-The First German Gas Attack at Ypres.jpg|The First German Gas Attack at Ypres, painted by William Roberts in 1918
+V|CHEM-2575|YVrmvIDfOac|Chlorine and War|Periodic Videos|5:17
+V|CHEM-2575|tdEE5uvFhOM|Fritz Haber: Great Minds|SciShow|9:41
+I|CHEM-2590|Gilbert Newton Lewis photo by Johan Hagemeyer.jpg|Gilbert Newton Lewis
+V|CHEM-2590|a8LF7JEb0IA|Bonding Models and Lewis Structures|CrashCourse|11:38
+I|CHEM-2600|Irving Langmuir.jpg|Irving Langmuir
+I|CHEM-2600|Katharine Burr Blodgett (1898-1979), demonstrating equipment in lab.jpg|Katharine Blodgett, who worked with Langmuir, makes thin films in 1938
+V|CHEM-2600|yn4fuWM007c|Surface Chemistry: Thin Film Experiments with Dr Irving Langmuir|Ri Archives|29:53
+I|CHEM-2612|Early Mass Spectrometer (replica).jpg|A copy of an early mass spectrometer
+I|CHEM-2612|Francis William Aston.jpg|Francis Aston
+V|CHEM-2612|J-wao0O0_qM|Mass Spectrometry|Royal Society of Chemistry|7:59
+I|CHEM-2620|Hermann Staudinger.jpg|Hermann Staudinger
+I|CHEM-2620|XBio illustration – Polymer.png|Small units join to make a long chain
+V|CHEM-2620|rHxxLYzJ8Sw|Polymers|CrashCourse|10:15
+I|CHEM-2630|EthylCorporationSign.jpg|An old sign for petrol with the lead additive "Ethyl"
+I|CHEM-2630|Portrait of Thomas Midgley Jr..jpg|Thomas Midgley Jr.
+V|CHEM-2630|IV3dnLzthDA|The Man Who Accidentally Killed The Most People In History|Veritasium|24:57
+I|CHEM-2640|Heyrovského polarograf 1.jpg|Heyrovský's polarograph
+I|CHEM-2640|Heyrovsky Jaroslav.jpg|Jaroslav Heyrovský
+I|CHEM-2650|Johannes Brønsted.jpg|Johannes Brønsted
+I|CHEM-2650|Thomas Martin Lowry2.jpg|Thomas Lowry, about 1910
+V|CHEM-2650|XVOU9c3crbc|Brønsted–Lowry acids and bases|Khan Academy|8:56
+I|CHEM-2660|Otto Diels Gedenktafel.jpg|A plaque for Otto Diels
+V|CHEM-2660|1J3ZAHf4tio|Nobel Prize Winner: Diels Of Kiel University And Alder Of Cologne University (1950)|British Pathé|0:44
+V|CHEM-2660|9Ng6Zv9oLzk|Diels-Alder reaction|Khan Academy Organic Chemistry|8:02
+I|CHEM-2670|Freon-12.jpg|A can of Freon-12
+I|CHEM-2670|Dichlorodifluoromethane-3D-vdW.png|Model of Freon-12: one carbon, two chlorine (green) and two fluorine atoms
+V|CHEM-2670|dOfqC6hTzTs|How CFCs Destroy the Ozone Layer|Cooling Academy|3:55
+I|CHEM-2680|Linus Pauling in the 1940s.jpg|Linus Pauling in the 1940s
+V|CHEM-2680|QXT4OVM4vXI|Atomic Hook-Ups: Types of Chemical Bonds|CrashCourse|9:46
+I|CHEM-2710|Deuterium discharge tube.jpg|Heavy hydrogen glows in a glass tube
+I|CHEM-2710|Harold Urey, 1934.jpg|Harold Urey in 1934
+V|CHEM-2710|hUVzb0fzHsk|Heavy Water|Periodic Videos|8:26
+I|CHEM-2725|Paul Karrer.jpg|Paul Karrer
+I|CHEM-2725|CarrotDiversityLg.jpg|Carrots hold carotene, which the body turns into vitamin A
+V|CHEM-2725|NnmgM_Lz3o0|Vitamin Names: Explained|SciShow|4:48
+I|CHEM-2740|Linus Pauling 1955a.jpg|Linus Pauling in 1955
+V|CHEM-2740|Rr7LhdSKMxY|Electronegativity|Khan Academy|9:54
+I|CHEM-2755|First polythene pillbox.JPG|An early polythene pillbox
+I|CHEM-2755|Polyethylene balls1.jpg|Polyethylene, the same plastic, as small balls
+V|CHEM-2755|qKNZoccgSGY|The Discovery of Polythene|Brunner Mond Film Archive at Catalyst Museum|4:07
+V|CHEM-2755|9GMbRG9CZJw|A brief history of plastic|TED-Ed|5:34
+I|CHEM-2770|Irène et Frédéric Joliot-Curie 1935.jpg|Irène and Frédéric Joliot-Curie in 1935
+V|CHEM-2770|xii_qBN0lcU|Radioactive Romance|AtomicHeritage|2:39
+I|CHEM-2800|KustodiyevSemenov Kapitsa.JPG|The young scientists Nikolay Semyonov and Pyotr Kapitsa, painted in 1921
+I|CHEM-2800|Cyril Norman Hinshelwood Nobel.jpg|Cyril Hinshelwood
+V|CHEM-2800|qOTgeeTB_kA|Hydrogen Explosions (slow motion)|Periodic Videos|5:34
+I|CHEM-2830|Particolare di calza di nylon.jpg|A nylon stocking up close
+I|CHEM-2830|The worn out nylon stockings in this barrel full of salvaged stockings will be reprocessed and made into parachutes... - NARA - 196427.jpg|Old nylon stockings collected in the Second World War to make parachutes
+V|CHEM-2830|CL6M14SONs0|The Nylon Rope Trick|UW-Madison Science Expeditions|3:40
+I|CHEM-2860|Blintzes in frying pan.jpg|A non-stick pan
+V|CHEM-2860|_99DFRHS8SA|Roy Plunkett and the Discovery of Teflon|Manchester University|1:52
+I|CHEM-2890|DDT Powder.jpg|DDT powder in an old packet
+I|CHEM-2890|Paul Hermann Müller nobel.jpg|Paul Müller
+V|CHEM-2890|fpqlPyCB0Cs|Here Comes the Spray Man (When DDT was Cool)|Science History Institute|1:07
+V|CHEM-2890|ezVEzCmiXM4|How one scientist took on the chemical industry|TED-Ed|5:23
+I|CHEM-2920|Plutonium ring.jpg|A ring of plutonium metal
+I|CHEM-2920|Glenn Seaborg - 1964.jpg|Glenn Seaborg in 1964
+V|CHEM-2920|3iJAet5p450|Glenn Seaborg: Shaking Up the Periodic Table|SciShow|5:06
+V|CHEM-2920|XLufmakbiU0|Plutonium|Periodic Videos|3:59
+I|CHEM-2935|Paper chromatography.jpg|Paper chromatography
+I|CHEM-2935|Archer John Porter Martin Nobel.jpg|Archer Martin
+V|CHEM-2935|ByJ6lzD2Vbg|Paper & Thin Layer Chromatography|FuseSchool|4:02
+I|CHEM-2950|Robert Burns Woodward in 1965.jpg|Robert Burns Woodward in 1965
+I|CHEM-2950|Cinchona calisaya - Köhler–s Medizinal-Pflanzen-179.jpg|Cinchona, the tree whose bark holds quinine
+I|CHEM-2950|Tonic water uv.jpg|Tonic water holds quinine, which glows under ultraviolet light
+V|CHEM-2950|YewUnM0hXs4|R. B. Woodward, chemistry legend|Chemical & Engineering News|5:57
+I|CHEM-2980|Model of the Structure of Penicillin, by Dorothy Hodgkin, Oxford, c.1945.jpeg|Hodgkin's model on clear sheets, which shows where the atoms of penicillin are
+I|CHEM-2980|Professor Dorothy Hodgkin.jpg|Dorothy Hodgkin
+V|CHEM-2980|yF9ejcyzdfY|X-rays and Electron Density: Dorothy Hodgkin's Work on Penicillin|History of Science Museum|4:31
+I|CHEM-3010|Willard Libby in Lab.jpg|Willard Libby in his laboratory
+I|CHEM-3010|1 MV accelerator mass spectrometer.jpg|A modern machine that counts carbon-14 atoms
+V|CHEM-3010|phZeE7Att_s|How Does Radiocarbon Dating Work?|Scientific American|2:11
+V|CHEM-3010|xQka8ohWLFo|The Radiocarbon Dating Process: the Journey of a Sample|University of Oxford|1:26
+I|CHEM-3040|Luis E Miramontes.jpg|Luis Miramontes, about 1953
+I|CHEM-3040|Pilule contraceptive.jpg|Packs of contraceptive pills
+V|CHEM-3040|WHSLkEQqYpc|A Conversation with Carl Djerassi|Carnegie Science|33:41
+I|CHEM-3070|Ferrocene-from-xtal-3D-balls.png|An iron atom between two rings of carbon
+I|CHEM-3070|Photo of Ferrocene (powdered).JPG|Ferrocene is an orange powder
+V|CHEM-3070|H6_E6C_e_fg|Ferrocene|Periodic Videos|7:39
+I|CHEM-3100|Giulio Natta 1960s.jpg|Giulio Natta in the 1960s
+I|CHEM-3100|Karl Ziegler Nobel.jpg|Karl Ziegler
+I|CHEM-3100|Mint box polypropylene lid.JPG|The hinge of this polypropylene lid bends many times without breaking
+V|CHEM-3100|COKDW1aceZQ|Ziegler-Natta Polymerization|Professor Dave Explains|9:32
+I|CHEM-3115|Prof. Dr. Rudolph A. Marcus (cropped).jpg|Rudolph Marcus
+V|CHEM-3115|vuCqlvzNud8|Rudolph Marcus, Nobel Prize in Chemistry 1992: Official Interview|Nobel Prize|33:10
+I|CHEM-3130|Cyanocobalamin-from-xtal-3D-st-noH.png|Model of vitamin B12, with cobalt at its centre
+I|CHEM-3130|Hydroxocobalamin Injection.jpg|Vitamin B12 medicine is deep red
+V|CHEM-3130|PraybTdD_9I|The exceptional life of Dorothy Crowfoot Hodgkin|The Royal Society|5:49
+V|CHEM-3130|J64Zl28XZuo|The wonderful world of vitamin B12|The Royal Society|6:45
+I|CHEM-3160|Xenon hexafluoroplatinate in a PFA tube. cds1.jpg|The kind of compound that Bartlett made
+I|CHEM-3160|Xenon tetrafluoride.png|Crystals of another xenon compound, made in 1962
+V|CHEM-3160|M71wqjf4SuE|Xenon Bonds|Periodic Videos|6:41
+I|CHEM-3175|R. B. Merrifield.jpg|Bruce Merrifield
+V|CHEM-3175|eAJbzInHP1s|Flow enabled peptide synthesis|Uni of Cambridge Yusuf Hamied Dept of Chemistry|3:25
+I|CHEM-3190|Propranolol 80mg.png|Propranolol, a beta blocker
+V|CHEM-3190|uiYJKvwVhEU|How do beta blockers work?|British Heart Foundation|1:19
+V|CHEM-3190|zYqU3aquF9E|Why Can the Same Drug Treat Heart Attacks and Anxiety?|SciShow|3:32
+I|CHEM-3205|Walter Kohn.jpg|Walter Kohn in 2012
+I|CHEM-3205|C60 isosurface.png|The spread of electrons in a molecule of 60 carbon atoms, calculated with this theory
+V|CHEM-3205|55c9wkNmfn0|How To Simulate The Universe With DFT|PBS Space Time|20:53
+I|CHEM-3220|Stephanie Kwolek 1986.TIF|Stephanie Kwolek in 1986
+I|CHEM-3220|Aramid fiber2.jpg|Golden aramid fibre, the material of Kevlar
+V|CHEM-3220|3TfsvaMsk8w|The life and achievements of chemist Stephanie Kwolek, inventor of Kevlar|PBS NewsHour|5:47
+I|CHEM-3235|Roald Hoffmann.jpg|Roald Hoffmann
+I|CHEM-3235|Kenichi Fukui nobel.jpg|Kenichi Fukui
+V|CHEM-3235|EaN6oafrumg|Roald Hoffmann, Nobel Prize in Chemistry 1981: Official Interview|Nobel Prize|36:56
+I|CHEM-3250|18-crown-6-potassium-3D-balls-A.png|A crown ether holds a potassium ion in its ring
+I|CHEM-3250|Sample 18-crown-6.jpg|A crown ether, a white solid
+V|CHEM-3250|UlJmX9SLGRw|Properties of ethers and crown ethers|Khan Academy Organic Chemistry|10:11
+V|CHEM-3265|oi3bcICQd40|Retrosynthesis and Liquid-Liquid Extraction|CrashCourse|12:45
+I|CHEM-3280|L-DOPA-from-xtal-view-2-3D-bs-17.png|Model of L-DOPA, a medicine for Parkinson's disease that was made this way
+V|CHEM-3280|z3Z4Yx42cZs|Enantioselective Hydrogenation: Introduction to Asymmetric Catalysis|Professor Dave Explains|11:59
+I|CHEM-3292|Jean-Marie Lehn par Claude Truong-Ngoc octobre 2018.jpg|Jean-Marie Lehn in 2018
+I|CHEM-3292|Cryptate of potassium cation.jpg|A cryptand holds a potassium ion inside its cage
+V|CHEM-3292|m85mC_k6l_Q|Jean-Marie Lehn, Nobel Prize in Chemistry 1987: Interview|Nobel Prize|21:17
+I|CHEM-3301|Nobel Laureates in Chemistry 2005 on stage (restored).jpg|Chauvin, Grubbs and Schrock received the Nobel Prize in 2005
+I|CHEM-3301|Metathesis mechanism jypx3.png|The reaction runs in a circle, with a metal atom (M) in every step
+V|CHEM-3301|c9tAuBLA2mI|Organometallic Reactions: Metathesis Reactions|Professor Dave Explains|7:50
+I|CHEM-3310|Richard F. Heck2010.jpg|Richard Heck in 2010
+I|CHEM-3310|Palladium (46 Pd).jpg|Palladium
+V|CHEM-3310|2rQ1Fapkia8|The 2010 Nobel Prize in Chemistry|Periodic Videos|8:55
+V|CHEM-3310|4ALTGeqmNFM|Palladium|Periodic Videos|7:49
+I|CHEM-3325|Harvard B12 Reports.jpg|Reports of the Harvard team about their part of the work
+I|CHEM-3325|ETH-BIB-Eschenmoser, Albert (1925 -)-Portr 12128.tif|Albert Eschenmoser
+V|CHEM-3325|YewUnM0hXs4|R. B. Woodward, chemistry legend|Chemical & Engineering News|5:57
+I|CHEM-3340|Mario Molina 1c389 8387.jpg|Mario Molina in 2011
+I|CHEM-3340|CFCs & Ozone.jpg|How a chlorine atom from a CFC breaks ozone again and again
+V|CHEM-3340|5wVJeq4mLL0|Whatever happened to the hole in the ozone layer?|TED-Ed|5:13
+V|CHEM-3340|bwUb_IZ7h3Y|A Story of Ozone: The Earth's Natural Sunscreen|NASA Goddard|15:20
+I|CHEM-3355|Arieh Warshel 6 2013.jpg|Arieh Warshel in 2013
+I|CHEM-3355|Martin Karplus Nobel Prize 22 2013.jpg|Martin Karplus in 2013
+I|CHEM-3355|Lysozyme.png|Lysozyme, the enzyme in their model of 1976
+V|CHEM-3355|bW8RkFBmYeI|Michael Levitt: 2013 Nobel Prize in Chemistry Press Conference|Stanford|21:15
+I|CHEM-3370|Printed flexible electronics (49773826372).jpg|Bendable printed electronics
+I|CHEM-3370|Polyacetylene-3D-balls.png|Model of polyacetylene, the first such plastic
+V|CHEM-3370|DlLZVxNK3Jg|A Plastic That Conducts Electricity?|SciShow|4:40
+I|CHEM-3385|Nobel Prize 2010-Press Conference KVA-DSC 7383.jpg|Akira Suzuki in 2010
+I|CHEM-3385|OLED transparent.jpg|A see-through OLED light
+V|CHEM-3385|oeacV4KYw1A|Introduction to C-C Cross-Coupling: The Suzuki-Miyaura Reaction|Professor Dave Explains|9:40
+I|CHEM-3400|Quantum Dots with emission maxima in a 10-nm step are being produced at PlasmaChem in a kg scale.jpg|Quantum dots of different sizes glow in different colours
+I|CHEM-3400|Louis E Brus.jpg|Louis Brus in 2008
+V|CHEM-3400|uUTVJ1Nt2Z8|Chemistry Nobel Prize for discovery and synthesis of quantum dots|DW News|4:16
+I|CHEM-3430|Ho-Mg-ZnQuasicrystal.jpg|A quasicrystal with twelve five-sided faces
+I|CHEM-3430|Dan Shechtman in 1985.jpg|Dan Shechtman (left) discusses the discovery in 1985
+V|CHEM-3430|QiT00AUwQl8|The 2011 Nobel Prize in Chemistry|Periodic Videos|9:46
+V|CHEM-3430|0S2KVaCARkg|Nobel Laureate Prof. Dan Shechtman on the Discovery of Quasicrystal|WebsEdgeScience|3:19
+I|CHEM-3460|Catenane ChemComm 244 1985.png|Two linked rings from Sauvage's group
+I|CHEM-3460|Jean-Pierre Sauvage.jpg|Jean-Pierre Sauvage in 2016
+V|CHEM-3460|vELfuiUpKM0|The Nobel Prize in Chemistry: Molecular Machines, Explained|Reactions|3:38
+I|CHEM-3490|C60a.png|Model of C60, with the shape of a football
+I|CHEM-3490|Harry Kroto 1c389 8471.jpg|Harold Kroto in 2011
+V|CHEM-3490|ljF5QhD5hnI|Buckyballs (C60)|Periodic Videos|9:30
+V|CHEM-3490|4z8Q0aUKuUU|Buckyball: Tiny Carbon Soccer Balls|SciShow|4:47
+I|CHEM-3520|Li ion laptop battery.jpg|A lithium-ion battery from a laptop
+I|CHEM-3520|Akira Yoshino 20170920 (cropped 2).jpg|Akira Yoshino in 2017
+I|CHEM-3520|Nobel 9 Dec 2019 029 copy (49204051647) (cropped).jpg|John Goodenough in 2019
+V|CHEM-3520|8xwovQN4WSM|Nobel Prize Lessons: The Nobel Prize in Chemistry 2019|Nobel Prize Museum|2:17
+I|CHEM-3535|Ahmed Zewail 1986.png|Ahmed Zewail in 1986
+I|CHEM-3535|ODIN Ti-Sapphire laser in operation.jpg|A laser that makes very short flashes
+V|CHEM-3535|oWq35BQSwzQ|The Nobel Prize for Chemistry awarded to an Egyptian-American|AP Archive|2:36
+I|CHEM-3550|Multi-walled Carbon Nanotube.png|Tubes inside tubes of carbon
+I|CHEM-3550|名城2010Fとともに.jpg|Sumio Iijima with an electron microscope
+V|CHEM-3550|pVpsoDDUCXw|Spinning a Thread from a Carbon Nanotube Forest|BytesizeScience|2:47
+V|CHEM-3550|CzW2Xqw7k6A|Carbon nanotubes built this bizarre ultrablack material|Verge Science|6:41
+I|CHEM-3580|Frances Arnold in 2021 at Caltech 01 (cropped).jpg|Frances Arnold in 2021
+I|CHEM-3580|DE cycle.png|Change the gene, test, keep the best, repeat: directed evolution beside natural evolution
+V|CHEM-3580|Bmi8a_Ia_EM|Enzymes, evolution and engineering with Nobel laureate Frances Arnold|Princeton University|3:45
+I|CHEM-3595|Kensō Soai 202611.jpg|Kenso Soai in 2026
+I|CHEM-3595|Henri Kagan.jpg|Henri Kagan in 2014
+V|CHEM-3595|3zmkq2uSFi4|Nobel Prize in Chemistry 2026|Periodic Videos|9:55
+V|CHEM-3595|YOgw1GvHlbo|Henri Kagan and Kenso Soai win the 2026 Nobel Prize in Chemistry|Al Jazeera English|1:53
+I|CHEM-3610|Paul Anastas CHF-Innovation-Day-2014-287 crop.jpg|Paul Anastas in 2014
+I|CHEM-3610|John Warner CHF-Innovation-Day-2014-302.jpg|John Warner in 2014
+V|CHEM-3610|tZ274PB7tI8|Green Chemistry Principles: Catalysis|FuseSchool|2:22
+V|CHEM-3610|oTjdt4LR3vM|Green Chemistry: Paul Anastas|Volvo Environment Prize|10:33
+I|CHEM-3640|2025 Nobel laurates in chemistry.jpg|Susumu Kitagawa (left) and Omar Yaghi in 2025
+I|CHEM-3640|MIL101 STEM.jpg|The regular holes of a framework under an electron microscope
+V|CHEM-3640|OacixA-gs6o|Nobel Prize in Chemistry 2025|Periodic Videos|13:34
+V|CHEM-3640|Y9DOGBluEsA|Nobel Prize in Chemistry awarded for the development of metal–organic frameworks|DW News|3:33
+I|CHEM-3655|Ben Feringa - april 2017 05.png|Ben Feringa in 2017
+V|CHEM-3655|zuqA6briies|How Ben Feringa won the Nobel Prize in Chemistry|University of Groningen|2:30
+V|CHEM-3655|vELfuiUpKM0|The Nobel Prize in Chemistry: Molecular Machines, Explained|Reactions|3:38
+I|CHEM-3670|Empfang für Benjamin List im Rathaus Köln-7597-crop.jpg|Benjamin List in 2021
+I|CHEM-3670|David MacMillan.jpg|David MacMillan in 2021
+I|CHEM-3670|Proline-from-xtal-3D-bs-17-view-B.png|Proline, a small natural molecule that List used as a catalyst
+V|CHEM-3670|qsw0r-OwMNU|Benjamin List: Breaking the Wall to Organocatalysis|Falling Walls Foundation|16:18
+I|CHEM-3700|Barry Sharpless in 2026.jpg|Barry Sharpless in 2026
+I|CHEM-3700|MortenMeldal23 (cropped).jpg|Morten Meldal in 2023
+V|CHEM-3700|_u7ToGXWINU|What is Click Chemistry?|DW News|4:46
+V|CHEM-3700|k0Hh48wyuW0|Click Chemistry (Nobel Prize 2022)|Periodic Videos|13:31
+I|CHEM-3730|Yuri Oganessian (cropped).jpg|Yuri Oganessian in 2016
+I|CHEM-3730|Yuri Oganessian 2017 stamp of Armenia.jpg|Oganessian and his element on an Armenian stamp, 2017
+V|CHEM-3730|VMv44bIBdQI|Oganesson|Periodic Videos|8:13
+I|CHEM-3745|Carolyn Bertozzi IMG 9372.jpg|Carolyn Bertozzi (centre) receives an award
+I|CHEM-3745|Zebrafish embryos.png|Zebrafish embryos, used in Bertozzi's experiments
+V|CHEM-3745|FeyR-4_QKtg|Walk With Me: Carolyn Bertozzi|Stanford Medicine|4:12
+V|CHEM-3745|uiNsmL7WErM|Birth of Bioorthogonal Chemistry|American Chemical Society Meeting News|2:52
+I|CHEM-3760|Kosuke Morita and Hiroshi Matsumoto cropped Hideto Enyo Kosuke Morita Koji Morimoto and Hiroshi Matsumoto 20161201.jpg|Kosuke Morita (left), whose team made nihonium, in 2016
+V|CHEM-3760|h9bzQIsQMAI|The 4 Newest Elements & What They Do|SciShow|4:57
+V|CHEM-3760|-HcSEKuYGM8|Nihonium|Periodic Videos|10:22
+V|CHEM-2380|YsrB0wPmnVM|Synthesis of a Grignard Reagent|Federation University|9:15
