@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Conjunctive based search task.png",
+   "w": 9999,
+   "caption": "Such searches are slow, as each item must be looked at",
+   "credit": "Eliran t, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ntOTTjlObW4",
+   "title": "Anne Treisman Lecture",
+   "credit": "Experimental Psychology Dept, University of Oxford on YouTube",
+   "start": 0,
+   "end": 3584
+  }
+ ]
+}

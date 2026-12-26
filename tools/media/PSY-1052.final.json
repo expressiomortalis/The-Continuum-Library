@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "LuisVives.jpg",
+   "w": 9999,
+   "caption": "Juan Luis Vives",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Luis Vives (Pere Carbonell) Madrid 01.jpg",
+   "w": 9999,
+   "caption": "Statue of Vives in Madrid",
+   "credit": "Luis García, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "B18CK9M_glg",
+   "title": "Juan Luis Vives",
+   "credit": "The Anne Boleyn Files and Tudor Society on YouTube",
+   "start": 0,
+   "end": 412
+  }
+ ]
+}

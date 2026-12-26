@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Macchina elettroshock Ugo Cerletti.jpg",
+   "w": 9999,
+   "caption": "The first machine, in a museum in Rome",
+   "credit": "Francesca.pallone, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AcmarVpo2xE",
+   "title": "The truth about electroconvulsive therapy (ECT)",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 264
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Robert Burton by Gilbert Jackson.jpg",
+   "w": 9999,
+   "caption": "Robert Burton, 1635",
+   "credit": "Gilbert Jackson, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Robert Burton's Anatomy of Melancholy, 1626, 2nd edition.jpg",
+   "w": 9999,
+   "caption": "Title page of an early edition",
+   "credit": "Robert Burton, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Tjl2EOWePdM",
+   "title": "Unveiling Robert Burton",
+   "credit": "Apophenia Archives on YouTube",
+   "start": 0,
+   "end": 718
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "James Braid, portrait.jpg",
+   "w": 9999,
+   "caption": "James Braid, 1854",
+   "credit": "Edwin Cocking, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hypnotic Séance (Richard Bergh) - Nationalmuseum - 18855.tif",
+   "w": 9999,
+   "caption": "A hypnosis session, painted in 1887",
+   "credit": "Richard Bergh, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KQyAnKjD6W4",
+   "title": "The phony health craze that inspired hypnotism",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 549
+  }
+ ]
+}

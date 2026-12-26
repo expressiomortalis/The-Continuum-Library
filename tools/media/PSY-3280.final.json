@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Albert Bandura Psychologist.jpg",
+   "w": 9999,
+   "caption": "Albert Bandura, 2005",
+   "credit": "bandura@stanford.edu, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "agwsjYg9hJ8",
+   "title": "Why Self-Efficacy Matters",
+   "credit": "TEDx Talks on YouTube",
+   "start": 0,
+   "end": 909
+  }
+ ]
+}

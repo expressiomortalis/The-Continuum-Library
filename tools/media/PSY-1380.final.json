@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pappenheim 1882.jpg",
+   "w": 9999,
+   "caption": "Bertha Pappenheim, 1882",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jozef Breuer, 1877.jpg",
+   "w": 9999,
+   "caption": "Josef Breuer, 1877",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8RYKGrwiXfg",
+   "title": "A Talking Cure",
+   "credit": "Freud Museum London on YouTube",
+   "start": 0,
+   "end": 97
+  }
+ ]
+}

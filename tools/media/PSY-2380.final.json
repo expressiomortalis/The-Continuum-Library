@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Muzafer Sherif author photo (1967).png",
+   "w": 9999,
+   "caption": "Muzafer Sherif",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Robbers Cave Trailhead.jpg",
+   "w": 9999,
+   "caption": "Robbers Cave State Park, where the camp was",
+   "credit": "Thomas & Dianne Jones from Okmulgee, USA, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Nu1HRSnGsY8",
+   "title": "Robbers Cave Experiment",
+   "credit": "Sprouts Deutschland on YouTube",
+   "start": 0,
+   "end": 396
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sensory and motor homunculi.jpg",
+   "w": 9999,
+   "caption": "Models of the little man: the bigger the part, the more brain it uses",
+   "credit": "Joe Kiff, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Penfield 2162928575 d9b28de2df o.jpg",
+   "w": 9999,
+   "caption": "Wilder Penfield as a young man",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fxZWtc0mYpQ",
+   "title": "Homunculus",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 623
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Bereitschaftspotenzial fig1.jpg",
+   "w": 9999,
+   "caption": "Brain activity rises before the moment of moving",
+   "credit": "Lüder Deecke, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "llM1ZR1htp8",
+   "title": "The strange neuroscience of free will",
+   "credit": "BBC Global on YouTube",
+   "start": 0,
+   "end": 519
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Jon Kabat-Zinn (2018).png",
+   "w": 9999,
+   "caption": "Jon Kabat-Zinn, 2018",
+   "credit": "Experience Life Magazine, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gMnuPYOhFn8",
+   "title": "How Mindfulness Based Practices Help the Brain",
+   "credit": "Omega Institute for Holistic Studies on YouTube",
+   "start": 0,
+   "end": 237
+  }
+ ]
+}

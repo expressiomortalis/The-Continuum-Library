@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Wundt-research-group.jpg",
+   "w": 9999,
+   "caption": "Wundt, seated, with his colleagues in the laboratory",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Wilhelm Wundt.jpg",
+   "w": 9999,
+   "caption": "Wilhelm Wundt, 1902",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "P9PGfyJelTM",
+   "title": "The Wundt Experiment: Birth of Psychology",
+   "credit": "PsycAcademy on YouTube",
+   "start": 0,
+   "end": 95
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gray739-emphasizing-hippocampus.png",
+   "w": 9999,
+   "caption": "The hippocampus, deep inside the brain",
+   "credit": "Henry Vandyke Carter, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Brenda Milner.jpg",
+   "w": 9999,
+   "caption": "Brenda Milner, 2011",
+   "credit": "Eva Blue, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KkaXNvzE4pk",
+   "title": "What happens when you remove the hippocampus?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 326
+  }
+ ]
+}

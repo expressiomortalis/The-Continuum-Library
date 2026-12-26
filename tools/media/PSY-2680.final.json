@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Albert Bandura Psychologist.jpg",
+   "w": 9999,
+   "caption": "Albert Bandura, 2005",
+   "credit": "bandura@stanford.edu, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Stehaufmann.jpg",
+   "w": 9999,
+   "caption": "A doll that stands up again when it is pushed over; the one in the study was large and full of air",
+   "credit": "Wongx, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "128Ts5r9NRE",
+   "title": "The Bobo Beatdown",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 575
+  }
+ ]
+}

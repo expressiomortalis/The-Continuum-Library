@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "HansBerger Univ Jena.jpeg",
+   "w": 9999,
+   "caption": "Hans Berger",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1st-eeg.png",
+   "w": 9999,
+   "caption": "The first published human brain waves; the lower line marks the time",
+   "credit": "Hans Berger, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "EEG cap.jpg",
+   "w": 9999,
+   "caption": "A cap for measuring brain waves today",
+   "credit": "Thuglas, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "OkTs4ZdgvsM",
+   "title": "Pioneers of the EEG: Hans Berger",
+   "credit": "The Brainclinics Foundation on YouTube",
+   "start": 0,
+   "end": 204
+  }
+ ]
+}

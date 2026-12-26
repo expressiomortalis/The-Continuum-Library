@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William James b1842c.jpg",
+   "w": 9999,
+   "caption": "William James, 1903",
+   "credit": "Houghton Library, Harvard University, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Principles of Psychology (James) v1 pi.jpg",
+   "w": 9999,
+   "caption": "Title page of the first edition",
+   "credit": "William James, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vo4pMVb0R6M",
+   "title": "Intro to Psychology",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 654
+  }
+ ]
+}

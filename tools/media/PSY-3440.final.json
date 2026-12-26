@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Uta Frith.jpg",
+   "w": 9999,
+   "caption": "Uta Frith, 2012",
+   "credit": "Katie Chan, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Simon Baron-Cohen.jpg",
+   "w": 9999,
+   "caption": "Simon Baron-Cohen, 2011",
+   "credit": "Simon Baron-Cohen, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uxyVYATX9-M",
+   "title": "Your child's developing theory of mind",
+   "credit": "Lookit at MIT on YouTube",
+   "start": 0,
+   "end": 223
+  }
+ ]
+}

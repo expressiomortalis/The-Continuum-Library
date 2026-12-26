@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Psychology-asch-1951.png",
+   "w": 9999,
+   "caption": "The task: which line is as long as the one on the left?",
+   "credit": "Saul McLeod, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0IJCXXTMrv8",
+   "title": "Question the Herd: Brain Games",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 191
+  }
+ ]
+}

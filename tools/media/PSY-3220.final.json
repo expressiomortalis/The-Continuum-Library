@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Baddeley working memory.jpg",
+   "w": 9999,
+   "caption": "The parts of working memory in a later version of the model",
+   "credit": "FrozenMan, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UWKvpFZJwcE",
+   "title": "How your \"working memory\" makes sense of the world",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 570
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Die Traumdeutung (Congress scan).jpg",
+   "w": 9999,
+   "caption": "Title page of the first edition",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sigmund Freud, by Max Halberstadt (cropped).jpg",
+   "w": 9999,
+   "caption": "Sigmund Freud, about 1921",
+   "credit": "Max Halberstadt, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Freud's couch, London, 2004 (2).jpeg",
+   "w": 9999,
+   "caption": "Freud's couch, now in his London house",
+   "credit": "ROBERT HUFFSTUTTER, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mKG-PEVYOR8",
+   "title": "History vs. Sigmund Freud",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 355
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Phrenological skull, European, 19th century CE. On display at the Wellcome Collection, London.jpg",
+   "w": 9999,
+   "caption": "A skull marked with the supposed places of abilities",
+   "credit": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Franz Josef Gall3.jpg",
+   "w": 9999,
+   "caption": "Franz Joseph Gall",
+   "credit": "Zéphirin Belliard, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1895-Dictionary-Phrenolog.png",
+   "w": 9999,
+   "caption": "A drawing from a dictionary of 1895",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SCDXmf_KWNY",
+   "title": "Just Bumps (1936)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 172
+  }
+ ]
+}

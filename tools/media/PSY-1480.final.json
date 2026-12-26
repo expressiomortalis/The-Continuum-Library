@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ivan Pavlov NLM3.jpg",
+   "w": 9999,
+   "caption": "Ivan Pavlov",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "One of Pavlov's dogs.jpg",
+   "w": 9999,
+   "caption": "One of Pavlov's dogs, kept in a museum",
+   "credit": "Rklawton, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qG2SwE_6uVM",
+   "title": "How to Train a Brain",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 709
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "DHUBEL.jpg",
+   "w": 9999,
+   "caption": "David Hubel, 1992",
+   "credit": "Joey cantod, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Nobel Laureate Torsten Wiesel in 2011 Photo by Markus Marcetic for Young Academy of Sweden (cropped).jpg",
+   "w": 9999,
+   "caption": "Torsten Wiesel, 2011",
+   "credit": "Suawikicommons, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aqzWy-zALzY",
+   "title": "Torsten Wiesel: Exploring the Visual Brain",
+   "credit": "iBiology Science Stories on YouTube",
+   "start": 0,
+   "end": 1445
+  }
+ ]
+}

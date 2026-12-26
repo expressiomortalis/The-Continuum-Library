@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Intracranial electrode grid for electrocorticography.png",
+   "w": 9999,
+   "caption": "A grid of electrodes that is laid on the brain",
+   "credit": "BruceBlaus, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1HzEIbPWaOE",
+   "title": "A Neuroprosthesis for Speech Decoding and Avatar Control",
+   "credit": "University of California Television (UCTV) on YouTube",
+   "start": 0,
+   "end": 107
+  }
+ ]
+}

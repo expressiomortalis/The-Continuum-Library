@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edward Thorndike 2 (cropped).jpg",
+   "w": 9999,
+   "caption": "Edward Thorndike",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Puzzle box.jpg",
+   "w": 9999,
+   "caption": "How long a cat needed to get out of the box, from one try to the next",
+   "credit": "Jacob Sussman, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "L8Zpy_31zXQ",
+   "title": "The Law Of Effect",
+   "credit": "Social Science Explainer on YouTube",
+   "start": 0,
+   "end": 205
+  }
+ ]
+}

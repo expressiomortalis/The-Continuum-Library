@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait Hans Selye.jpg",
+   "w": 9999,
+   "caption": "Hans Selye, 1970s",
+   "credit": "Université de Montréal, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Cat and dog standoff (3926784260).jpg",
+   "w": 9999,
+   "caption": "Body ready to fight or run away",
+   "credit": "Peretz Partensky from San Francisco, USA, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mV3sK7f7je4",
+   "title": "Stress without Distress, Part 1",
+   "credit": "Concordia University Records Management & Archives on YouTube",
+   "start": 0,
+   "end": 1981
+  }
+ ]
+}

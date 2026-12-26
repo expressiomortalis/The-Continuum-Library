@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Franz Anton Mesmer, MRF - Vizille.jpg",
+   "w": 9999,
+   "caption": "Franz Mesmer",
+   "credit": "Pujos/Legrand, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Traitement baquet.jpg",
+   "w": 9999,
+   "caption": "People around Mesmer's tub, which was said to hold the healing force",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KQyAnKjD6W4",
+   "title": "The phony health craze that inspired hypnotism",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 549
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Roger Wolcott Sperry.jpg",
+   "w": 9999,
+   "caption": "Roger Sperry",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Gazzaniga.jpg",
+   "w": 9999,
+   "caption": "Michael Gazzaniga",
+   "credit": "Serene Zaina, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Gray733.png",
+   "w": 9999,
+   "caption": "The bridge of nerves between the halves, seen from above",
+   "credit": "Henry Vandyke Carter, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eHaJPk9RdKo",
+   "title": "Does the Human Brain Actually Have Two Minds?",
+   "credit": "NOVA PBS Official on YouTube",
+   "start": 0,
+   "end": 318
+  }
+ ]
+}

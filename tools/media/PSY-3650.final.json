@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Professor Eleanor Maguire FMedSci FRS (cropped).jpg",
+   "w": 9999,
+   "caption": "Eleanor Maguire, 2016",
+   "credit": "The Royal Society, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Cab rank.JPG",
+   "w": 9999,
+   "caption": "London taxis",
+   "credit": "TerriersFan, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "v6bjV99Fjvo",
+   "title": "How brains of London taxi drivers could help shape AI",
+   "credit": "Associated Press on YouTube",
+   "start": 0,
+   "end": 122
+  }
+ ]
+}

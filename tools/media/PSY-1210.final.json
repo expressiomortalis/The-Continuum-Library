@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Paul broca.jpg",
+   "w": 9999,
+   "caption": "Paul Broca",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Broca's area - lateral view.png",
+   "w": 9999,
+   "caption": "Broca's area, shown in red",
+   "credit": "Database Center for Life Science, Wikimedia Commons, CC BY-SA 2.1 jp"
+  }
+ ],
+ "videos": [
+  {
+   "id": "kjwIgKa560s",
+   "title": "What We Often Get Wrong About the Brain's \"Language Centers\"",
+   "credit": "SciShow Psych on YouTube",
+   "start": 0,
+   "end": 478
+  }
+ ]
+}

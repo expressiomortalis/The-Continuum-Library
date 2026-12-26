@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alois Alzheimer 002.jpg",
+   "w": 9999,
+   "caption": "Alois Alzheimer",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Alzheimers brain.jpg",
+   "w": 9999,
+   "caption": "A healthy brain, left, and one with the disease",
+   "credit": "National Institutes of Health, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "AlVGF3vWVWU",
+   "title": "Who was Dr. Alois Alzheimer?",
+   "credit": "Lama Science on YouTube",
+   "start": 0,
+   "end": 294
+  }
+ ]
+}

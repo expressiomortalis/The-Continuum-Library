@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Moniz.jpg",
+   "w": 9999,
+   "caption": "Egas Moniz",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "w3d2DlLX7xw",
+   "title": "One of the most controversial medical procedures in history",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 391
+  }
+ ]
+}

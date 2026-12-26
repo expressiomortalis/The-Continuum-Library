@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Seiji Ogawa 小川 誠二.jpg",
+   "w": 9999,
+   "caption": "Seiji Ogawa",
+   "credit": "Rickinasia, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "1206 FMRI.jpg",
+   "w": 9999,
+   "caption": "Active areas of the brain, in yellow",
+   "credit": "OpenStax, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "P7EqyM1Ar_U",
+   "title": "Biomedical Imaging Center: fMRI Demo",
+   "credit": "Beckman Institute at Illinois on YouTube",
+   "start": 0,
+   "end": 631
+  }
+ ]
+}

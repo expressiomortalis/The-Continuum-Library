@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Fox and the Grapes.jpg",
+   "w": 9999,
+   "caption": "An old fable: the fox cannot reach the grapes and calls them sour",
+   "credit": "Milo Winter, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Leon Festinger (Contemporary Psychology, 1958).jpg",
+   "w": 9999,
+   "caption": "Leon Festinger, 1958",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9Y17YaZRRvY",
+   "title": "Cognitive Dissonance Theory: A Crash Course",
+   "credit": "Opinion Science on YouTube",
+   "start": 0,
+   "end": 417
+  }
+ ]
+}

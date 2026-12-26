@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Carol Dweck for Innovation documentary.jpg",
+   "w": 9999,
+   "caption": "Carol Dweck",
+   "credit": "Satheesh Gopalan, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_X0mgOOSpLU",
+   "title": "The power of believing that you can improve",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 625
+  }
+ ]
+}
