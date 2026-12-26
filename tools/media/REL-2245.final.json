@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mother Teresa 1.jpg",
+   "w": 9999,
+   "caption": "Mother Teresa, 1995",
+   "credit": "Kingkongphoto & www.celebrity-photos.com, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Missionaries of Charity Mother House.jpg",
+   "w": 9999,
+   "caption": "The main house of the order, Kolkata",
+   "credit": "flowcomm, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vW9Pfw8ZR4g",
+   "title": "Mother Teresa Awarded Nobel Peace Prize, 1979",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 93
+  }
+ ]
+}

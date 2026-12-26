@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Kaaba during Hajj.jpg",
+   "w": 9999,
+   "caption": "Pilgrims around the Kaaba in Mecca",
+   "credit": "Adli Wahid, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Pilgrims cover Arafat's roads, plains and mountain - Flickr - Al Jazeera English.jpg",
+   "w": 9999,
+   "caption": "Pilgrims at Mount Arafat",
+   "credit": "Al Jazeera English, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VMWgeSuHKhs",
+   "title": "Hajj: 7 things you don't know about the Muslim Pilgrimage",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 227
+  }
+ ]
+}

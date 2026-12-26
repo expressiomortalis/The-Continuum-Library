@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Seminary in Econe.jpg",
+   "w": 9999,
+   "caption": "The society's seminary in Écône",
+   "credit": "Moumine, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Marcel Lefebvre 1981b.jpg",
+   "w": 9999,
+   "caption": "Marcel Lefebvre, the founder, 1981",
+   "credit": "Antonisse, Marcel / Anefo, Wikimedia Commons, CC BY-SA 3.0 nl"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NAkr6_P3GGQ",
+   "title": "Who are the SSPX and why were they excommunicated?",
+   "credit": "Reuters on YouTube",
+   "start": 0,
+   "end": 118
+  }
+ ]
+}

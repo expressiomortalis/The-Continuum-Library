@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "StFrancis part.jpg",
+   "w": 9999,
+   "caption": "Francis in a wall painting from about his time",
+   "credit": "Parzi, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Assisi San Francesco BW 2.JPG",
+   "w": 9999,
+   "caption": "Basilica of Saint Francis, Assisi",
+   "credit": "Berthold Werner, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bDKFhYqo9_I",
+   "title": "How Francis of Assisi rejected wealth and found purpose",
+   "credit": "DW History on YouTube",
+   "start": 0,
+   "end": 664
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pantoon bridge view 01.jpg",
+   "w": 9999,
+   "caption": "Sunset at the meeting of the rivers, 2025",
+   "credit": "Vanshiikaa, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "महाकुंभ.jpg",
+   "w": 9999,
+   "caption": "Pilgrims crowd the river bank",
+   "credit": "Rpsaroj, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BXWrL86phYc",
+   "title": "Millions head to India's Kumbh Mela festival",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 302
+  }
+ ]
+}

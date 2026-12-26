@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "ImamHusaynMosqueKarbalaIraq.jpg",
+   "w": 9999,
+   "caption": "Entrance to the shrine of Husayn in Karbala",
+   "credit": "Toushiro, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The shrine of Imam Hussain in Karbala.jpg",
+   "w": 9999,
+   "caption": "The holy shrines of Karbala at night",
+   "credit": "Bahr Alwatifi, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iMbAu2Oh7PA",
+   "title": "Sunni and Shia Islam",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 492
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "CodxAmiatinusFolio5rEzra.jpg",
+   "w": 9999,
+   "caption": "Codex Amiatinus, old copy of the Latin Bible, about 700",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "MatthiasStom-SaintJerome-Nantes.jpg",
+   "w": 9999,
+   "caption": "Jerome, by Matthias Stom, 1635",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0P1m1afVfFI",
+   "title": "Codex Amiatinus, the oldest complete Latin Bible",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 378
+  }
+ ]
+}

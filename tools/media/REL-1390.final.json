@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "MS. Hatton 48 fol. 6v-7r.jpg",
+   "w": 9999,
+   "caption": "Oldest copy of the Rule, about 700",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "MonteCassino Abbey.jpg",
+   "w": 9999,
+   "caption": "The abbey of Monte Cassino",
+   "credit": "Monticiano, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TswDu-EXHYg",
+   "title": "Monasticism",
+   "credit": "YaleCourses on YouTube",
+   "start": 0,
+   "end": 2750
+  }
+ ]
+}

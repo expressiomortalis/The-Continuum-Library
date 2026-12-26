@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bodleian J2 fol 175 Y 28 1.jpg",
+   "w": 9999,
+   "caption": "A page of the Gathas in a manuscript from 1323",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Yazd, Templo del Fuego (2000) 02 (cropped).jpg",
+   "w": 9999,
+   "caption": "Zarathustra, modern picture in a fire temple in Yazd",
+   "credit": "LBM1948, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "F2tqV9u9vzY",
+   "title": "Zoroastrianism",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 476
+  }
+ ]
+}

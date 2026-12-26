@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Falun Gong Meditation in Manhattan New York.jpg",
+   "w": 9999,
+   "caption": "Falun Gong followers meditate in New York",
+   "credit": "Joffers951, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Origins-GuangzhouPractice.jpg",
+   "w": 9999,
+   "caption": "Followers exercise in Guangzhou before the ban",
+   "credit": "ClearWisdom.net, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QzlMQyM8p74",
+   "title": "Who are the Falun Gong?",
+   "credit": "ABC News In-depth on YouTube",
+   "start": 0,
+   "end": 1847
+  }
+ ]
+}

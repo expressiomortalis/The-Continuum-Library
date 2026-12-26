@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Manuscript copy of Guru Granth Sahib.jpg",
+   "w": 9999,
+   "caption": "Manuscript of the Guru Granth Sahib",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Golden Temple of Amrithsar 7.jpg",
+   "w": 9999,
+   "caption": "The Golden Temple in Amritsar",
+   "credit": "Shagil Kannur, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bFMj5aoZzTw",
+   "title": "Tour the Kitchen of India's Golden Temple",
+   "credit": "Smithsonian Magazine on YouTube",
+   "start": 0,
+   "end": 197
+  }
+ ]
+}

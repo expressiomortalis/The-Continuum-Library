@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William Booth.jpg",
+   "w": 9999,
+   "caption": "William Booth, 1912",
+   "credit": "Bain News Service, publisher, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Catherinebooth.jpg",
+   "w": 9999,
+   "caption": "Catherine Booth",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wp9prqS3NE4",
+   "title": "1912: Funeral of Salvation Army founder General William Booth",
+   "credit": "Reuters Connect on YouTube",
+   "start": 0,
+   "end": 221
+  }
+ ]
+}

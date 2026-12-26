@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Shinpukuji-bon Kojiki (真福寺本古事記).png",
+   "w": 9999,
+   "caption": "Oldest copy of the Kojiki, 1300s",
+   "credit": "Ken'yu (賢瑜), Koten Hozonkai (古典保存会), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Amaterasu cave crop.jpg",
+   "w": 9999,
+   "caption": "The sun goddess Amaterasu leaves her cave",
+   "credit": "Utagawa Kunisada, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RgQ4eCc38dM",
+   "title": "Shinto",
+   "credit": "Asian Art Museum on YouTube",
+   "start": 0,
+   "end": 227
+  }
+ ]
+}

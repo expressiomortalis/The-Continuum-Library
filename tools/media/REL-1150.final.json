@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "SeferTorah.jpg",
+   "w": 9999,
+   "caption": "Torah scroll in its case",
+   "credit": "NYC Guru, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Köln-Tora-und-Innenansicht-Synagoge-Glockengasse-040.JPG",
+   "w": 9999,
+   "caption": "Torah scroll in a synagogue in Cologne",
+   "credit": "HOWI - Horsch, Willy, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3IKXB8Mv24E",
+   "title": "What Is the Torah?",
+   "credit": "Jewish Learning Institute on YouTube",
+   "start": 0,
+   "end": 254
+  }
+ ]
+}

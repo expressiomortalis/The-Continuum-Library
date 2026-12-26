@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Santa Sofía.jpg",
+   "w": 9999,
+   "caption": "Hagia Sophia, main church of the East at that time",
+   "credit": "Omar David Sandoval Sida, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Great Schism with former borders (1054).png",
+   "w": 9999,
+   "caption": "The two churches after 1054",
+   "credit": "Barrikader, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jqMC4RBE4A0",
+   "title": "Great Schism or East-West Schism",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 485
+  }
+ ]
+}

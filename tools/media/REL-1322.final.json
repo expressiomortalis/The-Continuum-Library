@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Etchmiadzin 2025-3.jpg",
+   "w": 9999,
+   "caption": "Echmiatsin Cathedral, Armenia",
+   "credit": "Yerevantsi, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Saint Grégoire et la foule, 1569.jpg",
+   "w": 9999,
+   "caption": "Gregory and the king, Armenian book, 1569",
+   "credit": "Vardan of Baghesh, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uTz3Eayl1mY",
+   "title": "Cathedral and Churches of Echmiatsin",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 150
+  }
+ ]
+}

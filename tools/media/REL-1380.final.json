@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Talmud-Druck von Daniel Bomberg und Ambrosius Froben.jpg",
+   "w": 9999,
+   "caption": "Old printed Talmud",
+   "credit": "LGLou, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Talmud set.JPG",
+   "w": 9999,
+   "caption": "A full set of the Talmud today",
+   "credit": "Reuvenk, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ehgdgVblCyE",
+   "title": "What Is the Talmud and How Was It Created?",
+   "credit": "Jewish Learning Institute on YouTube",
+   "start": 0,
+   "end": 274
+  }
+ ]
+}

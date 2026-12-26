@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Plaosan Bodhisattva 02.jpg",
+   "w": 9999,
+   "caption": "A bodhisattva on a temple in Java, 800s",
+   "credit": "Gunawan Kartapranata, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Astasahasrika Prajnaparamita Maitreya Detail.jpeg",
+   "w": 9999,
+   "caption": "The bodhisattva Maitreya in an old Mahayana book",
+   "credit": "The Met, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aCA6ioTLw-Q",
+   "title": "Theravada and Mahayana Buddhism",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 453
+  }
+ ]
+}

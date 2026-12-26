@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Whirlingdervishes.JPG",
+   "w": 9999,
+   "caption": "Whirling dervishes in Istanbul",
+   "credit": "myself, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Maulana Jelaledin Muhammad Rumi in konya.jpg",
+   "w": 9999,
+   "caption": "Rumi's tomb and museum in Konya",
+   "credit": "Emad Nemati, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_umJcGodNb0",
+   "title": "The Mevlevi Sema Ceremony",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 253
+  }
+ ]
+}

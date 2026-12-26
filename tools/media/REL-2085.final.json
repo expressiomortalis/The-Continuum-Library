@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mary Baker Eddy.jpg",
+   "w": 9999,
+   "caption": "Mary Baker Eddy, about 1880s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "USA 09562 Boston Luca Galuzzi 2007.jpg",
+   "w": 9999,
+   "caption": "The mother church in Boston, left",
+   "credit": "Luca Galuzzi, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "A1hVXzLOOOo",
+   "title": "Mary Baker Eddy: A Life of Discovery",
+   "credit": "Christian Science on YouTube",
+   "start": 0,
+   "end": 657
+  }
+ ]
+}

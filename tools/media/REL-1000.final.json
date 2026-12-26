@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "La salle dAkhenaton (1356-1340 av J.C.) (Musée du Caire) (2076972086).jpg",
+   "w": 9999,
+   "caption": "Akhenaten and Nefertiti under the sun's rays",
+   "credit": "Jean-Pierre Dalbéra, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "GD-EG-Caire-Musée061.JPG",
+   "w": 9999,
+   "caption": "Statue of Akhenaten, Cairo",
+   "credit": "Unknown author, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wKSqgLQNIeQ",
+   "title": "Akhenaten: A Pharaoh Obsessed",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 526
+  }
+ ]
+}

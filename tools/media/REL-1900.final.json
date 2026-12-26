@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Takht keshgarh Sahib.jpg",
+   "w": 9999,
+   "caption": "Keshgarh Sahib in Anandpur, where the Khalsa began",
+   "credit": "Punjabeditorji, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Painting of Guru Gobind Singh, found within the Anandpuri Hazuri Bir codex of the Dasam Granth, ca.1690's–1700's (detail).jpg",
+   "w": 9999,
+   "caption": "Guru Gobind Singh, painted in his time",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Eg7A8cPlvU0",
+   "title": "Please Explain: what are the Sikh five Ks?",
+   "credit": "ABC News (Australia) on YouTube",
+   "start": 0,
+   "end": 145
+  }
+ ]
+}

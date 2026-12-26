@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Avignon Palais des Papes 2013.jpg",
+   "w": 9999,
+   "caption": "The Palace of the Popes in Avignon",
+   "credit": "François de Dijon, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Palais des papes grand chapel.jpg",
+   "w": 9999,
+   "caption": "The great chapel of the palace",
+   "credit": "Unknown author, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6G7hbqN5jfY",
+   "title": "Europe's Largest Gothic Palace Was Once Home to Popes",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 192
+  }
+ ]
+}

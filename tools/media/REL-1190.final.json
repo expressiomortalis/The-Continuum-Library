@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hanukkah חג חנוכה.jpg",
+   "w": 9999,
+   "caption": "Hanukkah lights and sweets today",
+   "credit": "YB13D, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Maccabean revolt.jpg",
+   "w": 9999,
+   "caption": "Judea before the revolt",
+   "credit": "Machaerus, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-6FBX53ZblU",
+   "title": "History of the Holidays: Hanukkah",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 231
+  }
+ ]
+}

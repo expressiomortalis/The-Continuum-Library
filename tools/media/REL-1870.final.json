@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Fox by Lely 2.jpg",
+   "w": 9999,
+   "caption": "Portrait said to show George Fox",
+   "credit": "attributed to Peter Lely, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "To the memory of George Fox - geograph.org.uk - 673110.jpg",
+   "w": 9999,
+   "caption": "Memorial to George Fox in his home village",
+   "credit": "Mat Fascione, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9PzQDj89t98",
+   "title": "George Fox and the history of the early Quakers",
+   "credit": "Quaker Tapestry Museum on YouTube",
+   "start": 0,
+   "end": 787
+  }
+ ]
+}

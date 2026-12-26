@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "George Whitefield preaching before angry mob.jpg",
+   "w": 9999,
+   "caption": "George Whitefield preaches outdoors, old print",
+   "credit": "Artist not sspecified, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sinners in the Hands of an Angry God by Jonathan Edwards 1741.jpg",
+   "w": 9999,
+   "caption": "A famous sermon by Edwards, 1741",
+   "credit": "Jonathan Edwards, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5vKGU3aEGss",
+   "title": "The Seven Years War and the Great Awakening",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 640
+  }
+ ]
+}

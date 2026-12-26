@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Church of the Holy Sepulchre by Gerd Eichmann (cropped).jpg",
+   "w": 9999,
+   "caption": "Church of the Holy Sepulchre, Jerusalem",
+   "credit": "Gerd Eichmann, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Spas vsederzhitel sinay (cropped1).jpg",
+   "w": 9999,
+   "caption": "One of the oldest pictures of Christ, Sinai, 500s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0MnFgUUmIVM",
+   "title": "What Led to Jesus' Crucifixion?",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 689
+  }
+ ]
+}

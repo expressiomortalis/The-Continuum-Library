@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Thich Nhat Hanh.JPG",
+   "w": 9999,
+   "caption": "Thich Nhat Hanh, centre, in Vietnam, 2007",
+   "credit": "Lưu Ly, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "New Hamlet - Plum Village4.jpg",
+   "w": 9999,
+   "caption": "Plum Village, his community in France",
+   "credit": "Geoff Livingston, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CTDzFYRa2vA",
+   "title": "Thich Nhat Hanh, influential Buddhist monk, dies at 95",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 129
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Virgen de guadalupe1.jpg",
+   "w": 9999,
+   "caption": "The image of Our Lady of Guadalupe",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mexico city Insigne y Nacional Basílica de Santa María de Guadalupe.JPG",
+   "w": 9999,
+   "caption": "Her basilicas in Mexico City",
+   "credit": "Arne Müseler / www.arne-mueseler.com, Wikimedia Commons, CC BY-SA 3.0 de"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Jy4Av9aAJIc",
+   "title": "Virgin of Guadalupe draws millions of pilgrims",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 131
+  }
+ ]
+}

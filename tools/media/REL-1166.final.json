@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mihintale Rock.jpg",
+   "w": 9999,
+   "caption": "Mihintale, where Buddhism is said to have reached Sri Lanka",
+   "credit": "Dennis Sylvester Hurd, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Nava Jetavana Temple - Shravasti - 014 King Asoka at the Third Council (9241725897).jpg",
+   "w": 9999,
+   "caption": "Ashoka at the council, a modern temple painting",
+   "credit": "Photo Dharma, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Vpv6ZsXR1aA",
+   "title": "Ashoka the Great: The Buddhist Expansion",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 753
+  }
+ ]
+}

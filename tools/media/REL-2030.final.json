@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William Miller.jpg",
+   "w": 9999,
+   "caption": "William Miller, about 1840",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Millerite 1843 chart 2.jpg",
+   "w": 9999,
+   "caption": "Chart the Millerites used in 1843",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4z80wKIwW6w",
+   "title": "The Great Disappointment",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 666
+  }
+ ]
+}

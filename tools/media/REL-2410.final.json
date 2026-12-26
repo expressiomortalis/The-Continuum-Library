@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pope Leo XIV on the loggia.jpg",
+   "w": 9999,
+   "caption": "Leo XIV greets the crowd after his election",
+   "credit": "Edgar Beltrán / The Pillar, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Pope Leo XIV 3 (3x4 cropped).png",
+   "w": 9999,
+   "caption": "Pope Leo XIV, 2025",
+   "credit": "Edgar Beltrán, The Pillar, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QMHKAk2y0Lk",
+   "title": "Cardinal Robert Prevost becomes 1st American pope",
+   "credit": "ABC News on YouTube",
+   "start": 0,
+   "end": 108
+  }
+ ]
+}

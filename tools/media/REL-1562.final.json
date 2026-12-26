@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Abbaye de Cîteaux La Bibliothèque.JPG",
+   "w": 9999,
+   "caption": "The old library at Cîteaux",
+   "credit": "G CHP, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Abbaye de Fontenay - 21.jpg",
+   "w": 9999,
+   "caption": "The Cistercian abbey of Fontenay, France",
+   "credit": "Benjamin Smith, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BBFUTbKx3qY",
+   "title": "Cistercian Abbey of Fontenay",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 164
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Kenninji01s1920.jpg",
+   "w": 9999,
+   "caption": "Kennin-ji, Eisai's temple in Kyoto",
+   "credit": "663highland, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Myoan-Eisai-Kennin-ji-Portrait.png",
+   "w": 9999,
+   "caption": "Eisai",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_WAi2fwUqN4",
+   "title": "Zen Buddhism",
+   "credit": "Asian Art Museum on YouTube",
+   "start": 0,
+   "end": 202
+  }
+ ]
+}

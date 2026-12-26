@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Leo XIV (13 October 2025) (cropped).jpg",
+   "w": 9999,
+   "caption": "Pope Leo XIV, October 2025",
+   "credit": "Ricardo Stuckert, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Fülöp László - XIII. Leó pápa - 3206 - Hungarian National Gallery.jpg",
+   "w": 9999,
+   "caption": "Leo XIII, whose letter on workers he recalls",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "op9BytwonOI",
+   "title": "Why Leo's first encyclical went viral",
+   "credit": "Associated Press on YouTube",
+   "start": 0,
+   "end": 77
+  },
+  {
+   "id": "RqXXs-ZIDNo",
+   "title": "Pope Leo issues manifesto warning about AI",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 688
+  }
+ ]
+}

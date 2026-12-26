@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Luther 95 Thesen.png",
+   "w": 9999,
+   "caption": "The Ninety-five Theses, printed in 1517",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+   "w": 9999,
+   "caption": "Martin Luther, by Lucas Cranach, 1528",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Schlosskirche Wittenberg I.jpg",
+   "w": 9999,
+   "caption": "The castle church in Wittenberg",
+   "credit": "Horst Pomplun, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IATyzSAjC1w",
+   "title": "History 101: The Protestant Reformation",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 268
+  }
+ ]
+}

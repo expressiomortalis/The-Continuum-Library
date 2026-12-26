@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "BhagavadGita-19th-century-Illustrated-Sanskrit-Chapter 1.20.21.jpg",
+   "w": 9999,
+   "caption": "Krishna and Arjuna, manuscript from the 1800s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Kurukshetra.jpg",
+   "w": 9999,
+   "caption": "The great battle in which the Gita is set, manuscript",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "G28qHASOtE8",
+   "title": "The Bhagavad Gita: Krishna Speaks With Prince Arjuna",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 445
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Asuka dera daibutsu.jpg",
+   "w": 9999,
+   "caption": "Great Buddha of Asuka-dera, among Japan's oldest",
+   "credit": "Chris 73 / Wikimedia Commons, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Horyu-ji11s3200.jpg",
+   "w": 9999,
+   "caption": "Main hall of the temple Horyu-ji",
+   "credit": "663highland, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "n9ZKdmKpSNQ",
+   "title": "Hōryūji, the world's oldest wooden architecture",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 433
+  }
+ ]
+}

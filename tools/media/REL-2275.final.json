@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Dalai Lama in 1956 in New Delhi.jpg",
+   "w": 9999,
+   "caption": "The Dalai Lama in Delhi, 1956",
+   "credit": "Kinsey Brothers, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "McLeod Ganj Dharamkot Dharmsala Himachal Pradesh India April 2014.jpg",
+   "w": 9999,
+   "caption": "Mountains above McLeod Ganj, home of the exiles",
+   "credit": "Rignam Wangkhang, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Tenzin Gyatso - Trento 2013 01.JPG",
+   "w": 9999,
+   "caption": "The Dalai Lama, 2013",
+   "credit": "Niccolò Caranti, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lounJuTaiSc",
+   "title": "Dalai Lama In India (1959)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 142
+  }
+ ]
+}

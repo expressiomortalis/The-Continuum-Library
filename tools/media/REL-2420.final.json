@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Official portrait of The Lord Bishop of London (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "Sarah Mullally, 2019, when she was Bishop of London",
+   "credit": "Roger Harris, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Canterbury Cathedral evening (4902497028).jpg",
+   "w": 9999,
+   "caption": "Canterbury Cathedral",
+   "credit": "Tony Hisgett, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Canterburycathedralthrone.jpg",
+   "w": 9999,
+   "caption": "Chair of St Augustine, where archbishops are installed",
+   "credit": "Ealdgyth, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TE62Wqc4uzs",
+   "title": "Dame Sarah Mullally enthroned as first female Archbishop of Canterbury",
+   "credit": "ABC News (Australia) on YouTube",
+   "start": 0,
+   "end": 175
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gurdwara Darbar Sahib Kartarpur 04.jpg",
+   "w": 9999,
+   "caption": "The gurdwara at Kartarpur, where Nanak lived",
+   "credit": "Shahzaib Damn Cruze, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Mural painting of Guru Nanak from Gurdwara Baba Atal Rai.jpg",
+   "w": 9999,
+   "caption": "Guru Nanak in a wall painting, 1800s",
+   "credit": "Amritpal Singh Mann, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "22Npts6_T9k",
+   "title": "The Sikhs: Between India and Pakistan",
+   "credit": "DW Documentary on YouTube",
+   "start": 0,
+   "end": 1631
+  }
+ ]
+}

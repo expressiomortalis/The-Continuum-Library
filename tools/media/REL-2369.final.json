@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "West front of Bristol Cathedral.jpg",
+   "w": 9999,
+   "caption": "Bristol Cathedral, where the first women were ordained",
+   "credit": "NotFromUtrecht, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Official portrait of The Lord Bishop of Derby crop 2, 2019.jpg",
+   "w": 9999,
+   "caption": "Libby Lane, first woman bishop in England",
+   "credit": "Roger Harris, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ug83WR4o1cU",
+   "title": "Church of England ordains first female bishop",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 160
+  }
+ ]
+}

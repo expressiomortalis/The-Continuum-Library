@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Shakers Dancing.jpg",
+   "w": 9999,
+   "caption": "Shakers dancing in worship, 1800s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Shakerdorms.jpg",
+   "w": 9999,
+   "caption": "Shaker dwelling house, Hancock, Massachusetts",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tEypPmT61cQ",
+   "title": "Shaker furniture: Clean by design",
+   "credit": "CBS Sunday Morning on YouTube",
+   "start": 0,
+   "end": 301
+  }
+ ]
+}

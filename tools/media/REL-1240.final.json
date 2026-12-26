@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ann Arbor, University of Michigan P.Mich.inv. 6238 (Papyrus 46) fol. 142r - 2 Corinthians 11,33-12,9.jpg",
+   "w": 9999,
+   "caption": "One of the oldest copies of Paul's letters",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Fresco of Saint Paul at Ephesus.jpg",
+   "w": 9999,
+   "caption": "Paul in a cave painting at Ephesus",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QSC86jWqGKc",
+   "title": "Paul and the apostles",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 873
+  }
+ ]
+}

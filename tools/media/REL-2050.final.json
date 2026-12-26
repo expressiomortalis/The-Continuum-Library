@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Shrine-of-Bahaullah.jpg",
+   "w": 9999,
+   "caption": "The Shrine of Bahá'u'lláh near Acre",
+   "credit": "Marco Abrar, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "LotusDelhi.jpg",
+   "w": 9999,
+   "caption": "The Bahá'í Lotus Temple in Delhi",
+   "credit": "Vandelizer, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qmNWatW17kc",
+   "title": "Behind the Bahá'í faith, one of the fastest growing religions",
+   "credit": "CBS Mornings on YouTube",
+   "start": 0,
+   "end": 336
+  }
+ ]
+}

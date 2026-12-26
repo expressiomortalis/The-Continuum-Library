@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "WhiteHorseTemple.jpg",
+   "w": 9999,
+   "caption": "Stone horse at the White Horse Temple, Luoyang",
+   "credit": "MyName ( Fanghong ), Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "洛阳白马寺齐云塔.jpg",
+   "w": 9999,
+   "caption": "Pagoda of the White Horse Temple",
+   "credit": "Gisling, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "j6Gofj-wR2Y",
+   "title": "Across the Silk Road: The Buddhist Expansion",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 729
+  }
+ ]
+}

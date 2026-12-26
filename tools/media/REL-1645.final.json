@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ganden monastery, 2013.jpg",
+   "w": 9999,
+   "caption": "Ganden monastery, 2013",
+   "credit": "Maris Burbergs, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Tsonkapa, 16th century, Collection of Rubin Museum of Art.jpg",
+   "w": 9999,
+   "caption": "Tsongkhapa, painting from the 1500s",
+   "credit": "Anonymous Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Y9hzmnqSfd0",
+   "title": "Shaving Heads and Ganden Monastery Pilgrimage",
+   "credit": "BBC Studios on YouTube",
+   "start": 0,
+   "end": 237
+  }
+ ]
+}

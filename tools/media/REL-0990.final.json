@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "El pesado del corazón en el Papiro de Hunefer.jpg",
+   "w": 9999,
+   "caption": "The heart of the dead is weighed, Papyrus of Hunefer",
+   "credit": "Ancient Egyptian papyrus, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bookofthedeadspell17.jpg",
+   "w": 9999,
+   "caption": "Spell 17 from the Papyrus of Ani",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1yv_MXNYbAo",
+   "title": "The Egyptian Book of the Dead: A guidebook for the underworld",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 272
+  }
+ ]
+}

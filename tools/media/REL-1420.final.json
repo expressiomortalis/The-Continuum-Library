@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jabbal An-Nour (2024).jpg",
+   "w": 9999,
+   "caption": "Jabal al-Nour, the mountain near Mecca",
+   "credit": "Kaliper1, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Birmingham Quran manuscript full.jpg",
+   "w": 9999,
+   "caption": "Birmingham manuscript, among the oldest Quran pages",
+   "credit": "Anonymous Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jowQond7_UE",
+   "title": "\"Oldest\" Koran found in Birmingham",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 138
+  }
+ ]
+}

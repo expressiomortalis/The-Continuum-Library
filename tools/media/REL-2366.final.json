@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Babri Masjid (cropped).jpg",
+   "w": 9999,
+   "caption": "The Babri mosque in the 1800s",
+   "credit": "Samuel Bourne, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qM1YC4TlyGk",
+   "title": "Ayodhya verdict explained in one minute",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 58
+  }
+ ]
+}

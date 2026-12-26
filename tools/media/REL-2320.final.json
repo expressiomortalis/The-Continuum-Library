@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Prabhupada singing (Germany 1974).jpg",
+   "w": 9999,
+   "caption": "Prabhupada singing, 1974",
+   "credit": "Christian Jansen, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Iskon Temple, Vrindawan.jpg",
+   "w": 9999,
+   "caption": "Temple of the movement in Vrindavan",
+   "credit": "Rishabh gaur, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tCNFtzAGUGE",
+   "title": "The Hare Krishna movement on a remote Irish island",
+   "credit": "BBC News NI on YouTube",
+   "start": 0,
+   "end": 207
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Regina Jonas.jpg",
+   "w": 9999,
+   "caption": "Regina Jonas",
+   "credit": "See, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Neue Synagoge, Berlin-Mitte, 160328, ako.jpg",
+   "w": 9999,
+   "caption": "New Synagogue, Berlin",
+   "credit": "Ansgar Koreng / CC BY 3.0 (DE), Wikimedia Commons, CC BY 3.0 de"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TeXDbfMyspY",
+   "title": "The First Woman Rabbi: Uncovering the Story of Regina Jonas",
+   "credit": "Jewish Women's Archive on YouTube",
+   "start": 0,
+   "end": 3434
+  }
+ ]
+}

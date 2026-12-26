@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Billy Graham bw photo, April 11, 1966.jpg",
+   "w": 9999,
+   "caption": "Billy Graham, 1966",
+   "credit": "Warren K. Leffler, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bundesarchiv Bild 194-0798-29, Düsseldorf, Veranstaltung mit Billy Graham.jpg",
+   "w": 9999,
+   "caption": "Billy Graham preaches in Düsseldorf, Germany",
+   "credit": "Hans Lachmann, Bundesarchiv, Wikimedia Commons, CC BY-SA 3.0 de"
+  }
+ ],
+ "videos": [
+  {
+   "id": "38dYSj3F-Lo",
+   "title": "Evangelist Billy Graham dies at age 99",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 357
+  }
+ ]
+}

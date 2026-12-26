@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Richard Allen crop.jpg",
+   "w": 9999,
+   "caption": "Richard Allen",
+   "credit": "Daniel A. Payne, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mother Bethel Philly a.JPG",
+   "w": 9999,
+   "caption": "Mother Bethel church in Philadelphia",
+   "credit": "Smallbones, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JDcUbr5Zc14",
+   "title": "Brief History of Mother Bethel A.M.E. Church",
+   "credit": "The Library Company of Philadelphia on YouTube",
+   "start": 0,
+   "end": 174
+  }
+ ]
+}

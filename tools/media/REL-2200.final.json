@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Qumran.jpeg",
+   "w": 9999,
+   "caption": "A cave at Qumran near the Dead Sea",
+   "credit": "Effi Schweizer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Great Isaiah Scroll.jpg",
+   "w": 9999,
+   "caption": "The Great Isaiah Scroll",
+   "credit": "Ardon Bar Hama, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5UyVRScx6Bs",
+   "title": "The Dead Sea Scrolls",
+   "credit": "Museum of the Bible on YouTube",
+   "start": 0,
+   "end": 367
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Cyrus Cylinder front.jpg",
+   "w": 9999,
+   "caption": "The Cyrus Cylinder tells of the king's return of exiled peoples",
+   "credit": "Prioryman, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "105.The Rebuilding of the Temple Is Begun.jpg",
+   "w": 9999,
+   "caption": "Rebuilding the Temple, by Gustave Doré",
+   "credit": "Gustave Doré, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NTAgTCXja4Q",
+   "title": "The Cyrus Cylinder: An Artifact Ahead of Its Time",
+   "credit": "Smithsonian Magazine on YouTube",
+   "start": 0,
+   "end": 184
+  }
+ ]
+}
