@@ -165,6 +165,8 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
 
   // ---------- 4. DRAWING ----------
   let now = Infinity;                            // the timelapse has come this far up
+  let allShown = false;                          // "See all" during the timelapse: everything shows, and now waits for play
+  const shownTo = () => (allShown ? Infinity : now);
   let playing = false, lastFrame = 0;
   let hovered = null;                            // the dot under the mouse
   let path = null;                               // { dots: Set, lines: Set } found by "Find a path"
@@ -201,7 +203,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     pen.setTransform(ratio, 0, 0, ratio, 0, 0);
     pen.clearRect(0, 0, wide, high);
     pen.lineCap = "round";
-    const film = now !== Infinity;
+    const film = shownTo() !== Infinity;
     const limit = film ? now : H;
     const bright = path || (hovered && around(hovered));
     paintYears();
@@ -441,7 +443,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     pen.textBaseline = "middle";
     pen.fillStyle = "#0b0b12";
     pen.fillRect(0, 0, wide, e.top - 38);
-    if (now === Infinity) {                      // the trunk goes on to the top of the screen
+    if (shownTo() === Infinity) {                // the trunk goes on to the top of the screen
       pen.globalAlpha = path || hovered ? 0.35 : 0.8;
       pen.fillStyle = "#5d4a42";
       pen.fillRect(toX(0) - 1, 0, 2, e.top - 38);
@@ -490,6 +492,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     if (playing) { stopFilm(); draw(); return; }
     if (now === Infinity) { now = 0; flyTo(fitView()); }   // from the start, with everything in view
     hover(null);
+    allShown = false;
     playing = true;
     lastFrame = performance.now();
     sound.play();
@@ -511,6 +514,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   playBtn.addEventListener("click", playFilm);
   slider.addEventListener("input", () => {
     stopFilm();
+    allShown = false;
     now = slider.value >= 1000 ? Infinity : (slider.value / 1000) * H;
     showTime();
     draw();
@@ -687,6 +691,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     pathPlayer.hidden = true;
     stopFilm();
     now = Infinity;                              // show all of time
+    allShown = false;
     showTime();
     const { from, to } = chosen;
     if (!from || !to || from === to) {           // one event so far: go and look at it
@@ -811,6 +816,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     stopFilm();
     stopWalk();
     now = Infinity;
+    allShown = false;
     showTime();
     panel.hidden = !on;
     web.classList.toggle("pathing", on);         // hides the timelapse's play line
@@ -829,7 +835,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   function dotAt(px, py, reach) {
     let best = null, least = reach;
     for (const dot of dots) {
-      if (dot.up > now) break;
+      if (dot.up > shownTo()) break;
       const gap = Math.hypot(toX(dot.x) - px, toY(dot.up) - py) - (path?.dots.has(dot) ? 6 : 0);
       if (gap < least) { best = dot; least = gap; }
     }
@@ -924,7 +930,13 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   zoomBar.addEventListener("input", () => zoomAt(wide / 2, high / 2, (fitZoom * Math.pow(CLOSEST, zoomBar.value / 100)) / cam.zoom));
   $("web-in").addEventListener("click", () => zoomAt(wide / 2, high / 2, 1.5));
   $("web-out").addEventListener("click", () => zoomAt(wide / 2, high / 2, 1 / 1.5));
-  $("web-all").addEventListener("click", () => flyTo(fitView()));
+  // "See all" also stops the timelapse and shows every event. Play goes on from where it stopped.
+  function seeAll() {
+    stopFilm();
+    allShown = now !== Infinity;
+    flyTo(fitView());
+  }
+  $("web-all").addEventListener("click", seeAll);
   let grabbed = null;
   sideBar.addEventListener("pointerdown", (event) => {
     sideBar.setPointerCapture(event.pointerId);
@@ -959,7 +971,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     const keys = {
       ArrowLeft: () => moveBy(-90, 0), ArrowRight: () => moveBy(90, 0), ArrowUp: () => moveBy(0, -90), ArrowDown: () => moveBy(0, 90),
       "+": () => zoomAt(wide / 2, high / 2, 1.3), "=": () => zoomAt(wide / 2, high / 2, 1.3),
-      "-": () => zoomAt(wide / 2, high / 2, 1 / 1.3), 0: () => flyTo(fitView()), f: toggleFull,
+      "-": () => zoomAt(wide / 2, high / 2, 1 / 1.3), 0: seeAll, f: toggleFull,
     };
     const action = keys[event.key];
     if (!action) return;
