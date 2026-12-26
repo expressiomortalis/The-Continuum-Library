@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Rugendasroda.jpg",
+   "w": 9999,
+   "caption": "Capoeira in Brazil, by Rugendas, 1800s",
+   "credit": "Johann Moritz Rugendas, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Roda de capoeira1.jpg",
+   "w": 9999,
+   "caption": "A capoeira circle today",
+   "credit": "Ricardo André Frantz ( User:Tetraktys ), Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HE9Ps1_13Sg",
+   "title": "The story of Capoeira: From Angola to Brazil",
+   "credit": "BBC News Africa on YouTube",
+   "start": 0,
+   "end": 160
+  }
+ ]
+}

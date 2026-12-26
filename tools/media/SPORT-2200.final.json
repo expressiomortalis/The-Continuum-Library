@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Usain Bolt winning-cropped.jpg",
+   "w": 9999,
+   "caption": "Usain Bolt winning at the 2008 Olympics",
+   "credit": "PhotoBobil, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Olympiastadion Berlin-Marathontor-msu-2020-3139.jpg",
+   "w": 9999,
+   "caption": "The Olympic Stadium, Berlin",
+   "credit": "Matthias Süßen, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ol9fiOAditk",
+   "title": "World Record: Men's 100m Final, Berlin 2009",
+   "credit": "World Athletics on YouTube",
+   "start": 0,
+   "end": 572
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "2003 Special Olympics Opening Crowd.JPG",
+   "w": 9999,
+   "caption": "Opening of the 2003 Special Olympics, Ireland",
+   "credit": "Mb.matt, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Eunice Shriver - 1982 (cropped).jpg",
+   "w": 9999,
+   "caption": "Eunice Kennedy Shriver, the founder",
+   "credit": "Claire Flanders, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bVQ65JrdZRs",
+   "title": "Eunice Kennedy Shriver Tribute",
+   "credit": "Special Olympics on YouTube",
+   "start": 0,
+   "end": 232
+  }
+ ]
+}

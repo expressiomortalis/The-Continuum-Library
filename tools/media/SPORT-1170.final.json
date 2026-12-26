@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Surf-riding 1858.jpg",
+   "w": 9999,
+   "caption": "Surfers in an 1858 magazine drawing",
+   "credit": "Butler / Hutchings' California Magazine, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mavericks Surf Contest 2010b.jpg",
+   "w": 9999,
+   "caption": "A surfer on a big wave in California",
+   "credit": "Shalom Jacobovitz, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jyn_orqdyHQ",
+   "title": "The complicated history of surfing",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 340
+  }
+ ]
+}

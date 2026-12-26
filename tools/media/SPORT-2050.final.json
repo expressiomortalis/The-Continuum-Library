@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Nadia Comăneci at Sports Festival 2026.jpg",
+   "w": 9999,
+   "caption": "Nadia Comăneci in 2026",
+   "credit": "Nuță Lucian, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Yi_5xbd5xdE",
+   "title": "Nadia Comaneci: First Perfect 10, Montreal 1976",
+   "credit": "Olympics on YouTube",
+   "start": 0,
+   "end": 192
+  },
+  {
+   "id": "huXxqrC6WDw",
+   "title": "Nadia Comaneci Reflects on her Perfect 10, 41 Years Later",
+   "credit": "CBC Sports on YouTube",
+   "start": 0,
+   "end": 188
+  }
+ ]
+}

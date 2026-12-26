@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "EdithGreen.jpg",
+   "w": 9999,
+   "caption": "Edith Green of the US Congress",
+   "credit": "US Congress, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Patsy Mink 1994 portrait (cropped).tif",
+   "w": 9999,
+   "caption": "Patsy Mink, who helped write the law",
+   "credit": "US Congress, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KymR6N1HT88",
+   "title": "Equality, sports, and Title IX",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 275
+  }
+ ]
+}

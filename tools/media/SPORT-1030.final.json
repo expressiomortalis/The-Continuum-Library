@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "CircusMaximusSO.jpg",
+   "w": 9999,
+   "caption": "Remains of the Circus Maximus in Rome",
+   "credit": "Rabax63, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Lyon 5e - Musée Lugdunum - Exposition SPECTACULAIRE - Bas-relief d'une course de chars.jpg",
+   "w": 9999,
+   "caption": "Roman relief of a chariot race",
+   "credit": "Romainbehar, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "L1UJJvafCqM",
+   "title": "Gladiators and Chariot Races: Games of Ancient Rome",
+   "credit": "PBS on YouTube",
+   "start": 0,
+   "end": 604
+  }
+ ]
+}

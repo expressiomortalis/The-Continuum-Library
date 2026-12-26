@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "George Catlin - Ball-play of the Choctaw--Ball Up - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Choctaw ball game, painted by George Catlin",
+   "credit": "George Catlin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Ball players.jpg",
+   "w": 9999,
+   "caption": "Three ball players with their sticks, by Catlin",
+   "credit": "George Catlin, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "It-8Bw1BxVw",
+   "title": "The lesser-known history of lacrosse",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 335
+  }
+ ]
+}

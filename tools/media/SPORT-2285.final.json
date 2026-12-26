@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Suryakumar Yadav in PMO New Delhi.jpg",
+   "w": 9999,
+   "caption": "Suryakumar Yadav, the captain",
+   "credit": "Prime Minister's Office ( GODL-India ), Wikimedia Commons, GODL-India"
+  },
+  {
+   "commons": "Aerial view of Narendra Modi Stadium.jpg",
+   "w": 9999,
+   "caption": "Narendra Modi Stadium, Ahmedabad",
+   "credit": "Brihaspati, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "D5L2Esha4Ps",
+   "title": "An epic recap of the T20 World Cup 2026 Final",
+   "credit": "ICC on YouTube",
+   "start": 0,
+   "end": 137
+  }
+ ]
+}

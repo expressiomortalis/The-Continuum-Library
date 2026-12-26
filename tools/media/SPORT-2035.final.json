@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Muhammad Ali NYWTS.jpg",
+   "w": 9999,
+   "caption": "Muhammad Ali, 1960s",
+   "credit": "Ira Rosenberg, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Stade Tata Raphaël lors d'un de l'AS V.CLUB.jpg",
+   "w": 9999,
+   "caption": "The stadium in Kinshasa where the fight took place",
+   "credit": "Yallahbye, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "V3Ov2yXSqaU",
+   "title": "Ali vs. Foreman: The Rumble in the Jungle",
+   "credit": "PBS on YouTube",
+   "start": 0,
+   "end": 264
+  }
+ ]
+}

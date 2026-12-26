@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "IPL T20 Chennai vs Kolkata.JPG",
+   "w": 9999,
+   "caption": "A league match, Chennai against Kolkata",
+   "credit": "Chandrachoodan Gopalakrishnan, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Eden Gardens.jpg",
+   "w": 9999,
+   "caption": "Eden Gardens, Kolkata",
+   "credit": "Chippu Abraham, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QrvapBxZQzs",
+   "title": "How has the IPL changed cricket in India?",
+   "credit": "Sky Sports Cricket on YouTube",
+   "start": 0,
+   "end": 699
+  }
+ ]
+}

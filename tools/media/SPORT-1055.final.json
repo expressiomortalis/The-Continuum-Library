@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Polo game from poem Guy u Chawgan.jpg",
+   "w": 9999,
+   "caption": "Polo in a Persian painting for a poem",
+   "credit": "Shah Mahmud, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Joueuse de polo Tang 29102.jpg",
+   "w": 9999,
+   "caption": "Chinese figure of a woman playing polo, Tang dynasty",
+   "credit": "Vassil, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "G3t5Bh1Oz_Q",
+   "title": "Iran's battle over who invented polo",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 151
+  }
+ ]
+}

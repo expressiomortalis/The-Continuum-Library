@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nixon at an athletic exhibition in Peking - NARA - 194757.jpg",
+   "w": 9999,
+   "caption": "President Nixon's visit: a sports show in Beijing, 1972",
+   "credit": "US National Archives, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Zhuang Zedong (1436472690).jpg",
+   "w": 9999,
+   "caption": "Zhuang Zedong, who made the first friendly step",
+   "credit": "Tom Nguyen, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ecDugh1afX0",
+   "title": "See how Ping Pong Diplomacy began",
+   "credit": "CGTN America on YouTube",
+   "start": 0,
+   "end": 158
+  }
+ ]
+}

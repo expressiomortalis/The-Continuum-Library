@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Shaolin Temple 1830s Painting in Baiyi Hall (10198879445).jpg",
+   "w": 9999,
+   "caption": "Wall painting of monks training at Shaolin",
+   "credit": "Gary Todd, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Shaolin Temple (10199450903).jpg",
+   "w": 9999,
+   "caption": "A hall of the Shaolin Temple today",
+   "credit": "Gary Todd, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Shi DeRu and Shi DeYang.jpg",
+   "w": 9999,
+   "caption": "Two Shaolin masters in training",
+   "credit": "Shi Deru (a.k.a. Shawn Xiangyang Liu), Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Zbow21FKJS4",
+   "title": "The extraordinary final test to become a Shaolin Master",
+   "credit": "BBC on YouTube",
+   "start": 0,
+   "end": 505
+  }
+ ]
+}

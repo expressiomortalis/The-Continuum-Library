@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "VAR AVAR.jpg",
+   "w": 9999,
+   "caption": "Video referees watching the screens",
+   "credit": "Niko4it, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "VAR decision.jpg",
+   "w": 9999,
+   "caption": "A video decision shown in a stadium",
+   "credit": "Rlwjones, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IeuHJavCt0U",
+   "title": "What does a Video Assistant Referee (VAR) actually do?",
+   "credit": "FIFA on YouTube",
+   "start": 0,
+   "end": 135
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Roger Bannister 1953.jpg",
+   "w": 9999,
+   "caption": "Roger Bannister running in 1953",
+   "credit": "United Press, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Iffley Road Track, Oxford - blue plaque.JPG",
+   "w": 9999,
+   "caption": "Plaque at Iffley Road track, Oxford",
+   "credit": "Photograph by user:Jonathan Bowen, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Nb5AtK08gPM",
+   "title": "1954: Roger Bannister runs the first ever 4 minute mile",
+   "credit": "BBC Archive on YouTube",
+   "start": 0,
+   "end": 386
+  }
+ ]
+}

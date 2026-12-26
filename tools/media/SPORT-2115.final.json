@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dream Team at the 1992 Summer Olympics.JPEG",
+   "w": 9999,
+   "caption": "The Dream Team playing in Barcelona, 1992",
+   "credit": "Ken Hackman, U.S. Air Force, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Michael Jordan in 2014.jpg",
+   "w": 9999,
+   "caption": "Michael Jordan, 2014",
+   "credit": "DOD photo by D. Myles Cullen, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WKZkfcCctx8",
+   "title": "Revisiting the legacy of the 1992 Dream Team",
+   "credit": "ESPN on YouTube",
+   "start": 0,
+   "end": 639
+  }
+ ]
+}

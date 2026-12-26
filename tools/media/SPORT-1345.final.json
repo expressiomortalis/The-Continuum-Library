@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "1882RutgersFootballTeam.jpg",
+   "w": 9999,
+   "caption": "The Rutgers football team, 1882",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Birthplace of College football plaque.jpg",
+   "w": 9999,
+   "caption": "Plaque at the place of the first game",
+   "credit": "Marylandstater, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_YEZhyU4Xm8",
+   "title": "Rutgers throws it back to 1869, reenacting history's first college football game",
+   "credit": "NJ PBS News on YouTube",
+   "start": 0,
+   "end": 211
+  }
+ ]
+}

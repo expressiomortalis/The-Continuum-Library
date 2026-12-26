@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ben Johnson 2017 (cropped).jpg",
+   "w": 9999,
+   "caption": "Ben Johnson, 2017",
+   "credit": "Mafugah, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Carl Lewis (cropped).jpg",
+   "w": 9999,
+   "caption": "Carl Lewis, who was given the gold",
+   "credit": "Bertolinephotos, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "X2aeV3fIUDo",
+   "title": "25 Years Later: Ben Johnson's Doping Scandal",
+   "credit": "CBC News: The National on YouTube",
+   "start": 0,
+   "end": 693
+  }
+ ]
+}

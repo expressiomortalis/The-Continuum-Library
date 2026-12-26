@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gukesh in 2025 (cropped).jpg",
+   "w": 9999,
+   "caption": "Gukesh Dommaraju, 2025",
+   "credit": "Frans Peeters, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "TataSteelChess2023-22.jpg",
+   "w": 9999,
+   "caption": "Gukesh and Ding Liren at a 2023 tournament",
+   "credit": "Vysotsky (Wikimedia) Attribution, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WGaWqjpOs64",
+   "title": "India's Gukesh Dommaraju becomes youngest ever chess world champion",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 557
+  }
+ ]
+}

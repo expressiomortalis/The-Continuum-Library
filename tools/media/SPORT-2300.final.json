@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Lamine Yamal Argentina v Spain 19 July 2026-319.jpg",
+   "w": 9999,
+   "caption": "Lamine Yamal with his winner's medal, July 2026",
+   "credit": "Bryan Berlin, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Mexico v England (2026 FIFA World Cup - Round of 16).jpg",
+   "w": 9999,
+   "caption": "Azteca Stadium during the 2026 World Cup",
+   "credit": "Morogris, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Metlife stadium (Aerial view).jpg",
+   "w": 9999,
+   "caption": "The stadium near New York that held the final",
+   "credit": "Anthony Quintano, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6HaHNYjnghE",
+   "title": "Highlights: Spain 1-0 Argentina, FIFA World Cup 2026 Final",
+   "credit": "FIFA on YouTube",
+   "start": 0,
+   "end": 118
+  }
+ ]
+}

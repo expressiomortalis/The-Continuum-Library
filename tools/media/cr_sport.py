@@ -1,0 +1,8 @@
+import json
+C=json.load(open('credit.json'));N=sorted({l.rstrip('\n').split('|')[2] for l in open('b_sport.txt') if l[0]=='I'})
+S="""Beni Hassan=Ancient Egyptian painting;Zliten=Roman mosaic, Libya;Shah Mahmud, 1546|Guy u=Shah Mahmud;George Catlin=George Catlin;Ball players=George Catlin;The Golfers=Charles Lees;John Hamilton=John Hamilton Mortimer;A Game of Cricket=Francis Hayman;Jean Louis=Théodore Géricault;Frith=William Powell Frith;Friedrich Ludwig=Georg Ludwig Engelbach;treatise on gym=F. L. Jahn, transl. Charles Butler;Elysian=Currier and Ives;America Schooner=Oswald W. Brierly;Canaletto=Canaletto;Battledore=1804 print;Wingfield=Illustrated Sporting and Dramatic News;Rugendas=Johann Moritz Rugendas;Skating Carnival=William Notman, McCord Museum;Garin=Jules Beau;Jigoro=Baseball Magazine-sha;Ederle parade=New York World-Telegram;Bannister and Landy=Paul Joseph, statue by Jack Harman;102-09482=Bundesarchiv, Bild 102-09482;R96374=Bundesarchiv, Bild 183-R96374;G00630=Bundesarchiv, Bild 183-G00630;a211368=Ronny Jaques, Library and Archives Canada;Kansas City Mon=Kansas City Call;Fotothek=Roger Rössing, Deutsche Fotothek;Fred Palumbo=Fred Palumbo, New York World-Telegram;2003 Special=Mb.matt;Eunice=Claire Flanders;Tommie Smith-mod=Chamber of Fear;2014 Olympiastadion=Meister Eiskalt;TigerWoods1997=Tim Hipps, U.S. Army;Dick Pound=US Mission Canada;Bolt winning=PhotoBobil;Nixon=US National Archives;Roger Bannister 1953=United Press;EdithGreen=US Congress;Patsy=US Congress"""
+for q in S.split(';'):
+    k,v=q.split('=');k=k.split('|')[-1];x=[n for n in N if k in n]
+    if len(x)!=1: print(k,x);continue
+    C[x[0]]=v
+json.dump(C,open('credit.json','w'),ensure_ascii=False)

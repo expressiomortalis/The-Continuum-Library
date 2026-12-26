@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Stadium at Olympia 2013.JPG",
+   "w": 9999,
+   "caption": "The stadium at Olympia, Greece",
+   "credit": "Lesekreis, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Toegang stadion.JPG",
+   "w": 9999,
+   "caption": "Stone passage into the stadium at Olympia",
+   "credit": "Napoleon Vier, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VdHHus8IgYA",
+   "title": "The ancient origins of the Olympics",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 200
+  }
+ ]
+}

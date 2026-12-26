@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Chaturanga Chess Set.jpg",
+   "w": 9999,
+   "caption": "A modern set made in the style of chaturanga",
+   "credit": "Chaturaji, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YeB-1F-UKO0",
+   "title": "A brief history of chess",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 340
+  }
+ ]
+}

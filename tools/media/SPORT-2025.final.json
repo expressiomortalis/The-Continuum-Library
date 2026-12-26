@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "München - Connollystraße 31 (3).jpg",
+   "w": 9999,
+   "caption": "The house in the Olympic village where it happened",
+   "credit": "Fred Romero, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "2014 Olympiastadion Munich.jpg",
+   "w": 9999,
+   "caption": "Munich's Olympic Stadium",
+   "credit": "Meister Eiskalt, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GwFG0d_wzds",
+   "title": "Why the media played a fatal role in the 1972 Munich Olympics",
+   "credit": "DW History on YouTube",
+   "start": 0,
+   "end": 1094
+  },
+  {
+   "id": "Vu7eo2NQeak",
+   "title": "Munich Olympics still influence today's security",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 143
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Civic Stadium 1939 Hamilton Ontario Canada.png",
+   "w": 9999,
+   "caption": "Civic Stadium, Hamilton, in 1939",
+   "credit": "Unknown author, Wikimedia Commons, no known restrictions"
+  },
+  {
+   "commons": "Bannister and Landy.jpg",
+   "w": 9999,
+   "caption": "Statue of Bannister and Landy, 1954 games, Vancouver",
+   "credit": "Paul Joseph, statue by Jack Harman, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hdWqu96OSdU",
+   "title": "\"Three Cheers For England's Athletes!\" (1930)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 74
+  }
+ ]
+}

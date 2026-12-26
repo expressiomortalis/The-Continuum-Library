@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Original laws of the game 1863.jpg",
+   "w": 9999,
+   "caption": "The original handwritten laws of the game, 1863",
+   "credit": "Adrian Roebuck, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Ebenezer Morley 1913.png",
+   "w": 9999,
+   "caption": "Ebenezer Morley, who drafted the laws",
+   "credit": "\"L.N.A.\", Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DK3NvTVPvWw",
+   "title": "The Laws of the Game: What Are the Laws?",
+   "credit": "National Football Museum on YouTube",
+   "start": 0,
+   "end": 441
+  }
+ ]
+}

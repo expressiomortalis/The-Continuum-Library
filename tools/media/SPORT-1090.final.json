@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Asashoryu fight Jan08.JPG",
+   "w": 9999,
+   "caption": "A modern sumo match",
+   "credit": "Eckhard Pecher User:Arcimboldo, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Grand-Kanjin-Sumo-Tournament-by-Utagawa-Kunisada-1846.png",
+   "w": 9999,
+   "caption": "Print of a great sumo tournament, 1800s",
+   "credit": "Utagawa Kunisada, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Cj_QyxPZE8M",
+   "title": "Sumo Wrestling 101",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 127
+  }
+ ]
+}

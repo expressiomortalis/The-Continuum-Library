@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Michelle Akers USWNT v Colombia Mar 7 2026-54 (cropped).jpg",
+   "w": 9999,
+   "caption": "Michelle Akers, top scorer in 1991, seen in 2026",
+   "credit": "Bryan Berlin, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Tianhe Stadium.jpg",
+   "w": 9999,
+   "caption": "Tianhe Stadium, Guangzhou, where the final was played",
+   "credit": "Alexchen4836, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NyrJW6-F5Hk",
+   "title": "1991 Women's World Cup Final: Norway 1-2 USA",
+   "credit": "FIFA on YouTube",
+   "start": 0,
+   "end": 85
+  }
+ ]
+}

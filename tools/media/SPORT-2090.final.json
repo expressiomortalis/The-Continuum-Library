@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Eden Park cropped.jpg",
+   "w": 9999,
+   "caption": "Eden Park, Auckland, home of the first final",
+   "credit": "gadfium, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Webb Ellis Cup, 2013 (cropped) (cropped).jpg",
+   "w": 9999,
+   "caption": "The Webb Ellis Cup",
+   "credit": "Charlie, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fb5M9GDJNO8",
+   "title": "New Zealand win Rugby World Cup 1987",
+   "credit": "World Rugby on YouTube",
+   "start": 0,
+   "end": 206
+  }
+ ]
+}

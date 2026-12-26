@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Berlinger Bereg Kit doping sampling bottles by Augustas Didzgalvis.jpg",
+   "w": 9999,
+   "caption": "Sealed bottles for doping samples",
+   "credit": "Augustas Didžgalvis, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Dick Pound.jpg",
+   "w": 9999,
+   "caption": "Dick Pound, first head of the agency",
+   "credit": "US Mission Canada, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "b2WSysCwV3M",
+   "title": "Inside the Olympics Doping Lab",
+   "credit": "Associated Press on YouTube",
+   "start": 0,
+   "end": 74
+  }
+ ]
+}

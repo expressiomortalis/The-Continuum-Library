@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Billie Jean King ©Lynn Gilbert 1978.jpg",
+   "w": 9999,
+   "caption": "Billie Jean King, 1978",
+   "credit": "Lynn Gilbert, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "I5dFdiT90h8",
+   "title": "The match between Billie Jean King and Bobby Riggs, 50 years on",
+   "credit": "ESPN on YouTube",
+   "start": 0,
+   "end": 861
+  }
+ ]
+}

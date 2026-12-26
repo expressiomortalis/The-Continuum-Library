@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bobby Fischer 1972.jpg",
+   "w": 9999,
+   "caption": "Bobby Fischer, 1972",
+   "credit": "Bert Verhoeff for Anefo, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Eerste ronde IBM-schaaktoernooi, Boris Spasski, Bestanddeelnr 926-5521.jpg",
+   "w": 9999,
+   "caption": "Boris Spassky at the board",
+   "credit": "Rob Croes / Anefo, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XzlObDyzcyU",
+   "title": "1972: Bobby Fischer - This Little Thing with Me and Spassky",
+   "credit": "BBC Archive on YouTube",
+   "start": 0,
+   "end": 2098
+  }
+ ]
+}

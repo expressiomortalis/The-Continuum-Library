@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "MarmonWasp.JPG",
+   "w": 9999,
+   "caption": "The Marmon Wasp, winner of the first race",
+   "credit": "The359, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Ray Harroun circa 1911.jpg",
+   "w": 9999,
+   "caption": "Ray Harroun, its driver",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xPTVlAIyPwA",
+   "title": "The First Indy 500 Had its Share of Thrills and Spills",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 112
+  }
+ ]
+}

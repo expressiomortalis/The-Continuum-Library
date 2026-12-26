@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Arthur Ashe in the 1966 (cropped).jpg",
+   "w": 9999,
+   "caption": "Arthur Ashe, 1966",
+   "credit": "Los Angeles Daily News, UCLA Library, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MqiN-EFsMso",
+   "title": "1975 Wimbledon Men's Singles Final: Arthur Ashe vs Jimmy Connors",
+   "credit": "Wimbledon on YouTube",
+   "start": 0,
+   "end": 63
+  }
+ ]
+}

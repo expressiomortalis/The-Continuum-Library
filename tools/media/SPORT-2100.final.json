@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hillsborough Memorial, Anfield.jpg",
+   "w": 9999,
+   "caption": "Hillsborough memorial at Anfield, Liverpool",
+   "credit": "Vincent Teeuwen, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Hillsborough Memorial.jpg",
+   "w": 9999,
+   "caption": "Memorial stone in Sheffield",
+   "credit": "Superbfc, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MNS26Oj9B4o",
+   "title": "What happened at Hillsborough?",
+   "credit": "BBC News on YouTube",
+   "start": 0,
+   "end": 232
+  }
+ ]
+}

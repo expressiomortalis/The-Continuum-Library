@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John Carlos, Tommie Smith, Peter Norman 1968cr.jpg",
+   "w": 9999,
+   "caption": "Tommie Smith and John Carlos with Peter Norman, 1968",
+   "credit": "Angelo Cozzi ( Mondadori Publishers ), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tommie Smith-modified (cropped).jpg",
+   "w": 9999,
+   "caption": "Tommie Smith in later years",
+   "credit": "Chamber of Fear, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1ACXn-BDog8",
+   "title": "The story behind this iconic Olympics protest",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 550
+  }
+ ]
+}

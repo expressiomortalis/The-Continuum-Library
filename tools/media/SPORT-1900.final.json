@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Abebe Bikila maratona olimpica Roma 1960.jpg",
+   "w": 9999,
+   "caption": "Abebe Bikila wins in Rome, 1960",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Abebe Bikila 1968 (b retouched).jpg",
+   "w": 9999,
+   "caption": "Bikila in 1968",
+   "credit": "Anefo Derivative work MagentaGreen, Wikimedia Commons, CC BY-SA 3.0 nl"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SNVO4b5C4fo",
+   "title": "The marathon king who changed the Olympics forever",
+   "credit": "BBC News Africa on YouTube",
+   "start": 0,
+   "end": 327
+  }
+ ]
+}

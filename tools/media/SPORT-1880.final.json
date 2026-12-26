@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Althea Gibson in 1956 by Fred Palumbo (NYWTS).jpg",
+   "w": 9999,
+   "caption": "Althea Gibson, 1956",
+   "credit": "Fred Palumbo, New York World-Telegram, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8XzWl2K0qgk",
+   "title": "Althea Gibson becomes first African-American to win Wimbledon",
+   "credit": "Wimbledon on YouTube",
+   "start": 0,
+   "end": 33
+  },
+  {
+   "id": "2l5fVhwbjGA",
+   "title": "Althea Gibson: First Black Tennis Champion",
+   "credit": "HISTORY on YouTube",
+   "start": 0,
+   "end": 227
+  }
+ ]
+}

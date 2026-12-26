@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "President Giani Zail Singh receiving the Indian cricket team after the World Cup victory.jpg",
+   "w": 9999,
+   "caption": "The winning team meets President Zail Singh, 1983",
+   "credit": "Institution:President's Sectretariat, Wikimedia Commons, GODL-India"
+  },
+  {
+   "commons": "Kapil Dev at Equation sports auction (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "Kapil Dev, the captain, in later years",
+   "credit": "Bollywood Hungama, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "L6TYFyDm5Io",
+   "title": "Kapil Dev and the story of the 1983 World Cup",
+   "credit": "ICC on YouTube",
+   "start": 0,
+   "end": 485
+  }
+ ]
+}

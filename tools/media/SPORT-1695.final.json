@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Paavo Nurmi (Paris 1924).jpg",
+   "w": 9999,
+   "caption": "Paavo Nurmi in Paris, 1924",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Paavo Nurmi (Antwerp 1920).jpg",
+   "w": 9999,
+   "caption": "Nurmi running in Antwerp, 1920",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bWpKYXVFRJY",
+   "title": "The Flying Finn (1925)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 227
+  }
+ ]
+}

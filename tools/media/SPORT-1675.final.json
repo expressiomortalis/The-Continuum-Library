@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jim Thorpe 1912.jpg",
+   "w": 9999,
+   "caption": "Jim Thorpe, 1912",
+   "credit": "unattributed, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Jim Thorpe Canton Bulldogs 1915-20.jpg",
+   "w": 9999,
+   "caption": "Thorpe as a football player",
+   "credit": "unattributed, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LH5gPk28U6c",
+   "title": "US Olympian regains Olympic winning-title",
+   "credit": "ABC News on YouTube",
+   "start": 0,
+   "end": 130
+  }
+ ]
+}

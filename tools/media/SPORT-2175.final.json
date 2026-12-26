@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Michael Phelps wins 8th gold medal.jpg",
+   "w": 9999,
+   "caption": "Michael Phelps after his eighth gold, 2008",
+   "credit": "Bryan Allison, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "国家游泳中心夜景.jpg",
+   "w": 9999,
+   "caption": "The Water Cube, Beijing's Olympic pool",
+   "credit": "Charlie fong, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8cwE45IhyxQ",
+   "title": "Every Michael Phelps Gold Medal at Beijing",
+   "credit": "Olympics on YouTube",
+   "start": 0,
+   "end": 1860
+  }
+ ]
+}

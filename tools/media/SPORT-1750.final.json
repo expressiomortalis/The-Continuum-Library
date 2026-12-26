@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Estadio Centenario 1930.jpg",
+   "w": 9999,
+   "caption": "Estadio Centenario, Montevideo, 1930",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1930 World Cup Final ball Argentina.jpg",
+   "w": 9999,
+   "caption": "Ball used in the 1930 final",
+   "credit": "Oldelpaso, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3gELBavbzWQ",
+   "title": "1930 World Cup Final: Uruguay 4-2 Argentina",
+   "credit": "FIFA on YouTube",
+   "start": 0,
+   "end": 161
+  }
+ ]
+}

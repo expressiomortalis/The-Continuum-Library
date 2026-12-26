@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Pele Netherlands 1962 (cropped).jpg",
+   "w": 9999,
+   "caption": "Pelé in 1962",
+   "credit": "Joop van Bilsen for Anefo, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JE2xPzeSiBc",
+   "title": "1958 World Cup Final: Brazil 5-2 Sweden",
+   "credit": "FIFA on YouTube",
+   "start": 0,
+   "end": 63
+  }
+ ]
+}

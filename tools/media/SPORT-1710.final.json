@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gertrude Ederle parade NYWTS.jpg",
+   "w": 9999,
+   "caption": "New York welcomes Gertrude Ederle home, 1926",
+   "credit": "New York World-Telegram, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Gertrude Ederle.jpg",
+   "w": 9999,
+   "caption": "Gertrude Ederle swimming",
+   "credit": "Bain News Service, publisher, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DCR_phH1_TE",
+   "title": "The First Woman to Swim Across the English Channel",
+   "credit": "American Masters PBS on YouTube",
+   "start": 0,
+   "end": 723
+  }
+ ]
+}
