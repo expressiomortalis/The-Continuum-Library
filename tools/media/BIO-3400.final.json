@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Carl Woese.jpg",
+   "w": 9999,
+   "caption": "Carl Woese in 2004",
+   "credit": "Don Hamerman, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Aerial image of Grand Prismatic Spring (view from the south).jpg",
+   "w": 9999,
+   "caption": "Some archaea live in hot springs like this one in Yellowstone",
+   "credit": "Carsten Steger, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7LdmcFoYQtU",
+   "title": "Are We All Actually Archaea?",
+   "credit": "PBS Eons on YouTube",
+   "start": 0,
+   "end": 591
+  }
+ ]
+}

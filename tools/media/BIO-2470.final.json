@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Hans Adolf Krebs.jpg",
+   "w": 9999,
+   "caption": "Hans Krebs",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FmEm0CgHGdA",
+   "title": "Cellular Respiration Part 2: The Citric Acid Cycle",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 293
+  }
+ ]
+}

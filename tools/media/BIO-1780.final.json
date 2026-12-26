@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Friedrich Miescher.jpg",
+   "w": 9999,
+   "caption": "Friedrich Miescher",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gcWi4vlinuk",
+   "title": "The Discovery of DNA",
+   "credit": "BBC Earth Science on YouTube",
+   "start": 0,
+   "end": 300
+  }
+ ]
+}

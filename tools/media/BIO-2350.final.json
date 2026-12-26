@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Streptococcus pneumoniae.jpg",
+   "w": 9999,
+   "caption": "The kind of bacteria that Griffith used",
+   "credit": "Photo Credit: CDC/Janice Carr Content Providers(s): CDC/Dr. Richard Fa, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6AxaamiNH5g",
+   "title": "How 3 Scientists Found that DNA is the Molecule of Heredity",
+   "credit": "YourekaScience on YouTube",
+   "start": 0,
+   "end": 305
+  }
+ ]
+}

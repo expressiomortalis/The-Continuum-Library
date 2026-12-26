@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Cell membrane detailed diagram en.svg",
+   "w": 9999,
+   "caption": "The membrane: two layers of fat molecules with proteins in them",
+   "credit": "LadyofHats, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cP8iQu57dQo",
+   "title": "Fluid mosaic model of cell membranes",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 526
+  },
+  {
+   "id": "ipa1vmQ7H_4",
+   "title": "Fluid mosaic model",
+   "credit": "FuseSchool on YouTube",
+   "start": 0,
+   "end": 198
+  }
+ ]
+}

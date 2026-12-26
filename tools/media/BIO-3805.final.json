@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Karl Deisseroth by Christopher Michel, December 16, 2025.jpg",
+   "w": 9999,
+   "caption": "Karl Deisseroth in 2025",
+   "credit": "Cmichel67, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "2026-Nobel-Prize-Channelrhodopsin-Hegasy Illustration.png",
+   "w": 9999,
+   "caption": "How light opens the protein from algae",
+   "credit": "Guido4, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CVML3Cjta5Y",
+   "title": "Optogenetics Explained: The Science Behind the 2026 Nobel Prize",
+   "credit": "Stanford Medicine on YouTube",
+   "start": 0,
+   "end": 254
+  }
+ ]
+}

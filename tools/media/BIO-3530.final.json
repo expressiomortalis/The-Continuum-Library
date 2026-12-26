@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Stanley B. Prusiner in 2024 (3x4 cropped).jpg",
+   "w": 9999,
+   "caption": "Stanley Prusiner in 2024",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Histology bse.jpg",
+   "w": 9999,
+   "caption": "Brain tissue of a cow with mad cow disease, full of tiny holes",
+   "credit": "Dr. Al Jenny, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Pxojz6grwcU",
+   "title": "What Actually Caused Mad Cow Disease",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 272
+  }
+ ]
+}

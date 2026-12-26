@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Drosophila melanogaster - top (aka).jpg",
+   "w": 9999,
+   "caption": "A fruit fly; its brain is smaller than a poppy seed",
+   "credit": "André Karwath, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hg7QM9VruKk",
+   "title": "An entire fruit fly brain has been mapped for the first time ever",
+   "credit": "Princeton University on YouTube",
+   "start": 0,
+   "end": 59
+  },
+  {
+   "id": "2uMQG5LHWwc",
+   "title": "The History of Fruit Fly Connectomics at Janelia",
+   "credit": "Howard Hughes Medical Institute on YouTube",
+   "start": 0,
+   "end": 403
+  }
+ ]
+}

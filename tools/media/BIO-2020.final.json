@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Karl Landsteiner young.jpg",
+   "w": 9999,
+   "caption": "Karl Landsteiner",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "UkrArmyBloodGroupIII+2000s.jpg",
+   "w": 9999,
+   "caption": "A badge with a soldier's blood group",
+   "credit": "Министерство обороны Украины/сканировано Vizu, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xfZhb6lmxjk",
+   "title": "Why do blood types matter?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 282
+  }
+ ]
+}

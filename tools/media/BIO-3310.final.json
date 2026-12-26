@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Monoclonal antibodies3.jpg",
+   "w": 9999,
+   "caption": "Researchers look at cells that make such antibodies",
+   "credit": "Linda Bartlett (Photographer), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dxnjAc-rqz8",
+   "title": "How Monoclonal Antibodies Treat Cancer",
+   "credit": "National Cancer Institute on YouTube",
+   "start": 0,
+   "end": 200
+  }
+ ]
+}

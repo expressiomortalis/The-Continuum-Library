@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hugo de Vries 2.jpg",
+   "w": 9999,
+   "caption": "Hugo de Vries",
+   "credit": "J.G de Lint, (illustrator is not mentioned), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Carl Correns 1910s.jpg",
+   "w": 9999,
+   "caption": "Carl Correns in the 1910s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QmiwQ0Kosa8",
+   "title": "Genetics: Lost and Found",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 722
+  }
+ ]
+}

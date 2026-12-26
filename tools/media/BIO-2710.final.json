@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Barbara McClintock (1902-1992) shown in her laboratory in 1947.jpg",
+   "w": 9999,
+   "caption": "Barbara McClintock in 1947",
+   "credit": "Smithsonian Institution /Science Service; Restored by Adam Cuerden, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Corn and microscope.jpg",
+   "w": 9999,
+   "caption": "Her maize and her microscope",
+   "credit": "The original uploader was PDH .; Original Repository and creator: Smi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LrY78SwZ3II",
+   "title": "Profiles in Science: Barbara McClintock",
+   "credit": "National Library of Medicine on YouTube",
+   "start": 0,
+   "end": 294
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "PCR masina kasutamine.jpg",
+   "w": 9999,
+   "caption": "Small tubes go into a PCR machine",
+   "credit": "Karl Mumm, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xd4De47ldYs",
+   "title": "Kary Mullis' Eureka Moment",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 254
+  }
+ ]
+}

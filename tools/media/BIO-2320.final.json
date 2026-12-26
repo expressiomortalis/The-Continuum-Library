@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Synthetic Production of Penicillin TR1468.jpg",
+   "w": 9999,
+   "caption": "Alexander Fleming in his laboratory, 1943",
+   "credit": "Ministry of Information, Imperial War Museums, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sample of penicillin mould presented by Alexander Fleming to Douglas Macleod, 1935 (9672239344).jpg",
+   "w": 9999,
+   "caption": "Penicillin mould that Fleming gave to a friend in 1935",
+   "credit": "Science Museum London / Science and Society Picture Library, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CNbnLgetqHs",
+   "title": "The accident that changed the world",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 291
+  }
+ ]
+}

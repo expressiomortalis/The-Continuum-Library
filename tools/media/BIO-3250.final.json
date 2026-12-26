@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Paul Berg in 1980.jpg",
+   "w": 9999,
+   "caption": "Paul Berg in 1980",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "u-_10gnpdxI",
+   "title": "Paul Berg (Stanford): Making the First Recombinant DNA Molecule",
+   "credit": "iBiology Science Stories on YouTube",
+   "start": 0,
+   "end": 371
+  }
+ ]
+}

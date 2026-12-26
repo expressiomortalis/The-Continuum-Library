@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John Gurdon Cambridge 2012.JPG",
+   "w": 9999,
+   "caption": "John Gurdon in 2012",
+   "credit": "Deryck Chan , courtesy to cameraman Sien Yi Tan., Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Xenopus laevis 02.jpg",
+   "w": 9999,
+   "caption": "The African clawed frog, which he used",
+   "credit": "Brian Gratwicke, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Dhd-C_RhY5w",
+   "title": "How John Gurdon's tadpole experiment changed science",
+   "credit": "Cambridge University on YouTube",
+   "start": 0,
+   "end": 226
+  }
+ ]
+}

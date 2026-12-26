@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Archaeopteryx lithographica (Berlin specimen).jpg",
+   "w": 9999,
+   "caption": "A later and more complete Archaeopteryx, now in Berlin",
+   "credit": "H. Raab ( User: Vesta ), Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Archaeopteryx (Feather).jpg",
+   "w": 9999,
+   "caption": "The first feather, found about 1861",
+   "credit": "H. Raab ( User:Vesta ), Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eaWb0UUNc00",
+   "title": "Are Birds Modern-Day Dinosaurs?",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 174
+  }
+ ]
+}

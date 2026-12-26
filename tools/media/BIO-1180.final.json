@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William Harvey 2.jpg",
+   "w": 9999,
+   "caption": "William Harvey, about 1627",
+   "credit": "Daniël Mijtens, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "William Harvey (1578-1657) Venenbild.jpg",
+   "w": 9999,
+   "caption": "His experiment: the veins of the arm let blood flow one way only",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "w6q50_qNMoA",
+   "title": "Ceaseless motion: William Harvey's experiments in circulation",
+   "credit": "Royal College of Physicians on YouTube",
+   "start": 0,
+   "end": 368
+  }
+ ]
+}

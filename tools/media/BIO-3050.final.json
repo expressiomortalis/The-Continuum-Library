@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mary Frances Lyon.png",
+   "w": 9999,
+   "caption": "Mary Lyon in 2010",
+   "credit": "Jane Gitschier, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Short-haired tortoiseshell cat (cropped).jpg",
+   "w": 9999,
+   "caption": "In this female cat, some patches use one X chromosome and some the other",
+   "credit": "Lucashawranke, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Y9vXhmI5FXM",
+   "title": "X Inactivation",
+   "credit": "Bozeman Science on YouTube",
+   "start": 0,
+   "end": 383
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Carl von Linné, 1707-1778, botanist, professor (Alexander Roslin) - Nationalmuseum - 15723 (cropped).tif",
+   "w": 9999,
+   "caption": "Carl Linnaeus in 1775",
+   "credit": "Alexander Roslin, Nationalmuseum, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Linnaeus - Regnum Animale (1735).png",
+   "w": 9999,
+   "caption": "His table of the animals, 1735",
+   "credit": "Carl Linnaeus, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "F38BmgPcZ_I",
+   "title": "Taxonomy: Life's Filing System",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 736
+  }
+ ]
+}

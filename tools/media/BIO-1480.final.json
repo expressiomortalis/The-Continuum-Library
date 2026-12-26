@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alexander von Humboldt by Friedrich Georg Weitsch.jpg",
+   "w": 9999,
+   "caption": "Alexander von Humboldt in 1806",
+   "credit": "Friedrich Georg Weitsch, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Zentralbibliothek Zürich - Ideen zu einer Geographie der Pflanzen nebst einem Naturgemälde der Tropenländer - 000012142.jpg",
+   "w": 9999,
+   "caption": "His picture of a mountain shows which plants grow at which height",
+   "credit": "Alexander von Humboldt, Zentralbibliothek Zürich, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fj7tRMdmOgs",
+   "title": "Introducing Alexander von Humboldt",
+   "credit": "Smithsonian American Art Museum on YouTube",
+   "start": 0,
+   "end": 241
+  }
+ ]
+}

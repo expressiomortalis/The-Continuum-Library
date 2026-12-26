@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lorenz and Tinbergen1.jpg",
+   "w": 9999,
+   "caption": "Konrad Lorenz (right) with Niko Tinbergen in 1978",
+   "credit": "Max Planck Gesellschaft, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Christian Moullec 4.jpg",
+   "w": 9999,
+   "caption": "Birds follow a man in a small aircraft: he raised them, so they imprinted on him",
+   "credit": "Superbass, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Y8rel_fYuqI",
+   "title": "Imprinting: Animal Behavior",
+   "credit": "MooMooMath and Science on YouTube",
+   "start": 0,
+   "end": 128
+  }
+ ]
+}

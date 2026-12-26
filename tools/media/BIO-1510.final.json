@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Jean-Baptiste de Lamarck.jpg",
+   "w": 9999,
+   "caption": "Jean-Baptiste Lamarck, about 1802",
+   "credit": "Charles Thévenin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "P1090469 Paris V jardin des Plantes statue de Lamarck rwk.jpg",
+   "w": 9999,
+   "caption": "His statue in Paris",
+   "credit": "Mbzt, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "x73bsC7WIsE",
+   "title": "Theories of evolution: Lamarck vs Darwin",
+   "credit": "FuseSchool on YouTube",
+   "start": 0,
+   "end": 193
+  },
+  {
+   "id": "K4CKmYSMT_0",
+   "title": "Biology Before Darwin",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 771
+  }
+ ]
+}

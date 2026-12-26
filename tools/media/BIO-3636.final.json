@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Victor Ambros, 2024 Nobel Prize Laureate in Medicine.jpg",
+   "w": 9999,
+   "caption": "Victor Ambros in 2024",
+   "credit": "Arthur Petron, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Gary Ruvkun, 2024 Nobel Prize Laureate in Medicine 3 (cropped).jpg",
+   "w": 9999,
+   "caption": "Gary Ruvkun in 2024",
+   "credit": "John Sears, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ng1uRRxOLVQ",
+   "title": "What does microRNA do?",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 60
+  }
+ ]
+}

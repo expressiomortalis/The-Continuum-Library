@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "DNAreplicationModes.png",
+   "w": 9999,
+   "caption": "Three ideas of how DNA might be copied; the experiment proved the first one right",
+   "credit": "The original uploader was Adenosine ., Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Matthew Meselson 2010.jpg",
+   "w": 9999,
+   "caption": "Matthew Meselson in 2010",
+   "credit": "Janet Montgomery, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7-tnuAqEp9g",
+   "title": "The Most Beautiful Experiment: Meselson and Stahl",
+   "credit": "Science Communication Lab on YouTube",
+   "start": 0,
+   "end": 1328
+  },
+  {
+   "id": "JcUQ_TZCG0w",
+   "title": "Meselson-Stahl Experiment",
+   "credit": "Bozeman Science on YouTube",
+   "start": 0,
+   "end": 261
+  }
+ ]
+}

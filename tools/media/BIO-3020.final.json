@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sydney Brenner OIST 2008 (33208371153) (cropped).jpg",
+   "w": 9999,
+   "caption": "Sydney Brenner in 2008",
+   "credit": "OIST from Onna Village, Japan, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Translation of template mRNA to produce a protein.png",
+   "w": 9999,
+   "caption": "A ribosome reads messenger RNA and builds a protein",
+   "credit": "Kep17, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "j6YaOqKORYY",
+   "title": "Transcription: How mRNA Helped Save Lives",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 739
+  }
+ ]
+}

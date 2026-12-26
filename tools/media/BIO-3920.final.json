@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Skin Microbiome20169-300.jpg",
+   "w": 9999,
+   "caption": "Where different bacteria live on the skin",
+   "credit": "Darryl Leja, NHGRI, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VzPD009qTN4",
+   "title": "How Bacteria Rule Over Your Body: The Microbiome",
+   "credit": "Kurzgesagt – In a Nutshell on YouTube",
+   "start": 0,
+   "end": 458
+  },
+  {
+   "id": "5DTrENdWvvM",
+   "title": "The Invisible Universe Of The Human Microbiome",
+   "credit": "NPR on YouTube",
+   "start": 0,
+   "end": 329
+  }
+ ]
+}

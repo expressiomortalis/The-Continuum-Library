@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Dolly face closeup.jpg",
+   "w": 9999,
+   "caption": "Dolly, now in a museum in Edinburgh",
+   "credit": "Toni Barros from São Paulo, Brasil, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QO2yyS0CMQw",
+   "title": "The scientific legacy of Dolly the sheep",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 144
+  },
+  {
+   "id": "T23-2gVyvws",
+   "title": "Dolly: The World's Most Famous Sheep (1997)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 147
+  }
+ ]
+}

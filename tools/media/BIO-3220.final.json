@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Howard Martin Temin 1975.jpg",
+   "w": 9999,
+   "caption": "Howard Temin in 1975",
+   "credit": "Associated Press, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "David Baltimore Caltech by c michel in 2021.jpg",
+   "w": 9999,
+   "caption": "David Baltimore in 2021",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "X-woQ6fgD4I",
+   "title": "David Baltimore (Caltech): Introduction to Viruses and Discovery",
+   "credit": "Science Communication Lab on YouTube",
+   "start": 0,
+   "end": 1767
+  }
+ ]
+}

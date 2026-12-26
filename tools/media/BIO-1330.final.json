@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Camerarius, Rudolf Jakob – De sexu plantarum, 1694 – BEIC 11856403.jpg",
+   "w": 9999,
+   "caption": "Camerarius's book, 1694",
+   "credit": "Rudolf Jakob Camerarius, BEIC digital library, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bee carpenter with pollen.jpg",
+   "w": 9999,
+   "caption": "A bee covered in pollen in a flower",
+   "credit": "Brocken Inaglory, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Dfvyoir_SCY",
+   "title": "Pollination Explained",
+   "credit": "Science Sauce on YouTube",
+   "start": 0,
+   "end": 353
+  }
+ ]
+}

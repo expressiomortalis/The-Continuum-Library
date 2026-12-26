@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Neurospora crassahyphae.jpg",
+   "w": 9999,
+   "caption": "Threads of the bread mould they used",
+   "credit": "Roland Gromes, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fXASTY-YoRQ",
+   "title": "Beadle and Tatum Part 2: The Experiment",
+   "credit": "SciencePrimer on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

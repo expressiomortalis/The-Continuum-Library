@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Louis Pasteur, foto av Paul Nadar, Crisco edit.jpg",
+   "w": 9999,
+   "caption": "Louis Pasteur in 1895",
+   "credit": "Paul Nadar, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Experiment Pasteur English.jpg",
+   "w": 9999,
+   "caption": "His test: broth stays clean while dust cannot get in",
+   "credit": "Carmel830, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "63IoOLXmzKg",
+   "title": "3 World-Changing Biology Experiments",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 275
+  }
+ ]
+}

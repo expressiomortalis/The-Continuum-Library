@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Shinya Yamanaka 20141226.jpg",
+   "w": 9999,
+   "caption": "Shinya Yamanaka in 2014",
+   "credit": "文部科学省, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Human induced pluripotent stem cell colony (51816035910).jpg",
+   "w": 9999,
+   "caption": "Human cells that were turned back into stem cells",
+   "credit": "NIH Image Gallery from Bethesda, Maryland, USA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YfmnKsMo2sk",
+   "title": "Nobel News: Capturing Photons, Cloning Frogs",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 249
+  }
+ ]
+}

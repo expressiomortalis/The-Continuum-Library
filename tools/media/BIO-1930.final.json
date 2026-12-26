@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "August Weismann.jpg",
+   "w": 9999,
+   "caption": "August Weismann",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PvoigrzODdE",
+   "title": "Zygote differentiating into somatic and germ cells",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 575
+  }
+ ]
+}

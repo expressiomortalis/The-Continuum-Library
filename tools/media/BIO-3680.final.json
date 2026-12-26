@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Reintroduced wolves being carried to acclimation pens, Yellowstone National Park, January, 1995.jpg",
+   "w": 9999,
+   "caption": "Wolves are carried into the park, January 1995",
+   "credit": "US National Park Service, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Wolf in Yellowstone National Park NPS15047.jpg",
+   "w": 9999,
+   "caption": "A wolf in Yellowstone",
+   "credit": "National Park Service, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gc52l5ZcAJ0",
+   "title": "How Wolves Saved Yellowstone",
+   "credit": "Everything Science on YouTube",
+   "start": 0,
+   "end": 322
+  }
+ ]
+}

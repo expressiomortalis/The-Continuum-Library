@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tiktaalik Chicago.JPG",
+   "w": 9999,
+   "caption": "The Tiktaalik fossil in Chicago",
+   "credit": "Eduard Solà, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Neil Shubin.jpg",
+   "w": 9999,
+   "caption": "Neil Shubin",
+   "credit": "Attribution is required: © Caleb Long, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yvDQCa7rleI",
+   "title": "Finding Tiktaalik: Neil Shubin on the Evolutionary Step from Sea to Land",
+   "credit": "The Royal Institution on YouTube",
+   "start": 0,
+   "end": 350
+  }
+ ]
+}
