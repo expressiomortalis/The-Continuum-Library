@@ -2342,5 +2342,18 @@ LIBRARY["links"] = [
   {"from": "PHIL-3910", "to": "PHIL-4140", "why": "Jackson's story develops the same worry as Nagel's bat, that science leaves experience out.", "source": "https://plato.stanford.edu/entries/qualia-knowledge/"},
   {"from": "PHIL-4030", "to": "PHIL-4290", "why": "Nussbaum turned Sen's approach into a list of basic capabilities.", "source": "https://plato.stanford.edu/entries/capability-approach/"},
   {"from": "PHIL-3910", "to": "PHIL-4450", "why": "Nagel's test, whether it is like something to be a creature, is used in the debate about machines.", "source": "https://technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument"},
-  {"from": "COMP-4090", "to": "PHIL-4450", "why": "Some people came to believe that chatbots are conscious, which made the question urgent.", "broad": true, "source": "https://fortune.com/2026/11/21/ai-consciousness-debate-why-google-deepmind-and-anthropic-are-turning-to-philosophers/"}
+  {"from": "COMP-4090", "to": "PHIL-4450", "why": "Some people came to believe that chatbots are conscious, which made the question urgent.", "broad": true, "source": "https://fortune.com/2026/11/21/ai-consciousness-debate-why-google-deepmind-and-anthropic-are-turning-to-philosophers/"},
+  {"from": "MED-1375", "to": "MED-1420", "why": "Montagu brought home from Turkey the method that had long been used in Asia.", "source": "https://www.nlm.nih.gov/exhibition/smallpox/sp_variolation.html"},
+  {"from": "MED-1525", "to": "MED-1535", "why": "The expedition carried Jenner's vaccine to America and Asia.", "source": "https://pubmed.ncbi.nlm.nih.gov/19329842/"},
+  {"from": "MED-1660", "to": "MED-1705", "why": "Simpson looked for something better than ether, which had just come into use.", "source": "https://pubmed.ncbi.nlm.nih.gov/9121187/"},
+  {"from": "MED-1720", "to": "MED-1945", "why": "Joshee went to a women's medical college in the USA, where women could now become doctors.", "broad": true, "source": "https://pubmed.ncbi.nlm.nih.gov/39328712/"},
+  {"from": "MED-2065", "to": "BIO-2170", "why": "Eijkman's rice showed that food must hold more than was known, which led to vitamins.", "source": "https://www.nobelprize.org/prizes/medicine/1929/eijkman/facts/"},
+  {"from": "MED-2425", "to": "MED-2540", "why": "Farber's result followed the nitrogen mustard reports and opened the age of cancer drugs.", "source": "https://discover.nci.nih.gov/kohn/book/drugs_against_cancer_chapter5_v220719dj3.pdf"},
+  {"from": "MED-2710", "to": "MED-3295", "why": "Murray's first patient got a kidney from his twin; other donors' organs needed a drug against rejection.", "source": "https://pubmed.ncbi.nlm.nih.gov/37496131/"},
+  {"from": "MED-3100", "to": "MED-3535", "why": "The vaccine protects against the Ebola virus found in 1976.", "source": "https://pubmed.ncbi.nlm.nih.gov/28017403/"},
+  {"from": "BIO-3910", "to": "MED-3590", "why": "The treatment uses a newer form of CRISPR that changes one letter of DNA.", "source": "https://pubmed.ncbi.nlm.nih.gov/40373211/"},
+  {"from": "MED-2920", "to": "MED-3615", "why": "The drug acts on the hepatitis B virus, which Blumberg had found.", "source": "https://pubmed.ncbi.nlm.nih.gov/42206582/"},
+  {"from": "BIO-3340", "to": "MED-3610", "why": "RAS is one of the cancer genes that were traced to normal genes.", "broad": true, "source": "https://pubmed.ncbi.nlm.nih.gov/42090791/"},
+  {"from": "MED-3310", "to": "MED-3595", "why": "The injection protects against HIV, found in 1983.", "source": "https://www.who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention"},
+  {"from": "MED-2740", "to": "MED-3530", "why": "Drops with a weakened virus followed Salk's injected vaccine and drove polio out.", "broad": true, "source": "https://pubmed.ncbi.nlm.nih.gov/25340910/"}
 ];
