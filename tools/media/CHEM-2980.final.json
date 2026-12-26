@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Model of the Structure of Penicillin, by Dorothy Hodgkin, Oxford, c.1945.jpeg",
+   "w": 9999,
+   "caption": "Hodgkin's model on clear sheets, which shows where the atoms of penicillin are",
+   "credit": "Museum of the History of Science, University of Oxford, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Professor Dorothy Hodgkin.jpg",
+   "w": 9999,
+   "caption": "Dorothy Hodgkin",
+   "credit": "University of Bristol, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yF9ejcyzdfY",
+   "title": "X-rays and Electron Density: Dorothy Hodgkin's Work on Penicillin",
+   "credit": "History of Science Museum on YouTube",
+   "start": 0,
+   "end": 271
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Verbrennung eines Zuckerwürfels.png",
+   "w": 9999,
+   "caption": "A sugar cube burns when ash on it works as a catalyst",
+   "credit": "Robin Müller, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Pot catalytique vue de la structure.jpg",
+   "w": 9999,
+   "caption": "Inside a car's catalytic converter",
+   "credit": "The RedBurn, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "m_9bpZep1QM",
+   "title": "What Are Catalysts?",
+   "credit": "FuseSchool on YouTube",
+   "start": 0,
+   "end": 214
+  }
+ ]
+}

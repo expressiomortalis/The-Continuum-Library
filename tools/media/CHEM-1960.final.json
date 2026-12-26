@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Historic Benzene Formulae Kekulé (original).png",
+   "w": 9999,
+   "caption": "Benzene drawings by Kekulé",
+   "credit": "August Kekulé, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Stamps of Germany (BRD) 1964, MiNr 440.jpg",
+   "w": 9999,
+   "caption": "German stamp for 100 years of the ring formula, 1964",
+   "credit": "Deutsche Bundespost, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dmqcnlaRA68",
+   "title": "Benzene",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 550
+  }
+ ]
+}

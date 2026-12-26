@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Freon-12.jpg",
+   "w": 9999,
+   "caption": "A can of Freon-12",
+   "credit": "范皓程, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Dichlorodifluoromethane-3D-vdW.png",
+   "w": 9999,
+   "caption": "Model of Freon-12: one carbon, two chlorine (green) and two fluorine atoms",
+   "credit": "Ben Mills, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dOfqC6hTzTs",
+   "title": "How CFCs Destroy the Ozone Layer",
+   "credit": "Cooling Academy on YouTube",
+   "start": 0,
+   "end": 235
+  }
+ ]
+}

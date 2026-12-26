@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Quantum Dots with emission maxima in a 10-nm step are being produced at PlasmaChem in a kg scale.jpg",
+   "w": 9999,
+   "caption": "Quantum dots of different sizes glow in different colours",
+   "credit": "Antipoff, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Louis E Brus.jpg",
+   "w": 9999,
+   "caption": "Louis Brus in 2008",
+   "credit": "AIP Emilio Segrè Visual Archives, Wikimedia Commons, free use"
+  }
+ ],
+ "videos": [
+  {
+   "id": "uUTVJ1Nt2Z8",
+   "title": "Chemistry Nobel Prize for discovery and synthesis of quantum dots",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 256
+  }
+ ]
+}

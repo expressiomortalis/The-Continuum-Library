@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "PH indicator paper.jpg",
+   "w": 9999,
+   "caption": "Paper strips that show pH by their colour",
+   "credit": "Michael Krahe, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "SPL Sorensen.jpg",
+   "w": 9999,
+   "caption": "Søren Sørensen",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "75j1b1l6PWU",
+   "title": "The pH scale",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 529
+  }
+ ]
+}

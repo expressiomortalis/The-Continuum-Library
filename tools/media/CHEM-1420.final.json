@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Sir Humphry Davy, Bt by Thomas Phillips.jpg",
+   "w": 9999,
+   "caption": "Humphry Davy, 1821",
+   "credit": "Thomas Phillips, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Na (Sodium).jpg",
+   "w": 9999,
+   "caption": "Sodium, a soft silvery metal",
+   "credit": "Dnn87, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7IT2I3LtlNE",
+   "title": "Sodium",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 282
+  },
+  {
+   "id": "pPdevJTGAYY",
+   "title": "Potassium",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 273
+  }
+ ]
+}

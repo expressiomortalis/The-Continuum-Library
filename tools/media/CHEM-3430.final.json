@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Ho-Mg-ZnQuasicrystal.jpg",
+   "w": 9999,
+   "caption": "A quasicrystal with twelve five-sided faces",
+   "credit": "AMES lab. , US Department of Energy, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Dan Shechtman in 1985.jpg",
+   "w": 9999,
+   "caption": "Dan Shechtman (left) discusses the discovery in 1985",
+   "credit": "Phillip Westcott, National Institute of Standards and Technology, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QiT00AUwQl8",
+   "title": "The 2011 Nobel Prize in Chemistry",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 586
+  },
+  {
+   "id": "0S2KVaCARkg",
+   "title": "Nobel Laureate Prof. Dan Shechtman on the Discovery of Quasicrystal",
+   "credit": "WebsEdgeScience on YouTube",
+   "start": 0,
+   "end": 199
+  }
+ ]
+}

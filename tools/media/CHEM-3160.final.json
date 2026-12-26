@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Xenon hexafluoroplatinate in a PFA tube. cds1.jpg",
+   "w": 9999,
+   "caption": "The kind of compound that Bartlett made",
+   "credit": "ТСФСР, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Xenon tetrafluoride.png",
+   "w": 9999,
+   "caption": "Crystals of another xenon compound, made in 1962",
+   "credit": "Argonne National Laboratory, Wikimedia Commons, free use with credit"
+  }
+ ],
+ "videos": [
+  {
+   "id": "M71wqjf4SuE",
+   "title": "Xenon Bonds",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 401
+  }
+ ]
+}

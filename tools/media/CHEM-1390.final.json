@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of Louis Proust. Wellcome L0006972.jpg",
+   "w": 9999,
+   "caption": "Joseph Proust",
+   "credit": "Wellcome Collection, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Malachite, Zaire.jpg",
+   "w": 9999,
+   "caption": "Malachite, a copper mineral that always has the same make-up",
+   "credit": "JJ Harrison, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IKbOoCrXXIk",
+   "title": "Law of definite proportions",
+   "credit": "Khan Academy India - English on YouTube",
+   "start": 0,
+   "end": 139
+  }
+ ]
+}

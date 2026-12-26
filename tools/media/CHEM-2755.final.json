@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "First polythene pillbox.JPG",
+   "w": 9999,
+   "caption": "An early polythene pillbox",
+   "credit": "Geni, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Polyethylene balls1.jpg",
+   "w": 9999,
+   "caption": "Polyethylene, the same plastic, as small balls",
+   "credit": "Lluis tgn, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qKNZoccgSGY",
+   "title": "The Discovery of Polythene",
+   "credit": "Brunner Mond Film Archive at Catalyst Museum on YouTube",
+   "start": 0,
+   "end": 247
+  },
+  {
+   "id": "9GMbRG9CZJw",
+   "title": "A brief history of plastic",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 334
+  }
+ ]
+}

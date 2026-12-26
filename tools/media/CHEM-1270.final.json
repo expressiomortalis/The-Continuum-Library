@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Joseph Priestley (NPG).jpg",
+   "w": 9999,
+   "caption": "Joseph Priestley, about 1797",
+   "credit": "James Sharples, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Liquid oxygen in a beaker (cropped and retouched).jpg",
+   "w": 9999,
+   "caption": "Liquid oxygen is pale blue",
+   "credit": "Staff Sgt. Nika Glover, U.S. Air Force, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WuG5WTId-IY",
+   "title": "Oxygen",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 377
+  }
+ ]
+}

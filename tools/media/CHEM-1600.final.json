@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sample of Urea.jpg",
+   "w": 9999,
+   "caption": "Urea",
+   "credit": "LHcheM, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Friedrich Wöhler Litho.jpg",
+   "w": 9999,
+   "caption": "Friedrich Wöhler, about 1856",
+   "credit": "Rudolph Hoffmann, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WkpoL-aQbdI",
+   "title": "Diesel and Urea",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 426
+  }
+ ]
+}

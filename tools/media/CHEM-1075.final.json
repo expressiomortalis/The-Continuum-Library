@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Florentinus Thaddaeus (Taddeo Alderotti). Line engraving by Wellcome V0005765.jpg",
+   "w": 9999,
+   "caption": "Taddeo Alderotti, engraved in 1770",
+   "credit": "F. Allegrini, Wellcome Collection, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Hieronymus Brunschwig Liber de arte Distillandi CHF AQ13x3.jpg",
+   "w": 9999,
+   "caption": "Distilling, from a book of 1512",
+   "credit": "Science History Institute, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RMiGiSzAqKs",
+   "title": "Separating Solutions: Distillation",
+   "credit": "Next Generation Science on YouTube",
+   "start": 0,
+   "end": 218
+  }
+ ]
+}

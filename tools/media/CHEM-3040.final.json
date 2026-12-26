@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Luis E Miramontes.jpg",
+   "w": 9999,
+   "caption": "Luis Miramontes, about 1953",
+   "credit": "Luis E. Miramontes self-portrait, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Pilule contraceptive.jpg",
+   "w": 9999,
+   "caption": "Packs of contraceptive pills",
+   "credit": "Ceridwen, Wikimedia Commons, CC BY-SA 2.0 fr"
+  }
+ ],
+ "videos": [
+  {
+   "id": "WHSLkEQqYpc",
+   "title": "A Conversation with Carl Djerassi",
+   "credit": "Carnegie Science on YouTube",
+   "start": 0,
+   "end": 2021
+  }
+ ]
+}

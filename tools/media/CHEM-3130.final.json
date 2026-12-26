@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Cyanocobalamin-from-xtal-3D-st-noH.png",
+   "w": 9999,
+   "caption": "Model of vitamin B12, with cobalt at its centre",
+   "credit": "Benjah-bmm27, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hydroxocobalamin Injection.jpg",
+   "w": 9999,
+   "caption": "Vitamin B12 medicine is deep red",
+   "credit": "Sbharris, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PraybTdD_9I",
+   "title": "The exceptional life of Dorothy Crowfoot Hodgkin",
+   "credit": "The Royal Society on YouTube",
+   "start": 0,
+   "end": 349
+  },
+  {
+   "id": "J64Zl28XZuo",
+   "title": "The wonderful world of vitamin B12",
+   "credit": "The Royal Society on YouTube",
+   "start": 0,
+   "end": 405
+  }
+ ]
+}

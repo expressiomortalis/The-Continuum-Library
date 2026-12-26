@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alfred Nobel3.jpg",
+   "w": 9999,
+   "caption": "Alfred Nobel",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Women mixing dynamite at Nobel’s Ardeer Factory in 1897.jpg",
+   "w": 9999,
+   "caption": "Women mix dynamite by hand at Nobel's factory in Scotland, 1897",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pWuYtvzxuLE",
+   "title": "Dynamite and TNT",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 538
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Frances Arnold in 2021 at Caltech 01 (cropped).jpg",
+   "w": 9999,
+   "caption": "Frances Arnold in 2021",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "DE cycle.png",
+   "w": 9999,
+   "caption": "Change the gene, test, keep the best, repeat: directed evolution beside natural evolution",
+   "credit": "Thomas Shafee, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Bmi8a_Ia_EM",
+   "title": "Enzymes, evolution and engineering with Nobel laureate Frances Arnold",
+   "credit": "Princeton University on YouTube",
+   "start": 0,
+   "end": 225
+  }
+ ]
+}

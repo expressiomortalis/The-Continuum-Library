@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Viktor-grignard (cropped).jpg",
+   "w": 9999,
+   "caption": "Victor Grignard in 1912",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YsrB0wPmnVM",
+   "title": "Synthesis of a Grignard Reagent",
+   "credit": "Federation University on YouTube",
+   "start": 0,
+   "end": 555
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Linus Pauling in the 1940s.jpg",
+   "w": 9999,
+   "caption": "Linus Pauling in the 1940s",
+   "credit": "Unknown author, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QXT4OVM4vXI",
+   "title": "Atomic Hook-Ups: Types of Chemical Bonds",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 586
+  }
+ ]
+}

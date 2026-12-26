@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Charles Martin Hall 1880s.jpg",
+   "w": 9999,
+   "caption": "Charles Martin Hall in the 1880s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lingot aluminium.jpg",
+   "w": 9999,
+   "caption": "A block of aluminium",
+   "credit": "Romary, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4AhZ8503WPs",
+   "title": "Aluminium (or Aluminum)",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 712
+  },
+  {
+   "id": "6P90li2PHfA",
+   "title": "Extraction Of Aluminium Using Electrolysis",
+   "credit": "FuseSchool on YouTube",
+   "start": 0,
+   "end": 191
+  }
+ ]
+}

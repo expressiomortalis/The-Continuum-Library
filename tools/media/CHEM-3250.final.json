@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "18-crown-6-potassium-3D-balls-A.png",
+   "w": 9999,
+   "caption": "A crown ether holds a potassium ion in its ring",
+   "credit": "Benjah-bmm27, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sample 18-crown-6.jpg",
+   "w": 9999,
+   "caption": "A crown ether, a white solid",
+   "credit": "Smokefoot, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "UlJmX9SLGRw",
+   "title": "Properties of ethers and crown ethers",
+   "credit": "Khan Academy Organic Chemistry on YouTube",
+   "start": 0,
+   "end": 611
+  }
+ ]
+}

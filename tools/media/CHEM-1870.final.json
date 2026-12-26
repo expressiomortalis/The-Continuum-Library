@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Stanislao Cannizzaro 01 (cropped).jpg",
+   "w": 9999,
+   "caption": "Stanislao Cannizzaro",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Kekule acetic acid formulae.jpg",
+   "w": 9999,
+   "caption": "Nineteen formulas for the same acid, 1861: chemists did not agree on atomic weights",
+   "credit": "August Kekulé, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EPvd-3712U8",
+   "title": "Calculating atomic weight",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 266
+  }
+ ]
+}

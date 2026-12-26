@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Carolyn Bertozzi IMG 9372.jpg",
+   "w": 9999,
+   "caption": "Carolyn Bertozzi (centre) receives an award",
+   "credit": "Kuebi = Armin Kübelbeck, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Zebrafish embryos.png",
+   "w": 9999,
+   "caption": "Zebrafish embryos, used in Bertozzi's experiments",
+   "credit": "Adam Amsterdam, Wikimedia Commons, CC BY 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "FeyR-4_QKtg",
+   "title": "Walk With Me: Carolyn Bertozzi",
+   "credit": "Stanford Medicine on YouTube",
+   "start": 0,
+   "end": 252
+  },
+  {
+   "id": "uiNsmL7WErM",
+   "title": "Birth of Bioorthogonal Chemistry",
+   "credit": "American Chemical Society Meeting News on YouTube",
+   "start": 0,
+   "end": 172
+  }
+ ]
+}

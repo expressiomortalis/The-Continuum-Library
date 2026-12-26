@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Richard F. Heck2010.jpg",
+   "w": 9999,
+   "caption": "Richard Heck in 2010",
+   "credit": "Holger Motzkau, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Palladium (46 Pd).jpg",
+   "w": 9999,
+   "caption": "Palladium",
+   "credit": "Hi-Res Images of Chemical Elements, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2rQ1Fapkia8",
+   "title": "The 2010 Nobel Prize in Chemistry",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 535
+  },
+  {
+   "id": "4ALTGeqmNFM",
+   "title": "Palladium",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 469
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Daniel Rutherford (1749-1819).jpg",
+   "w": 9999,
+   "caption": "Daniel Rutherford",
+   "credit": "Royal College of Physicians of Edinburgh, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Fluessiger Stickstoff.jpg",
+   "w": 9999,
+   "caption": "Liquid nitrogen, colder than -196 °C",
+   "credit": "Robin Müller, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "H8XNdqA18-M",
+   "title": "Nitrogen",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 773
+  }
+ ]
+}

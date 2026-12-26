@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "2025 Nobel laurates in chemistry.jpg",
+   "w": 9999,
+   "caption": "Susumu Kitagawa (left) and Omar Yaghi in 2025",
+   "credit": "Karen Zhou, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "MIL101 STEM.jpg",
+   "w": 9999,
+   "caption": "The regular holes of a framework under an electron microscope",
+   "credit": "Lingmei Liu et al., Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "OacixA-gs6o",
+   "title": "Nobel Prize in Chemistry 2025",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 814
+  },
+  {
+   "id": "Y9DOGBluEsA",
+   "title": "Nobel Prize in Chemistry awarded for the development of metal–organic frameworks",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 213
+  }
+ ]
+}

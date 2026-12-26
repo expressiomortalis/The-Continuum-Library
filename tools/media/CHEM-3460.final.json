@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Catenane ChemComm 244 1985.png",
+   "w": 9999,
+   "caption": "Two linked rings from Sauvage's group",
+   "credit": "M stone, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Jean-Pierre Sauvage.jpg",
+   "w": 9999,
+   "caption": "Jean-Pierre Sauvage in 2016",
+   "credit": "Bengt Nyman from Vaxholm, Sweden, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "vELfuiUpKM0",
+   "title": "The Nobel Prize in Chemistry: Molecular Machines, Explained",
+   "credit": "Reactions on YouTube",
+   "start": 0,
+   "end": 218
+  }
+ ]
+}

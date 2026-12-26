@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Periodensystem Mendelejews.jpg",
+   "w": 9999,
+   "caption": "Mendeleev's table, with gaps for elements not yet found",
+   "credit": "ChrisM, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Dmitri Mendeleev.jpg",
+   "w": 9999,
+   "caption": "Dmitri Mendeleev",
+   "credit": "Unknown author, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fPnwBITSmgU",
+   "title": "The genius of Mendeleev's periodic table",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 265
+  },
+  {
+   "id": "-wu0LixSBpk",
+   "title": "Mendeleev's Periodic Table",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 232
+  }
+ ]
+}

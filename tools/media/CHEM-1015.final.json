@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Mary the jewess by Michael Maier.jpg",
+   "w": 9999,
+   "caption": "Maria the Jewess, as imagined in 1617",
+   "credit": "Michael Maier, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Man Paris, Grec 2327 fol 83v.jpg",
+   "w": 9999,
+   "caption": "A still from an old Greek alchemy book",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bain-marie.jpg",
+   "w": 9999,
+   "caption": "A bain-marie keeps food warm in hot water",
+   "credit": "grongar, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "E0U_YieHMvg",
+   "title": "Distilling Rose Water with a 17th Century Alembic",
+   "credit": "JYF Museums on YouTube",
+   "start": 0,
+   "end": 450
+  }
+ ]
+}

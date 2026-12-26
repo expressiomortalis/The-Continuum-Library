@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Barry Sharpless in 2026.jpg",
+   "w": 9999,
+   "caption": "Barry Sharpless in 2026",
+   "credit": "Cmichel67, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "MortenMeldal23 (cropped).jpg",
+   "w": 9999,
+   "caption": "Morten Meldal in 2023",
+   "credit": "Archivo Fotográfico Universidad de Navarra, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_u7ToGXWINU",
+   "title": "What is Click Chemistry?",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 286
+  },
+  {
+   "id": "k0Hh48wyuW0",
+   "title": "Click Chemistry (Nobel Prize 2022)",
+   "credit": "Periodic Videos on YouTube",
+   "start": 0,
+   "end": 811
+  }
+ ]
+}

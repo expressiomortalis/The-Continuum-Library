@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Early flight 02561u (5).jpg",
+   "w": 9999,
+   "caption": "Gay-Lussac and Biot study the air from a balloon in 1804",
+   "credit": "Romanet & Cie., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Gaylussac.jpg",
+   "w": 9999,
+   "caption": "Joseph Louis Gay-Lussac",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "y77n1r8V_t0",
+   "title": "Gay-Lussac's Law",
+   "credit": "Khan Academy India - English on YouTube",
+   "start": 0,
+   "end": 476
+  }
+ ]
+}

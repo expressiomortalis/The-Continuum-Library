@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Southworth and Hawes - Charles Goodyear (Zeno Fotografie) crop.png",
+   "w": 9999,
+   "caption": "Charles Goodyear",
+   "credit": "Southworth & Hawes, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Assorted stacked automotive tires.jpg",
+   "w": 9999,
+   "caption": "Car tyres are made of vulcanised rubber",
+   "credit": "HopsonRoad (Stephen Flanders), Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rHhD6YhsGk0",
+   "title": "A Brief History of Rubber",
+   "credit": "Akron Global Polymer Academy on YouTube",
+   "start": 0,
+   "end": 434
+  }
+ ]
+}

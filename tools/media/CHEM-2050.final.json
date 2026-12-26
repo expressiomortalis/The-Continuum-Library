@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Seth Thomas Clock Company mantle clock 1880.jpg",
+   "w": 9999,
+   "caption": "A clock covered with celluloid",
+   "credit": "Mark James Miller, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "J W Hyatt.jpg",
+   "w": 9999,
+   "caption": "John Wesley Hyatt in the 1890s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nFFoMsFbX0g",
+   "title": "The Chemical Compound You Can Thank For Billiard Balls And False Teeth",
+   "credit": "Science Channel on YouTube",
+   "start": 0,
+   "end": 169
+  }
+ ]
+}

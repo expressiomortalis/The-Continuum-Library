@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Linus Pauling 1955a.jpg",
+   "w": 9999,
+   "caption": "Linus Pauling in 1955",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Rr7LhdSKMxY",
+   "title": "Electronegativity",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 594
+  }
+ ]
+}

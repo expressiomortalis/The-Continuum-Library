@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mauv2.jpg",
+   "w": 9999,
+   "caption": "A letter from Perkin with a piece of silk dyed with his mauve",
+   "credit": "Henry Rzepa ( en:User:Rzepa ), Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "William Henry Perkin.jpg",
+   "w": 9999,
+   "caption": "William Henry Perkin in 1906",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "cuAF_3XFYDc",
+   "title": "Mauve and William Henry Perkin",
+   "credit": "McGill Office for Science and Society on YouTube",
+   "start": 0,
+   "end": 255
+  }
+ ]
+}

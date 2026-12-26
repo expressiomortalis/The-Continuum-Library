@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Ben Feringa - april 2017 05.png",
+   "w": 9999,
+   "caption": "Ben Feringa in 2017",
+   "credit": "Richard Broekhuijzen, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zuqA6briies",
+   "title": "How Ben Feringa won the Nobel Prize in Chemistry",
+   "credit": "University of Groningen on YouTube",
+   "start": 0,
+   "end": 150
+  },
+  {
+   "id": "vELfuiUpKM0",
+   "title": "The Nobel Prize in Chemistry: Molecular Machines, Explained",
+   "credit": "Reactions on YouTube",
+   "start": 0,
+   "end": 218
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "EthylCorporationSign.jpg",
+   "w": 9999,
+   "caption": "An old sign for petrol with the lead additive \"Ethyl\"",
+   "credit": "Plazak, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Portrait of Thomas Midgley Jr..jpg",
+   "w": 9999,
+   "caption": "Thomas Midgley Jr.",
+   "credit": "Blank & Stoller, Wikimedia Commons, no known restrictions"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IV3dnLzthDA",
+   "title": "The Man Who Accidentally Killed The Most People In History",
+   "credit": "Veritasium on YouTube",
+   "start": 0,
+   "end": 1497
+  }
+ ]
+}

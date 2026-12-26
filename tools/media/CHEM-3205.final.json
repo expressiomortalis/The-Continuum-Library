@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Walter Kohn.jpg",
+   "w": 9999,
+   "caption": "Walter Kohn in 2012",
+   "credit": "Markus Pössel (User name: Mapos), Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "C60 isosurface.png",
+   "w": 9999,
+   "caption": "The spread of electrons in a molecule of 60 carbon atoms, calculated with this theory",
+   "credit": "Itamblyn, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "55c9wkNmfn0",
+   "title": "How To Simulate The Universe With DFT",
+   "credit": "PBS Space Time on YouTube",
+   "start": 0,
+   "end": 1253
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Empfang für Benjamin List im Rathaus Köln-7597-crop.jpg",
+   "w": 9999,
+   "caption": "Benjamin List in 2021",
+   "credit": "Raimond Spekking, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "David MacMillan.jpg",
+   "w": 9999,
+   "caption": "David MacMillan in 2021",
+   "credit": "North Lanarkshire Council, Wikimedia Commons, OGL 3"
+  },
+  {
+   "commons": "Proline-from-xtal-3D-bs-17-view-B.png",
+   "w": 9999,
+   "caption": "Proline, a small natural molecule that List used as a catalyst",
+   "credit": "Benjah-bmm27, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qsw0r-OwMNU",
+   "title": "Benjamin List: Breaking the Wall to Organocatalysis",
+   "credit": "Falling Walls Foundation on YouTube",
+   "start": 0,
+   "end": 978
+  }
+ ]
+}

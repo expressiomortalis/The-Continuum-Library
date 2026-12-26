@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Giulio Natta 1960s.jpg",
+   "w": 9999,
+   "caption": "Giulio Natta in the 1960s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Karl Ziegler Nobel.jpg",
+   "w": 9999,
+   "caption": "Karl Ziegler",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mint box polypropylene lid.JPG",
+   "w": 9999,
+   "caption": "The hinge of this polypropylene lid bends many times without breaking",
+   "credit": "en:User:Polyparadig, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "COKDW1aceZQ",
+   "title": "Ziegler-Natta Polymerization",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 572
+  }
+ ]
+}

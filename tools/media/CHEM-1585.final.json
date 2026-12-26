@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Friction d'une allumette.jpg",
+   "w": 9999,
+   "caption": "A match catches fire",
+   "credit": "Yann SEGALEN, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Phosphorus bottle pocket matches, 1828 - Joseph Allen Skinner Museum - DSC07746.JPG",
+   "w": 9999,
+   "caption": "Another early kind: pocket matches with a phosphorus bottle, 1828",
+   "credit": "Daderot, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "y2ErAPODA6U",
+   "title": "How Do Matches Work?",
+   "credit": "Reactions on YouTube",
+   "start": 0,
+   "end": 123
+  }
+ ]
+}

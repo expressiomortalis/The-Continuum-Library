@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Leo Baekeland ca 1906.jpg",
+   "w": 9999,
+   "caption": "Leo Baekeland",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bakelite Buttons 2007.068 (66948).jpg",
+   "w": 9999,
+   "caption": "Bakelite buttons",
+   "credit": "Science History Institute, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gx7XEeIAv78",
+   "title": "The Bakelite Breakthrough: How plastics came of age",
+   "credit": "Science History Institute on YouTube",
+   "start": 0,
+   "end": 204
+  }
+ ]
+}
