@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "HectorPietersonMemorial1030632.JPG",
+   "w": 9999,
+   "caption": "Memorial to Hector Pieterson, one of the first children killed",
+   "credit": "Ina96, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Hector Pieterson shooting site, cnr Vilakazi & Moema Streets, Soweto.jpg",
+   "w": 9999,
+   "caption": "The street corner where he was shot",
+   "credit": "Andrew Hall, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "I7CtYmQpvDQ",
+   "title": "Soweto Uprising 1976: The day Black South African students took a stand",
+   "credit": "DW History and DW News on YouTube",
+   "start": 0,
+   "end": 124
+  }
+ ]
+}

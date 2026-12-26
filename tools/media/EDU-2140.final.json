@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Daphne Koller 2019.jpg",
+   "w": 9999,
+   "caption": "Daphne Koller, a founder of Coursera",
+   "credit": "Collision Conf, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Sebastian Thrun by Christopher Michel - 6.jpg",
+   "w": 9999,
+   "caption": "Sebastian Thrun, a founder of Udacity",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "U6FvJ6jMGHU",
+   "title": "Daphne Koller: What we're learning from online education",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1241
+  }
+ ]
+}

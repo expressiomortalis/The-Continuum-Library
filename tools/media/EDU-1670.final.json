@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Justin Smith Morrill - Brady-Handy.jpg",
+   "w": 9999,
+   "caption": "Justin Morrill, who proposed the law",
+   "credit": "Mathew Benjamin Brady, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Morrill Hall, Cornell University, west facade.jpg",
+   "w": 9999,
+   "caption": "A hall named after him at Cornell University",
+   "credit": "Kenneth C. Zirkel, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5Vh5Bim3Enw",
+   "title": "The Legacy and the Promise: 150 Years of Land-Grant Universities",
+   "credit": "Penn State Outreach on YouTube",
+   "start": 0,
+   "end": 183
+  }
+ ]
+}

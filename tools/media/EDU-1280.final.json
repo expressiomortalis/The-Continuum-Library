@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Meeting of doctors at the university of Paris.jpg",
+   "w": 9999,
+   "caption": "Teachers of the University of Paris meet, 16th century",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IrzFesxLonc",
+   "title": "Medieval Universities",
+   "credit": "Serious Science on YouTube",
+   "start": 0,
+   "end": 458
+  }
+ ]
+}

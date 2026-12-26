@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "University of Al Qaraouiyine.jpg",
+   "w": 9999,
+   "caption": "The courtyard of al-Qarawiyyin",
+   "credit": "Abdel Hassouni, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "29610-Fez (28134041211) (qarawiyyin crop).jpg",
+   "w": 9999,
+   "caption": "The green roofs of al-Qarawiyyin in the old city of Fez",
+   "credit": "xiquinhosilva, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fsbBC1dgUbo",
+   "title": "Morocco revamps world's oldest university",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 146
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "Turtle draw.jpg",
+   "w": 9999,
+   "caption": "A turtle robot draws",
+   "credit": "Valiant Technology Ltd., Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Seymour Papert.jpg",
+   "w": 9999,
+   "caption": "Seymour Papert",
+   "credit": "Matematicamente.it, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Remi turtlegrafik.png",
+   "w": 9999,
+   "caption": "A pattern drawn with turtle commands",
+   "credit": "remi, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": []
+}

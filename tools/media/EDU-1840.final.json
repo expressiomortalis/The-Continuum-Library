@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "GI Bill signing.jpg",
+   "w": 9999,
+   "caption": "President Roosevelt signs the law, June 1944",
+   "credit": "Not provided, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "GIBill.jpg",
+   "w": 9999,
+   "caption": "A poster tells soldiers about the new chance to study",
+   "credit": "Cameron Addis, Ph.D., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7_vv7GwVkAU",
+   "title": "Looking back at the impact of the GI Bill",
+   "credit": "CBS Mornings on YouTube",
+   "start": 0,
+   "end": 354
+  }
+ ]
+}

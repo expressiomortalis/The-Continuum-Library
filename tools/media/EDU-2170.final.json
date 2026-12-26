@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Malala Yousafzai and Kailash Satyarthi.jpg",
+   "w": 9999,
+   "caption": "Malala Yousafzai and Kailash Satyarthi",
+   "credit": "Bair175, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Malala Yousafzai Oval Office 11 Oct 2013.jpg",
+   "w": 9999,
+   "caption": "Malala Yousafzai visits President Obama and his family, 2013",
+   "credit": "Pete Souza, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8hx0ajieM3M",
+   "title": "Watch Malala Yousafzai's Nobel Peace Prize acceptance speech",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 274
+  }
+ ]
+}

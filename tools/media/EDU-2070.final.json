@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "One Laptop per Child at Kagugu Primary School, Kigali, Rwanda-19Sept2009.jpg",
+   "w": 9999,
+   "caption": "Pupils with the laptops in Kigali, Rwanda, 2009",
+   "credit": "cellanr, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "LaptopOLPC a.jpg",
+   "w": 9999,
+   "caption": "The green and white laptop",
+   "credit": "Fuse-Project, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "W5ySOqtxhbw",
+   "title": "Nicholas Negroponte: The vision behind One Laptop Per Child",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1104
+  }
+ ]
+}

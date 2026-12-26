@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "2014 AMISOM CIMIC Schools Visit-7 (13660767724).jpg",
+   "w": 9999,
+   "caption": "A school in Somalia, 2014",
+   "credit": "AMISOM Public Information, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "The Right to Education - Refugees.jpg",
+   "w": 9999,
+   "caption": "Refugee pupils in class",
+   "credit": "DFID, UK government, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fMZeD921zLs",
+   "title": "#YourStoryCounts - 2026 UNESCO GEM Report",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 52
+  }
+ ]
+}

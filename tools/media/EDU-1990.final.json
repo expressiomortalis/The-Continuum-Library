@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Walton Hall at Open University Campus in Milton Keynes, spring 2013 (2).JPG",
+   "w": 9999,
+   "caption": "The home of the Open University in Milton Keynes",
+   "credit": "Chmee2, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Jennie Lee.jpg",
+   "w": 9999,
+   "caption": "Jennie Lee",
+   "credit": "not credited (Life time: not applicable), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1rs0g0DMIV8",
+   "title": "The Open University at 50",
+   "credit": "The Open University on YouTube",
+   "start": 0,
+   "end": 124
+  }
+ ]
+}

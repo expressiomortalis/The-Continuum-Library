@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "A student utilizing ChatGPT.tif",
+   "w": 9999,
+   "caption": "A student uses ChatGPT",
+   "credit": "MCGAMER YOUTUBE, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Tweed Court portico straight sun jeh.jpg",
+   "w": 9999,
+   "caption": "The office of New York's schools",
+   "credit": "Jim.henderson, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mpO2-JM68_k",
+   "title": "Former NYC Schools Chancellor David Banks talks AI in schools",
+   "credit": "CBS New York on YouTube",
+   "start": 0,
+   "end": 1302
+  }
+ ]
+}

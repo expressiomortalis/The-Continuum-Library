@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Orbispictus.JPG",
+   "w": 9999,
+   "caption": "A copy of the book",
+   "credit": "Smerus, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "OeZiECYAZWI",
+   "title": "The contents of Comenius' Orbis Pictus Latin Language Textbook",
+   "credit": "Universitas Scholarium on YouTube",
+   "start": 0,
+   "end": 461
+  }
+ ]
+}

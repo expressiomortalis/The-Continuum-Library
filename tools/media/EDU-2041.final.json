@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Students in Ghana in a parade for inclusive education.jpg",
+   "w": 9999,
+   "caption": "Pupils in Ghana march for inclusive education",
+   "credit": "International Citizen Service, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "University of Salamanca.jpg",
+   "w": 9999,
+   "caption": "The front of the old university in Salamanca",
+   "credit": "Valyag, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "kEyjlqixq9c",
+   "title": "Inclusion and Education: #AllmeansALL",
+   "credit": "GEM Report UNESCO on YouTube",
+   "start": 0,
+   "end": 171
+  }
+ ]
+}

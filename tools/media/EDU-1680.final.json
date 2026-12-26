@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Girton College, Cambridge, England, 1890s.jpg",
+   "w": 9999,
+   "caption": "Girton College in the 1890s",
+   "credit": "Detroit Publishing Co., under license, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Girton college A grade room.jpg",
+   "w": 9999,
+   "caption": "A student room at Girton",
+   "credit": "Annatjie, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oOqODntKLDQ",
+   "title": "Women at Cambridge: Women's struggle for education",
+   "credit": "Cambridge University on YouTube",
+   "start": 0,
+   "end": 360
+  }
+ ]
+}

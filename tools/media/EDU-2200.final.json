@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "امتحانات نهایی در شرایط کرونا 3470479.jpg",
+   "w": 9999,
+   "caption": "Pupils in Iran sit far apart in an exam, 2020",
+   "credit": "Mehr News Agency, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Урок математики во время пандемии COVID-19.png",
+   "w": 9999,
+   "caption": "A mathematics lesson over the internet",
+   "credit": "Химки ТВ, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YRzBJYzzTy4",
+   "title": "UNICEF urges a return to in-person schooling",
+   "credit": "AP Archive on YouTube",
+   "start": 0,
+   "end": 66
+  }
+ ]
+}

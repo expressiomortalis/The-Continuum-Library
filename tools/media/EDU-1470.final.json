@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Joseph Lancaster by John Hazlitt.jpg",
+   "w": 9999,
+   "caption": "Joseph Lancaster",
+   "credit": "John Hazlitt, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "British School (4967589423).jpg",
+   "w": 9999,
+   "caption": "Remains of a school of this kind in Birmingham, opened in 1809",
+   "credit": "Tony Hisgett, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8cOXq9PRsME",
+   "title": "Joseph Lancaster's Educational Revolution",
+   "credit": "British Schools Museum on YouTube",
+   "start": 0,
+   "end": 283
+  }
+ ]
+}

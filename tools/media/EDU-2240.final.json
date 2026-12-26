@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Nalanda University at dusk.jpg",
+   "w": 9999,
+   "caption": "The new campus in the evening",
+   "credit": "Nalanda University Publicity Committee, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "a7H7iYzY--o",
+   "title": "Nalanda University - An Introduction",
+   "credit": "Nalanda University on YouTube",
+   "start": 0,
+   "end": 512
+  }
+ ]
+}

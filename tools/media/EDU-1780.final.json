@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Maria Montessori1913.jpg",
+   "w": 9999,
+   "caption": "Maria Montessori, 1913",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Montessori Classroom.jpg",
+   "w": 9999,
+   "caption": "A Montessori classroom today",
+   "credit": "KJJS, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0Ev6h3vs2zI",
+   "title": "What If We All Thought Like Maria Montessori?",
+   "credit": "TEDx Talks on YouTube",
+   "start": 0,
+   "end": 917
+  }
+ ]
+}

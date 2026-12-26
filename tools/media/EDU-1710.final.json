@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Helen Keller with Anne Sullivan in July 1888.jpg",
+   "w": 9999,
+   "caption": "Helen Keller and Anne Sullivan, July 1888",
+   "credit": "Family of Thaxter P. Spencer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Helen Keller Birthplace House in Tuscumbia, Alabama.jpg",
+   "w": 9999,
+   "caption": "The house in Alabama where Helen Keller was born",
+   "credit": "Calstanhope, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mcOvFAYyMpE",
+   "title": "How Exactly Did Anne Sullivan Teach Helen Keller To Communicate?",
+   "credit": "Weird History on YouTube",
+   "start": 0,
+   "end": 699
+  }
+ ]
+}

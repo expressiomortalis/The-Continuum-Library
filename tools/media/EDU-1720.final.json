@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John Dewey in 1902.jpg",
+   "w": 9999,
+   "caption": "John Dewey, 1902",
+   "credit": "Eva Watson-Schütze, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "University of Chicago Laboratory Schools exterior.jpg",
+   "w": 9999,
+   "caption": "The school in Chicago today",
+   "credit": "Wikipedia user LB2, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Z3o42Xplnq0",
+   "title": "This Place in History: Philosopher and Educator John Dewey of Burlington",
+   "credit": "Vermont Historical Society on YouTube",
+   "start": 0,
+   "end": 183
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lyndon Baines Johnson Building.jpg",
+   "w": 9999,
+   "caption": "The former home of the department in Washington",
+   "credit": "Carol M. Highsmith, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "ED Sec Linda McMahon (cropped).jpg",
+   "w": 9999,
+   "caption": "Linda McMahon, the minister in charge",
+   "credit": "US Government, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3iKauAu0aEU",
+   "title": "Trump admin accelerates push to dismantle Department of Education",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 545
+  }
+ ]
+}

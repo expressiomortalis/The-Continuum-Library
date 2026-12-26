@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Afghan students learn English.jpg",
+   "w": 9999,
+   "caption": "Boys in class in Afghanistan",
+   "credit": "Staff Sgt. Marcus J. Quarterman, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Young Afghan girls inside the classroom of Aliabad School-2012.jpg",
+   "w": 9999,
+   "caption": "Afghan girls in class in 2012",
+   "credit": "Sgt. Kimberly Lamb (U.S. Armed Forces), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7enEgJ5DqQM",
+   "title": "The emotional toll behind the education ban on women and girls in Afghanistan",
+   "credit": "Associated Press on YouTube",
+   "start": 0,
+   "end": 164
+  }
+ ]
+}

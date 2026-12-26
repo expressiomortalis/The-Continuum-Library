@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of Emma Willard.jpg",
+   "w": 9999,
+   "caption": "Emma Willard",
+   "credit": "Emma Willard, ca. 1805-1815., Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Troy Female Seminary, 1822.jpg",
+   "w": 9999,
+   "caption": "Her school in Troy, 1822",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CYQbdf6lZqI",
+   "title": "This Place in History: Emma Willard in Middlebury",
+   "credit": "Vermont Historical Society on YouTube",
+   "start": 0,
+   "end": 167
+  }
+ ]
+}

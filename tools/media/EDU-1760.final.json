@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "1076964 II Star RHODES HOUSE, SOUTH PARKS ROAD Oxford 20250617 0004.jpg",
+   "w": 9999,
+   "caption": "Rhodes House in Oxford",
+   "credit": "Tilman2007, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Cecil John Rhodes (Cropped).jpg",
+   "w": 9999,
+   "caption": "Cecil Rhodes",
+   "credit": "Alexander Bassano, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "5FgyxYkaVH0",
+   "title": "40th Anniversary of Rhodes Women",
+   "credit": "Rhodes Trust on YouTube",
+   "start": 0,
+   "end": 136
+  }
+ ]
+}

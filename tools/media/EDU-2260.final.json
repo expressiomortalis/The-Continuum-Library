@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mobile phone cage in high school.jpg",
+   "w": 9999,
+   "caption": "Phones are collected at a school",
+   "credit": "Chainwit., Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Cell phone ban poster.jpg",
+   "w": 9999,
+   "caption": "A sign in a school library",
+   "credit": "Slamforeman, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "kffTyn7n-Yk",
+   "title": "Has New Jersey's cellphone ban made schools better for students?",
+   "credit": "CBS New York on YouTube",
+   "start": 0,
+   "end": 52
+  }
+ ]
+}

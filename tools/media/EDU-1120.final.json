@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Temple No.- 3, Nalanda Archaeological Site.jpg",
+   "w": 9999,
+   "caption": "Remains of a temple at Nalanda",
+   "credit": "Odantapuribs, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Nalanda clay seal of Kumaragupta III.jpg",
+   "w": 9999,
+   "caption": "A clay seal found at Nalanda",
+   "credit": "John Faithfull Fleet, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aG5WeudruRw",
+   "title": "How the world's oldest university was lost for 800 years",
+   "credit": "BBC Global on YouTube",
+   "start": 0,
+   "end": 468
+  }
+ ]
+}

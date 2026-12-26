@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Frederick-Froebel-Bardeen.jpeg",
+   "w": 9999,
+   "caption": "Friedrich Fröbel",
+   "credit": "C.W. Bardeen, publisher, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Friedrich Fröbel- Construction kit- 1782-1852- SINA Facsimil-dhub.jpg",
+   "w": 9999,
+   "caption": "Building blocks of the kind that he designed",
+   "credit": "Kippelboy, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "or2Tx88FxO4",
+   "title": "Introducing Froebel's Occupations",
+   "credit": "Froebel Trust on YouTube",
+   "start": 0,
+   "end": 334
+  }
+ ]
+}

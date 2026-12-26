@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "2007 Sankore Mosque Timbuktu 02.jpg",
+   "w": 9999,
+   "caption": "The Sankoré mosque in Timbuktu, Mali",
+   "credit": "Anne and David, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Timbuktu-manuscripts-astronomy-mathematics.jpg",
+   "w": 9999,
+   "caption": "Pages on astronomy and mathematics from Timbuktu",
+   "credit": "Elias Altmimi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "d-s7fhgCI5g",
+   "title": "Preserving the priceless manuscripts of Timbuktu",
+   "credit": "PBS NewsHour on YouTube",
+   "start": 0,
+   "end": 427
+  }
+ ]
+}

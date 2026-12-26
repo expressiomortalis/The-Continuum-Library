@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Brownsea Island Stone Scout Camp 5.JPG",
+   "w": 9999,
+   "caption": "Stone on Brownsea Island in memory of the first camp",
+   "credit": "LordHarris, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Bpcampsite.jpg",
+   "w": 9999,
+   "caption": "The place of the first camp",
+   "credit": "Joe Davison, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "General Baden-Powell, Bain news service portrait.jpg",
+   "w": 9999,
+   "caption": "Robert Baden-Powell",
+   "credit": "James Russell & Sons, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HWPZkK5YL2k",
+   "title": "Artifact of the Week: Brownsea Island",
+   "credit": "National Scouting Museum on YouTube",
+   "start": 0,
+   "end": 859
+  }
+ ]
+}

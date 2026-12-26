@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Confuciustombqufu.jpg",
+   "w": 9999,
+   "caption": "The tomb of Confucius in Qufu, China",
+   "credit": "Rolf Müller ( User:Rolfmueller ), Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "曲阜孔廟大成殿.jpg",
+   "w": 9999,
+   "caption": "The great hall of the Temple of Confucius in Qufu",
+   "credit": "kanegen, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wFt_VGG0kJU",
+   "title": "Who was Confucius?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 270
+  }
+ ]
+}

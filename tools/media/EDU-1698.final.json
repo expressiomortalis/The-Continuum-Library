@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Carlisle pupils.jpg",
+   "w": 9999,
+   "caption": "Pupils in front of the school at Carlisle",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tom Torlino Navajo before and after circa 1882.jpg",
+   "w": 9999,
+   "caption": "Tom Torlino, a Navajo, when he arrived and three years later",
+   "credit": "John N. Choate, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "icqSBkFJNGU",
+   "title": "The History of America's Indian Boarding Schools: Ep 12 of Crash Course Native American History",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 663
+  }
+ ]
+}

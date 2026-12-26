@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Operation Arkansas, Little Rock Nine.jpg",
+   "w": 9999,
+   "caption": "Soldiers walk with the pupils to school, September 1957",
+   "credit": "The U.S. Army, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Elizabeth Eckford.jpg",
+   "w": 9999,
+   "caption": "A mob shouts at Elizabeth Eckford on the way to school",
+   "credit": "Will Counts, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Little rock integration protest.tif",
+   "w": 9999,
+   "caption": "People protest against shared schools in Little Rock, 1959",
+   "credit": "John T. Bledsoe, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ym8rdtq-KBE",
+   "title": "60 Years On, A Look Back at the Little Rock Nine",
+   "credit": "Associated Press on YouTube",
+   "start": 0,
+   "end": 190
+  }
+ ]
+}

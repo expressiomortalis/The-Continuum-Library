@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The end of Buddhist Monks, A.D. 1193 (cropped).jpg",
+   "w": 9999,
+   "caption": "How an artist of the 20th century imagined the raid",
+   "credit": "Margaret Dovaston, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Nalanda, Buddhist university 04.jpg",
+   "w": 9999,
+   "caption": "The ruins of Nalanda today",
+   "credit": "Oo91, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7gwpJHRuxOM",
+   "title": "How the world's oldest university was lost for 800 years",
+   "credit": "BBC News India on YouTube",
+   "start": 0,
+   "end": 482
+  }
+ ]
+}
