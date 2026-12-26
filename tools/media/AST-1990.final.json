@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Annie Jump Cannon sitting at desk.jpg",
+   "w": 9999,
+   "caption": "Annie Jump Cannon at her desk",
+   "credit": "Smithsonian Institution, Wikimedia Commons, no known restrictions"
+  },
+  {
+   "commons": "Astronomer Edward Charles Pickering's Harvard computers.jpg",
+   "w": 9999,
+   "caption": "Women of the Harvard Observatory study pictures of stars",
+   "credit": "Harvard College Observatory, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "51JSzU53z4Q",
+   "title": "Who Was Annie Jump Cannon?",
+   "credit": "Museum of Science on YouTube",
+   "start": 0,
+   "end": 169
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Royal observatory greenwich.jpg",
+   "w": 9999,
+   "caption": "The observatory today",
+   "credit": "ChrisO, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "John Flamsteed (Gemälde).jpg",
+   "w": 9999,
+   "caption": "John Flamsteed, the first Astronomer Royal",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tdDmGnWKW_A",
+   "title": "The History of the Royal Observatory Greenwich",
+   "credit": "Royal Observatory Greenwich on YouTube",
+   "start": 0,
+   "end": 214
+  }
+ ]
+}

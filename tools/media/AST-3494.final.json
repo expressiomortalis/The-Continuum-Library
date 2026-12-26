@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Aditya-L1 spacecraft.jpg",
+   "w": 9999,
+   "caption": "Aditya-L1 on top of its rocket stage",
+   "credit": "Indian Space Research Organisation, Wikimedia Commons, GODL-India"
+  }
+ ],
+ "videos": [
+  {
+   "id": "udvuXFdr9fk",
+   "title": "Aditya-L1 launch",
+   "credit": "SciNews on YouTube",
+   "start": 0,
+   "end": 277
+  }
+ ]
+}

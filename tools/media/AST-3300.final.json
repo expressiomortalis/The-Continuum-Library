@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Gaia spacecraft.jpeg",
+   "w": 9999,
+   "caption": "How an artist imagines Gaia",
+   "credit": "ESA/ATG medialab, ESA/Gaia/DPAC, A. Moitinho, Wikimedia Commons, CC BY-SA 3.0 igo"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ke460IeOaFg",
+   "title": "Gaia's new map of our galaxy and its neighbours",
+   "credit": "European Space Agency, ESA on YouTube",
+   "start": 0,
+   "end": 245
+  }
+ ]
+}

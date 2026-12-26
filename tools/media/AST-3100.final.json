@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Andrea Ghez with a celestial globe at UCLA by Christopher Michel.jpg",
+   "w": 9999,
+   "caption": "Andrea Ghez",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Reinhard Genzel.jpg",
+   "w": 9999,
+   "caption": "Reinhard Genzel",
+   "credit": "MPE, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "c8re1U9rCo4",
+   "title": "The hunt for a supermassive black hole",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1017
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "RIAN archive 612748 Valentina Tereshkova.jpg",
+   "w": 9999,
+   "caption": "Valentina Tereshkova",
+   "credit": "RIA Novosti archive, Alexander Mokletsov, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Vostok 6 capsule on display, 2016.jpg",
+   "w": 9999,
+   "caption": "Her capsule in a museum",
+   "credit": "Andrew Gray, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SpWhWRn42p0",
+   "title": "The Girl From Space (1963)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 68
+  }
+ ]
+}

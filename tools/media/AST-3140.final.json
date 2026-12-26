@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Yang Liwei.jpg",
+   "w": 9999,
+   "caption": "Yang Liwei",
+   "credit": "Dyor, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tIviKg4Mduw",
+   "title": "Yang Liwei: China's first astronaut in space",
+   "credit": "CGTN on YouTube",
+   "start": 0,
+   "end": 68
+  }
+ ]
+}

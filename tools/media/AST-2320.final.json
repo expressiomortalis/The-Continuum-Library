@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The Coma Galaxy Cluster as seen by Hubble Heic0813a.jpg",
+   "w": 9999,
+   "caption": "The group of galaxies that Zwicky studied, seen by Hubble",
+   "credit": "NASA, ESA, Hubble Heritage Team, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Fritz Zwicky in 1960.jpg",
+   "w": 9999,
+   "caption": "Fritz Zwicky, 1960",
+   "credit": "Comet Photo AG (Zürich), Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "C8ZOgKIsqEA",
+   "title": "Dark Matter - 60 Second Adventures in Astronomy",
+   "credit": "OpenLearn from The Open University on YouTube",
+   "start": 0,
+   "end": 82
+  }
+ ]
+}

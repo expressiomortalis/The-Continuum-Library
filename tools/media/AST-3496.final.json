@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Bennu mosaic OSIRIS-REx (square).png",
+   "w": 9999,
+   "caption": "The asteroid Bennu",
+   "credit": "NASA/Goddard/University of Arizona, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "O8R2hsoIgTc",
+   "title": "To Bennu and Back: Journey's End",
+   "credit": "NASA Goddard on YouTube",
+   "start": 0,
+   "end": 226
+  }
+ ]
+}

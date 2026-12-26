@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Crab Nebula.jpg",
+   "w": 9999,
+   "caption": "The Crab Nebula, what is left of the star",
+   "credit": "NASA , ESA , J. Hester and A. Loll (Arizona State University), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chinese report of guest star identified as the supernova of 1054 (SN 1054) in the Lidai mingchen zouyi (历代名臣奏议).jpg",
+   "w": 9999,
+   "caption": "A Chinese report on the guest star",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Bw-NtS3lM9w",
+   "title": "The Supernova of 1054, Our Very Special \"Guest Star\"",
+   "credit": "SciShow Space on YouTube",
+   "start": 0,
+   "end": 245
+  }
+ ]
+}

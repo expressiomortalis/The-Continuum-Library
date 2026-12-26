@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Rendering of Van Allen radiation belts of Earth 2.jpg",
+   "w": 9999,
+   "caption": "The two belts around the Earth",
+   "credit": "JHUAPL, NASA, recoloured by cmglee, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Explorer 1 conference 1958.jpg",
+   "w": 9999,
+   "caption": "Van Allen (middle) with a model of the satellite",
+   "credit": "NASA/JPL, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "hI2vRJZK-yI",
+   "title": "ScienceCasts: The Radiation Belt Storm Probes",
+   "credit": "NASA Video on YouTube",
+   "start": 0,
+   "end": 268
+  }
+ ]
+}

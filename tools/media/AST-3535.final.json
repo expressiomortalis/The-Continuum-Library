@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Skyroot’s Vikram-I on the Launch Pad at SDSC SHAR.webp",
+   "w": 9999,
+   "caption": "Vikram-1 on the launch pad",
+   "credit": "ISRO, Wikimedia Commons, GODL-India"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gVAKo2iaqnA",
+   "title": "India's First Privately Developed Orbital Rocket Vikram-1 Lifts Off",
+   "credit": "CNN-News18 on YouTube",
+   "start": 0,
+   "end": 355
+  }
+ ]
+}

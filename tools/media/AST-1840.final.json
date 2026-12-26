@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "M51Sketch.jpg",
+   "w": 9999,
+   "caption": "Lord Rosse's drawing, 1845",
+   "credit": "William Parsons, 3rd Earl of Rosse (Lord Rosse), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Messier51 sRGB.jpg",
+   "w": 9999,
+   "caption": "The same galaxy, seen by Hubble",
+   "credit": "NASA and European Space Agency, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lossy-page1-6940px-Lord Rosse's Great Reflecting Telescope, at Parsonstown, Ireland RMG F8661 (cropped).jpg",
+   "w": 9999,
+   "caption": "His giant telescope in Ireland",
+   "credit": "Royal Museums Greenwich, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "pa4S4DRShnU",
+   "title": "Zoom video: M51",
+   "credit": "HubbleWebbESA on YouTube",
+   "start": 0,
+   "end": 84
+  }
+ ]
+}

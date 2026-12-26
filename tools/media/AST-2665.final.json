@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "A Man on the Moon, AS11-40-5903 (cropped).jpg",
+   "w": 9999,
+   "caption": "Buzz Aldrin on the Moon",
+   "credit": "Neil A. Armstrong, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Apollo 11 Crew.jpg",
+   "w": 9999,
+   "caption": "Neil Armstrong, Michael Collins and Buzz Aldrin",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nOcDftgR5UQ",
+   "title": "Apollo 11: Landing on the Moon",
+   "credit": "NASA on YouTube",
+   "start": 0,
+   "end": 157
+  }
+ ]
+}

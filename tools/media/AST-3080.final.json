@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sojourner on Mars PIA01122.jpg",
+   "w": 9999,
+   "caption": "Sojourner beside a rock",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mars Pathfinder Lander preparations.jpg",
+   "w": 9999,
+   "caption": "The lander before the flight",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9HGRReKUzfU",
+   "title": "NASA's Mars Pathfinder & Sojourner Rover",
+   "credit": "NASA Jet Propulsion Laboratory on YouTube",
+   "start": 0,
+   "end": 121
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tycho-Brahe-Mural-Quadrant.jpg",
+   "w": 9999,
+   "caption": "Tycho at his large wall instrument",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Uraniborg main building.jpg",
+   "w": 9999,
+   "caption": "His observatory on the island of Ven",
+   "credit": "Joan Blaeu, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7QDvKzY4aqA",
+   "title": "Tycho Brahe, the scandalous astronomer",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 248
+  }
+ ]
+}

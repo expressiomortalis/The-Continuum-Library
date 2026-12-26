@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Vera Rubin measuring spectra (cropped).jpg",
+   "w": 9999,
+   "caption": "Vera Rubin at work",
+   "credit": "NOIRLab/NSF/AURA, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Comparison of rotating disc galaxies in the distant Universe and the present day.jpg",
+   "w": 9999,
+   "caption": "Drawing: the arrows show how fast the outer parts of a galaxy turn",
+   "credit": "ESO, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ywppy_2M03I",
+   "title": "How Vera Rubin Found the First Direct Evidence for Dark Matter",
+   "credit": "SciShow Space on YouTube",
+   "start": 0,
+   "end": 305
+  }
+ ]
+}

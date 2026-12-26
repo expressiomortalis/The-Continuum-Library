@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "A2017U1 5gsmoothWHT enhanced.jpg",
+   "w": 9999,
+   "caption": "ʻOumuamua is the small dot in the middle",
+   "credit": "Alan Fitzsimmons, Isaac Newton Group, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fbL1ZoAQgUU",
+   "title": "First Interstellar Asteroid Wows Scientists",
+   "credit": "NASA Jet Propulsion Laboratory on YouTube",
+   "start": 0,
+   "end": 196
+  }
+ ]
+}

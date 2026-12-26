@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Nancy Grace Roman 1969 NASA Portrait (41124536895).jpg",
+   "w": 9999,
+   "caption": "Nancy Grace Roman, 1969",
+   "credit": "NASA Hubble Space Telescope, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Nancy Grace Roman Space Telescope Illustrations (Roman Space Telescope Animation1 Still) (flatter cropped).jpg",
+   "w": 9999,
+   "caption": "How an artist imagines the telescope",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ese7PJWNRSg",
+   "title": "NASA's Roman First Images: Center of the Milky Way",
+   "credit": "NASA Goddard on YouTube",
+   "start": 0,
+   "end": 154
+  }
+ ]
+}

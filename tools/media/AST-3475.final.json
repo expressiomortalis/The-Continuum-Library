@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "DRACO intergration to DART.jpg",
+   "w": 9999,
+   "caption": "The camera is fitted to the probe",
+   "credit": "NASA/Johns Hopkins APL/Ed Whitman, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZuVUrsKkaNI",
+   "title": "See the moment NASA's DART spacecraft collides with asteroid",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 482
+  }
+ ]
+}

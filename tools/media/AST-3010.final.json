@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Artist's concept of PSR B1257+12 system.jpg",
+   "w": 9999,
+   "caption": "How an artist imagines the planets",
+   "credit": "NASA/JPL-Caltech, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Aleksander Wolszczan.jpg",
+   "w": 9999,
+   "caption": "Aleksander Wolszczan",
+   "credit": "Ludek, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "TFTSORiJt1U",
+   "title": "The First Exoplanets Were Found Around... a Pulsar?",
+   "credit": "SciShow Space on YouTube",
+   "start": 0,
+   "end": 367
+  }
+ ]
+}

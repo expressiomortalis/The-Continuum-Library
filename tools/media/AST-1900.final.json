@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Carrington Richard drawing of 1859 sunspots.jpeg",
+   "w": 9999,
+   "caption": "Carrington's drawing of the spots; the flare is at A and B",
+   "credit": "Richard Christopher Carrington, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Aurora Australis From ISS.JPG",
+   "w": 9999,
+   "caption": "Storms on the Sun cause lights like these in the sky",
+   "credit": "ISS Expedition 23 crew, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SUhK7WzprU4",
+   "title": "The Great 1859 Solar Storm - Carrington Event",
+   "credit": "SparkScience on YouTube",
+   "start": 0,
+   "end": 191
+  }
+ ]
+}

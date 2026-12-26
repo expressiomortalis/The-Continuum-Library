@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Parker Solar Probe.jpg",
+   "w": 9999,
+   "caption": "How an artist imagines the probe near the Sun",
+   "credit": "NASA/Johns Hopkins APL/Steve Gribben, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Eugene Parker 2019.jpg",
+   "w": 9999,
+   "caption": "Eugene Parker, after whom the probe is named",
+   "credit": "NASA/Joy Ng, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LkaLfbuB_6E",
+   "title": "NASA's Parker Solar Probe Touches The Sun For The First Time",
+   "credit": "NASA Goddard on YouTube",
+   "start": 0,
+   "end": 315
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pierre-Simon de Laplace by Johann Ernst Heinsius (1775).jpg",
+   "w": 9999,
+   "caption": "Pierre-Simon Laplace, 1775",
+   "credit": "Johann Ernst Heinsius, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "SPHERE images a zoo of dusty discs around young stars.jpg",
+   "w": 9999,
+   "caption": "Discs of dust around young stars",
+   "credit": "ESO, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gxKCDjnWabk",
+   "title": "The Formation of the Solar System",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 709
+  }
+ ]
+}

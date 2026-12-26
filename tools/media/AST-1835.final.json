@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sunspots 1302 Sep 2011 by NASA.jpg",
+   "w": 9999,
+   "caption": "Sunspots in 2011",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sunspot Numbers.png",
+   "w": 9999,
+   "caption": "The number of sunspots over 400 years",
+   "credit": "Robert A. Rohde, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "sASbVkK-p0w",
+   "title": "Solar Cycle",
+   "credit": "NASA Goddard on YouTube",
+   "start": 0,
+   "end": 206
+  }
+ ]
+}

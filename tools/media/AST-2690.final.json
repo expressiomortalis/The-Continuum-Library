@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Apollo 13 Service Module (lossless crop).jpg",
+   "w": 9999,
+   "caption": "The damaged side of the ship",
+   "credit": "NASA Scan by Kipp Teague, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1970 Mission Control Apollo 13.jpg",
+   "w": 9999,
+   "caption": "The control room during the flight",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MdvoA-sjs0A",
+   "title": "Apollo 13: 'Houston, We've Had a Problem'",
+   "credit": "NASA on YouTube",
+   "start": 0,
+   "end": 421
+  }
+ ]
+}

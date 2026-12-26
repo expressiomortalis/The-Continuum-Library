@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "CMB Timeline75.jpg",
+   "w": 9999,
+   "caption": "The history of the universe in one picture",
+   "credit": "NASA/WMAP Science Team, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Eq_uRmsXRCU",
+   "title": "WMAP: From the Archives",
+   "credit": "NASA Video on YouTube",
+   "start": 0,
+   "end": 159
+  }
+ ]
+}

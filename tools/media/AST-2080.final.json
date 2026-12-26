@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Karl schwarzschild.portrait.jpg",
+   "w": 9999,
+   "caption": "Karl Schwarzschild",
+   "credit": "Not mentioned, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zJRLHKBgskI",
+   "title": "How to Make Black Holes",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 566
+  }
+ ]
+}

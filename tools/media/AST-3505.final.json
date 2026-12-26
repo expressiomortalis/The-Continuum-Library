@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Artistic Composition of DESI Year-One Data Slice Above the Nicholas U Mayall 4-meter Telescope (noirlab2408a).jpg",
+   "w": 9999,
+   "caption": "The map of galaxies above the telescope in Arizona",
+   "credit": "DESI Collaboration/NOIRLab/NSF/AURA/P. Horálek, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fHdGdK8ZinU",
+   "title": "Mapping the Universe: Dark Energy Spectroscopic Instrument",
+   "credit": "National Science Foundation News on YouTube",
+   "start": 0,
+   "end": 213
+  }
+ ]
+}

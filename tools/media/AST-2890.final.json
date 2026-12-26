@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hubble 2009 close-up 2.jpg",
+   "w": 9999,
+   "caption": "The Hubble telescope, 2009",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Eagle nebula pillars.jpg",
+   "w": 9999,
+   "caption": "One of its most famous pictures, the Pillars of Creation, 1995",
+   "credit": "Credit: NASA, Jeff Hester, and Paul Scowen (Arizona State University), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dMKG6OhQfF8",
+   "title": "From the archives: NASA launches Hubble Telescope in 1990",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 545
+  }
+ ]
+}

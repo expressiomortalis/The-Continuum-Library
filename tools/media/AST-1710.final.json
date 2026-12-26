@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sir William Herschel and Caroline Herschel. Wellcome V0002731 (cropped).jpg",
+   "w": 9999,
+   "caption": "Caroline and William at work, in a later picture",
+   "credit": "Wellcome Collection, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "1829 Melchior Gommar Tieleman, Ölgemälde Caroline Herschel Hannover.tif",
+   "w": 9999,
+   "caption": "Caroline Herschel, 1829",
+   "credit": "Melchior Gommar Tieleman, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_JsSqxbfqLE",
+   "title": "The amazing story of astronomer Caroline Herschel",
+   "credit": "The Royal Society on YouTube",
+   "start": 0,
+   "end": 776
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mars Viking 12a001.png",
+   "w": 9999,
+   "caption": "The first picture from the ground of Mars",
+   "credit": "\"Roel van der Hoorn ( Van der Hoorn )\", Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Viking spacecraft.jpg",
+   "w": 9999,
+   "caption": "The ship that carried the lander to Mars",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "50-QVbaIdbM",
+   "title": "First U.S. Mars Landing",
+   "credit": "NASA STI Program on YouTube",
+   "start": 0,
+   "end": 242
+  }
+ ]
+}

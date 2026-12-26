@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Mars Orbiter Mission Over Mars (15237158879).jpg",
+   "w": 9999,
+   "caption": "How an artist imagines the probe at Mars",
+   "credit": "Kevin Gill, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Mars Orbiter Mission in cleanroom (1).jpg",
+   "w": 9999,
+   "caption": "The probe before its flight",
+   "credit": "Indian Space Research Organisation, Wikimedia Commons, GODL-India"
+  }
+ ],
+ "videos": [
+  {
+   "id": "SY6HL9M7BYo",
+   "title": "India's Budget Mission To Mars Explained",
+   "credit": "Sky News on YouTube",
+   "start": 0,
+   "end": 82
+  }
+ ]
+}

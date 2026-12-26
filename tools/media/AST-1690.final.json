@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Charles Messier.jpg",
+   "w": 9999,
+   "caption": "Charles Messier",
+   "credit": "Ansiaux (??), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Messier 5 - HST.jpg",
+   "w": 9999,
+   "caption": "The star cluster number 5 in his list",
+   "credit": "ESA/Hubble & NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZI3FraMTARc",
+   "title": "Explore the Universe with Hubble Messier Catalog",
+   "credit": "NASA Goddard on YouTube",
+   "start": 0,
+   "end": 2818
+  }
+ ]
+}

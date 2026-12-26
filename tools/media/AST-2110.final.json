@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "A Swarm of Ancient Stars - GPN-2000-000930.jpg",
+   "w": 9999,
+   "caption": "A round star cluster of the kind that Shapley used",
+   "credit": "NASA, The Hubble Heritage Team, STScI, AURA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MX3PIkbTQwQ",
+   "title": "Our Milky Way Galaxy: How Big is Space?",
+   "credit": "NASA Solar System on YouTube",
+   "start": 0,
+   "end": 107
+  }
+ ]
+}

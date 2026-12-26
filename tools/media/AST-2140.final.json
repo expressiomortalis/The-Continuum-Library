@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "Studio portrait photograph of Edwin Powell Hubble (cropped).JPG",
+   "w": 9999,
+   "caption": "Edwin Hubble",
+   "credit": "Johan Hagemeyer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "100inchHooker.jpg",
+   "w": 9999,
+   "caption": "The telescope that he used on Mount Wilson",
+   "credit": "Andrew Dunn, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Snapshots of the star that changed the Universe (opo1115d).jpg",
+   "w": 9999,
+   "caption": "Andromeda, and Hubble's picture of 1923 with the star that he used",
+   "credit": "ESA/Hubble, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": []
+}

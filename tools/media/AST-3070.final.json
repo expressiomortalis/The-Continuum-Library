@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Artist impression of the exoplanet 51 Pegasi b.jpg",
+   "w": 9999,
+   "caption": "How an artist imagines the planet and its star",
+   "credit": "ESO, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Didier Queloz and Michel Mayor at La Silla (6812451755).jpg",
+   "w": 9999,
+   "caption": "Didier Queloz and Michel Mayor",
+   "credit": "ESO, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2h-oKCbhYG8",
+   "title": "The 2019 Nobel Prize in Physics - The discovery of the first exoplanet",
+   "credit": "Nobel Prize on YouTube",
+   "start": 0,
+   "end": 173
+  }
+ ]
+}

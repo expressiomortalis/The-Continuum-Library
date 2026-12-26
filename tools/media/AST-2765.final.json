@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "ASTP handshake - cropped.jpg",
+   "w": 9999,
+   "caption": "Stafford and Leonov shake hands in orbit",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Portrait of ASTP crews - restoration.jpg",
+   "w": 9999,
+   "caption": "The two crews",
+   "credit": "NASA, restored by Adam Cuerden, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "es7Br9kJBbo",
+   "title": "Apollo-Soyuz Docking: July 17, 1975",
+   "credit": "NASA Video on YouTube",
+   "start": 0,
+   "end": 36
+  }
+ ]
+}

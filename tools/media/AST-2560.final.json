@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Best image of bright quasar 3C 273 (10953173335).jpg",
+   "w": 9999,
+   "caption": "The quasar 3C 273, seen by Hubble",
+   "credit": "Hubble ESA, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Maarten Schmidt 1978.png",
+   "w": 9999,
+   "caption": "Maarten Schmidt, 1978",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_O2sg-PGhEg",
+   "title": "Galaxies, part 2: Crash Course Astronomy #39",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 935
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "COBE cmb fluctuations.png",
+   "w": 9999,
+   "caption": "The map of small differences in the glow",
+   "credit": "NASA/COBE, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cosmic Background Explorer spacecraft model.png",
+   "w": 9999,
+   "caption": "The satellite COBE",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "H5Hxhgnni2E",
+   "title": "The Cosmic Background Explorer (COBE)",
+   "credit": "NASA Goddard on YouTube",
+   "start": 0,
+   "end": 166
+  }
+ ]
+}

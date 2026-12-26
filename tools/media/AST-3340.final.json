@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "67P Churyumov-Gerasimenko - Rosetta (32755885495).png",
+   "w": 9999,
+   "caption": "The comet, seen by Rosetta",
+   "credit": "ESA/Rosetta/MPS for OSIRIS Team, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Rosetta and Philae at comet (11206660686).jpg",
+   "w": 9999,
+   "caption": "How an artist imagines Rosetta and the lander",
+   "credit": "European Space Agency, Wikimedia Commons, CC BY-SA 3.0 igo"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MWxijOjmn-g",
+   "title": "How we landed on a comet 300 million miles away",
+   "credit": "Vox on YouTube",
+   "start": 0,
+   "end": 184
+  }
+ ]
+}

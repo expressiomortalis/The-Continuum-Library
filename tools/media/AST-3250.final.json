@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Kepler in Astrotech's Hazardous Processing Facility (KSC-2009-1645).jpg",
+   "w": 9999,
+   "caption": "The telescope before its launch",
+   "credit": "NASA/Troy Cryder, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_V7J05fK5e0",
+   "title": "Legacy of NASA's Kepler Space Telescope: More Planets Than Stars",
+   "credit": "NASA on YouTube",
+   "start": 0,
+   "end": 277
+  }
+ ]
+}

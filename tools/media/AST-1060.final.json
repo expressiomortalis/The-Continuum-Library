@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Aristarchus working.jpg",
+   "w": 9999,
+   "caption": "A copy of the work of Aristarchus on the sizes of Sun, Earth and Moon",
+   "credit": "Aristarchus of Samos, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ZGr1nHdzLyk",
+   "title": "History of Astronomy Part 3: Copernicus and Heliocentrism",
+   "credit": "Professor Dave Explains on YouTube",
+   "start": 0,
+   "end": 421
+  }
+ ]
+}

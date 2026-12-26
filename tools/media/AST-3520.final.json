@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "3I-ATLAS noirlab2532b.jpg",
+   "w": 9999,
+   "caption": "The comet 3I/ATLAS",
+   "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/B. Bolin, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-vzafaw0t08",
+   "title": "NASA: What We Know About Interstellar Comet 3I/ATLAS",
+   "credit": "NASA Jet Propulsion Laboratory on YouTube",
+   "start": 0,
+   "end": 140
+  }
+ ]
+}

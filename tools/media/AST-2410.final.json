@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Margaret Burbidge 1974.jpg",
+   "w": 9999,
+   "caption": "Margaret Burbidge, 1974",
+   "credit": "American Institute of Physics, Wikimedia Commons, free use with credit"
+  },
+  {
+   "commons": "Fred Hoyle 1967.jpg",
+   "w": 9999,
+   "caption": "Fred Hoyle, 1967",
+   "credit": "American Institute of Physics, Wikimedia Commons, free use with credit"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6yLGeviU8FM",
+   "title": "We Are Star Stuff",
+   "credit": "PBS Space Time on YouTube",
+   "start": 0,
+   "end": 818
+  }
+ ]
+}

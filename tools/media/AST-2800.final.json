@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Voyager Program - spacecraft diagram.png",
+   "w": 9999,
+   "caption": "The parts of a Voyager probe",
+   "credit": "NASA/JPL, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Sounds of Earth - GPN-2000-001976.jpg",
+   "w": 9999,
+   "caption": "The golden record with sounds of Earth",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nLspKqYyemM",
+   "title": "How Voyager Changed Our View of the Solar System",
+   "credit": "NASA Jet Propulsion Laboratory on YouTube",
+   "start": 0,
+   "end": 184
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Huygens surface color sr.jpg",
+   "w": 9999,
+   "caption": "The ground of Titan",
+   "credit": "ESA/NASA/JPL/University of Arizona; processed by Andrey Pivovarov, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Huygens probe model.jpg",
+   "w": 9999,
+   "caption": "A model of the probe",
+   "credit": "David Monniaux, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "msiLWxDayuA",
+   "title": "Titan Touchdown",
+   "credit": "NASA Jet Propulsion Laboratory on YouTube",
+   "start": 0,
+   "end": 148
+  }
+ ]
+}

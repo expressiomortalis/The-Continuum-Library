@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Mariner 2.jpg",
+   "w": 9999,
+   "caption": "Mariner 2",
+   "credit": "NASA/Jet Propulsion Laboratory, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "q9a3jS6vWRE",
+   "title": "Mariner 2 50th Anniversary of Planetary Exploration",
+   "credit": "NASA Video on YouTube",
+   "start": 0,
+   "end": 149
+  }
+ ]
+}

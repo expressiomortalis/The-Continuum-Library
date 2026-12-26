@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "SpaceX Demo-2 Launch (NHQ202005300044).jpg",
+   "w": 9999,
+   "caption": "The launch, 30 May 2020",
+   "credit": "NASA/Joel Kowsky, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The SpaceX Crew Dragon approaches the International Space Station (iss063e021463).jpg",
+   "w": 9999,
+   "caption": "The ship comes close to the station",
+   "credit": "NASA/Chris Cassidy, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "duhHk_Tnt0I",
+   "title": "NASA's SpaceX DM-2 Mission Highlights",
+   "credit": "NASA Video on YouTube",
+   "start": 0,
+   "end": 3592
+  }
+ ]
+}

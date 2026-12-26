@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "Luna 3 moon.jpg",
+   "w": 9999,
+   "caption": "The first picture of the far side",
+   "credit": "OKB-1, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Луна-3 (14562265547).jpg",
+   "w": 9999,
+   "caption": "A model of Luna 3",
+   "credit": "Музей Космонавтики from Россия, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Moon Farside LRO.jpg",
+   "w": 9999,
+   "caption": "The far side in a modern picture",
+   "credit": "NASA/GSFC/Arizona State University, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": []
+}

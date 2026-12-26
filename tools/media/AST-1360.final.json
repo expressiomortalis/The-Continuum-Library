@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tycho Cas SN1572.jpg",
+   "w": 9999,
+   "caption": "Tycho's drawing; the new star is marked with I",
+   "credit": "Tycho Brahe, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tycho-supernova-xray.jpg",
+   "w": 9999,
+   "caption": "What is left of the star today, seen in X-rays",
+   "credit": "NASA/CXC/Rutgers/J.Warren & J.Hughes et al., Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "H4tZ9tyd_MM",
+   "title": "Great Minds: Tycho Brahe, the Astronomer With a Pet Elk",
+   "credit": "SciShow Space on YouTube",
+   "start": 0,
+   "end": 308
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "JWST spacecraft model 3.png",
+   "w": 9999,
+   "caption": "A model of the telescope",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dCSNtPC-2zA",
+   "title": "NASA successfully launches $10 billion James Webb space telescope",
+   "credit": "CBS News on YouTube",
+   "start": 0,
+   "end": 431
+  }
+ ]
+}

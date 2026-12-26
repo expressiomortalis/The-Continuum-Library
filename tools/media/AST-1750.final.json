@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ceres - RC3 - Haulani Crater (22381131691) (cropped).jpg",
+   "w": 9999,
+   "caption": "Ceres, seen by the Dawn probe",
+   "credit": "Justin Cowart, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Costanzo Angelini, L'astronomo Piazzi 1825 ca.jpg",
+   "w": 9999,
+   "caption": "Giuseppe Piazzi",
+   "credit": "Costanzo Angelini, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "PRgpuvjV_Vs",
+   "title": "New Findings From NASA's Dawn Mission at Dwarf Planet Ceres",
+   "credit": "NASA on YouTube",
+   "start": 0,
+   "end": 150
+  }
+ ]
+}

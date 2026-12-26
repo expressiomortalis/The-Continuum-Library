@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lovell Telescope 5.jpg",
+   "w": 9999,
+   "caption": "The telescope today",
+   "credit": "Mike Peel, Jodrell Bank Centre for Astrophysics, Wikimedia Commons, CC BY-SA 2.0 uk"
+  },
+  {
+   "commons": "Sir Bernard Lovell.jpg",
+   "w": 9999,
+   "caption": "Bernard Lovell",
+   "credit": "American Institute of Physics, Wikimedia Commons, free use with credit"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YrZyJuaBfKA",
+   "title": "I cannot believe Jodrell Bank let me do this",
+   "credit": "Tom Scott on YouTube",
+   "start": 0,
+   "end": 1390
+  }
+ ]
+}

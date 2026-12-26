@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Первый в мире искусственный спутник Земли.jpg",
+   "w": 9999,
+   "caption": "A model of Sputnik 1",
+   "credit": "Andrew Butko, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DTDb3eKpPiw",
+   "title": "Sputnik 1 - Earth's First Artificial Satellite",
+   "credit": "SciNews on YouTube",
+   "start": 0,
+   "end": 127
+  }
+ ]
+}

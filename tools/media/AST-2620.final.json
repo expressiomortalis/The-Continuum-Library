@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Alexei Leonov.jpg",
+   "w": 9999,
+   "caption": "Alexei Leonov",
+   "credit": "NASA; retouched by Coffeeandcrumbs, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1980 CPA 5064.jpg",
+   "w": 9999,
+   "caption": "The space walk on a Soviet stamp",
+   "credit": "USSR Post, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "c5ZtBhQQPjM",
+   "title": "Aleksei Leonov's First Spacewalk",
+   "credit": "Smithsonian National Air and Space Museum on YouTube",
+   "start": 0,
+   "end": 121
+  }
+ ]
+}

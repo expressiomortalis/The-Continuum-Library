@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William Herschel01.jpg",
+   "w": 9999,
+   "caption": "William Herschel, 1785",
+   "credit": "Lemuel Francis Abbott, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Uranus Voyager2 color calibrated.png",
+   "w": 9999,
+   "caption": "Uranus, seen by Voyager 2",
+   "credit": "Ardenau4, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Jsi-Dl82gWE",
+   "title": "Founders of Modern Astronomy",
+   "credit": "NOVA PBS Official on YouTube",
+   "start": 0,
+   "end": 264
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Moving heart of the Crab Nebula.jpg",
+   "w": 9999,
+   "caption": "A neutron star lies in the middle of the Crab Nebula",
+   "credit": "ESA/Hubble, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "udFxKZRyQt4",
+   "title": "Neutron Stars – The Most Extreme Things that are not Black Holes",
+   "credit": "Kurzgesagt – In a Nutshell on YouTube",
+   "start": 0,
+   "end": 446
+  }
+ ]
+}

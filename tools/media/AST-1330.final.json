@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ulugh Beg Observatory 02.jpg",
+   "w": 9999,
+   "caption": "The place of the observatory in Samarkand today",
+   "credit": "Bgag, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Ulugh Beg, Timurid painting 1425-50.jpg",
+   "w": 9999,
+   "caption": "Ulugh Beg, painted in his lifetime",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "On4I2RIqCcs",
+   "title": "The Ulugh Beg Observatory, birthplace of Central Asian astronomy",
+   "credit": "CGTN on YouTube",
+   "start": 0,
+   "end": 83
+  }
+ ]
+}

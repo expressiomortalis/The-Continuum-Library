@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jantar Mantar at Jaipur.jpg",
+   "w": 9999,
+   "caption": "The stone instruments in Jaipur",
+   "credit": "Knowledge Seeker, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "1 Maharaja Sawai Jai Singh II ca 1725 Jaipur. British museum.jpg",
+   "w": 9999,
+   "caption": "Jai Singh, about 1725",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DAMdQ-1yVbU",
+   "title": "How did they build an observatory so precise and accurate?",
+   "credit": "HISTORY TV18 on YouTube",
+   "start": 0,
+   "end": 230
+  }
+ ]
+}

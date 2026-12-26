@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Voyager spacecraft model.png",
+   "w": 9999,
+   "caption": "A model of Voyager",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "0Ke0s62W4yY",
+   "title": "How Far Away Is Voyager 1? One Light-Day, Explained",
+   "credit": "NASA Jet Propulsion Laboratory on YouTube",
+   "start": 0,
+   "end": 84
+  }
+ ]
+}

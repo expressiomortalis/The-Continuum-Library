@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Curiosity Self-Portrait at 'Big Sky' Drilling Site.jpg",
+   "w": 9999,
+   "caption": "Curiosity takes a picture of itself, 2015",
+   "credit": "NASA, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ki_Af_o9Q9s",
+   "title": "7 Minutes of Terror: The Challenges of Getting to Mars",
+   "credit": "NASA Jet Propulsion Laboratory on YouTube",
+   "start": 0,
+   "end": 308
+  }
+ ]
+}

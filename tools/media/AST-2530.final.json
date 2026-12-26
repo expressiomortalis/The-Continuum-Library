@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Космонавт Юрий Гагарин.jpg",
+   "w": 9999,
+   "caption": "Yuri Gagarin in his space suit",
+   "credit": "Mos.ru, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Gagarin Capsule.jpg",
+   "w": 9999,
+   "caption": "The capsule in which he came back",
+   "credit": "SiefkinDR, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7iMa03BApcQ",
+   "title": "Yuri Gagarin, First Human in Space (1961)",
+   "credit": "Simple History on YouTube",
+   "start": 0,
+   "end": 185
+  }
+ ]
+}

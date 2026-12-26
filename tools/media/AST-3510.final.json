@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Trifid and Lagoon nebulae.jpg",
+   "w": 9999,
+   "caption": "One of the first pictures: clouds where stars are born",
+   "credit": "NSF–DOE Vera C. Rubin Observatory, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Rubin Observatory and Its Target.jpg",
+   "w": 9999,
+   "caption": "The observatory in Chile",
+   "credit": "Rubin Observatory/NSF/AURA/B. Quint, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EfHZ2oai9rA",
+   "title": "NSF–DOE Rubin Observatory First Look",
+   "credit": "SETI Institute on YouTube",
+   "start": 0,
+   "end": 2050
+  }
+ ]
+}

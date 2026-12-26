@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Chandrayaan-3 – Image of Vikram lander on lunar surface taken by Pragyan rover navcam at 1104 IST, 30 August 2023 from 15 meters away (with text).webp",
+   "w": 9999,
+   "caption": "The lander Vikram, seen by the rover Pragyan",
+   "credit": "Indian Space Research Organisation, Wikimedia Commons, GODL-India"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dim8elzo5vE",
+   "title": "India's Chandrayaan-3 makes historic moon landing",
+   "credit": "Guardian News on YouTube",
+   "start": 0,
+   "end": 106
+  }
+ ]
+}

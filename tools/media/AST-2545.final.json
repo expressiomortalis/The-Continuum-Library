@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Giacconi lg1.jpg",
+   "w": 9999,
+   "caption": "Riccardo Giacconi",
+   "credit": "NASA/MSFC, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chandra-crab.jpg",
+   "w": 9999,
+   "caption": "The Crab Nebula in X-rays",
+   "credit": "Optical: NASA/HST/ASU/J. Hester et al. X-Ray: NASA/CXC/ASU/J. Hester e, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aLBI3MH0Gh8",
+   "title": "The Telescope That Revealed the X-Ray Universe",
+   "credit": "SciShow Space on YouTube",
+   "start": 0,
+   "end": 403
+  }
+ ]
+}

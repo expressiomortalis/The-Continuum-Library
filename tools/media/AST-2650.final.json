@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Susan Jocelyn Bell (Burnell), 1967.jpg",
+   "w": 9999,
+   "caption": "Jocelyn Bell, 1967",
+   "credit": "Roger W Haworth, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Chart Showing Radio Signal of First Identified Pulsar.jpg",
+   "w": 9999,
+   "caption": "The first pulsar on her paper chart",
+   "credit": "Billthom, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "z_3zNw91MSY",
+   "title": "Journeys of Discovery: Jocelyn Bell Burnell and Pulsars",
+   "credit": "Cambridge University on YouTube",
+   "start": 0,
+   "end": 376
+  }
+ ]
+}

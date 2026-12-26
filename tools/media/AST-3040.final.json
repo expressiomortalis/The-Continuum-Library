@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jupiter showing SL9 impact sites.jpg",
+   "w": 9999,
+   "caption": "Dark marks where the pieces hit",
+   "credit": "Hubble Space Telescope Comet Team and NASA, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Shoemaker-Levy 9 on 1994-05-17.png",
+   "w": 9999,
+   "caption": "The broken comet before it hit",
+   "credit": "NASA, ESA, and H. Weaver and E. Smith (STScI), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "gbsqWozEBBw",
+   "title": "The Lasting Impacts of Comet Shoemaker-Levy 9",
+   "credit": "NASA Science on YouTube",
+   "start": 0,
+   "end": 240
+  }
+ ]
+}
