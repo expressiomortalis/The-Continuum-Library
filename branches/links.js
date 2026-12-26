@@ -2373,5 +2373,12 @@ LIBRARY["links"] = [
   {"from": "POL-1735", "to": "POL-1915", "why": "The force was the UN's own answer to the Suez Crisis.", "source": "https://www.nobelprize.org/prizes/peace/1957/pearson/facts/"},
   {"from": "POL-1735", "to": "POL-2440", "why": "Pollard is the first woman to lead the organisation.", "source": "https://news.un.org/en/story/2026/12/1169065"},
   {"from": "POL-1510", "to": "POL-1825", "why": "The four treaties of 1949 continue the first Geneva Convention.", "broad": true, "source": "https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries"},
-  {"from": "HIST-1810", "to": "POL-1075", "why": "The agreement was made after the move to Medina.", "source": "https://openstax.org/books/world-history-volume-1/pages/11-1-the-rise-and-message-of-islam"}
+  {"from": "HIST-1810", "to": "POL-1075", "why": "The agreement was made after the move to Medina.", "source": "https://openstax.org/books/world-history-volume-1/pages/11-1-the-rise-and-message-of-islam"},
+  {"from": "LIT-1140", "to": "LIT-1240", "why": "Kalidasa's play grows out of a short episode in the epic.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/composition-mahabharata"},
+  {"from": "LIT-1095", "to": "LIT-1725", "why": "La Fontaine took many of his fables from Aesop.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/aesops-fables-aesop"},
+  {"from": "MATH-1390", "to": "LIT-2090", "why": "The verses are said to be by Omar Khayyam, the scholar who solved these equations.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/rubaiyat-omar-khayyam-edward-fitzgerald"},
+  {"from": "HIST-4540", "to": "LIT-2600", "why": "The story is about the Partition of India.", "source": "https://link.springer.com/article/10.1007/s10912-019-09590-w"},
+  {"from": "HIST-1600", "to": "LIT-1580", "why": "The novel tells of the time of the Three Kingdoms.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/romance-three-kingdoms-luo-guanzhong"},
+  {"from": "HIST-4330", "to": "LIT-2550", "why": "Anne hid from the Nazis and died in one of their camps.", "source": "https://www.annefrank.org/en/anne-frank/diary/complete-works-anne-frank/"},
+  {"from": "COMP-4090", "to": "LIT-2920", "why": "The suspicion was that such a program had written parts of the book.", "broad": true, "source": "https://janefriedman.com/ai-and-publishing-faq-for-writers/"}
 ];
