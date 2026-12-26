@@ -198,6 +198,9 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     if (flight || playing || path?.playing) draw();
   }
 
+  // Lines get thicker as you zoom in, but slowly: at the closest they are about twice as thick
+  const thick = () => Math.pow(Math.max(1, cam.zoom / fitZoom), 0.32);
+
   function paint() {
     const ratio = canvas.width / wide;
     pen.setTransform(ratio, 0, 0, ratio, 0, 0);
@@ -206,17 +209,18 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     const film = shownTo() !== Infinity;
     const limit = film ? now : H;
     const bright = path || (hovered && around(hovered));
+    const more = thick();
     paintYears();
 
     // the trunk and its branches, as faint lines
     pen.strokeStyle = "#5d4a42";
     pen.globalAlpha = bright ? 0.35 : 0.8;
-    pen.lineWidth = 2;
+    pen.lineWidth = 2 * more;
     pen.beginPath();
     pen.moveTo(toX(0), high);                    // from the bottom of the screen to the top (or to now)
     pen.lineTo(toX(0), film ? toY(limit) : 0);
     pen.stroke();
-    pen.lineWidth = 1;
+    pen.lineWidth = more;
     pen.globalAlpha = bright ? 0.18 : 0.42;
     pen.save();
     if (film) { pen.beginPath(); pen.rect(0, toY(limit), wide, high * 20); pen.clip(); }   // in the timelapse they grow
@@ -239,7 +243,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       const calm = line.broad ? 0.09 : 0.22;      // broad links are fainter than direct ones
       pen.globalAlpha = on ? (line.broad ? 0.55 : 0.95) : bright ? 0.05 : calm + fresh * 0.6;
       pen.strokeStyle = on || fresh > 0.02 ? GOLD : "#8f8fa8";
-      pen.lineWidth = on ? (line.broad ? 1.1 : 1.8) : (line.broad ? 0.6 : 0.8) + fresh;
+      pen.lineWidth = on ? Math.min(3, (line.broad ? 1.1 : 1.8) * more) : (line.broad ? 0.6 : 0.8) * more + fresh;
       trace(line);
     }
 
@@ -264,6 +268,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
       if (dot === hovered || dot === path?.main) { pen.strokeStyle = GOLD; pen.lineWidth = 1.5; pen.beginPath(); pen.arc(x, y, size + 4, 0, 7); pen.stroke(); }
     }
     pen.globalAlpha = 1;
+    writeYears();
     paintNames(bright, film, limit);
     paintColumns(limit);
     showZoom();
@@ -299,7 +304,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
   }
   function paintWay() {
     pen.strokeStyle = pen.fillStyle = GOLD;
-    pen.lineWidth = 2;
+    pen.lineWidth = Math.min(3.5, 2 * thick());
     pen.lineJoin = "round";
     pen.globalAlpha = 0.95;
     path.way.forEach((stop, i) => {
@@ -335,41 +340,62 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     pen.stroke();
   }
 
-  // Year marks on the left side
-  const MARKS = [[-1998000, "2 million years ago"], [-98000, "100,000 years ago"], [-8000, "10,000 years ago"], [-3000, "3000 BCE"],
-    [-2000, "2000 BCE"], [-1000, "1000 BCE"], [-500, "500 BCE"], [1, "1 CE"], [500, "500"], [1000, "1000"], [1200, "1200"], [1400, "1400"], [1500, "1500"], [1600, "1600"],
-    [1650, "1650"], [1700, "1700"], [1750, "1750"], [1800, "1800"], [1825, "1825"], [1850, "1850"], [1875, "1875"], [1900, "1900"], [1910, "1910"], [1920, "1920"],
-    [1930, "1930"], [1940, "1940"], [1950, "1950"], [1960, "1960"], [1970, "1970"], [1980, "1980"], [1990, "1990"], [2000, "2000"], [2010, "2010"], [2020, "2020"]]
-    .sort((a, b) => a[0] - b[0]);
-  const ROUND = (y) => (y % 500 === 0 || y < -3000 ? 3 : y % 100 === 0 ? 2 : y % 50 === 0 ? 1 : 0);   // rounder years win
-  function paintYears() {
-    const taken = [];
-    pen.font = "11px system-ui, sans-serif";
-    pen.textAlign = "left";
-    pen.textBaseline = "middle";
-    for (const [year, text] of [...MARKS].sort((a, b) => ROUND(b[0]) - ROUND(a[0]))) {
-      const first = dots.find((d) => d.year >= year);
-      if (!first) continue;
-      const y = toY(first.up);
-      if (y < edge().top - 20 || y > high - edge().bottom + 24 || taken.some((t) => Math.abs(t - y) < 24)) continue;
-      taken.push(y);
-      pen.globalAlpha = 0.5;
+  // Year marks on the left side. Rounder years come first; the closer you are, the more years fit between them,
+  // down to every 10, 5, 2 or 1 years. Each mark stands at the first event from that year on.
+  const YEAR_FONT = "11px system-ui, sans-serif";
+  const MARKS = [];
+  function mark(year, text, rank, within = Infinity) {      // within: only if something happened in so many years from then
+    const dot = dots.find((d) => d.year >= year);
+    if (dot && dot.year < year + within) MARKS.push({ dot, text, rank });
+  }
+  for (const ago of [2e6, 1e5, 1e4]) mark(2000 - ago, (ago === 2e6 ? "2 million" : ago.toLocaleString("en")) + " years ago", 6);
+  for (const ago of [1e6, 5e5, 3e5, 2e5, 7e4, 5e4, 4e4, 3e4, 2e4, 15e3, 12e3])
+    mark(2000 - ago, (ago === 1e6 ? "1 million" : ago.toLocaleString("en")) + " years ago", 3, ago * 0.25);
+  for (let y = -7000; y <= dots.at(-1).year; y++) {
+    if (y === 0) continue;                       // there was no year 0
+    if (y < 0 ? y % 50 : y < 1000 && y % 10) continue;      // that long ago, single years say little
+    const text = y < 0 ? -y + " BCE" : String(y);
+    if (y % 500 === 0) mark(y, text, y >= -3000 ? 6 : 4, y >= -3000 ? Infinity : 500);
+    else if (y % 100 === 0) mark(y, text, 5, 100);
+    else if (y % 50 === 0) mark(y, text, 4, 50);
+    else if (y % 10 === 0) mark(y, text, 3, 10);
+    else if (y % 5 === 0) mark(y, text, 2, 5);
+    else mark(y, text, y % 2 ? 0 : 1, 1);
+  }
+  mark(1, "1 CE", 6);
+  MARKS.sort((a, b) => b.rank - a.rank || a.dot.step - b.dot.step);
+  let years = [];                                // the marks on the screen now: [height, text]
+  function paintYears() {                        // their lines, behind everything else
+    years = [];
+    pen.font = YEAR_FONT;
+    for (const { dot, text, rank } of MARKS) {
+      if (cam.zoom < fitZoom * (rank > 2 ? 1 : rank === 2 ? 1.7 : 3) * 0.999) break;     // from far away, round years only
+      const y = toY(dot.up), room = rank > 2 ? 24 : 27;
+      if (y < edge().top - 20 || y > high - edge().bottom + 24 || years.some((t) => Math.abs(t[0] - y) < room)) continue;
+      years.push([y, text]);
+      pen.globalAlpha = rank > 2 ? 0.5 : 0.3;
       pen.strokeStyle = "#22222e";
       pen.lineWidth = 1;
-      pen.beginPath(); pen.moveTo(0, y); pen.lineTo(wide, y); pen.stroke();
-      pen.globalAlpha = 1;
-      pen.fillStyle = "#0b0b12";
-      pen.fillRect(0, y - 8, pen.measureText(text).width + 18, 16);
-      pen.fillStyle = "#77778a";
-      pen.fillText(text, 10, y);
+      pen.beginPath(); pen.moveTo(pen.measureText(text).width + 18, y); pen.lineTo(wide, y); pen.stroke();
     }
+  }
+  function writeYears() {                        // and the years themselves, on top of the lines and dots
+    pen.font = YEAR_FONT;
+    pen.textAlign = "left";
+    pen.textBaseline = "middle";
+    pen.lineJoin = "round";
+    pen.lineWidth = 5;
+    pen.strokeStyle = "#0b0b12";
+    pen.fillStyle = "#8a8a9e";
+    for (const [y, text] of years) { pen.strokeText(text, 10, y); pen.fillText(text, 10, y); }
   }
 
   // Names of events: the best-connected ones first, as many as there is room for
   const byLinks = [...dots].sort((a, b) => b.back.length + b.ahead.length - a.back.length - a.ahead.length || a.step - b.step);
   function paintNames(bright, film, limit) {
     if (!panel.hidden) return;                   // finding a path: a name shows only under the mouse
-    const boxes = [];
+    pen.font = YEAR_FONT;
+    const boxes = years.map(([y, text]) => [0, y - 7, pen.measureText(text).width + 14, y + 7]);   // names keep off the years
     pen.font = "12.5px system-ui, sans-serif";
     pen.textBaseline = "middle";
     const write = (dot, strong) => {
@@ -395,7 +421,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     }
     if (film && playing) {                       // the big moments, as they happen
       for (const dot of byLinks) {
-        if (boxes.length >= 5 || dot.back.length + dot.ahead.length < 3) break;
+        if (boxes.length >= years.length + 5 || dot.back.length + dot.ahead.length < 3) break;
         if (dot.up <= limit && dot.up > limit - H * 0.045) write(dot, true);
       }
       return;
@@ -404,7 +430,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     if (closeness < 1.7) return;                 // too far away to read names
     const most = Math.min(90, 14 * closeness);
     for (const dot of byLinks) {
-      if (boxes.length >= most) break;
+      if (boxes.length >= years.length + most) break;
       if (dot.up <= limit) write(dot, false);
     }
   }
@@ -446,7 +472,7 @@ function makeWholeWeb({ events, links, branches, trunkColor, openCard, findEvent
     if (shownTo() === Infinity) {                // the trunk goes on to the top of the screen
       pen.globalAlpha = path || hovered ? 0.35 : 0.8;
       pen.fillStyle = "#5d4a42";
-      pen.fillRect(toX(0) - 1, 0, 2, e.top - 38);
+      pen.fillRect(toX(0) - thick(), 0, 2 * thick(), e.top - 38);
       pen.globalAlpha = 1;
     }
     for (const c of [...columns, { name: "Trunk", x: 0, color: trunkColor, joins: dots[0] }]) {
