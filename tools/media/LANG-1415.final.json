@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Henry Inman - Sequoyah - Google Art Project.jpg",
+   "w": 9999,
+   "caption": "Sequoyah with his syllabary",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cherokeephoenix-5-1828.png",
+   "w": 9999,
+   "caption": "The Cherokee Phoenix, 1828",
+   "credit": "Cherokee Phoenix, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Original Cherokee Syllabary.jpg",
+   "w": 9999,
+   "caption": "Sequoyah's signs in his own order",
+   "credit": "Sequoyah, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "rSFAq3Z7a2g",
+   "title": "We're Still Here: The Cherokee Syllabary",
+   "credit": "SmithsonianNMAI on YouTube",
+   "start": 0,
+   "end": 94
+  }
+ ]
+}

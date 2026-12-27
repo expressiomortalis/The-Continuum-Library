@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Paul Passy.jpg",
+   "w": 9999,
+   "caption": "Paul Passy, founder of the association",
+   "credit": "Fred Riise, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cardinal vowels-Jones x-ray.jpg",
+   "w": 9999,
+   "caption": "X-rays of vowels, by Daniel Jones",
+   "credit": "Ishwar, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "IPA chart 1900.jpg",
+   "w": 9999,
+   "caption": "The phonetic alphabet in 1900",
+   "credit": "Association phonétique internationale, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9uZam0ubq-Y",
+   "title": "The Language Sounds That Could Exist, But Don't",
+   "credit": "Tom Scott on YouTube",
+   "start": 0,
+   "end": 391
+  },
+  {
+   "id": "qPTL5x0QW-Y",
+   "title": "Phonetics - Vowels: Crash Course Linguistics",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 684
+  }
+ ]
+}

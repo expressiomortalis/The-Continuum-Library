@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "President Jimmy Carter with Canadian Prime Minister Pierre Trudeau.png",
+   "w": 9999,
+   "caption": "Pierre Trudeau (left) with Jimmy Carter",
+   "credit": "White House, US National Archives, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bilingual Stop Sign, Parliament Hill, Ottawa, Ontario (30069234595).jpg",
+   "w": 9999,
+   "caption": "A stop sign in two languages, Ottawa",
+   "credit": "Ken Lund, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ytDkMTHwTyo",
+   "title": "Canada in Focus: Bilingual, But More",
+   "credit": "Canada's History on YouTube",
+   "start": 0,
+   "end": 283
+  }
+ ]
+}

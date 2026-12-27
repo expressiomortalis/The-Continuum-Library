@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Taalmonument 2.JPG",
+   "w": 9999,
+   "caption": "The Afrikaans Language Monument, Paarl",
+   "credit": "Chell Hill, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "AfrikaanseTaalmonumentSlogan.jpg",
+   "w": 9999,
+   "caption": "Words at the monument: \"We are serious about this\"",
+   "credit": "Dewet, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lqXyIFG-lZ4",
+   "title": "Afrikaans: Past, Present and Future",
+   "credit": "SABC News on YouTube",
+   "start": 0,
+   "end": 659
+  }
+ ]
+}

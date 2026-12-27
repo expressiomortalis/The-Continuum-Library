@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Serments de Strasbourg.jpg",
+   "w": 9999,
+   "caption": "The page with the Oaths of Strasbourg",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Oaths of Strasbourg facsimile 1.png",
+   "w": 9999,
+   "caption": "The oath in early French, copied by hand",
+   "credit": "Excelsius, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "a2TWBBxwhbU",
+   "title": "Why French sounds so unlike other Romance languages",
+   "credit": "NativLang on YouTube",
+   "start": 0,
+   "end": 716
+  }
+ ]
+}

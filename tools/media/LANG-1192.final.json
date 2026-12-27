@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Origin of Hiragana from Cursive Kanji Chart.png",
+   "w": 9999,
+   "caption": "How hiragana grew from Chinese characters",
+   "credit": "Quinlan718, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Toganoo-gire (Miho Museum).jpg",
+   "w": 9999,
+   "caption": "Poems of the Man'yoshu, from an old copy",
+   "credit": "Minamoto no Kaneyuki (attributed), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Myoe Shonin Kashu.jpg",
+   "w": 9999,
+   "caption": "Poems of the monk Myōe, written in kana",
+   "credit": "Kōshin (高信), Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "bcdYKxHT8kY",
+   "title": "The Hardest Writing System!",
+   "credit": "NativLang on YouTube",
+   "start": 0,
+   "end": 431
+  }
+ ]
+}

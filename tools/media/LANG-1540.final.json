@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "August Schleicher 1869 Kriehuber.jpg",
+   "w": 9999,
+   "caption": "August Schleicher",
+   "credit": "Friedrich Kriehuber, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Schleicher Tree.jpg",
+   "w": 9999,
+   "caption": "Schleicher's family tree of languages",
+   "credit": "August Schleicher, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iWDKsHm6gTA",
+   "title": "How languages evolve",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 243
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Great Vowel Shift.gif",
+   "w": 9999,
+   "caption": "Where English long vowels stood before the shift",
+   "credit": "RafalMajewskiPL, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Chaucer-canterburytales-miller.jpg",
+   "w": 9999,
+   "caption": "A page of Chaucer, written before the shift",
+   "credit": "Geoffrey Chauncer, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3hqQpziIETo",
+   "title": "The Great Vowel Shift",
+   "credit": "Simon Roper on YouTube",
+   "start": 0,
+   "end": 387
+  }
+ ]
+}

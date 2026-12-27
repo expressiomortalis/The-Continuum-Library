@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "James Murray in a scriptorium.jpg",
+   "w": 9999,
+   "caption": "James Murray in his Scriptorium, Oxford",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "OED quotation slip.jpg",
+   "w": 9999,
+   "caption": "A quotation slip sent in by a reader",
+   "credit": "Daphne Preston-Kendal, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "OED2 volumes.jpg",
+   "w": 9999,
+   "caption": "Volumes of the second edition",
+   "credit": "Dan (mrpolyonymous on Flickr), Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xtIaDxYZp2k",
+   "title": "The History of OED Appeals",
+   "credit": "Oxford Academic on YouTube",
+   "start": 0,
+   "end": 223
+  }
+ ]
+}

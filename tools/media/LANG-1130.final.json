@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Shuowen.jpg",
+   "w": 9999,
+   "caption": "Cover of a printed copy of Xu Shen's dictionary",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Shuowen-子.png",
+   "w": 9999,
+   "caption": "Entry for the character for \"child\"",
+   "credit": "Xu Shen, Xu Xuan, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "U0EySK4T2aY",
+   "title": "The secret behind how Chinese characters work",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 288
+  }
+ ]
+}

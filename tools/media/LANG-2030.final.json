@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Eyak lang.png",
+   "w": 9999,
+   "caption": "Where Eyak was spoken in Alaska",
+   "credit": "Ishwar, P. S. Burton, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Cordova Alaska aerial.jpg",
+   "w": 9999,
+   "caption": "Cordova, Alaska, in Eyak country",
+   "credit": "Forest Service Alaska Region, USDA, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Qr8QsNCe3C4",
+   "title": "Why do languages die?",
+   "credit": "The Economist on YouTube",
+   "start": 0,
+   "end": 207
+  },
+  {
+   "id": "PXB3-yVGHcI",
+   "title": "How to save a language from extinction",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 407
+  }
+ ]
+}

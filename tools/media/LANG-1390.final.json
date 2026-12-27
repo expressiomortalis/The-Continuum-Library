@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sir William Jones (1746–1794).jpg",
+   "w": 9999,
+   "caption": "William Jones, by Joshua Reynolds",
+   "credit": "Joshua Reynolds, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Asiatic Society - Old Building - 1B Park Street - Kolkata 2015-02-18 2832.JPG",
+   "w": 9999,
+   "caption": "The Asiatic Society's old building, Kolkata",
+   "credit": "Biswarup Ganguly, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "if65DLRsEIE",
+   "title": "Professor Javed Majeed: Sir William Jones",
+   "credit": "Royal Asiatic Society on YouTube",
+   "start": 0,
+   "end": 3450
+  }
+ ]
+}

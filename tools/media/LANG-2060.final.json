@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sami Language Recognition.jpg",
+   "w": 9999,
+   "caption": "Where Sámi languages are official",
+   "credit": "Johanna Roto, Nordregio, Wikimedia Commons, free use with credit"
+  },
+  {
+   "commons": "Sami alphabet 1933.jpg",
+   "w": 9999,
+   "caption": "A Sámi alphabet from 1933",
+   "credit": "Geoalex, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-eOxQIfZrVg",
+   "title": "Join the International Decade of Indigenous Languages",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 356
+  }
+ ]
+}

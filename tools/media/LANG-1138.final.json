@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Kam-med-runer-fra-Vimose DO-4148 2000.jpg",
+   "w": 9999,
+   "caption": "The Vimose comb, with early runes",
+   "credit": "National Museum of Denmark, Wikimedia Commons, CC BY-SA 2.5"
+  },
+  {
+   "commons": "Einangsteinen inscription.jpg",
+   "w": 9999,
+   "caption": "Runes on the Einang stone, Norway",
+   "credit": "Unknown author, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Rökstenen 1.JPG",
+   "w": 9999,
+   "caption": "The Rök runestone, Sweden",
+   "credit": "Bengt Olof ÅRADSSON, Wikimedia Commons, CC BY 1.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "wOcVy5dvwjs",
+   "title": "The secret messages of Viking runestones",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 275
+  }
+ ]
+}

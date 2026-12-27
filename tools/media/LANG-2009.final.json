@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Int-mother-lang-day-monument.jpg",
+   "w": 9999,
+   "caption": "Mother Language Day monument, Sydney",
+   "credit": "Anisur Rahman, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Shaheed Minar.JPG",
+   "w": 9999,
+   "caption": "The Shaheed Minar, Dhaka",
+   "credit": "Mostaque Ahammed, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aMDxUFbkE_M",
+   "title": "What's your mother language?",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 131
+  }
+ ]
+}

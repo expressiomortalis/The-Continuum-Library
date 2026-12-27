@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Rosetta Stone.JPG",
+   "w": 9999,
+   "caption": "The Rosetta Stone in the British Museum",
+   "credit": "© Hans Hillewaert, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Tetradrachme Ptolémée V.jpg",
+   "w": 9999,
+   "caption": "Coin of Ptolemy V, the king of the decree",
+   "credit": "cgb.fr, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "klJBwnBHET8",
+   "title": "The Rosetta Stone and what it actually says",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 995
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "American School for the Deaf, main building, August 10, 2008.jpg",
+   "w": 9999,
+   "caption": "The American School for the Deaf",
+   "credit": "Ragesoss, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Laurent clerc 1869.jpg",
+   "w": 9999,
+   "caption": "Laurent Clerc, the school's first deaf teacher",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Thomas Hopkins Gallaudet circa 1842.jpg",
+   "w": 9999,
+   "caption": "Thomas Hopkins Gallaudet, about 1842",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "QOa6WqMpsDE",
+   "title": "American School for the Deaf",
+   "credit": "Noah Webster House on YouTube",
+   "start": 0,
+   "end": 685
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Dresden Codex pp.58-62 78.jpg",
+   "w": 9999,
+   "caption": "Pages of the Dresden Codex",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "De Landa alphabet.jpg",
+   "w": 9999,
+   "caption": "De Landa's \"alphabet\", which Knorozov used",
+   "credit": "This file is lacking author information., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Yuri Knorosov monument in Mérida, Yucatán (cropped).jpg",
+   "w": 9999,
+   "caption": "Monument to Knorozov in Mérida, Mexico",
+   "credit": "Yodigo, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "xIWxJc-4Hqs",
+   "title": "Deciphering the Maya Code",
+   "credit": "Canadian Museum of History on YouTube",
+   "start": 0,
+   "end": 444
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hunminjeongum.jpg",
+   "w": 9999,
+   "caption": "First page of the Hunminjeongeum",
+   "credit": "Sejong the Great of Joseon, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hunminjeongeum Eonhae 01 (cropped).jpg",
+   "w": 9999,
+   "caption": "The Korean version of the Hunminjeongeum",
+   "credit": "Government of Joseon, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "j9hzK0K1L4I",
+   "title": "How Korea crafted a better alphabet",
+   "credit": "NativLang on YouTube",
+   "start": 0,
+   "end": 264
+  }
+ ]
+}

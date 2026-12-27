@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Unknown Tibetan Sanskrit Text.jpg",
+   "w": 9999,
+   "caption": "A prayer text printed in Tibetan script",
+   "credit": "Учхљёная, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "The King Songtsen Gampo.jpg",
+   "w": 9999,
+   "caption": "Statue of King Songtsen Gampo",
+   "credit": "Bhavna Sayana, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Tibetan Varnamala.png",
+   "w": 9999,
+   "caption": "Letters of the Tibetan script",
+   "credit": "Symphonicallyu, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "btn0-Vce5ug",
+   "title": "The Hardest Language To Spell",
+   "credit": "NativLang on YouTube",
+   "start": 0,
+   "end": 544
+  }
+ ]
+}

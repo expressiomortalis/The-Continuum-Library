@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "William C Stokoe Jr.tif",
+   "w": 9999,
+   "caption": "William Stokoe",
+   "credit": "Lynn Johnson, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "ASL convention.jpg",
+   "w": 9999,
+   "caption": "A talk in American Sign Language",
+   "credit": "Patrick Dentler, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aWXKUHBZgWo",
+   "title": "Sign Languages and the Mind",
+   "credit": "Yale University on YouTube",
+   "start": 0,
+   "end": 4050
+  }
+ ]
+}

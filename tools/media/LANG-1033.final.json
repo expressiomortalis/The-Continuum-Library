@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "GilgameshTablet.jpg",
+   "w": 9999,
+   "caption": "The flood tablet of Gilgamesh, in Akkadian",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Inscription of Naram-Sin.jpg",
+   "w": 9999,
+   "caption": "Inscription of Naram-Sin of Akkad",
+   "credit": "Nic McPhee, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "j7nM3YOwu00",
+   "title": "Young explorers: a brief history of writing",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 360
+  }
+ ]
+}

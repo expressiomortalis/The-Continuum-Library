@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Engraving of Louis Braille by Henri Thiriat (cropped).jpg",
+   "w": 9999,
+   "caption": "Louis Braille",
+   "credit": "Henri Thiriat, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "First version French braille code c1824.jpg",
+   "w": 9999,
+   "caption": "The first version of the braille code",
+   "credit": "SteveStrummer, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "DSC 4050-MR-Braille.jpg",
+   "w": 9999,
+   "caption": "Reading braille",
+   "credit": "Christophe Moustier, Wikimedia Commons, free use with credit"
+  }
+ ],
+ "videos": [
+  {
+   "id": "o9BOQ6IpTSE",
+   "title": "The incredible story of the boy who invented Braille",
+   "credit": "BBC Ideas on YouTube",
+   "start": 0,
+   "end": 211
+  },
+  {
+   "id": "zTXrE-pR5sY",
+   "title": "French Honour Braille (1952)",
+   "credit": "British Pathé on YouTube",
+   "start": 0,
+   "end": 99
+  }
+ ]
+}

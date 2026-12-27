@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "NAMA Linear B tablet of Pylos.jpg",
+   "w": 9999,
+   "caption": "A Linear B tablet from Pylos",
+   "credit": "Sharon Mollerus, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Clay Tablet inscribed with Linear B script.jpg",
+   "w": 9999,
+   "caption": "Clay tablet with Linear B",
+   "credit": "vintagedept, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iePEw_cHp8s",
+   "title": "The race to decode a mysterious language",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 285
+  },
+  {
+   "id": "dYmWys8cAXo",
+   "title": "The Decipherment of Linear B",
+   "credit": "Cambridge University Press on YouTube",
+   "start": 0,
+   "end": 246
+  }
+ ]
+}

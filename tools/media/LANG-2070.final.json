@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Cone elamite lineaire Sb17830.jpg",
+   "w": 9999,
+   "caption": "Clay cone with Linear Elamite text",
+   "credit": "Zunkir, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Tablette elamite lineaire Sb9382.jpg",
+   "w": 9999,
+   "caption": "Clay tablet with Linear Elamite text",
+   "credit": "Zunkir, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ohtWXgyaD2I",
+   "title": "François Desset deciphers the writing system",
+   "credit": "Università di Padova on YouTube",
+   "start": 0,
+   "end": 673
+  }
+ ]
+}

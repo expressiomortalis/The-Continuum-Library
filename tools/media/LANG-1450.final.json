@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Jean-François Champollion, by Léon Cogniet.jpg",
+   "w": 9999,
+   "caption": "Jean-François Champollion",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Champollion table.jpg",
+   "w": 9999,
+   "caption": "Champollion's table of signs",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yeQ-6eyMQ_o",
+   "title": "How The Rosetta Stone Unlocked Hieroglyphics",
+   "credit": "Tom Scott on YouTube",
+   "start": 0,
+   "end": 166
+  },
+  {
+   "id": "Z8dZSySRX_g",
+   "title": "Why was the Rosetta Stone so important?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 317
+  }
+ ]
+}

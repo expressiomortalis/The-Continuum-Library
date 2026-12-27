@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Steven Pinker in 2023.jpg",
+   "w": 9999,
+   "caption": "Steven Pinker in 2023",
+   "credit": "Christopher Michel, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "LjQM8PzCEY0",
+   "title": "What our language habits reveal",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 1062
+  },
+  {
+   "id": "3-son3EJTrU",
+   "title": "Language as a Window into Human Nature",
+   "credit": "Royal Society of Arts on YouTube",
+   "start": 0,
+   "end": 654
+  }
+ ]
+}

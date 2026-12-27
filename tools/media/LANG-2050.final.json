@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "The-Transformer-model-architecture (2017, color).png",
+   "w": 9999,
+   "caption": "The Transformer, the network design behind it",
+   "credit": "Ashish Vaswani et al., Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3npuPXvA_g8",
+   "title": "Computational Linguistics: Crash Course Linguistics",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 683
+  },
+  {
+   "id": "TXStQ3MFod4",
+   "title": "Does it still make sense to learn a language in the age of AI?",
+   "credit": "DW News on YouTube",
+   "start": 0,
+   "end": 598
+  }
+ ]
+}

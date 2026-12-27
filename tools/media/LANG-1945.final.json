@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Bilingual ticket sign at train station in Auckland, New Zealand.jpg",
+   "w": 9999,
+   "caption": "A sign in Māori and English, Auckland",
+   "credit": "Mrtimmydee, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "First Lessons in the Maori Language, title page 1862.jpeg",
+   "w": 9999,
+   "caption": "First Lessons in the Maori Language, 1862",
+   "credit": "William Leonard Williams, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "93u5sM4JJbU",
+   "title": "Te Reo Māori: A new era for the language",
+   "credit": "TEDx Talks on YouTube",
+   "start": 0,
+   "end": 713
+  }
+ ]
+}

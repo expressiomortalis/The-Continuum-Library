@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Orrmulum.jpg",
+   "w": 9999,
+   "caption": "A page of the Ormulum",
+   "credit": "Orm, about 1175, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hengwrt Chaucer (f.2.r) title page.jpg",
+   "w": 9999,
+   "caption": "The Hengwrt copy of the Canterbury Tales",
+   "credit": "National Library of Wales, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "h0ZrBr9DOwA",
+   "title": "Everything you need to know to read The Canterbury Tales",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 276
+  },
+  {
+   "id": "lXXhsnRqm0U",
+   "title": "Chaucer's Middle English",
+   "credit": "Oxford Academic on YouTube",
+   "start": 0,
+   "end": 99
+  }
+ ]
+}

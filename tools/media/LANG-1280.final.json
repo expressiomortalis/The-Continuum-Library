@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Codex florentino 51 9.jpg",
+   "w": 9999,
+   "caption": "Craftsmen at work, beside text in Nahuatl",
+   "credit": "Bernardino de Sahagún, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Bernardino de Sahagún (2).jpg",
+   "w": 9999,
+   "caption": "Bernardino de Sahagún",
+   "credit": "Unknown author, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Aztec drums, Florentine Codex..jpg",
+   "w": 9999,
+   "caption": "Aztec drums in the Florentine Codex",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-WmF1Rwoy-M",
+   "title": "The Florentine Codex: Visual and Textual Dialogues",
+   "credit": "Getty Research Institute on YouTube",
+   "start": 0,
+   "end": 4621
+  }
+ ]
+}

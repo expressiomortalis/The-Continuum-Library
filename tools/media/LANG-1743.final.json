@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Benjamin Lee Whorf by Bachrach (cropped).jpg",
+   "w": 9999,
+   "caption": "Benjamin Lee Whorf, about 1936",
+   "credit": "Bachrach Studios, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RKK7wGAYP6k",
+   "title": "How Language Shapes the Way We Think",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 853
+  },
+  {
+   "id": "CmZdGo6b5yA",
+   "title": "Does the language you speak change how you think?",
+   "credit": "Tom Scott on YouTube",
+   "start": 0,
+   "end": 325
+  }
+ ]
+}

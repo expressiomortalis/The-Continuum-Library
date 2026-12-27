@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Sweetgrass Basket Maker.jpg",
+   "w": 9999,
+   "caption": "A Gullah basket maker in Charleston",
+   "credit": "Mattstone911, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Guadeloupe creole 2010-03-30.JPG",
+   "w": 9999,
+   "caption": "A sign in Guadeloupean Creole asks drivers to slow down",
+   "credit": "Kim Hansen, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "jBPvqU43pAs",
+   "title": "The Gullah Language",
+   "credit": "Gullah Museum of HHI on YouTube",
+   "start": 0,
+   "end": 171
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Lexical list vessels 1928.445b.jpg",
+   "w": 9999,
+   "caption": "Clay tablet with a word list of vessels",
+   "credit": "Zunkir, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Clay tablet, lexical text, listing 58 different terms for pig. From Uruk, Iraq. 3200 BCE. Pergamon Museum.jpg",
+   "w": 9999,
+   "caption": "A list of 58 terms for pigs, from Uruk",
+   "credit": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "XVmsfL5LG90",
+   "title": "How to write cuneiform with Irving Finkel",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 1577
+  }
+ ]
+}

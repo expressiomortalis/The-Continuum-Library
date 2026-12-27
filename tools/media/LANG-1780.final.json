@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "IBM 701console.jpg",
+   "w": 9999,
+   "caption": "Console of an IBM 701",
+   "credit": "Dan, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "IBM 701 frame.jpg",
+   "w": 9999,
+   "caption": "Part of an IBM 701 computer",
+   "credit": "Dan, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "3npuPXvA_g8",
+   "title": "Computational Linguistics: Crash Course Linguistics",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 683
+  }
+ ]
+}

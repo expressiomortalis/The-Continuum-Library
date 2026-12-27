@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Rasmus Rask2.jpg",
+   "w": 9999,
+   "caption": "Rasmus Rask",
+   "credit": "Bærentzen, Emil (30.10.1799-14.2.1868), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Elisabet Ney - Bust of Jacob Grimm (1856-58).jpg",
+   "w": 9999,
+   "caption": "Bust of Jacob Grimm, by Elisabet Ney",
+   "credit": "Illustratedjc, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "dNkMC92kFLA",
+   "title": "Language Change and Historical Linguistics",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 733
+  }
+ ]
+}

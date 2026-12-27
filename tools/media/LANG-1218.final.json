@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Early Yiddish Passage.png",
+   "w": 9999,
+   "caption": "Oldest known Yiddish sentence, in the letters, 1272",
+   "credit": "Simhah ben Yehudah, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Wormser Machsor 1.jpg",
+   "w": 9999,
+   "caption": "A page of the Worms Machzor, 1272",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "IKc3D-aw5A4",
+   "title": "History of Yiddish",
+   "credit": "YIVO Institute for Jewish Research on YouTube",
+   "start": 0,
+   "end": 4248
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Indo-European migrations.jpg",
+   "w": 9999,
+   "caption": "How Indo-European languages may have spread",
+   "credit": "DEMIS Mapserver, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Yamna culture tomb.jpg",
+   "w": 9999,
+   "caption": "A grave of the Yamnaya people",
+   "credit": "XVodolazx, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "YEaSxhcns7Y",
+   "title": "Where did English come from?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 294
+  },
+  {
+   "id": "KdQwalCPNAs",
+   "title": "How Indo-European Languages Evolved",
+   "credit": "Insider Science on YouTube",
+   "start": 0,
+   "end": 95
+  }
+ ]
+}

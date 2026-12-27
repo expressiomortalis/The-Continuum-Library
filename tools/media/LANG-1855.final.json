@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Wilder Penfield Pavilion Montreal.jpg",
+   "w": 9999,
+   "caption": "Penfield Pavilion, Montreal",
+   "credit": "Yoho2001, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Qh8QlfYLUO0",
+   "title": "Why Can't Adults Learn Languages Like Children?",
+   "credit": "Tom Scott on YouTube",
+   "start": 0,
+   "end": 240
+  },
+  {
+   "id": "G2XBIkHW954",
+   "title": "The linguistic genius of babies",
+   "credit": "TED on YouTube",
+   "start": 0,
+   "end": 808
+  }
+ ]
+}

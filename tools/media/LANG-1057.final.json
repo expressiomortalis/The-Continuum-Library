@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "P46.jpg",
+   "w": 9999,
+   "caption": "A page of Paul's letters in Koine Greek",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Diadoch.png",
+   "w": 9999,
+   "caption": "Kingdoms after Alexander, where Koine was used",
+   "credit": "Javierfv1212, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4tL_UTH0SLs",
+   "title": "Alexander the Great and Hellenization",
+   "credit": "World History Encyclopedia on YouTube",
+   "start": 0,
+   "end": 485
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "images": [
+  {
+   "commons": "French Institute, Paris 2014 002.jpg",
+   "w": 9999,
+   "caption": "The Institut de France, home of the Academy",
+   "credit": "Dennis G. Jarvis, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "DictionaryFrenchAcademy1835.jpg",
+   "w": 9999,
+   "caption": "The Academy's dictionary, 1835 edition",
+   "credit": "Académie française, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Champaigne portrait richelieu eb.jpg",
+   "w": 9999,
+   "caption": "Cardinal Richelieu, founder of the Academy",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Acad-1694-Im1.png",
+   "w": 9999,
+   "caption": "Opening picture of the Academy's first dictionary",
+   "credit": "Académie française, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2Eg3qw_Cwuo",
+   "title": "Inside the Académie Française",
+   "credit": "FRANCE 24 English on YouTube",
+   "start": 0,
+   "end": 253
+  }
+ ]
+}

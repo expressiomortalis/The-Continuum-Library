@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Linear A cup.png",
+   "w": 9999,
+   "caption": "Linear A on a cup",
+   "credit": "Evans, Arthur, Sir, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chania Museum Linear-A-Inschrift 01.jpg",
+   "w": 9999,
+   "caption": "Linear A tablet, Chania Museum",
+   "credit": "Olaf Tausch, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Hagia Triada 3.jpg",
+   "w": 9999,
+   "caption": "Ruins of Hagia Triada, Crete",
+   "credit": "Marcin Łuczak, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iePEw_cHp8s",
+   "title": "The race to decode a mysterious language",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 285
+  }
+ ]
+}

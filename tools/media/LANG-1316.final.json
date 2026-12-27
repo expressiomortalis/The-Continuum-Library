@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Antoine Arnauld4.jpg",
+   "w": 9999,
+   "caption": "Antoine Arnauld",
+   "credit": "Jean Baptiste de Champaigne, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RQW3zC5QaY4",
+   "title": "What do all languages have in common?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 319
+  }
+ ]
+}

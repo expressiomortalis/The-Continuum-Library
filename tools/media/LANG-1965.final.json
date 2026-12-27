@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Linguist Joseph Greenberg (1967).jpg",
+   "w": 9999,
+   "caption": "Joseph Greenberg, about 1967",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "LocationNSAm.png",
+   "w": 9999,
+   "caption": "North and South America",
+   "credit": "Spacepotato, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chibcha lang.png",
+   "w": 9999,
+   "caption": "Chibchan languages, one group Greenberg studied",
+   "credit": "Davius, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Nxyo83cQjhI",
+   "title": "World Languages: Crash Course Linguistics",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 700
+  }
+ ]
+}

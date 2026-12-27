@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Palenque glyphs-edit1.jpg",
+   "w": 9999,
+   "caption": "Maya glyphs at Palenque",
+   "credit": "Kwamikagami, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tikal Temple II.jpg",
+   "w": 9999,
+   "caption": "Temple II at Tikal",
+   "credit": "Mike Vondran derivative work: MrPanyGoff, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lgsQndSyfHg",
+   "title": "What's hiding inside Maya glyphs",
+   "credit": "NativLang on YouTube",
+   "start": 0,
+   "end": 331
+  }
+ ]
+}
