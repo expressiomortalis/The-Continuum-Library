@@ -11,6 +11,6 @@ a+=[{"insertDimension":{"range":{"sheetId":S[b],"dimension":"ROWS","startIndex":
 print(json.dumps(a));p=[]
 for k in [b,*o]:
     s,n=W[k]
-    for x,y in ((0,6),(7,18)): p.append({"copyPaste":{"source":{"sheetId":990001,"startRowIndex":s,"endRowIndex":s+n,"startColumnIndex":x,"endColumnIndex":y},"destination":{"sheetId":S[k],"startRowIndex":2,"endRowIndex":2+n,"startColumnIndex":x,"endColumnIndex":y},"pasteType":"PASTE_VALUES"}})
-    p.append({"findReplace":{"find":"⏎","replacement":"\n","range":{"sheetId":S[k],"startRowIndex":2,"endRowIndex":2+n,"startColumnIndex":17,"endColumnIndex":18}}})
+    for x,y in ((0,6),(7,17)): p.append({"copyPaste":{"source":{"sheetId":990001,"startRowIndex":s,"endRowIndex":s+n,"startColumnIndex":x,"endColumnIndex":y},"destination":{"sheetId":S[k],"startRowIndex":2,"endRowIndex":2+n,"startColumnIndex":x,"endColumnIndex":y},"pasteType":"PASTE_VALUES"}})
+    p.append({"findReplace":{"find":"⏎","replacement":"\n","range":{"sheetId":S[k],"startRowIndex":2,"endRowIndex":2+n,"startColumnIndex":12,"endColumnIndex":17}}})
 print();print(json.dumps(p,ensure_ascii=False));print(len(I),'rows',W[b])
