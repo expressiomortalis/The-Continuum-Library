@@ -2844,5 +2844,9 @@ LIBRARY["links"] = [
   {"from": "REL-1345", "to": "REL-2270", "why": "The church goes back to the Christians of Aksum.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/ethiopian-orthodox-tewahedo-church"},
   {"from": "REL-1202", "to": "REL-2251", "why": "The council checked these Pali texts.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/buddhist-councils"},
   {"from": "REL-2035", "to": "REL-2038", "why": "Another feat of the same hero.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/myth-maui"},
-  {"from": "REL-1512", "to": "REL-1515", "why": "The brothers descend from the sun goddess.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/palace-sea-god-japanese-folktale"}
+  {"from": "REL-1512", "to": "REL-1515", "why": "The brothers descend from the sun goddess.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/palace-sea-god-japanese-folktale"},
+  {"from": "REL-1166", "to": "REL-1168", "why": "The same emperor also marked the holy places.", "source": "https://whc.unesco.org/en/list/666/"},
+  {"from": "REL-1700", "to": "REL-1896", "why": "The Amish began as a split among these Anabaptists.", "source": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/amish-culture"},
+  {"from": "REL-1575", "to": "REL-2132", "why": "Oisín is Finn's son.", "source": "https://www.ebsco.com/research-starters/history/ossian-irish-warrior-poet"},
+  {"from": "REL-2025", "to": "REL-2028", "why": "The tale is in the same epic.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/kalevala-elias-lonnrot"}
 ];
