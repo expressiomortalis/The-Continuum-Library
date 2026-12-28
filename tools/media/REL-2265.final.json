@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "John Frum flag raising.jpg",
+   "w": 9999,
+   "caption": "The flags at a John Frum village on Tanna",
+   "credit": "Flickr user Charmaine Tham, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "JohnFrumCrossTanna1967.jpg",
+   "w": 9999,
+   "caption": "A red cross of the John Frum movement, Tanna, 1967",
+   "credit": "Tim Ross, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "djzOCn4k1WI",
+   "title": "Meet the chief of Vanuatu's 'cargo cult'",
+   "credit": "CNN on YouTube",
+   "start": 0,
+   "end": 74
+  }
+ ]
+}

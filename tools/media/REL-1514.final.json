@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Izanagi y Izanami, Totoya Hokkei.jpg",
+   "w": 9999,
+   "caption": "Izanagi and Izanami, print by Totoya Hokkei",
+   "credit": "Totoya Hokkei, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Kobayashi Izanami and Izanagi.jpg",
+   "w": 9999,
+   "caption": "Izanagi and Izanami stir the sea, by Kobayashi Eitaku",
+   "credit": "Kobayashi Eitaku, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BGPo-TvgiGc",
+   "title": "Izanami and Izanagi",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 406
+  }
+ ]
+}

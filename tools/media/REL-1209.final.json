@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Midas gold2.jpg",
+   "w": 9999,
+   "caption": "Midas turns his daughter to gold, drawn by Walter Crane",
+   "credit": "Walter Crane, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "nn8YGPZdCvA",
+   "title": "The myth of King Midas and his golden touch",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 305
+  }
+ ]
+}

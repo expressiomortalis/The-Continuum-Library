@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Matteo Ricci and Xu Guangqi from Athanasius Kircher (3756759).jpg",
+   "w": 9999,
+   "caption": "Matteo Ricci and Xu Guangqi, a print of 1667",
+   "credit": "Athanasius Kircher, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Impossible Black Tulip- World map, panels 1&6 Bologna.jpg",
+   "w": 9999,
+   "caption": "Part of Ricci's Chinese world map of 1602",
+   "credit": "Matteo Ricci, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "tO93HXPXmvI",
+   "title": "Christianity in Asia: portrait of Matteo Ricci",
+   "credit": "Asian Civilisations Museum on YouTube",
+   "start": 0,
+   "end": 60
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Douris cup Jason Vatican 16545.jpg",
+   "w": 9999,
+   "caption": "Athena watches the serpent bring up Jason, about 480 BCE",
+   "credit": "Douris, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Erasmus Quellinus (II)- Jason with the Golden Fleece, 1630.jpg",
+   "w": 9999,
+   "caption": "Jason with the Golden Fleece, painted by Quellinus",
+   "credit": "Erasmus Quellinus II, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hercules Fighting Aboard The Argonauts' Ship MET DP855013.jpg",
+   "w": 9999,
+   "caption": "Hercules fights aboard the Argonauts' ship, an old print",
+   "credit": "Metropolitan Museum of Art, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "M7cIc7IAN6U",
+   "title": "The myth of Jason, Medea and the Golden Fleece",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 287
+  }
+ ]
+}

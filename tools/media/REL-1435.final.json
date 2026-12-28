@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Nestorian Stele (front).JPG",
+   "w": 9999,
+   "caption": "The stone of 781 that tells of the church in China",
+   "credit": "Stone by Jingjing, 781, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Church of the East Cross on the Nestorian Stele.jpg",
+   "w": 9999,
+   "caption": "The cross at the top of the stone, a drawing",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Da Qin Pagoda.jpg",
+   "w": 9999,
+   "caption": "The Daqin Pagoda, which some link to the early church",
+   "credit": "J. Coster, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "mTWJbtSaS6Y",
+   "title": "The Nestorian Stele in China",
+   "credit": "Museum of the Bible on YouTube",
+   "start": 0,
+   "end": 67
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Salem Village - map of - Project Gutenberg eText 17845.jpg",
+   "w": 9999,
+   "caption": "Map of Salem Village as it was in 1692",
+   "credit": "W.P. Upham, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "SarahWildesArrestWarrant.jpg",
+   "w": 9999,
+   "caption": "The order to arrest Sarah Wildes, April 1692",
+   "credit": "John Hathorne and Jonathan Corwin, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "NVd8kuufBhM",
+   "title": "What really happened during the Salem Witch Trials",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 331
+  }
+ ]
+}
