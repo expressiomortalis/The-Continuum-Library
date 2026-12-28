@@ -59,7 +59,7 @@ I|REL-1800|Osun groove Osogbo.jpg|A shrine among the trees
 I|REL-1800|Osun Osogbo 2026 (Crowded Sacred Grove Pathways).jpg|Crowds at the festival in the grove, 2026
 V|REL-1800|I4m6Uuckfp4|Osun-Osogbo Sacred Grove, Nigeria|The Met|12:02
 I|REL-1820|Guru Arjan.jpg|Guru Arjan, painted by artists from Kangra
-I|REL-1820|True-colour photograph - Lahore, India (now Pakistan). Sikh Temple in 1914 (Gurdwara Dera Sahib in Lahore).jpg|The gurdwara for Guru Arjan in Lahore, 1914, early color photo
+I|REL-1820|True-colour photograph - Lahore, India (now Pakistan). Sikh Temple in 1914 (Gurdwara Dera Sahib in Lahore).jpg|The gurdwara for Guru Arjan in Lahore, 1914, early colour photo
 I|REL-1820|Gurdwara Dera Sahib and Samadhi of Ranjit Singh.jpg|The place today, beside the tomb of Ranjit Singh
 I|REL-1830|Mama Ocllo, Peru, circa 1840, San Antonio Museum of Art.jpg|Mama Ocllo with thread to spin, painted about 1840
 I|REL-1830|Brooklyn Museum - Manco Capac, First Inca, 1 of 14 Portraits of Inca Kings.jpg|Manco Capac holds the sun, painted in the 1700s
@@ -85,6 +85,7 @@ V|REL-2035|eBB3RKazIj8|Ma'ui, Oceania's Hero|CrashCourse|13:24
 I|REL-2036|Bilibin. Baba Yaga.jpg|Baba Yaga flies in a mortar, by Ivan Bilibin
 I|REL-2036|Сказка Баба-яга 3.jpg|Baba Yaga on her way, by Nikolai Bogatov
 I|REL-2036|Baba-Yaga Lubok1.jpg|Baba Yaga dances with an old man, Russian print, 1700s
+V|REL-2036|F2TkyY7tjFU|Baba Yaga: When Wishes Come True|Extra History|10:28
 I|REL-2115|Belur Math, Howrah.jpg|Belur Math near Kolkata, the home of the mission
 I|REL-2115|Swami Vivekananda-1893-09-signed.jpg|Vivekananda in Chicago, 1893
 I|REL-2115|Ramakrishna Monastic Disciples 1899.jpg|Vivekananda's fellow monks in 1899
