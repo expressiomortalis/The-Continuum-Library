@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Giovanni Domenico Tiepolo - The Procession of the Trojan Horse in Troy - WGA22382.jpg",
+   "w": 9999,
+   "caption": "The Trojan Horse is pulled into Troy, by G. D. Tiepolo",
+   "credit": "Giovanni Domenico Tiepolo, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "GD Tiepolo Construction du cheval de Troie.jpg",
+   "w": 9999,
+   "caption": "The Greeks build the horse, by G. D. Tiepolo",
+   "credit": "Giovanni Domenico Tiepolo, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "_ZmTQIFA9fY",
+   "title": "The one guy who was right about the Trojan Horse",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 353
+  }
+ ]
+}

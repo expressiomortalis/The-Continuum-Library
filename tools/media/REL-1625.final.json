@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Portrait of Dangun.jpg",
+   "w": 9999,
+   "caption": "Portrait of Dangun by Chae Yong-sin",
+   "credit": "Chae Yong-sin, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "참성단 소사나무.jpg",
+   "w": 9999,
+   "caption": "Altar on Ganghwa island, where Dangun is honoured",
+   "credit": "Ssnm1015, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eU5NogcvXiM",
+   "title": "The myth of Dangun",
+   "credit": "King Sejong Institute Foundation on YouTube",
+   "start": 0,
+   "end": 341
+  }
+ ]
+}

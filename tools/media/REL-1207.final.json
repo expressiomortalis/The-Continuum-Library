@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Narcissus-Caravaggio (1594-96) edited.jpg",
+   "w": 9999,
+   "caption": "Narcissus at the water, painted by Caravaggio",
+   "credit": "Caravaggio, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cecil W Rea - Narcisse et Echo.jpg",
+   "w": 9999,
+   "caption": "Narcissus and Echo, by Cecil Rea",
+   "credit": "Cecil William Rea, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "c5N8hRyHYB0",
+   "title": "The myth of Narcissus and Echo",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 297
+  }
+ ]
+}

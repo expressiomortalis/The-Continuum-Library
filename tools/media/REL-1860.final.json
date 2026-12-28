@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "白蛇現形（警世通言）.jpg",
+   "w": 9999,
+   "caption": "The White Snake shows her true form, picture of 1624",
+   "credit": "From Stories to Caution the World, 1624, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Leifeng Pagoda 1910.jpg",
+   "w": 9999,
+   "caption": "The old Leifeng Pagoda in 1910, before it fell",
+   "credit": "Anonymous Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eEeeClBoqK0",
+   "title": "The Chinese myth of the immortal white snake",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 241
+  }
+ ]
+}

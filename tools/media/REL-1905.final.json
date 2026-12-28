@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "17th century Guru Granth Sahib Sikh scripture manuscript page.jpg",
+   "w": 9999,
+   "caption": "Page of a Sikh scripture, 1600s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "\"Sikh priest (Granthi) reading the Grunth (Guru Granth Sahib), Umritsur (Amritsar)\", by William Simpson, circa 1867.png",
+   "w": 9999,
+   "caption": "Reading the Guru Granth Sahib in Amritsar, about 1867",
+   "credit": "William Simpson, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "2017 prakash ritual palki palanquin for Guru Granth Sahib every dawn, Golden temple Amritsar.jpg",
+   "w": 9999,
+   "caption": "The scripture is carried in at dawn, Golden Temple, 2017",
+   "credit": "Ms Sarah Welch, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "sAaCJptfmzE",
+   "title": "Our relationship with the Guru Granth Sahib",
+   "credit": "Sikh Research Institute on YouTube",
+   "start": 0,
+   "end": 244
+  }
+ ]
+}

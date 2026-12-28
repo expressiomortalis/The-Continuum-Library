@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Chimera d'arezzo, fi, 04.JPG",
+   "w": 9999,
+   "caption": "The Chimera of Arezzo, Etruscan bronze, about 400 BCE",
+   "credit": "Sailko, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Bellerophon and Pegasus MET DP832294.jpg",
+   "w": 9999,
+   "caption": "Bellerophon and Pegasus, an old drawing",
+   "credit": "Metropolitan Museum of Art, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Bellerophon, Pegasus, and Athena.jpg",
+   "w": 9999,
+   "caption": "Bellerophon, Pegasus and Athena, Roman wall painting",
+   "credit": "Sergey Sosnovskiy, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "BDprlH1sK_Y",
+   "title": "The myth of Pegasus and the Chimera",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 342
+  }
+ ]
+}

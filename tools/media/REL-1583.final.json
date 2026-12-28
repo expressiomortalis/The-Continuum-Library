@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "English - Martyrdom of Saint Thomas Becket - Walters W3415V - Open Reverse.jpg",
+   "w": 9999,
+   "caption": "The murder of Becket in an English prayer book, 1200s",
+   "credit": "Walters Art Museum, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Thomas Becket Murder.JPG",
+   "w": 9999,
+   "caption": "The murder of Becket, an early medieval picture",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "EGMG5bwBGxk",
+   "title": "How people venerated Thomas Becket",
+   "credit": "The British Museum on YouTube",
+   "start": 0,
+   "end": 714
+  }
+ ]
+}

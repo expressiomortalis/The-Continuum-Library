@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "【地下鉄サリン事件】除染活動に向かう自衛隊員.jpg",
+   "w": 9999,
+   "caption": "A soldier on the way to clean a station, 20 March 1995",
+   "credit": "Japan Ground Self-Defense Force, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Tokyo-metro Kasumigaseki-STA Platform2.jpg",
+   "w": 9999,
+   "caption": "Kasumigaseki station, one of the places attacked",
+   "credit": "MaedaAkihiko, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "-UANRNUk6Uo",
+   "title": "Shoko Asahara and the cult behind the Tokyo attack",
+   "credit": "Guardian News on YouTube",
+   "start": 0,
+   "end": 84
+  }
+ ]
+}
