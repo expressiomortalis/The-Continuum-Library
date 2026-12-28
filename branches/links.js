@@ -2834,5 +2834,15 @@ LIBRARY["links"] = [
   {"from": "HIST-2590", "to": "REL-1659", "why": "The Jews had to leave a few months after this victory.", "source": "https://www.ebsco.com/research-starters/history/jews-are-expelled-spain"},
   {"from": "REL-1805", "to": "GEO-1580", "why": "Ricci's world map appeared while he lived in Beijing.", "source": "https://www.ebsco.com/research-starters/history/matteo-ricci-travels-beijing"},
   {"from": "REL-1773", "to": "REL-2021", "why": "The shrine at this pool got its gold here.", "source": "https://www.designingbuildings.co.uk/wiki/Golden_Temple,_Amritsar"},
-  {"from": "REL-2025", "to": "REL-2027", "why": "The harp story is in the same epic.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/kalevala-elias-lonnrot"}
+  {"from": "REL-2025", "to": "REL-2027", "why": "The harp story is in the same epic.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/kalevala-elias-lonnrot"},
+  {"from": "REL-0972", "to": "REL-1103", "why": "This older flood story is very similar.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/noahs-ark"},
+  {"from": "REL-1604", "to": "REL-1607", "why": "Loki is punished for Baldr's death.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/loki-bound"},
+  {"from": "LIT-1210", "to": "REL-1207", "why": "The poem tells of Narcissus and Echo.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/metamorphoses-ovid"},
+  {"from": "REL-2030", "to": "REL-2052", "why": "Its founders were Millerites who had waited for 1844.", "source": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/seventh-day-adventist-church"},
+  {"from": "REL-1680", "to": "REL-1700", "why": "Menno Simons joined this movement.", "source": "https://www.ebsco.com/research-starters/history/mennonite"},
+  {"from": "REL-1810", "to": "REL-1905", "why": "This scripture became the Guru.", "source": "https://www.reonline.org.uk/festival_event/conferring-of-guruship-on-the-guru-granth-sahib-by-guru-gobind-singh-1708-ce/"},
+  {"from": "REL-1345", "to": "REL-2270", "why": "The church goes back to the Christians of Aksum.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/ethiopian-orthodox-tewahedo-church"},
+  {"from": "REL-1202", "to": "REL-2251", "why": "The council checked these Pali texts.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/buddhist-councils"},
+  {"from": "REL-2035", "to": "REL-2038", "why": "Another feat of the same hero.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/myth-maui"},
+  {"from": "REL-1512", "to": "REL-1515", "why": "The brothers descend from the sun goddess.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/palace-sea-god-japanese-folktale"}
 ];
