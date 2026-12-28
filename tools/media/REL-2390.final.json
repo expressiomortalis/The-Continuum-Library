@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Gurdwara Darbar Sahib Kartarpur 04.jpg",
+   "w": 9999,
+   "caption": "The gurdwara at Kartarpur, Pakistan",
+   "credit": "Shahzaib Damn Cruze, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Gurdwara Darbar Sahib Kartarpur ,Pakistan 01.jpg",
+   "w": 9999,
+   "caption": "The gurdwara from the garden",
+   "credit": "Harvinder Chandigarh, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "Entrance of the Kartarpur Sahib Corridor (or Nanak Marg) from Dera Baba Nanak side of Indian border 02.jpg",
+   "w": 9999,
+   "caption": "The new road on the Indian side",
+   "credit": "Harvinder Chandigarh, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1dEwIQlR_sk",
+   "title": "The Kartarpur corridor for Sikh pilgrims",
+   "credit": "FRANCE 24 on YouTube",
+   "start": 0,
+   "end": 304
+  },
+  {
+   "id": "SmwgeYVXRzg",
+   "title": "Indian Sikhs on historic pilgrimage",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 183
+  }
+ ]
+}

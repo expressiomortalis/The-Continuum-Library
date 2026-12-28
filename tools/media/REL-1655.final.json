@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Cusco Coricancha view1.jpg",
+   "w": 9999,
+   "caption": "The Spanish built a church on top of the Inca sun temple",
+   "credit": "Xauxa, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Cápac Inti Raimi.jpg",
+   "w": 9999,
+   "caption": "The Inca feast of the sun, drawn by Guaman Poma, about 1615",
+   "credit": "Felipe Guaman Poma de Ayala, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Brooklyn Museum - Pachacuti, Tenth Inca, 1 of 14 Portraits of Inca Kings (cropped).jpg",
+   "w": 9999,
+   "caption": "Pachacuti, painted in the 1700s",
+   "credit": "Brooklyn Museum, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ziz4JDL7T8c",
+   "title": "The origins of the Inca Empire",
+   "credit": "Archaeologist Ed Barnhart on YouTube",
+   "start": 0,
+   "end": 706
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Staff of Office Figures spider web and spider motif.jpg",
+   "w": 9999,
+   "caption": "A spider in its web on an Akan staff, Ghana",
+   "credit": "The Met, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6nWba9Ii5Lo",
+   "title": "The myth of Anansi, the trickster spider",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 274
+  },
+  {
+   "id": "G0dsjv9c5MU",
+   "title": "Anansi stories, part 1",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 520
+  }
+ ]
+}

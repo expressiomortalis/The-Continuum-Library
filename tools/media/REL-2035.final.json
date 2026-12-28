@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Te Tohunga - p49.png",
+   "w": 9999,
+   "caption": "Māui pulls up his great fish, drawing from 1907",
+   "credit": "Wilhelm Dittmer, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Hamburg, the Ethnology Museum, Asia Pacific exhibition-10.jpg",
+   "w": 9999,
+   "caption": "Māui, carved on a post in a Māori meeting house",
+   "credit": "Dguendel, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "eBB3RKazIj8",
+   "title": "Ma'ui, Oceania's Hero",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 804
+  }
+ ]
+}

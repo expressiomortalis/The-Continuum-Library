@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Kabir004.jpg",
+   "w": 9999,
+   "caption": "Kabir at his loom, painted about 1825",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Kangra painting of Mirabai, the female Bhakti saint.jpg",
+   "w": 9999,
+   "caption": "Mirabai, Indian painting",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Saint Kabir with Namdeva, Raidas and Pipaji. Jaipur, early 19century, National Museum New Delhi (2).jpg",
+   "w": 9999,
+   "caption": "Kabir weaves beside three other poet saints",
+   "credit": "National Museum, New Delhi, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "DlneOprf3Ik",
+   "title": "Story of Kabir Das",
+   "credit": "Prasar Bharati Archives on YouTube",
+   "start": 0,
+   "end": 1535
+  }
+ ]
+}

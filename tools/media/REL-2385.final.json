@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "The Pleiades Epsilon-180ED extender 1.5x ASI2600MC Pro.png",
+   "w": 9999,
+   "caption": "The Seven Sisters star group, also called the Pleiades",
+   "credit": "Yaumgui24, Wikimedia Commons, CC BY 4.0"
+  },
+  {
+   "commons": "National Museum of Australia (437595660).jpg",
+   "w": 9999,
+   "caption": "The museum in Canberra from the air",
+   "credit": "Percita Dittmar, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "h3f1AMyIS9E",
+   "title": "Seven Sisters songlines tour",
+   "credit": "Western Australian Museum on YouTube",
+   "start": 0,
+   "end": 2274
+  },
+  {
+   "id": "pTnpPMBSnIQ",
+   "title": "Following the Seven Sisters",
+   "credit": "IndigenousGovAu on YouTube",
+   "start": 0,
+   "end": 100
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "images": [
+  {
+   "commons": "Mama Ocllo, Peru, circa 1840, San Antonio Museum of Art.jpg",
+   "w": 9999,
+   "caption": "Mama Ocllo with thread to spin, painted about 1840",
+   "credit": "San Antonio Museum of Art, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Brooklyn Museum - Manco Capac, First Inca, 1 of 14 Portraits of Inca Kings.jpg",
+   "w": 9999,
+   "caption": "Manco Capac holds the sun, painted in the 1700s",
+   "credit": "Brooklyn Museum, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Inca Garcilaso 1879.jpg",
+   "w": 9999,
+   "caption": "Garcilaso de la Vega, who wrote the story down",
+   "credit": "Carlos Penoso Sc., Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Templo del Sol Titicaca.jpg",
+   "w": 9999,
+   "caption": "Ruins on an island in Lake Titicaca, old print",
+   "credit": "Fergon, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "GdXTwUTsni0",
+   "title": "Origin story of the Inka",
+   "credit": "Smithsonian NMAI on YouTube",
+   "start": 0,
+   "end": 228
+  }
+ ]
+}

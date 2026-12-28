@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hassan al-Banna.jpg",
+   "w": 9999,
+   "caption": "Hassan al-Banna",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "المسجد العباسى بالاسماعيلية.jpg",
+   "w": 9999,
+   "caption": "An old mosque in Ismailia, the town where it began",
+   "credit": "Basem Eldoksh, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Tis2SV-mHGs",
+   "title": "History of the Muslim Brotherhood",
+   "credit": "Al Jazeera English on YouTube",
+   "start": 0,
+   "end": 320
+  }
+ ]
+}

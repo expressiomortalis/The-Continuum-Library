@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Gallen Kallela The Forging of the Sampo.jpg",
+   "w": 9999,
+   "caption": "Forging the Sampo, by Akseli Gallen-Kallela, 1893",
+   "credit": "Akseli Gallen-Kallela, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Sammon puolustus.jpg",
+   "w": 9999,
+   "caption": "Louhi attacks to win back the Sampo, by Gallen-Kallela",
+   "credit": "Akseli Gallen-Kallela, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Joseph Alanen - The Forging of the Sampo.jpg",
+   "w": 9999,
+   "caption": "The forging of the Sampo, by Joseph Alanen",
+   "credit": "Joseph Alanen, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "71fLFOjruFc",
+   "title": "The myth of the Sampo",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 316
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "20131203 Istanbul 091.jpg",
+   "w": 9999,
+   "caption": "Abu Bakr's name, written in Hagia Sophia, Istanbul",
+   "credit": "Mark Ahsmann, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Masjid Nabawi The Prophet's Mosque, Madina.jpg",
+   "w": 9999,
+   "caption": "The Prophet's Mosque in Medina, where Abu Bakr is buried",
+   "credit": "Muhammad Mahdi Karim, Wikimedia Commons, FAL / GFDL 1.2"
+  }
+ ],
+ "videos": [
+  {
+   "id": "iMbAu2Oh7PA",
+   "title": "Sunni and Shia Islam",
+   "credit": "Khan Academy on YouTube",
+   "start": 0,
+   "end": 492
+  }
+ ]
+}

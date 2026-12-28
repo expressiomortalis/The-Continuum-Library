@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dinar of Ardashir I (cropped).jpg",
+   "w": 9999,
+   "caption": "Gold coin of Ardashir I, about 230 CE",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Zoroastrian Fire Temple, Yazd (2).jpg",
+   "w": 9999,
+   "caption": "The sacred fire in a temple in Yazd, Iran",
+   "credit": "Adam Jones, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "M95BZf1g2aA",
+   "title": "Iran: who are the Zoroastrians?",
+   "credit": "FRANCE 24 on YouTube",
+   "start": 0,
+   "end": 159
+  }
+ ]
+}
