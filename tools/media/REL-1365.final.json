@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Govardhana-Mola-Ram1.jpg",
+   "w": 9999,
+   "caption": "Krishna holds up the mountain, by Mola Ram",
+   "credit": "Mola Ram, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cambogia del sud, phnom da, krishna che solleva il monte govardhan, 600 dc ca.jpg",
+   "w": 9999,
+   "caption": "Krishna lifts the mountain, Cambodia, about 600",
+   "credit": "Sailko, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CoaBwSU5SyQ",
+   "title": "The Krishna statue from Cambodia",
+   "credit": "Cleveland Museum of Art on YouTube",
+   "start": 0,
+   "end": 73
+  }
+ ]
+}

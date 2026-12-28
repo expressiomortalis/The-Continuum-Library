@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Savitri, Satyavan & Yama by M. V. Dhurandhar 1924.jpg",
+   "w": 9999,
+   "caption": "Savitri before Yama, by M. V. Dhurandhar, 1924",
+   "credit": "M. V. Dhurandhar, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Satyavan Savitri.jpg",
+   "w": 9999,
+   "caption": "Savitri and Satyavan in the forest",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "1vB0gFi8uow",
+   "title": "Savitri and Satyavan",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 341
+  }
+ ]
+}

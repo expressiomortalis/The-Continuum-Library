@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dasharatha four sons.jpg",
+   "w": 9999,
+   "caption": "King Dasharatha and his four sons, painted in the 1700s",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Vishvamitra Dasharatha Rama Lakshmana.jpg",
+   "w": 9999,
+   "caption": "A wise man asks the king to lend him young Rama",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "qsuqbPda5uo",
+   "title": "Rama and the Ramayana",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 805
+  }
+ ]
+}

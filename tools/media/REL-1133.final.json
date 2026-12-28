@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Adams bridge or rama sethu between india and sree lanka - panoramio.jpg",
+   "w": 9999,
+   "caption": "The sea near the shoals called Rama's Bridge",
+   "credit": "Suresh Babunair, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Rama Encamped with his Armies of Bears and Monkeys.jpg",
+   "w": 9999,
+   "caption": "Rama's army of monkeys and bears after the crossing",
+   "credit": "Manaku of Guler, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "odUtqDz4lEk",
+   "title": "The \"magic bridge\" between India and Sri Lanka",
+   "credit": "Science Channel on YouTube",
+   "start": 0,
+   "end": 146
+  }
+ ]
+}

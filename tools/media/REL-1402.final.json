@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Raja Ravi Varma, Goddess Lakshmi, 1896.jpg",
+   "w": 9999,
+   "caption": "Lakshmi on her lotus, by Raja Ravi Varma, 1896",
+   "credit": "Raja Ravi Varma, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Goddess Saraswati by Raja Ravi Varma, 1896.jpg",
+   "w": 9999,
+   "caption": "Saraswati, by Raja Ravi Varma, 1896",
+   "credit": "Raja Ravi Varma, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lakshmi Saraswati Sanyog, by Raja Ravi Varma.jpg",
+   "w": 9999,
+   "caption": "Lakshmi and Saraswati, from the Ravi Varma press",
+   "credit": "Raja Ravi Varma, Wikimedia Commons, "
+  }
+ ],
+ "videos": [
+  {
+   "id": "V_NJAJGCKD8",
+   "title": "Gods of India",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 751
+  }
+ ]
+}
