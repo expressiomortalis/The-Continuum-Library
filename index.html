@@ -447,6 +447,41 @@
       box-shadow: 0 0 0 5px #0b0b12;
     }
 
+    /* --- Sub-branches: they leave a branch upwards, as a branch leaves the trunk sideways --- */
+    .sub { position: absolute; bottom: 0; width: 0; }
+    .sub > .line { position: absolute; bottom: 0; left: calc(var(--line, 2px) / -2); width: var(--line, 2px); height: 50vh; background: #5d4a42; transition: background 0.3s; }
+    .sub > button {                       /* the name, beside the line */
+      position: absolute;
+      left: 0;
+      bottom: max(27vh, 170px);
+      padding: 0.5rem 1rem;
+      background: none; border: none;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: clamp(0.85rem, 1.5vw, 1.15rem);
+      letter-spacing: 0.12em;
+      color: #e8e8f0;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .sub > button:hover, .sub > button:focus-visible { color: #ffd9a0; outline: none; }
+    .rung { display: none; position: absolute; width: min(350px, 50vw); padding: 0 2.2rem; }   /* one event on a sub-branch */
+    .sub.open .rung { display: block; }
+    .rung.right { left: 0; }
+    .rung.left  { right: 0; text-align: right; }
+    .rung::before {
+      content: "";
+      position: absolute;
+      top: 0.45em;
+      width: 12px; height: 12px;
+      border-radius: 50%;
+      background: #bcaaa4;
+      box-shadow: 0 0 0 5px #0b0b12;
+    }
+    .rung.right::before { left: -6px; }
+    .rung.left::before  { right: -6px; }
+    .rung h3 { font-weight: 400; font-size: 1.15rem; line-height: 1.4; }
+    .rung .year { color: #8a8a8a; font-size: 0.9rem; }
+
     html {
       overflow-x: hidden;
       overscroll-behavior-x: none;    /* a sideways swipe must not go "back" a page */
@@ -475,7 +510,7 @@
       transition: opacity 0.3s, visibility 0.3s;
     }
     .on-branch #to-trunk, .at-trunk:not(.on-branch) #fold { opacity: 1; visibility: visible; }
-    #fold { background: #0b0b12; border-radius: 12px; white-space: nowrap; }
+    #fold, .on-sub #to-trunk { background: #0b0b12; border-radius: 12px; white-space: nowrap; }
     #to-trunk:hover, #to-trunk:focus-visible, #fold:hover, #fold:focus-visible { color: #dcdcdc; outline: none; }
 
     /* zoom out and back in on the trunk */
@@ -1029,6 +1064,7 @@
   <script src="branches/earth/events.js?v=ed62974d"></script>
   <script src="branches/politics/events.js?v=a673bb9b"></script>
   <script src="branches/religion/events.js?v=06698cf5"></script>
+  <script src="branches/religion/subs.js?v=23d1d197"></script>
   <script src="branches/art/events.js?v=303981ac"></script>
   <script src="branches/architecture/events.js?v=2130291f"></script>
   <script src="branches/literature/events.js?v=81a1f3a6"></script>
@@ -1220,6 +1256,11 @@
       branch.strip = strip;
       branch.sign = branch.side === "right" ? 1 : -1;
       branch.events = LIBRARY[branch.key];
+      // what stands on the branch's line, in order: events, and the places where a sub-branch leaves
+      branch.subs = (LIBRARY.subs?.[branch.key] ?? []).map(s => ({ ...s, events: branch.events.filter(e => s.events.includes(e.id)) }));
+      const away = new Set(branch.subs.flatMap(s => s.events));
+      branch.line = branch.events.filter(e => !away.has(e))
+        .flatMap(e => [e, ...branch.subs.filter(s => s.after === e.id)]);
       return li;
     }
 
@@ -1238,20 +1279,22 @@
     // where the trunk has just left the screen and the first event is near the middle
     const homeX = () => root.clientWidth / 2 + 30;
     // where the last event is in the middle
-    const endX = () => root.clientWidth / 2 + STEP / 2 + (active.events.length - 1) * STEP;
+    const endX = () => root.clientWidth / 2 + STEP / 2 + (active.line.length - 1) * STEP;
 
     // Draw a branch's events the first time it is opened
     function fillStrip(branch) {
       if (branch.strip.childElementCount) return;
-      branch.strip.style.width = (branch.events.length * STEP + 2000) + "px";
-      branch.events.forEach((e, i) => {
+      branch.strip.style.width = (branch.line.length * STEP + 2000) + "px";
+      let count = 0;
+      branch.line.forEach((e, i) => {
         const at = STEP / 2 + i * STEP - 24;        // distance from the edge of the screen
         const place = branch.sign > 0 ? at + "px" : "calc(100% - " + at + "px)";
+        if (e.after) { branch.strip.append(makeSub(e, place)); return; }
         const dot = document.createElement("span");
         dot.className = "dot";
         dot.style.left = place;
         const stop = document.createElement("div");
-        stop.className = "stop " + (i % 2 === 0 ? "above" : "below");
+        stop.className = "stop " + (count++ % 2 === 0 ? "above" : "below");
         stop.style.left = place;
         stop.id = e.id;
         const year = document.createElement("p");
@@ -1264,6 +1307,7 @@
 
     function startBranch(branch) {
       cancelAnimationFrame(glide);
+      closeSub();
       if (active && active !== branch) active.li.classList.remove("open");
       active = branch;
       fillStrip(branch);
@@ -1279,11 +1323,15 @@
     setLine();
     window.addEventListener("resize", setLine);
 
+    function setCamera() {
+      page.style.transform = x ? "translate(" + wholePixels(-active.sign * x) + "px, " + wholePixels(up) + "px)" : "";
+    }
+
     // Move the camera to x
     function moveTo(newX) {
       if (!active) return;
       x = Math.max(0, Math.min(endX(), newX));
-      page.style.transform = x ? "translateX(" + wholePixels(-active.sign * x) + "px)" : "";
+      setCamera();
       window.scrollTo(0, fromY + (toY - fromY) * Math.min(1, x / homeX()));
       root.classList.toggle("on-branch", x > homeX() / 2);
     }
@@ -1309,6 +1357,93 @@
       })(t0);
     }
 
+    // ============ CLIMBING A SUB-BRANCH ============
+    // The same idea, turned by 90 degrees: "up" is how far the camera has climbed from the branch (0 = on the branch).
+    const RUNG = 170;           // pixels between two events on a sub-branch
+    let sub = null;             // the sub-branch we are on
+    let up = 0;
+    const homeUp = () => window.innerHeight / 2 + 30;
+    const upTo = (i) => window.innerHeight / 2 + RUNG / 2 + i * RUNG;      // event i in the middle of the screen
+    const backBtn = document.getElementById("to-trunk");
+
+    function makeSub(s, place) {
+      const box = document.createElement("div");
+      box.className = "sub";
+      box.style.left = place;
+      const line = document.createElement("span");
+      line.className = "line";
+      const name = document.createElement("button");
+      name.textContent = s.name;
+      name.addEventListener("click", () => { if (!justDragged) sub === s ? climbTo(0, 900) : openSub(s); });
+      box.append(line, name);
+      s.events.forEach((e, i) => {
+        const rung = document.createElement("div");
+        rung.className = "rung " + (i % 2 === 0 ? "right" : "left");
+        rung.style.top = `calc(-50vh - ${RUNG / 2 + i * RUNG + 14}px)`;
+        rung.id = e.id;
+        const year = document.createElement("p");
+        year.className = "year";
+        year.textContent = yearText(e);
+        rung.append(makeTitle(e), year);
+        box.append(rung);
+      });
+      s.box = box;
+      return box;
+    }
+    const subX = (s) => root.clientWidth / 2 + STEP / 2 + active.line.indexOf(s) * STEP;    // its line in the middle of the screen
+
+    function startSub(s) {
+      closeSub();
+      cancelAnimationFrame(glide);
+      sub = s;
+      s.fromX = x;
+      s.box.classList.add("open");
+      s.box.firstChild.style.height = `calc(100vh + ${s.events.length * RUNG}px)`;
+      root.classList.add("on-sub");
+      backBtn.textContent = "Back to " + active.name;
+    }
+    function closeSub() {
+      if (!sub) return;
+      sub.box.classList.remove("open");
+      sub.box.firstChild.style.height = "";
+      sub = null;
+      up = 0;
+      root.classList.remove("on-sub");
+      backBtn.textContent = "Back to the Trunk";
+      if (active) setCamera();
+    }
+    // Climb to this height. On the way up, the line also slides to the middle of the screen
+    function moveUp(value) {
+      up = Math.max(0, Math.min(upTo(sub.events.length - 1), value));
+      x = sub.fromX + (subX(sub) - sub.fromX) * Math.min(1, up / homeUp());
+      setCamera();
+    }
+    function climbTo(target, time = 650) {
+      cancelAnimationFrame(glide);
+      if (!sub) return;
+      const start = up, goal = Math.max(0, Math.min(upTo(sub.events.length - 1), target)), t0 = performance.now();
+      if (goal === 0) sub.fromX = subX(sub);           // back on the branch, where the sub-branch leaves
+      if (calm.matches) { moveUp(goal); if (!up) closeSub(); return; }
+      (function frame(now) {
+        const t = Math.min(1, Math.max(0, (now - t0) / time));
+        moveUp(start + (goal - start) * (1 - Math.pow(1 - t, 3)));
+        if (t < 1) glide = requestAnimationFrame(frame);
+        else if (!up) closeSub();
+      })(t0);
+    }
+    function openSub(s) { startSub(s); climbTo(upTo(0), 900); }
+    // one step on a sub-branch; below its first event, back to the branch
+    function climbBy(distance, time) {
+      const target = up + distance;
+      climbTo(target < homeUp() - 5 ? (up <= upTo(0) + 5 ? 0 : upTo(0)) : target, time);
+    }
+    // the sub-branch nearest to the middle of the screen
+    function subInView() {
+      const gap = (s) => Math.abs(s.box.getBoundingClientRect().left - root.clientWidth / 2);
+      const near = active.subs.reduce((best, s) => !best || gap(s) < gap(best) ? s : best, null);
+      return near && gap(near) < root.clientWidth * 0.42 ? near : null;
+    }
+
     function openBranch(branch) {
       startBranch(branch);
       glideTo(homeX());
@@ -1317,6 +1452,7 @@
     // Travel to a branch from anywhere (used by the search)
     function goToBranch(branch) {
       cancelAnimationFrame(glide);
+      closeSub();
       if (active) { moveTo(0); arrived(); }              // leave the branch we are on
       branch.li.scrollIntoView({ block: "center", behavior: "instant" });
       openBranch(branch);
@@ -1440,17 +1576,27 @@
     new IntersectionObserver(([entry]) => root.classList.toggle("at-trunk", entry.isIntersecting),
       { rootMargin: "-50% 0px -50% 0px" }).observe(document.getElementById("trunk"));
 
+    // Travel to a sub-branch from anywhere (used by the search)
+    function goToSub(branch, s) {
+      goToEvent(s.events[0].id);
+    }
+
     // Travel to any event (used by the search)
     function goToEvent(id) {
       cancelAnimationFrame(glide);
+      closeSub();
       if (active) { moveTo(0); arrived(); }              // leave the branch we are on
       const branch = Object.values(branches).find(b => b.events.some(e => e.id === id));
       if (branch) {
         const button = branch.li.querySelector("button");
         button.scrollIntoView({ block: "center", behavior: "instant" });
         startBranch(branch);
-        const i = branch.events.findIndex(e => e.id === id);
-        glideTo(root.clientWidth / 2 + STEP / 2 + i * STEP, 1100);
+        const s = branch.subs.find(s => s.events.some(e => e.id === id));
+        if (s) {
+          moveTo(subX(s));
+          startSub(s);
+          climbTo(upTo(s.events.findIndex(e => e.id === id)), 1100);
+        } else glideTo(root.clientWidth / 2 + STEP / 2 + branch.line.findIndex(e => e.id === id) * STEP, 1100);
       } else {
         foldTrunk(false);                                  // events on the trunk are hidden while it is folded
         document.getElementById(id).scrollIntoView({ block: "center", behavior: "instant" });
@@ -1473,6 +1619,7 @@
     // find any event, and the branch it is on, by its ID
     const eventById = new Map();
     for (const key in branchNames) for (const e of LIBRARY[key]) eventById.set(e.id, { ...e, branch: branchNames[key] });
+    for (const b of Object.values(branches)) for (const s of b.subs) for (const e of s.events) eventById.get(e.id).sub = s.name;
 
     // a small helper: make an element with a class and some text
     function make(tag, className, text) {
@@ -1507,7 +1654,7 @@
     function fillCard(id, cameFrom) {
       const e = eventById.get(id);
       cardBody.replaceChildren();
-      cardBody.append(make("p", "where", e.branch + " · " + yearText(e)));
+      cardBody.append(make("p", "where", e.branch + (e.sub ? " · " + e.sub : "") + " · " + yearText(e)));
       const title = make("h2", "", e.title);
       title.id = "card-title";
       title.tabIndex = -1;
@@ -1884,14 +2031,41 @@
       if (event.target.closest?.("header, #to-trunk, #fold, #trunk-zoom, #intro")) return;
       cancelAnimationFrame(glide);
       justDragged = false;
-      finger = { id: event.pointerId, x: event.clientX, y: event.clientY, startX: x,
+      finger = { id: event.pointerId, x: event.clientX, y: event.clientY, startX: x, startUp: up,
                  sideways: false, lastX: event.clientX, lastT: event.timeStamp, speed: 0 };
     });
     document.addEventListener("pointermove", (event) => {
       if (!finger || event.pointerId !== finger.id) return;
       const dx = event.clientX - finger.x, dy = event.clientY - finger.y;
 
+      if (sub || finger.climbing) {
+        if (!finger.climbing) {
+          if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) { finger = null; climbTo(0); return; }   // sideways: back to the branch
+          if (Math.abs(dy) < 8 || Math.abs(dy) < Math.abs(dx)) return;
+          finger.climbing = true;
+          finger.y = event.clientY;
+          finger.lastX = event.clientY;
+          root.setPointerCapture(event.pointerId);
+          root.classList.add("dragging");
+          return;
+        }
+        const dt = Math.max(1, event.timeStamp - finger.lastT);
+        finger.speed = 0.7 * finger.speed + 0.3 * (event.clientY - finger.lastX) / dt;
+        finger.lastX = event.clientY;
+        finger.lastT = event.timeStamp;
+        moveUp(finger.startUp + dy);
+        return;
+      }
       if (!finger.sideways) {
+        const above = active && dy > 8 && dy > Math.abs(dx) && x > homeX() / 2 && subInView();
+        if (above) {                                 // pulling the drawing down: climb the sub-branch above
+          startSub(above);
+          finger.climbing = true;
+          finger.y = finger.lastX = event.clientY;
+          root.setPointerCapture(event.pointerId);
+          root.classList.add("dragging");
+          return;
+        }
         if (active && Math.abs(dy) > 45 && Math.abs(dy) > Math.abs(dx)) {
           finger = null;                           // swiping up or down on a branch: leave it
           glideTo(0);
@@ -1917,7 +2091,17 @@
     });
     function letGo(event) {
       if (!finger || event.pointerId !== finger.id) return;
-      const { sideways, startX, lastT } = finger;
+      const { sideways, startX, lastT, climbing, startUp } = finger;
+      if (climbing) {
+        const speedUp = event.timeStamp - lastT > 80 ? 0 : finger.speed;
+        finger = null;
+        root.classList.remove("dragging");
+        justDragged = true; setTimeout(() => { justDragged = false; }, 50);
+        const target = up + speedUp * 350;
+        if (startUp < homeUp() - 5) climbTo(up > 12 && speedUp > -0.1 ? Math.max(upTo(0), target) : 0);
+        else climbTo(target < homeUp() - 40 ? 0 : Math.max(upTo(0), target), 800);
+        return;
+      }
       const speed = event.timeStamp - lastT > 80 ? 0 : -active?.sign * finger.speed;  // + = outwards
       finger = null;
       root.classList.remove("dragging");
@@ -1955,6 +2139,13 @@
       event.preventDefault();
       if (waitForQuiet) return;
       const unit = event.deltaMode === 1 ? 30 : 1;
+      if (sub) {                                   // scrolling up climbs, as on the trunk
+        if (sideways) return;
+        const climb = -event.deltaY * unit;
+        if (climb < 0 && up + climb < homeUp() - 5) { waitForQuiet = true; climbTo(0); }
+        else { cancelAnimationFrame(glide); moveUp(Math.max(homeUp(), up + climb)); }
+        return;
+      }
       const move = unit * (sideways ? event.deltaX * active.sign : event.deltaY);
       if (move < 0 && x + move < homeX() - 5) { waitForQuiet = true; glideTo(0); }
       else { cancelAnimationFrame(glide); moveTo(Math.max(homeX(), x + move)); }
@@ -1971,7 +2162,17 @@
         if (branch) { event.preventDefault(); openBranch(branch); }
         return;
       }
-      if (sign) {
+      const rise = { ArrowUp: 1, PageUp: 2, ArrowDown: -1, PageDown: -2 }[event.key];
+      if (sub) {
+        if (rise) climbBy(rise * RUNG * 1.5, 350);
+        else if (sign || event.key === "Escape") climbTo(0);
+        else return;
+        event.preventDefault();
+        return;
+      }
+      const above = event.key === "ArrowUp" && subInView();
+      if (above) openSub(above);
+      else if (sign) {
         const target = x + sign * active.sign * STEP * 1.5;
         glideTo(target < homeX() - 5 && x <= homeX() + 5 ? 0 : Math.max(homeX(), target), 350);
       } else if (["Escape", "ArrowUp", "ArrowDown", "PageUp", "PageDown"].includes(event.key)) {
@@ -1979,9 +2180,10 @@
       } else return;
       event.preventDefault();
     });
-    document.getElementById("to-trunk").addEventListener("click", () => glideTo(0, 900));
+    document.getElementById("to-trunk").addEventListener("click", () => sub ? climbTo(0, 900) : glideTo(0, 900));
     window.addEventListener("resize", () => {
       if (!active) return;
+      if (sub) { sub.fromX = subX(sub); climbTo(upTo(Math.max(0, Math.round((up - upTo(0)) / RUNG))), 1); return; }
       toY = window.scrollY + active.li.getBoundingClientRect().bottom - window.innerHeight / 2;
       moveTo(Math.max(homeX(), x));
     });
@@ -2104,6 +2306,7 @@
     let pressed = null;                              // a press that may still become a hold
     let hold = null;                                 // the slow movement, while it lasts
     function jump(way) {
+      if (sub) { climbBy(way * window.innerHeight * 0.7, 500); return; }
       if (active) {
         const target = x + way * root.clientWidth * 0.8;
         glideTo(target < homeX() - 5 && x <= homeX() + 5 ? 0 : Math.max(homeX(), target), 500);
@@ -2123,7 +2326,8 @@
         speed += (goal - speed) * (1 - Math.exp(-passed / (mine.letGo ? 110 : 200)));
         if (mine.letGo && speed < 6) { hold = null; return; }
         const step = mine.way * speed * passed / 1000;
-        if (active) moveTo(Math.max(homeX(), x + step));
+        if (sub) moveUp(Math.max(homeUp(), up + step));
+        else if (active) moveTo(Math.max(homeX(), x + step));
         else {
           if (Math.abs(window.scrollY - at) > 2) at = window.scrollY;        // the wheel moved the page too
           at = Math.max(0, Math.min(root.scrollHeight - window.innerHeight, at - step));
@@ -2351,6 +2555,11 @@
     const otherNames = { Mathematics: "maths", Biology: "life", Computing: "computer computers it", Economics: "money finance business economy",
       Medicine: "health medical", Astronomy: "space", Religion: "faith religions", Sports: "sport", Politics: "government political", Literature: "books",
       Language: "languages linguistics", Education: "school", Engineering: "technology", "Earth Science": "geology", Psychology: "mind", Trunk: "" };
+    function findSubs(text) {
+      const words = plain(text).split(/\s+/).filter(Boolean);
+      return Object.values(branches).flatMap(b => b.subs.map(s => ({ b, s })))
+        .filter(({ s }) => words.length && words.every(word => (" " + plain(s.name)).includes(" " + word)));
+    }
     function findBranches(text) {
       const words = plain(text).split(/\s+/).filter(Boolean);
       return Object.values(branches).filter(b => {
@@ -2428,6 +2637,8 @@
       }
       for (const b of wholeBranches)                  // branches first, then events
         addResult(b.name, `Branch · ${b.events.length} events`, "#", () => goToBranch(b)).className = "whole-branch";
+      for (const { b, s } of findSubs(searchBox.value))
+        addResult(s.name, `Sub-branch of ${b.name} · ${s.events.length} events`, "#", () => goToSub(b, s)).className = "whole-branch";
       showMore();
       resultsList.querySelector("a")?.classList.add("first");   // Enter opens this one
       foundBox.hidden = false;

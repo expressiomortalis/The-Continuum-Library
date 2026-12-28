@@ -1,0 +1,9 @@
+// Sub-branches of "religion": each one leaves the branch just after the event "after", and holds the events listed.
+(LIBRARY.subs ??= {})["religion"] = [
+  {"key": "judaism", "name": "Judaism", "after": "REL-1015", "events": ["REL-1090", "REL-1100", "REL-1110", "REL-1150", "REL-1162", "REL-1190", "REL-1300", "REL-1312", "REL-1380", "REL-1630", "REL-1765", "REL-1885", "REL-1960", "REL-1987", "REL-2158", "REL-2200"]},
+  {"key": "hinduism", "name": "Hinduism", "after": "REL-1030", "events": ["REL-1180", "REL-1570", "REL-1990", "REL-2080", "REL-2320", "REL-2366", "REL-2400", "REL-2405"]},
+  {"key": "buddhism", "name": "Buddhism", "after": "REL-1166", "events": ["REL-1195", "REL-1270", "REL-1376", "REL-1405", "REL-1440", "REL-1540", "REL-1584", "REL-1588", "REL-1614", "REL-1645", "REL-2260", "REL-2275", "REL-2325", "REL-2415"]},
+  {"key": "christianity", "name": "Christianity", "after": "REL-1210", "events": ["REL-1240", "REL-1319", "REL-1322", "REL-1330", "REL-1345", "REL-1360", "REL-1370", "REL-1373", "REL-1390", "REL-1543", "REL-1555", "REL-1562", "REL-1580", "REL-1600", "REL-1610", "REL-1640", "REL-1650", "REL-1675", "REL-1680", "REL-1685", "REL-1690", "REL-1720", "REL-1730", "REL-1750", "REL-1755", "REL-1772", "REL-1780", "REL-1840", "REL-1855", "REL-1870", "REL-1875", "REL-1930", "REL-1940", "REL-1972", "REL-1978", "REL-1984", "REL-2005", "REL-2020", "REL-2030", "REL-2040", "REL-2060", "REL-2070", "REL-2085", "REL-2105", "REL-2140", "REL-2146", "REL-2170", "REL-2230", "REL-2236", "REL-2245", "REL-2290", "REL-2312", "REL-2335", "REL-2369", "REL-2380", "REL-2410", "REL-2420", "REL-2425", "REL-2430"]},
+  {"key": "islam", "name": "Islam", "after": "REL-1420", "events": ["REL-1430", "REL-1450", "REL-1480", "REL-1546", "REL-1618", "REL-1965"]},
+  {"key": "sikhism", "name": "Sikhism", "after": "REL-1660", "events": ["REL-1810", "REL-1900"]},
+];
