@@ -49,6 +49,10 @@
    "after": "REL-1305"
   },
   {
+   "name": "Korea",
+   "after": "REL-1389"
+  },
+  {
    "name": "Islam",
    "after": "REL-1420"
   },
@@ -95,6 +99,10 @@
   {
    "name": "West Africa",
    "after": "REL-1800"
+  },
+  {
+   "name": "Southern Africa",
+   "after": "REL-2145"
   }
  ]
 }
