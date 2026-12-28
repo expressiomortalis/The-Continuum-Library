@@ -1,0 +1,131 @@
+I|PHY-2620|Sir Ernest Rutherford LCCN2014716719 - restoration1.jpg|Ernest Rutherford in the 1920s
+V|PHY-2620|wzALbzTdnc8|The discovery of the atomic nucleus|Science and Technology Facilities Council|3:28
+I|PHY-2650|SternGerlach2.jpg|Postcard from Gerlach to Bohr. The line of atoms (left) splits in two when a magnet is on (right)
+V|PHY-2650|y7tEacBelmk|The first quantum spin detector|The Science Asylum|9:12
+I|PHY-2680|Arthur Compton 1927.jpg|Arthur Compton in 1927
+I|PHY-2710|Solvay conference 1927.jpg|Many founders of quantum physics met in Brussels in 1927. De Broglie sits in the middle row
+V|PHY-2710|Hk3fgjHNQ2Q|Particles and waves|TED-Ed|4:52
+I|PHY-2740|Satyendra-nath-bose.jpg|Satyendra Nath Bose
+V|PHY-2740|83vR9omSahs|Two kinds of particles: fermions and bosons|PBS Space Time|15:52
+I|PHY-2770|Wolfgang Pauli.jpg|Wolfgang Pauli
+I|PHY-2800|Werner Heisenberg Portrait (3x4 cropped).jpg|Werner Heisenberg in 1933
+I|PHY-2830|Erwin Schrödinger - Narodowe Archiwum Cyfrowe (1-E-939).jpg|Erwin Schrödinger in 1933
+V|PHY-2830|AR23uxZruhE|The Schrödinger equation in 60 seconds|Domain of Science|1:00
+V|PHY-2860|TQKELOE9eY4|What is the uncertainty principle?|TED-Ed|4:44
+I|PHY-2860|Group conversion at Copenhagen Conference in 1937 (cropped).jpg|Heisenberg (left) and Bohr in Copenhagen
+I|PHY-2890|Paul Dirac, 1933.jpg|Paul Dirac in 1933
+V|PHY-2890|hYkaahzFWfo|Antimatter and Dirac's equation|PBS Space Time|16:12
+I|PHY-2920|Sir CV Raman.JPG|C. V. Raman in 1930
+V|PHY-2920|PQKD8QwsM_4|The Raman effect|Science is Dope|13:05
+I|PHY-2950|100inchHooker.jpg|The large telescope on Mount Wilson, California, that Hubble used
+I|PHY-2950|Studio portrait photograph of Edwin Powell Hubble (cropped).JPG|Edwin Hubble
+V|PHY-2950|vsL-JNCjAK0|Hubble's great discovery|Science Channel|2:19
+I|PHY-2980|4-inch-cyclotron.jpg|The first cyclotron was small enough to hold in one hand
+I|PHY-2980|Berkeley 60-inch cyclotron.jpg|A much larger one in Berkeley, 1939
+I|PHY-3010|James Chadwick.jpg|James Chadwick, about 1945
+I|PHY-3040|PositronDiscovery.jpg|Anderson's photograph. The curved line is the track of a positron
+I|PHY-3040|Carl David Anderson.jpg|Carl Anderson
+V|PHY-3040|Y-W-w8yNiKU|Why does antimatter exist?|Veritasium|35:23
+I|PHY-3060|Ragazzi di via Panisperna cropped.jpg|Enrico Fermi (right) and his group in Rome
+I|PHY-3070|Erwin Schrodinger at U Vienna.JPG|Bust of Schrödinger with his equation. University of Vienna
+V|PHY-3070|UjaAxUO6-Uw|Schrödinger's cat|TED-Ed|4:38
+I|PHY-3100|Yukawa.jpg|Hideki Yukawa in 1949
+I|PHY-3120|Pyotr Kapitsa 1930s.jpg|Pyotr Kapitsa in the 1930s
+V|PHY-3120|9FudzqfpLLs|Experiments with superfluid helium|BBC|4:13
+I|PHY-3130|Nuclear Fission Experimental Apparatus 1938 - Deutsches Museum - Munich.jpg|Instruments of the kind used in the discovery. Deutsches Museum, Munich
+I|PHY-3130|Hahn and Meitner in 1912.jpg|Lise Meitner and Otto Hahn in their laboratory, 1912
+V|PHY-3130|O2pyRDQgVjk|The first time we split a heavy atom|SciShow|6:41
+I|PHY-3160|Stagg Field reactor.jpg|Drawing of the first reactor, a pile of graphite blocks with uranium. No photograph of its start was taken
+V|PHY-3160|JrOUuzCTnB0|The day of the first chain reaction|The University of Chicago|3:42
+I|PHY-3190|Trinity shot color.jpg|The first test, on 16 July 1945. This is one of very few colour photographs
+V|PHY-3190|_7fKlk441dQ|The Trinity test|AtomicHeritage|2:01
+I|PHY-3205|Felix Bloch 1950s.jpg|Felix Bloch in the 1950s
+I|PHY-3205|MRI-Philips.JPG|A hospital MRI scanner uses the same effect
+I|PHY-3220|Replica-of-first-transistor.jpg|Copy of the first transistor
+I|PHY-3220|Bardeen Shockley Brattain 1948.JPG|Bardeen (left), Shockley and Brattain in 1948
+I|PHY-3235|C.F.Powell - Bench & Plaque.jpg|Bench in Italy that remembers Cecil Powell
+I|PHY-3245|Holomouse2.jpg|Two photographs of the same hologram, taken from different sides
+V|PHY-3245|V1N4P1pMejY|How holograms are made|Getty Museum|3:56
+I|PHY-3250|Richard Feynman undated.png|Richard Feynman
+V|PHY-3250|X-FEU4mQWtE|Quantum electrodynamics|ScienceClic English|15:33
+I|PHY-3265|Charles Townes and first maser.jpg|Charles Townes (left) and his colleague James Gordon with the first maser
+I|PHY-3268|Photocopy of photograph (original print located in LBNL Photo Lab Collection). Photographer unknown. October 6, 1955. BEV-938. ANTI-PROTON SET-UP WITH WORK GROUP; E. SEGRE, C. HAER CAL,1-BERK,4-34.tif|The team with its apparatus in Berkeley, October 1955
+I|PHY-3270|Atomic Clock-Louis Essen.jpg|Louis Essen (right) and Jack Parry with their caesium clock
+V|PHY-3270|8IrbreXO6x8|How an atomic clock works|National Institute of Standards and Technology|3:04
+I|PHY-3280|Poltergeist Team 1953.jpg|The team that searched for the neutrino, in 1953
+I|PHY-3310|Chien-shiung Wu (1912-1997) C.jpg|Chien-Shiung Wu in her laboratory, about 1963
+V|PHY-3310|v2fXJ3_TlYc|The small experiment that changed physics|SciShow|6:00
+I|PHY-3350|2017 TOCAMAC Fusion Chamber N0689.jpg|Inside a tokamak in Switzerland. The hot gas fills the ring
+V|PHY-3350|mZsaaturR6E|Fusion power explained|Kurzgesagt – In a Nutshell|6:16
+I|PHY-3370|World's first laser out of case.jpg|The first laser, taken out of its case: a ruby rod inside a coiled flash lamp
+I|PHY-3370|Theodore Maiman 1960.jpg|Theodore Maiman in 1960
+V|PHY-3370|_3m_PZBKp9s|The world's first laser|Max Planck Institute of Quantum Optics|8:43
+I|PHY-3385|NISTvoltChip.jpg|Chip with thousands of Josephson junctions, used to measure voltage exactly
+I|PHY-3400|MurrayGellMannJI1.jpg|Murray Gell-Mann
+V|PHY-3400|j-993mWNcHk|How quarks saved particle physics|SciShow|6:34
+I|PHY-3430|Nobel Prize 24 2013 (cropped).jpg|Peter Higgs in 2013
+V|PHY-3430|joTKd5j3mzk|The Higgs field|TED-Ed|3:19
+I|PHY-3460|John bell 2 (cropped).png|John Bell in 1982
+V|PHY-3460|ZuvK-od647c|Spooky action at a distance|Veritasium|9:16
+I|PHY-3490|James-cronin.jpg|James Cronin in 2010
+V|PHY-3490|6ZuMjNh3WuY|Why is there more matter than antimatter?|The Royal Institution|7:09
+I|PHY-3520|Horn Antenna-in Holmdel, New Jersey - restoration1.jpg|The horn-shaped antenna that picked up the afterglow
+I|PHY-3520|Cosmic Microwave Background (CMB).jpeg|A modern map of the afterglow over the whole sky
+V|PHY-3520|2bnL_ztPo6s|Robert Wilson on hearing the Big Bang|World Science Festival|3:26
+I|PHY-3550|Abdus Salam 1987.jpg|Abdus Salam in 1987
+V|PHY-3550|qKVpknSKgE0|How two forces became one|PBS Space Time|15:44
+I|PHY-3565|FrankStockholm2004.jpg|Frank Wilczek in Stockholm for the Nobel Prize, 2004
+V|PHY-3565|oA3Sbm2PIGI|Quarks and the strong force|ScienceClic English|9:54
+I|PHY-3580|Stephen Hawking.StarChild.jpg|Stephen Hawking
+V|PHY-3580|r5Pcqkhmp_0|Hawking's black hole paradox|TED-Ed|5:38
+I|PHY-3585|Samuel C. C. Ting 1976 (cropped).jpg|Samuel Ting in 1976
+I|PHY-3590|Klaus von Klitzing 2015.jpg|Klaus von Klitzing in 2015
+V|PHY-3590|SpZqmZPtj9I|The quantum Hall effect|Institute for Quantum Computing|7:24
+I|PHY-3600|Atomic resolution Au100.JPG|Single atoms on the surface of gold, seen with such a microscope
+I|PHY-3600|Scanning tunneling microscope-MHS 2237-IMG 3819.JPG|One of the first microscopes of this kind. Musée d'histoire des sciences, Geneva
+V|PHY-3600|oSCX78-8-q0|A film made by moving atoms|IBM|1:34
+I|PHY-3610|Alain Aspect (26341660894) (cropped).jpg|Alain Aspect in 2016
+V|PHY-3610|DbbWx2COU0E|Entangled particles|TED-Ed|5:10
+I|PHY-3640|CERN-20060225-24.jpg|The Gargamelle bubble chamber at CERN. In 1973 it showed the first signs of the Z particle
+V|PHY-3670|Da-2h2B4faU|String theory explained|Kurzgesagt – In a Nutshell|8:00
+I|PHY-3670|Calabi yau.jpg|Drawing of a shape that hidden extra dimensions might have
+I|PHY-3685|John M. Martinis, American physicst and 2025 Nobel laurate in physics.jpg|John Martinis in 2025
+V|PHY-3685|oPwd5bNMo0Q|Quantum tunnelling|Science ABC|3:25
+I|PHY-3700|Meissner effect p1390048.jpg|A magnet floats above a high-temperature superconductor
+V|PHY-3700|zPqEEZa2Gis|A superconductor floats along a twisted track|The Royal Institution|7:30
+I|PHY-3710|Silica Nanosphere in Optical Tweezer.jpg|A tiny glass ball, the small bright dot, held in the air by laser light
+V|PHY-3710|7p0YKDfT-uA|What are optical tweezers?|ScienceSketches|2:00
+I|PHY-3715|Albert Fert large.jpg|Albert Fert in 2008
+I|PHY-3720|Blue light emitting diodes over a proto-board.jpg|Blue LEDs
+V|PHY-3720|AF8d72mA41M|Why the blue LED was almost impossible|Veritasium|33:45
+I|PHY-3730|Bose Einstein condensate.png|Cooling rubidium atoms: at the end most of them share the same lowest state (the tall peak)
+V|PHY-3730|W6aL9YyRx1A|What is the coldest thing in the world?|TED-Ed|4:26
+I|PHY-3760|Fermilab.jpg|Fermilab near Chicago. The top quark was found with the ring at the back
+V|PHY-3760|nsR7nZNKqoo|The top quark|CERN|2:52
+I|PHY-3775|Anton Zeilinger, 2019 (49085194786) (cropped).jpg|Anton Zeilinger in 2019
+V|PHY-3775|rqmIVeheTVU|Quantum entanglement explained|Perimeter Institute|4:53
+I|PHY-3790|G299-Remnants-SuperNova-Type1a-20150218.jpg|What is left of an exploded star. Such stars were used to measure distances
+I|PHY-3790|Saul Perlmutter 375e309 by Christopher Michel 8202024 01.jpg|Saul Perlmutter in 2024
+V|PHY-3790|nnWrUBqiGBc|Dark energy explained|Perimeter Institute|6:31
+I|PHY-3820|Super-Kamiokande Detector.jpg|Model of the Super-Kamiokande detector, a huge water tank under a mountain in Japan
+V|PHY-3820|-LYYglAwQa0|Inside Japan's giant neutrino detector|BBC Earth Science|3:17
+I|PHY-3835|Photograph of Professor Pierre Agostini at Swinburne University Sarawak Campus, sitting on his designated audience seat.jpg|Pierre Agostini in 2026
+V|PHY-3835|5e83QRGoRCo|Why attosecond physics won the Nobel Prize|PBS Space Time|12:31
+I|PHY-3850|Graphen.jpg|Drawing of graphene, a sheet of carbon only one atom thick
+I|PHY-3850|Andre Geim 10.jpg|Andre Geim in 2018
+V|PHY-3850|IesIsKMjB4Y|Why graphene has not taken over the world yet|Verge Science|7:43
+I|PHY-3880|View inside detector at the CMS cavern LHC CERN.jpg|Inside one of the giant detectors of the collider
+V|PHY-3880|bTHzB4h0po4|How does the Large Hadron Collider work?|Science Channel|2:25
+I|PHY-3910|Candidate Higgs Events in ATLAS and CMS.png|Two collisions in which a Higgs boson may have been made
+V|PHY-3910|IElHgJG5Fe4|The basics of the Higgs boson|TED-Ed|6:30
+V|PHY-3910|m-dNqCbRc_Y|The day of the announcement|CERN|1:10
+I|PHY-3940|Northern leg of LIGO interferometer on Hanford Reservation.JPG|One arm of the LIGO detector in the state of Washington. It is 4 km long
+V|PHY-3940|qI22gbZmYkQ|The first observation of gravitational waves|LIGO Lab Caltech : MIT|3:36
+I|PHY-3970|Black hole - Messier 87 crop max res.jpg|The first image of a black hole, in the galaxy M87
+V|PHY-3970|S_GVbuddri8|First image of a black hole|Veritasium|5:29
+I|PHY-3980|Prototype kilogram replica.JPG|Copy of the old metal kilogram under glass covers
+V|PHY-3980|c_e1wITe_ig|The new kilogram|Veritasium|9:58
+I|PHY-4000|NIF target chamber 2.jpg|The target chamber, where laser beams meet
+I|PHY-4000|Nif-shot target-arm-before big.jpg|The arm that holds the tiny target
+V|PHY-4000|w-5bNFg50KU|How the experiment worked|Guardian News|1:42
+V|PHY-3340|681nX33wfLI|Superconductivity in simple words|Science ABC|4:53
