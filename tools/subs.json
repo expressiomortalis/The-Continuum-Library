@@ -1,6 +1,10 @@
 {
  "religion": [
   {
+   "name": "Aboriginal Australia",
+   "after": "REL-0955"
+  },
+  {
    "name": "Mesopotamia",
    "after": "REL-0965"
   },
@@ -57,12 +61,32 @@
    "after": "REL-1541"
   },
   {
+   "name": "Slavic",
+   "after": "REL-1549"
+  },
+  {
+   "name": "Polynesia",
+   "after": "REL-1635"
+  },
+  {
    "name": "Aztec",
    "after": "REL-1642"
   },
   {
+   "name": "Inca",
+   "after": "REL-1655"
+  },
+  {
    "name": "Sikhism",
    "after": "REL-1660"
+  },
+  {
+   "name": "Finland",
+   "after": "REL-1756"
+  },
+  {
+   "name": "West Africa",
+   "after": "REL-1800"
   }
  ]
 }

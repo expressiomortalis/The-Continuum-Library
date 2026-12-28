@@ -50,6 +50,7 @@ V|REL-1200|6kmxzIY7mE8|A day in the life of a Celtic Druid|TED-Ed|4:31
 V|REL-1200|YkvoKrCBJao|Druids: A Very Short Introduction|Oxford Academic|2:47
 I|REL-1301|XV14 - Roma, Museo civiltà romana - Adorazione dei Magi - sec III dC - Foto Giovanni Dall'Orto 12-Apr-2008.jpg|The wise men on a Christian carving of the 200s
 I|REL-1301|Magi (1).jpg|The wise men in a mosaic in Ravenna, 500s
+V|REL-1301|FYw4SFAXPWY|How to understand the Three Wise Men|Smithsonian Channel|3:21
 I|REL-1302|Jewel Osiris family-E 6204-IMG 0641-gradient.jpg|Osiris between Horus and Isis, in gold
 I|REL-1302|Egyptian - Isis with Horus the Child - Walters 54416 - Three Quarter Right.jpg|Isis with her son Horus
 V|REL-1302|O5dXz1Tq_Yg|The Egyptian myth of the death of Osiris|TED-Ed|4:15
@@ -76,6 +77,7 @@ V|REL-1572|CVIQpMQik4E|Guanyin, Bodhisattva of Compassion|Museum of Fine Arts, B
 V|REL-1572|xKFPvVNFxFE|Figure of the bodhisattva Guanyin|Ashmolean Museum|1:42
 I|REL-1574|Riders of th Sidhe (big).jpg|Riders of the Sidhe, by John Duncan, 1911
 I|REL-1574|Irelands history.jpg|Newgrange, a home of these gods in the stories
+V|REL-1574|EfPfWsVRAkg|The Isle of Destiny, a Celtic myth|Extra History|7:20
 I|REL-1578|Arth tapestry2.jpg|King Arthur on a tapestry of about 1385
 I|REL-1578|Geoffrey of Monmouth at Tintern Station (geograph 6023609).jpg|Statue of Geoffrey of Monmouth, Tintern
 V|REL-1578|RBsY88Lir-A|Is there any truth to the King Arthur legends?|TED-Ed|5:43
@@ -90,6 +92,7 @@ I|REL-1604|Odin rides to Hel.jpg|Odin rides to the land of the dead for Baldr
 V|REL-1604|8Poklx9Ifz4|The myth of Loki and the deadly mistletoe|TED-Ed|5:29
 I|REL-1616|Stgeorge-dragon.jpg|Saint George, by Gustave Moreau
 I|REL-1616|Albrecht Dürer, Saint George Killing the Dragon, 1501-1504, NGA 6715.jpg|Saint George, by Albrecht Dürer, about 1502
+V|REL-1616|eqpu12XApSs|Saint George and the Dragon|Extra History|7:45
 I|REL-1617|Codex Regius of Eddaic Poems.jpg|The book that holds the Poetic Edda
 I|REL-1617|Odin and Fenris - Dorothy Hardy.png|Odin and Fenrir, by Dorothy Hardy, 1909
 V|REL-1617|yBG10jlo9X0|Ragnarok: World Mythology|CrashCourse|12:20
