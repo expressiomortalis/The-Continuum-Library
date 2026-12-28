@@ -2,6 +2,9 @@
 # publish.sh "message": stamp the script files with their version, commit, push, wait until live
 cd /home/claude/site || exit 1
 git fetch -q; [ "$(git rev-list HEAD..origin/main --count)" = 0 ] || git pull -q --rebase --autostash || { echo "another chat changed the same lines: look first"; exit 1; }
+for b in $(grep -o 'PICTURE_REPOS = \[[^]]*' index.html | grep -o '"[a-z]*"' | tr -d '"'); do
+  [ -n "$(ls branches/$b/images 2>/dev/null)" ] && { echo "STOP: the pictures of $b belong in their own repo: see tools/pics/move.py"; exit 1; }
+done
 for f in web.js sound.js search.js branches/links.js branches/*/events.js branches/*/subs.js; do node --check "$f" || exit 1; done
 for f in web.js sound.js search.js branches/links.js branches/*/events.js branches/*/subs.js; do
   v=$(sha1sum "$f" | cut -c1-8)
