@@ -2825,5 +2825,14 @@ LIBRARY["links"] = [
   {"from": "REL-1377", "to": "REL-1378", "why": "Kama's arrow made Shiva look at Parvati.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/siva-and-parvati"},
   {"from": "REL-1378", "to": "REL-1379", "why": "Their son is the hero the gods were waiting for.", "source": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226130.html"},
   {"from": "REL-1351", "to": "REL-1361", "why": "Krishna's life is told in these books.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/puranas"},
-  {"from": "LIT-1140", "to": "REL-1187", "why": "The epic holds this tale.", "source": "https://www.gutenberg.org/ebooks/15474"}
+  {"from": "LIT-1140", "to": "REL-1187", "why": "The epic holds this tale.", "source": "https://www.gutenberg.org/ebooks/15474"},
+  {"from": "LIT-1210", "to": "REL-1208", "why": "The poem tells of the fall of Icarus.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/metamorphoses-ovid"},
+  {"from": "LIT-1210", "to": "REL-1209", "why": "The poem tells of Midas.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/metamorphoses-ovid"},
+  {"from": "REL-1192", "to": "REL-1193", "why": "The Moon goddess is the archer's wife.", "source": "https://pages.ucsd.edu/~dkjordan/chin/chtales/story024.html"},
+  {"from": "REL-1511", "to": "REL-1514", "why": "The same two gods made the islands together.", "source": "https://www.nippon.com/en/japan-topics/b11202/"},
+  {"from": "PHIL-1930", "to": "REL-1560", "why": "His attack on the philosophers came just before his own crisis.", "source": "https://www.ebsco.com/research-starters/biography/al-ghazzali"},
+  {"from": "HIST-2590", "to": "REL-1659", "why": "The Jews had to leave a few months after this victory.", "source": "https://www.ebsco.com/research-starters/history/jews-are-expelled-spain"},
+  {"from": "REL-1805", "to": "GEO-1580", "why": "Ricci's world map appeared while he lived in Beijing.", "source": "https://www.ebsco.com/research-starters/history/matteo-ricci-travels-beijing"},
+  {"from": "REL-1773", "to": "REL-2021", "why": "The shrine at this pool got its gold here.", "source": "https://www.designingbuildings.co.uk/wiki/Golden_Temple,_Amritsar"},
+  {"from": "REL-2025", "to": "REL-2027", "why": "The harp story is in the same epic.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/kalevala-elias-lonnrot"}
 ];
