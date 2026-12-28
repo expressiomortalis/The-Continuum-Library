@@ -2708,5 +2708,19 @@ LIBRARY["links"] = [
   {"from": "LANG-1710", "to": "EDU-2030", "why": "Afrikaans had become tied to apartheid, and pupils refused it as a school language.", "source": "https://www.ebsco.com/research-starters/language-and-linguistics/afrikaans/"},
   {"from": "LANG-1810", "to": "LANG-2015", "why": "Everett's findings were aimed at Chomsky's universal grammar.", "source": "https://www.newyorker.com/magazine/2007/04/16/the-interpreter-2"},
   {"from": "LANG-0980", "to": "LANG-2085", "why": "The study looks for the people who spoke this lost language.", "source": "https://hms.harvard.edu/news/ancient-dna-study-identifies-originators-indo-european-language-family"},
-  {"from": "LANG-1685", "to": "LANG-2085", "why": "Hittite was the puzzle: its speakers lacked the DNA expected of the family.", "source": "https://hms.harvard.edu/news/ancient-dna-study-identifies-originators-indo-european-language-family"}
+  {"from": "LANG-1685", "to": "LANG-2085", "why": "Hittite was the puzzle: its speakers lacked the DNA expected of the family.", "source": "https://hms.harvard.edu/news/ancient-dna-study-identifies-originators-indo-european-language-family"},
+  {"from": "REL-0972", "to": "LIT-1000", "why": "The flood in the Epic of Gilgamesh follows this older story.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/atrahasis-epic"},
+  {"from": "REL-0965", "to": "REL-0975", "why": "Inanna of Uruk is the goddess of the story.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/inanna-deity"},
+  {"from": "REL-1030", "to": "REL-1032", "why": "The Rigveda is the oldest source of the story.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/indra-deity"},
+  {"from": "REL-1093", "to": "REL-1094", "why": "The same poet tells of Prometheus and Pandora.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/pandora-greek-mythology"},
+  {"from": "REL-1510", "to": "REL-1511", "why": "The Kojiki tells how the gods made the islands.", "source": "https://www.ebsco.com/research-starters/history/kojiki-and-nihon-shoki"},
+  {"from": "REL-1510", "to": "REL-1512", "why": "The Kojiki tells the story of the cave.", "source": "https://www.ebsco.com/research-starters/political-science/amaterasu-mythology"},
+  {"from": "REL-1512", "to": "REL-2090", "why": "State Shinto taught that emperors descend from the sun goddess.", "source": "https://www.ebsco.com/research-starters/history/state-shinto"},
+  {"from": "REL-1578", "to": "REL-1586", "why": "Chrétien built on the Arthur that Geoffrey had made famous.", "source": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/arthurian-legend"},
+  {"from": "REL-1660", "to": "REL-1915", "why": "The stories are about the life of the first Guru.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/sikhism"},
+  {"from": "LANG-1280", "to": "REL-1774", "why": "The Florentine Codex holds the story in Nahuatl.", "source": "https://florentinecodex.getty.edu/"},
+  {"from": "REL-1642", "to": "REL-1774", "why": "The Aztecs said that this god had led them to their city.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/birth-war-god-aztec-myth"},
+  {"from": "REL-1541", "to": "REL-1603", "why": "The Edda keeps the old stories of these gods.", "source": "https://www.ebsco.com/research-starters/religion-and-philosophy/odin-deity"},
+  {"from": "REL-1153", "to": "REL-1351", "why": "The Puranas count the fish as Vishnu's first form.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/puranas"},
+  {"from": "REL-1195", "to": "REL-1572", "why": "Guanyin came to China as a bodhisattva of Mahayana Buddhism.", "source": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/guanyin-deity"}
 ];

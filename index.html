@@ -1063,8 +1063,8 @@
   <script src="branches/engineering/events.js?v=6fde47b2"></script>
   <script src="branches/earth/events.js?v=ed62974d"></script>
   <script src="branches/politics/events.js?v=a673bb9b"></script>
-  <script src="branches/religion/events.js?v=06698cf5"></script>
-  <script src="branches/religion/subs.js?v=23d1d197"></script>
+  <script src="branches/religion/events.js?v=4b3dc0af"></script>
+  <script src="branches/religion/subs.js?v=74f4a2c3"></script>
   <script src="branches/art/events.js?v=303981ac"></script>
   <script src="branches/architecture/events.js?v=2130291f"></script>
   <script src="branches/literature/events.js?v=81a1f3a6"></script>
@@ -1074,7 +1074,7 @@
   <script src="branches/sport/events.js?v=1e7a70b1"></script>
   <script src="branches/media/events.js?v=792a97e5"></script>
   <script src="branches/education/events.js?v=e1321ed2"></script>
-  <script src="branches/links.js?v=25adcebd"></script>
+  <script src="branches/links.js?v=2504c719"></script>
   <script src="search.js?v=52f2ab35"></script>
   <script src="web.js?v=35fc5a0d"></script>
   <script>
@@ -1257,7 +1257,7 @@
       branch.sign = branch.side === "right" ? 1 : -1;
       branch.events = LIBRARY[branch.key];
       // what stands on the branch's line, in order: events, and the places where a sub-branch leaves
-      branch.subs = (LIBRARY.subs?.[branch.key] ?? []).map(s => ({ ...s, events: branch.events.filter(e => s.events.includes(e.id)) }));
+      branch.subs = (LIBRARY.subs?.[branch.key] ?? []).map(s => ({ ...s, events: s.events.map(id => branch.events.find(e => e.id === id)) }));     // in the order of the list: its mythology first
       const away = new Set(branch.subs.flatMap(s => s.events));
       branch.line = branch.events.filter(e => !away.has(e))
         .flatMap(e => [e, ...branch.subs.filter(s => s.after === e.id)]);
