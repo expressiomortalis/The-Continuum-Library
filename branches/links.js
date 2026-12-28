@@ -2789,5 +2789,12 @@ LIBRARY["links"] = [
   {"from": "REL-1655", "to": "REL-2165", "why": "The ruler Pachacuti is said to have started the festival.", "source": "https://andina.pe/ingles/noticia-perus-inti-raymi-how-this-festival-shapes-cuscos-identity-and-inspires-pride-1080933.aspx"},
   {"from": "REL-1830", "to": "REL-2165", "why": "Garcilaso, who told this story, also described the festival.", "source": "https://larepublica.pe/sociedad/2026/06/17/la-fiesta-que-fue-prohibida-durante-siglos-y-volvio-gracias-a-garcilaso-de-la-vega-la-historia-del-inti-raymi-252858"},
   {"from": "HIST-4870", "to": "REL-2321", "why": "Attacks on religion were part of this movement.", "source": "https://drum.lib.umd.edu/handle/1903/12285"},
-  {"from": "REL-2036", "to": "REL-2037", "why": "Both tales are in Afanasyev's collection.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/firebird-horse-power-and-princess-vasilissa"}
+  {"from": "REL-2036", "to": "REL-2037", "why": "Both tales are in Afanasyev's collection.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/firebird-horse-power-and-princess-vasilissa"},
+  {"from": "REL-1200", "to": "REL-2377", "why": "Modern druids look back to these priests.", "source": "https://www.rnz.co.nz/news/world/58413/druids-given-religious-status"},
+  {"from": "REL-1582", "to": "REL-2031", "why": "The pillar was linked with the four-headed god.", "source": "https://ma.krakow.pl/en/tour/swiatowid-the-idol-from-zbruch/"},
+  {"from": "REL-1120", "to": "REL-2111", "why": "Gandhi explained Mahavira's faith to the West.", "source": "https://pluralism.org/gandhi-virchand-raghavji"},
+  {"from": "REL-2110", "to": "REL-2111", "why": "He spoke for the Jains at this meeting.", "source": "https://pluralism.org/gandhi-virchand-raghavji"},
+  {"from": "REL-2025", "to": "REL-2026", "why": "The story is part of the same epic.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/kalevala-elias-lonnrot"},
+  {"from": "HIST-1630", "to": "REL-1762", "why": "The books held what the Maya had written for centuries.", "source": "https://www.ebsco.com/research-starters/literature-and-writing/maya-books-destruction"},
+  {"from": "REL-1655", "to": "REL-2370", "why": "The Inca of this age made such offerings on mountains.", "source": "https://www.ebsco.com/research-starters/science/peruvian-ice-maiden"}
 ];
