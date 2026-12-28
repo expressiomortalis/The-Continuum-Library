@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "East side of stela C, Quirigua.PNG",
+   "w": 9999,
+   "caption": "The long calendar's first date, on a stone at Quirigua",
+   "credit": "Alfred Maudslay, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Tikal Temple II.jpg",
+   "w": 9999,
+   "caption": "The Maya city of Tikal in Guatemala",
+   "credit": "Mike Vondran, Wikimedia Commons, CC BY 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "KjKUqQ2uSzg",
+   "title": "The Mayan calendar and 2012",
+   "credit": "SciShow on YouTube",
+   "start": 0,
+   "end": 285
+  }
+ ]
+}

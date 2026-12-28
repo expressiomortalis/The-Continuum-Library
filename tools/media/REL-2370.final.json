@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Ampato023.jpg",
+   "w": 9999,
+   "caption": "Mount Ampato in Peru, 6,288 metres high",
+   "credit": "Frank R 1981, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "AmpatoSabancaya.jpg",
+   "w": 9999,
+   "caption": "Ampato and the volcano Sabancaya from the air",
+   "credit": "Norm Banks, U.S. Geological Survey, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4zHge8wdPTk",
+   "title": "Inca human sacrifice",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 279
+  }
+ ]
+}

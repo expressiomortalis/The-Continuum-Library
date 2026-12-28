@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Orongomotus.jpg",
+   "w": 9999,
+   "caption": "The rocks where the birds nested, seen from the cliff",
+   "credit": "American, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Easter Island 11.jpg",
+   "w": 9999,
+   "caption": "Motu Nui, the rock the swimmers had to reach",
+   "credit": "kallerna, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Orongohaeuser.jpg",
+   "w": 9999,
+   "caption": "Stone houses at Orongo, used during the race",
+   "credit": "American, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "VCjLuDlBYpw",
+   "title": "The birdman competition",
+   "credit": "Smithsonian Channel on YouTube",
+   "start": 0,
+   "end": 218
+  }
+ ]
+}

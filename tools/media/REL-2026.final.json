@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Gallen Kallela Lemminkainens Mother.jpg",
+   "w": 9999,
+   "caption": "Lemminkäinen's mother, by Akseli Gallen-Kallela, 1897",
+   "credit": "Akseli Gallen-Kallela, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Lemminkäisen äiti Tuonelassa.jpg",
+   "w": 9999,
+   "caption": "She rakes the river of the dead, by R. W. Ekman",
+   "credit": "R. W. Ekman, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ncHVNPOs16o",
+   "title": "Gallen-Kallela: Lemminkäinen's Mother",
+   "credit": "Ateneum Art Museum on YouTube",
+   "start": 0,
+   "end": 440
+  }
+ ]
+}
