@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Naiku 04.jpg",
+   "w": 9999,
+   "caption": "The inner shrine at Ise",
+   "credit": "N yotarou, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Ise Daijingu sengyo no zu 伊勢太神宮遷御之図 (Depiction of the Relocation of the Grand Shrine of Ise) (BM 2008,3037.21409).jpg",
+   "w": 9999,
+   "caption": "Priests move to the new shrine at Ise, print from the 1800s",
+   "credit": "Japanese print, British Museum, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RvmUta-Z3i4",
+   "title": "The Shinto shrine rebuilt every 20 years",
+   "credit": "Associated Press on YouTube",
+   "start": 0,
+   "end": 119
+  }
+ ]
+}

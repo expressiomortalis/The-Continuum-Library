@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Tempio C di Selinunte, Perseo con Atena decapita Medusa, 540-510 a.C. -FG2.jpg",
+   "w": 9999,
+   "caption": "Perseus kills Medusa, from a Greek temple in Sicily, 500s BCE",
+   "credit": "Fabrizio Garrisi, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Gorgona pushkin.jpg",
+   "w": 9999,
+   "caption": "Medusa's face on a Greek roof tile",
+   "credit": "user:shakko, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Perseo con la testa di medusa, originale di età flavia o traianea, dalle terme presso porta laurentina, 01.JPG",
+   "w": 9999,
+   "caption": "Perseus with the head of Medusa, Roman statue",
+   "credit": "Sailko, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "O18-FA83BaM",
+   "title": "The myth of Medusa",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 346
+  },
+  {
+   "id": "Benf85fIWfg",
+   "title": "Perseus and Medusa",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 448
+  }
+ ]
+}

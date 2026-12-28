@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Hero Twins.JPG",
+   "w": 9999,
+   "caption": "The hero twins, new painting after an old Maya vase",
+   "credit": "Lacambalam, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Empiezan las historias(titlepage).jpg",
+   "w": 9999,
+   "caption": "Oldest known copy of the Popol Vuh, written about 1700",
+   "credit": "Francisco Ximénez, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Vessel depicting gods in the court of Xibalba, the underworld, Maya, Late Classic Period, 600-900 AD, ceramic - Royal Ontario Museum - DSC04491.JPG",
+   "w": 9999,
+   "caption": "Gods at the court of the underworld on a Maya vase",
+   "credit": "Daderot, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "s-kDttqywJ4",
+   "title": "The twins who tricked the Maya gods of death",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 297
+  }
+ ]
+}

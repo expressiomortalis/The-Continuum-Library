@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "The third gift — an enormous hammer by Elmer Boyd Smith.jpg",
+   "w": 9999,
+   "caption": "The dwarfs make the hammer, by Elmer Boyd Smith",
+   "credit": "Elmer Boyd Smith, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Claes Kurck Skåne hammer - HST DIG55488 original (cropped).jpg",
+   "w": 9999,
+   "caption": "A silver hammer worn as a pendant in Viking times",
+   "credit": "Ola Myrin, Statens historiska museum/SHM, Wikimedia Commons, CC BY 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Qytj-DbXMKQ",
+   "title": "How Thor got his hammer",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 292
+  }
+ ]
+}

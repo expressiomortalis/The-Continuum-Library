@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Horus and Seth crowning Ramesses III.JPG",
+   "w": 9999,
+   "caption": "Horus and Seth crown Pharaoh Ramesses III together",
+   "credit": "A. Parrot, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Contendings of Horus and Seth (CBL Pap 1.2).jpg",
+   "w": 9999,
+   "caption": "The papyrus with the story, about 1150 BCE",
+   "credit": "Chester Beatty Library, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Le roi Ramsès parmi les dieux (Louvre, B 13).jpg",
+   "w": 9999,
+   "caption": "Horus, with a falcon's head, and a pharaoh",
+   "credit": "Tangopaso, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "JycXLG6GeYk",
+   "title": "Isis and the seven scorpions",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 215
+  }
+ ]
+}

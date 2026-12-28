@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Kylix Theseus Aison MNA Inv11365 n1.jpg",
+   "w": 9999,
+   "caption": "Theseus drags out the Minotaur, Greek cup, about 420 BCE",
+   "credit": "Marie-Lan Nguyen, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Tondo Minotaur London E4 MAN.jpg",
+   "w": 9999,
+   "caption": "The Minotaur on a Greek cup, about 515 BCE",
+   "credit": "Marie-Lan Nguyen, Wikimedia Commons, CC BY 2.5"
+  },
+  {
+   "commons": "Knossos silver coin 400bc.jpg",
+   "w": 9999,
+   "caption": "The labyrinth on a coin from Knossos, Crete",
+   "credit": "AlMare, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2aoIs-5zqoI",
+   "title": "The scientific origins of the Minotaur",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 281
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Temple Vesta Forum Romanum Rome Italy.jpg",
+   "w": 9999,
+   "caption": "Remains of the temple of Vesta in Rome",
+   "credit": "Jebulon, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "VestalisMaxima.jpg",
+   "w": 9999,
+   "caption": "A head priestess of Vesta, 100s CE",
+   "credit": "Rabax63, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Theodosiusi658cng.jpg",
+   "w": 9999,
+   "caption": "Theodosius I on a gold coin",
+   "credit": "Classical Numismatic Group, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "ER0Cu0KQFqM",
+   "title": "Who were the Vestal Virgins?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 273
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "images": [
+  {
+   "commons": "Coyolxāuhqui.jpg",
+   "w": 9999,
+   "caption": "Coyolxauhqui in the colours she may have had",
+   "credit": "Drini, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Templo Mayor 2015 001.jpg",
+   "w": 9999,
+   "caption": "The Great Temple's ruins in the middle of Mexico City",
+   "credit": "Mike Peel, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Eduardo Matos Moctezuma London Sep 09.jpg",
+   "w": 9999,
+   "caption": "Eduardo Matos Moctezuma, who led the digging",
+   "credit": "Simon Burchell, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Z1rqLNz8Zo0",
+   "title": "Coyolxauhqui Stone",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 330
+  },
+  {
+   "id": "86zSgZWVkVk",
+   "title": "The destruction of the Templo Mayor",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 405
+  }
+ ]
+}

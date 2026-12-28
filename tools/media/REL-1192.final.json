@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "The Moon Goddess Chang E - Unidentified artist, after Tang Yin.jpg",
+   "w": 9999,
+   "caption": "Chang'e, Chinese painting, about 1500",
+   "credit": "Unidentified artist, after Tang Yin, The Met, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chang'e flies to the moon - Project Gutenberg eText 15250.jpg",
+   "w": 9999,
+   "caption": "Chang'e flies away from Yi, picture from an old book",
+   "credit": "Old book picture, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mid-Autumn Festival-beijing.jpg",
+   "w": 9999,
+   "caption": "Lights for the Mid-Autumn Festival in Beijing",
+   "credit": "Shizhao, Wikimedia Commons, CC BY-SA 2.5"
+  }
+ ],
+ "videos": [
+  {
+   "id": "aQibQlpNIfw",
+   "title": "The myth of the moon goddess",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 279
+  }
+ ]
+}

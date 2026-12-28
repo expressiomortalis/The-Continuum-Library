@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Intellectual Culture of the Iglulik Eskimos - sketch 1.png",
+   "w": 9999,
+   "caption": "The Inuit shaman Unaleq and his wife Tûglik, 1920s",
+   "credit": "Kaj Birket-Smith, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "FranzBoas.jpg",
+   "w": 9999,
+   "caption": "Franz Boas, who wrote down the story",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "W3dkfLwc1IE",
+   "title": "Sedna, Inuit mother of the deep",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 525
+  }
+ ]
+}

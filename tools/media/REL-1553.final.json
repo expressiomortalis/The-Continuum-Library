@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Pueblo Bonito Aerial.JPG",
+   "w": 9999,
+   "caption": "Pueblo Bonito, the largest great house, from the air",
+   "credit": "Bob Adams, Albuquerque, NM, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "PB kivas.jpg",
+   "w": 9999,
+   "caption": "Round rooms called kivas, used for ceremonies",
+   "credit": "George A. Grant, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "MztKX8oVpa0",
+   "title": "How was Chaco Canyon really built?",
+   "credit": "Archaeologist Ed Barnhart on YouTube",
+   "start": 0,
+   "end": 1082
+  }
+ ]
+}

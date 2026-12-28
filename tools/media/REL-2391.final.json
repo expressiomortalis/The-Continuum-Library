@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "ULURU.jpg",
+   "w": 9999,
+   "caption": "Uluru in the evening light",
+   "credit": "Ek2030372672, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Uluru petroglyphs IV.jpg",
+   "w": 9999,
+   "caption": "Old paintings on the rock at Uluru",
+   "credit": "Wmpearl, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "z-BBUc8s88E",
+   "title": "The climbing and closing of Uluru",
+   "credit": "ABC News (Australia) on YouTube",
+   "start": 0,
+   "end": 195
+  },
+  {
+   "id": "3maCmH4bRbg",
+   "title": "Uluru climb closed permanently",
+   "credit": "ABC News (Australia) on YouTube",
+   "start": 0,
+   "end": 154
+  }
+ ]
+}

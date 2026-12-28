@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Babalawo Opele opon.jpg",
+   "w": 9999,
+   "caption": "An Ifa priest at work with the chain",
+   "credit": "Alex Mazzeto, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Brooklyn Museum 75.147.1 Divination Tray Opon Ifa.jpg",
+   "w": 9999,
+   "caption": "Carved board used by Ifa priests",
+   "credit": "Brooklyn Museum, Wikimedia Commons, CC BY 3.0"
+  },
+  {
+   "commons": "Tapper (Iroke Ifa), Yoruba, Art Institute of Chicago 2000.316.jpg",
+   "w": 9999,
+   "caption": "Tapper for calling the god of wisdom, Yoruba",
+   "credit": "Art Institute of Chicago, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "k9lGVF6jYN4",
+   "title": "The Ifa divination system",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 186
+  }
+ ]
+}

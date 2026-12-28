@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Cuchulain in Battle.jpg",
+   "w": 9999,
+   "caption": "Cú Chulainn in battle, by J. C. Leyendecker, 1911",
+   "credit": "J. C. Leyendecker, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Cudesiresarms.jpg",
+   "w": 9999,
+   "caption": "The boy Cú Chulainn asks for weapons, by Stephen Reid",
+   "credit": "Stephen Reid, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "lawx8YoLEIY",
+   "title": "The myth of Ireland's two greatest warriors",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 288
+  }
+ ]
+}
