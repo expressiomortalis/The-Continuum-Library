@@ -1796,12 +1796,20 @@
       return caption;
     }
 
+    // The pictures of these branches have a repository of their own (continuum-images-BRANCH),
+    // because one GitHub site may not be bigger than 1 GB. All other pictures are in this one.
+    const PICTURE_REPOS = ["architecture", "art", "astronomy", "biology", "chemistry", "computing", "earth", "economics", "education", "engineering", "geography", "history", "language", "literature", "mathematics", "media", "medicine", "music", "philosophy", "physics"];
+    function pictureAddress(file) {                  // file: branches/BRANCH/images/NAME
+      const [, branch, , name] = file.split("/");
+      return PICTURE_REPOS.includes(branch) ? "https://expressiomortalis.github.io/continuum-images-" + branch + "/" + name : file;
+    }
+
     function picture(image) {
       const box = make("figure", "picture");
       const view = make("div", "view");
       const img = make("img");
       img.loading = "lazy";
-      img.src = image.file;
+      img.src = pictureAddress(image.file);
       img.alt = image.caption;
       view.append(img);
       box.append(view, captionFor("Image", image.caption, image.credit, image.link));
