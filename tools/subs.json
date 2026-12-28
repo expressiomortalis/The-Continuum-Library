@@ -1,0 +1,68 @@
+{
+ "religion": [
+  {
+   "name": "Mesopotamia",
+   "after": "REL-0965"
+  },
+  {
+   "name": "Ancient Egypt",
+   "after": "REL-1000"
+  },
+  {
+   "name": "Judaism",
+   "after": "REL-1015"
+  },
+  {
+   "name": "Hinduism",
+   "after": "REL-1030"
+  },
+  {
+   "name": "Zoroastrianism",
+   "after": "REL-1060"
+  },
+  {
+   "name": "Greece and Rome",
+   "after": "REL-1092"
+  },
+  {
+   "name": "Jainism",
+   "after": "REL-1120"
+  },
+  {
+   "name": "Buddhism",
+   "after": "REL-1166"
+  },
+  {
+   "name": "Celtic",
+   "after": "REL-1200"
+  },
+  {
+   "name": "Christianity",
+   "after": "REL-1210"
+  },
+  {
+   "name": "China",
+   "after": "REL-1305"
+  },
+  {
+   "name": "Islam",
+   "after": "REL-1420"
+  },
+  {
+   "name": "Shinto",
+   "after": "REL-1510"
+  },
+  {
+   "name": "Norse",
+   "after": "REL-1541"
+  },
+  {
+   "name": "Aztec",
+   "after": "REL-1642"
+  },
+  {
+   "name": "Sikhism",
+   "after": "REL-1660"
+  }
+ ]
+}
