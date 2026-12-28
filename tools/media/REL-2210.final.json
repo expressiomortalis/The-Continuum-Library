@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Ritual Vessel- Horse with Figures (Aduno Koro) MET DT1216.jpg",
+   "w": 9999,
+   "caption": "Carved Dogon vessel with the ancestors",
+   "credit": "Metropolitan Museum of Art, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Dogon village by David Sessoms.jpg",
+   "w": 9999,
+   "caption": "A Dogon village in Mali",
+   "credit": "David Sessoms, Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "commons": "Dogon mask dance.jpg",
+   "w": 9999,
+   "caption": "Dogon mask dance",
+   "credit": "Andres.barragan, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "7U5jmz9H4WM",
+   "title": "Cliff of Bandiagara, land of the Dogon",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 183
+  }
+ ]
+}

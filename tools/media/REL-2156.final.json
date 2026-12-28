@@ -1,0 +1,23 @@
+{
+ "images": [
+  {
+   "commons": "1873 South side of Zuni Pueblo - USACE-p15141coll5-1002.jpeg",
+   "w": 9999,
+   "caption": "Zuni Pueblo in 1873",
+   "credit": "Timothy H. O'Sullivan, Wikimedia Commons, public domain",
+   "crop": [
+    0.32,
+    0.25,
+    0.77,
+    0.71
+   ]
+  },
+  {
+   "commons": "War Chief of the Zuni Indians New Mexico 1873 - NARA - 519768.jpg",
+   "w": 9999,
+   "caption": "A war chief of the Zuni, 1873, a photo for a 3D viewer",
+   "credit": "Timothy H. O'Sullivan, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": []
+}

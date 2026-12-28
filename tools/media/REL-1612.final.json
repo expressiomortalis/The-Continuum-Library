@@ -1,0 +1,31 @@
+{
+ "images": [
+  {
+   "commons": "Korea-Haeinsa-Tripitaka Koreana-01.jpg",
+   "w": 9999,
+   "caption": "The wooden blocks on their shelves in Haeinsa",
+   "credit": "Lauren Heckler, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Korea-Haeinsa Tripitaka Koreana woodblock 2770-06a.jpg",
+   "w": 9999,
+   "caption": "One of the carved blocks",
+   "credit": "Steve46814, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "TripitakaKoreana1915.jpg",
+   "w": 9999,
+   "caption": "The storehouse of the blocks in 1915",
+   "credit": "Government-General of Chosen, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "V3cXFdaxdb4",
+   "title": "The scriptures of Haeinsa",
+   "credit": "UNESCO on YouTube",
+   "start": 0,
+   "end": 171
+  }
+ ]
+}
