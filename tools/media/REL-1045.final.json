@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Marduk and pet.jpg",
+   "w": 9999,
+   "caption": "Marduk with his dragon, 800s BCE",
+   "credit": "Franz Heinrich Weißbach, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chaos Monster and Sun God.png",
+   "w": 9999,
+   "caption": "A god fights a monster, Assyrian carving",
+   "credit": "Austen Henry Layard, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "U74xXGRaBiM",
+   "title": "Enuma Elish: Babylonian Myths",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 492
+  }
+ ]
+}

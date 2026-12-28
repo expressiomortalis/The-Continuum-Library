@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "MaraAssault.jpg",
+   "w": 9999,
+   "caption": "Mara's demons attack an empty throne, Amaravati",
+   "credit": "Unknown author, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "commons": "Dunhuang Mara Budda.jpg",
+   "w": 9999,
+   "caption": "The demons of Mara attack, painting from Dunhuang",
+   "credit": "Dunhuang painting, 900s, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "9j09gW-Ughs",
+   "title": "The Buddha Triumphs Over the Demon Mara",
+   "credit": "Asian Art Museum on YouTube",
+   "start": 0,
+   "end": 226
+  }
+ ]
+}

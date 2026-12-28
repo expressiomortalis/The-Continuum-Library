@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Odin rides to Hel.jpg",
+   "w": 9999,
+   "caption": "Odin rides to the land of the dead for Baldr",
+   "credit": "W.G. Collingwood, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "8Poklx9Ifz4",
+   "title": "The myth of Loki and the deadly mistletoe",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 329
+  }
+ ]
+}

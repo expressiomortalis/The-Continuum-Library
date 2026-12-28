@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Temple of Apollo at Delphi (15491374857).jpg",
+   "w": 9999,
+   "caption": "The Temple of Apollo at Delphi",
+   "credit": "Paul Stephenson, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Omphalos museum.jpg",
+   "w": 9999,
+   "caption": "The stone that marked the centre of the world",
+   "credit": "Yucatan ( Юкатан ), Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Wvdy0UQNO9E",
+   "title": "A day in the life of the oracle of Delphi",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 308
+  },
+  {
+   "id": "ToVeoUzhR0Q",
+   "title": "The Mystery of the Delphi Oracle",
+   "credit": "National Geographic on YouTube",
+   "start": 0,
+   "end": 127
+  }
+ ]
+}

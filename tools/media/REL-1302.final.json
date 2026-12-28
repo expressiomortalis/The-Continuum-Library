@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Jewel Osiris family-E 6204-IMG 0641-gradient.jpg",
+   "w": 9999,
+   "caption": "Osiris between Horus and Isis, in gold",
+   "credit": "Rama, Wikimedia Commons, CC BY-SA 2.0 fr"
+  },
+  {
+   "commons": "Egyptian - Isis with Horus the Child - Walters 54416 - Three Quarter Right.jpg",
+   "w": 9999,
+   "caption": "Isis with her son Horus",
+   "credit": "Walters Art Museum, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "O5dXz1Tq_Yg",
+   "title": "The Egyptian myth of the death of Osiris",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 255
+  }
+ ]
+}

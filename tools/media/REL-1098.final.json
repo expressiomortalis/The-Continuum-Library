@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Terracotta votive plaque from Eleusis, 450 BC, NAMA, 190875.jpg",
+   "w": 9999,
+   "caption": "Demeter and Persephone on a plaque from Eleusis",
+   "credit": "Zde, Wikimedia Commons, CC BY-SA 4.0"
+  },
+  {
+   "commons": "Amphora Hades Louvre G209 n2.jpg",
+   "w": 9999,
+   "caption": "Hades on a Greek vase",
+   "credit": "Unknown author, Wikimedia Commons, CC BY 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "zLAYGZeVTPQ",
+   "title": "The myth of Hades and Persephone",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 333
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Dante Gabriel Rossetti - The Damsel of the Sanct Grael (1874).jpg",
+   "w": 9999,
+   "caption": "A girl with the Grail, by Dante Gabriel Rossetti, 1874",
+   "credit": "Dante Gabriel Rossetti, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Chrétien de Troyes.jpg",
+   "w": 9999,
+   "caption": "Chrétien de Troyes, imagined in 1530",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Ik3Y4Oq6TwU",
+   "title": "Galahad, Perceval, and the Holy Grail",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 812
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Prometheus and Atlas, Laconian black-figure kylix, by the Arkesilas Painter, 560-550 BC, inv. 16592 - Museo Gregoriano Etrusco - Vatican Museums - DSC01069.jpg",
+   "w": 9999,
+   "caption": "Atlas and Prometheus on a Greek cup, about 550 BCE",
+   "credit": "Daderot, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Heinrich fueger 1817 prometheus brings fire to mankindFXD.jpg",
+   "w": 9999,
+   "caption": "Prometheus brings fire, by Heinrich Füger, 1817",
+   "credit": "Heinrich Füger, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "U_u91SjrEOE",
+   "title": "The myth of Prometheus",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 287
+  },
+  {
+   "id": "pMdJxVjZMRI",
+   "title": "The myth of Pandora's box",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 250
+  }
+ ]
+}

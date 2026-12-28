@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Codex Regius of Eddaic Poems.jpg",
+   "w": 9999,
+   "caption": "The book that holds the Poetic Edda",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Odin and Fenris - Dorothy Hardy.png",
+   "w": 9999,
+   "caption": "Odin and Fenrir, by Dorothy Hardy, 1909",
+   "credit": "Mabel Dorothy Hardy, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "yBG10jlo9X0",
+   "title": "Ragnarok: World Mythology",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 740
+  },
+  {
+   "id": "cg_NLOQxFuo",
+   "title": "The myth of Loki's monstrous children",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 358
+  }
+ ]
+}

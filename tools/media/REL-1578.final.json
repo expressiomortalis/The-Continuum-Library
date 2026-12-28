@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Arth tapestry2.jpg",
+   "w": 9999,
+   "caption": "King Arthur on a tapestry of about 1385",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Geoffrey of Monmouth at Tintern Station (geograph 6023609).jpg",
+   "w": 9999,
+   "caption": "Statue of Geoffrey of Monmouth, Tintern",
+   "credit": "Colin Cheesman, Wikimedia Commons, CC BY-SA 2.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "RBsY88Lir-A",
+   "title": "Is there any truth to the King Arthur legends?",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 343
+  },
+  {
+   "id": "KiM1R2mEYv4",
+   "title": "Did King Arthur Really Exist?",
+   "credit": "English Heritage on YouTube",
+   "start": 0,
+   "end": 233
+  }
+ ]
+}

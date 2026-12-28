@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Detail of a leaf with the birth of mahavira.jpg",
+   "w": 9999,
+   "caption": "Mahavira's birth, from a Kalpa Sutra",
+   "credit": "Anonymous Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mahavir.jpg",
+   "w": 9999,
+   "caption": "Statue of Mahavira",
+   "credit": "Dayodaya, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Rq5deTYrB_8",
+   "title": "Jain Manuscript Paintings",
+   "credit": "NationalMuseum NewDelhi on YouTube",
+   "start": 0,
+   "end": 4907
+  }
+ ]
+}

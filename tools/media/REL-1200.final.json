@@ -1,0 +1,32 @@
+{
+ "images": [
+  {
+   "commons": "Two Druids.PNG",
+   "w": 9999,
+   "caption": "Two druids, as drawn in 1719 after an old carving",
+   "credit": "Bernard de Montfaucon, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Motte Druide coupant le gui au 6e jour de la lune.jpg",
+   "w": 9999,
+   "caption": "Druids cut mistletoe, a picture from about 1900",
+   "credit": "Henri-Paul Motte, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "6kmxzIY7mE8",
+   "title": "A day in the life of a Celtic Druid",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 271
+  },
+  {
+   "id": "YkvoKrCBJao",
+   "title": "Druids: A Very Short Introduction",
+   "credit": "Oxford Academic on YouTube",
+   "start": 0,
+   "end": 167
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "images": [
+  {
+   "commons": "Coatlicue.png",
+   "w": 9999,
+   "caption": "Statue of Coatlicue, Mexico City",
+   "credit": "Los Puntuales, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "Z1rqLNz8Zo0",
+   "title": "Coyolxauhqui Stone",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 330
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Edda.jpg",
+   "w": 9999,
+   "caption": "Title page of a copy of the Prose Edda",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Audhumla by Abildgaard.jpg",
+   "w": 9999,
+   "caption": "Ymir and the cow that fed him, painted about 1777",
+   "credit": "Nicolai Abildgaard, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "CyU54gV_PWM",
+   "title": "The Norse Pantheon: World Mythology",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 765
+  }
+ ]
+}

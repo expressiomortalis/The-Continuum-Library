@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Capitoline she-wolf Musei Capitolini MC1181.jpg",
+   "w": 9999,
+   "caption": "The Capitoline Wolf, Rome",
+   "credit": "Unknown author, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Mignard - The Shepherd Faustulus Bringing Romulus and Remus to His Wife.jpg",
+   "w": 9999,
+   "caption": "A shepherd finds the twins, by Pierre Mignard, 1654",
+   "credit": "Pierre Mignard, Wikimedia Commons, public domain"
+  }
+ ],
+ "videos": [
+  {
+   "id": "HyxPwsrbaT4",
+   "title": "The Founding of Rome: The Story of Romulus and Remus",
+   "credit": "World History Encyclopedia on YouTube",
+   "start": 0,
+   "end": 357
+  }
+ ]
+}

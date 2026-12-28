@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Tissot The Creation.jpg",
+   "w": 9999,
+   "caption": "The Creation, by James Tissot",
+   "credit": "James Tissot, Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "The Rebuke of Adam and Eve MET DT5746.jpg",
+   "w": 9999,
+   "caption": "God speaks to Adam and Eve, painted in 1740",
+   "credit": "Charles-Joseph Natoire, The Met, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4eVFgfQ2694",
+   "title": "Creation from the Void: World Mythology",
+   "credit": "CrashCourse on YouTube",
+   "start": 0,
+   "end": 742
+  }
+ ]
+}

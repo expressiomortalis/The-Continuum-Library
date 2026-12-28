@@ -1,0 +1,26 @@
+{
+ "images": [
+  {
+   "commons": "Monolito de la Piedra del Sol.jpg",
+   "w": 9999,
+   "caption": "The Aztec Sun Stone",
+   "credit": "El Comandante, Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "fMPG-2vXi-s",
+   "title": "The Aztec myth of the unlikeliest sun god",
+   "credit": "TED-Ed on YouTube",
+   "start": 0,
+   "end": 253
+  },
+  {
+   "id": "Zn03u3-U1fk",
+   "title": "The Sun Stone (The Calendar Stone)",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 389
+  }
+ ]
+}

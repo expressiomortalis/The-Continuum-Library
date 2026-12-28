@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "020 Vessantara Jataka (33927149585).jpg",
+   "w": 9999,
+   "caption": "The tale of Prince Vessantara, carved at Sanchi",
+   "credit": "Photo Dharma, Wikimedia Commons, CC BY 2.0"
+  },
+  {
+   "commons": "Southern India, Andhra Pradesh, possibly Amaravati, Satavahana period - Buddha's Previous Life as a Woodpecker- Javasakunda Jataka - 1970.350 - Cleveland Museum of Art (cropped).tif",
+   "w": 9999,
+   "caption": "The Buddha's earlier life as a woodpecker",
+   "credit": "Cleveland Museum of Art, Wikimedia Commons, CC0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "OPUS5M9KZCk",
+   "title": "Stories of the Previous Lives of the Buddha (Jataka)",
+   "credit": "Smarthistory on YouTube",
+   "start": 0,
+   "end": 388
+  }
+ ]
+}

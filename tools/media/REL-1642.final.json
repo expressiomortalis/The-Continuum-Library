@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Model of Tenochtitlan Ceremonial Center Great Temple (9755406755).jpg",
+   "w": 9999,
+   "caption": "Model of Tenochtitlan with the Great Temple",
+   "credit": "Gary Todd, Wikimedia Commons, CC0"
+  },
+  {
+   "commons": "Centro Historico Mexico.jpg",
+   "w": 9999,
+   "caption": "Ruins of the Great Temple, Mexico City",
+   "credit": "Minerva Castro, Wikimedia Commons, CC BY-SA 4.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "j-bQsan5WXo",
+   "title": "The Founding of Mexico: Aztec Myths",
+   "credit": "Extra History on YouTube",
+   "start": 0,
+   "end": 433
+  }
+ ]
+}

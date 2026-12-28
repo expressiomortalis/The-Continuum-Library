@@ -1,0 +1,25 @@
+{
+ "images": [
+  {
+   "commons": "Hesiod, Theogony, Venice, Gr. 464.jpg",
+   "w": 9999,
+   "caption": "The Theogony in a Greek book of the 1300s",
+   "credit": "Hesiod (−776–), Wikimedia Commons, public domain"
+  },
+  {
+   "commons": "Titanomachy at the Gorgon pediment at Artemis Temple in Corfu.jpg",
+   "w": 9999,
+   "caption": "Gods at war on an old temple, Corfu",
+   "credit": "Dr.K., Wikimedia Commons, CC BY-SA 3.0"
+  }
+ ],
+ "videos": [
+  {
+   "id": "oUTNe-FdMiM",
+   "title": "The Birth of the Gods: The Ancient Greek Creation Myth",
+   "credit": "World History Encyclopedia on YouTube",
+   "start": 0,
+   "end": 871
+  }
+ ]
+}
