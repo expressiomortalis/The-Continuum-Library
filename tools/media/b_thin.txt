@@ -1,0 +1,30 @@
+I|SPORT-1490|Steinitz, William-4 - DPLA - 9eeab9ac335135c24b69ab7e36fc5354 (cropped).jpg|Wilhelm Steinitz
+I|SPORT-1490|Zukertort, J. H. and Steinitz, Wilhelm - DPLA - 4eefe7ed93b16225c292f96f55621477.jpg|Zukertort and Steinitz at the board
+I|SPORT-1715|Vera Menchik 1927 newspaper photo (cropped).png|Vera Menchik in 1927
+I|SPORT-1715|Miss Menchik jouant aux échecs (cropped).jpg|Vera Menchik plays several opponents at once
+I|SPORT-2155|VAnand07.jpg|Viswanathan Anand at the board
+I|SPORT-2155|Viswanathan Anand 1992 Manila.jpg|Anand in Manila, 1992
+V|SPORT-2155|EfX8US2iOVQ|Viswanathan Anand: Long Story Short with Leslie Wilcox|PBS Hawaiʻi|27:48
+I|ECON-1985|Williamknoxdarcy.jpg|William Knox D'Arcy, who paid for the search
+I|ECON-1985|Masjed Soleyman 20190304 09.jpg|Masjed Soleyman, the town where oil was found, in 2019
+V|ECON-1985|ifNXQ-f2VSk|The 100-year history behind Iran's oil reserves|CNN|1:46
+I|ECON-2125|Dammam No. 7 on March 4, 1938.jpg|The well on 4 March 1938
+I|ECON-2125|Dammam Well-7, 1938 01.jpg|The well near Dammam in 1938
+I|ECON-2125|Aramco compound in Saudi Arabia 1954.jpg|Homes of the oil company in 1954
+I|ECON-2615|Ekofisk complex.jpg|Platforms at Ekofisk, 2010
+V|ECON-2615|dLZy4GUejU0|How Norway runs its trillion dollar state fund|DW News|3:19
+I|MEDIA-1500|Emile Cohl.jpg|Émile Cohl
+V|MEDIA-1500|FrD6O2__CSU|1908: Émile Cohl's Fantasmagorie|Public Domain Archive|1:34
+I|MEDIA-1610|Lotte Reiniger 1922.jpg|Lotte Reiniger at work in 1922
+V|MEDIA-1610|q-TJvNBO1fw|The Art of Lotte Reiniger, 1970|The Met|16:55
+I|MEDIA-2157|Gints Zilbalodis in February 2, 2025.jpg|Gints Zilbalodis in February 2025
+I|EARTH-1915|Straalstroom.jpg|Clouds along a jet stream, seen from space
+V|EARTH-1915|Lg91eowtfbw|What is the jet stream and how does it affect the weather?|Met Office|5:26
+I|EARTH-1925|RMM PIccard gondola 1931.JPG|A round metal cabin of the kind Piccard flew in
+I|EARTH-1925|Bundesarchiv Bild 102-11505, Vorbereitung für Stratosphären-Flug.jpg|Getting ready for a flight, with baskets as helmets
+I|EARTH-1925|Auguste Piccard.jpg|Auguste Piccard in 1933
+V|EARTH-1925|t8dHULTy-BU|10 Miles Above The Earth (1931)|British Pathé|1:30
+V|EARTH-1925|VT2zNo5MQVQ|The First Trip To Earth's Stratosphere Was A Disaster|SciShow|23:04
+I|EARTH-2580|Crafoord Prize EM1B0739 (28456528038).jpg|Susan Solomon in 2018
+I|EARTH-2580|Ozone Hole Over Antarctica Reaches Annual Maximum (24270792702).jpg|The ozone hole over Antarctica, shown in red
+V|EARTH-2580|955p-n3hlLo|What Happened to the Hole in the Ozone Layer?|NOVA PBS|3:14

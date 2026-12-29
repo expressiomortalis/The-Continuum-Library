@@ -825,12 +825,12 @@
    "after": "MEDIA-1450"
   },
   {
-   "name": "Television",
-   "after": "MEDIA-1600"
+   "name": "Animation",
+   "after": "MEDIA-1500"
   },
   {
-   "name": "Animation",
-   "after": "MEDIA-1675"
+   "name": "Television",
+   "after": "MEDIA-1600"
   },
   {
    "name": "Cinema in the digital age",
