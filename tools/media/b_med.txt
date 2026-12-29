@@ -312,3 +312,6 @@ V|MED-3610|s31Ise1TscE|FDA approves new drug for pancreatic cancer|CBS Boston|0:
 I|MED-3610|Blausen 0698 PancreasAnatomy.png|The pancreas
 V|MED-3615|YzrHHTTkLTc|The Truth about Hepatitis B|Stanford Health Care|3:30
 I|MED-3615|Hepatitis B virus 01.jpg|Hepatitis B viruses, made visible with electrons
+I|MED-1142|Mosaic of Justinianus I - Basilica San Vitale (Ravenna).jpg|Emperor Justinian, on a mosaic from 547
+I|MED-1142|Plaguet03.jpg|Saint Sebastian prays for plague victims, painted about 1497
+V|MED-1142|ySClB6-OH-Q|The past, present, and future of the bubonic plague|TED-Ed|4:13

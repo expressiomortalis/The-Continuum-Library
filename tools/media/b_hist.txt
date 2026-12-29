@@ -93,9 +93,6 @@ V|HIST-1710|uhQO6giXAnY|Barbarians Rising: Alaric and the Sack of Rome|HISTORY|4
 I|HIST-1720|Romulus Augustulus and Odoacer.jpg|Romulus Augustulus gives up his crown, in a 19th-century drawing
 I|HIST-1720|Gold Solidus of Romulus Augustulus.jpg|A gold coin of the last emperor in the West
 V|HIST-1720|3PszVWZNWVA|Fall of The Roman Empire...in the 15th Century|CrashCourse|12:44
-I|HIST-1740|Mosaic of Justinianus I - Basilica San Vitale (Ravenna).jpg|Emperor Justinian, on a mosaic from 547
-I|HIST-1740|Plaguet03.jpg|Saint Sebastian prays for plague victims, painted about 1497
-V|HIST-1740|ySClB6-OH-Q|The past, present, and future of the bubonic plague|TED-Ed|4:13
 I|HIST-1780|TangGaozu (cropped)2.jpg|Emperor Gaozu, in a later painting
 I|HIST-1780|Tang Pottery Figures (47433454272).jpg|Clay figures from the Tang period
 I|HIST-1810|Masjid Nabawi The Prophet's Mosque, Madina.jpg|The Prophet's Mosque in Medina today
@@ -540,3 +537,4 @@ I|HIST-4880|1968 11 Nigeria CDC.png|Dried fish sent as food for people who fled 
 I|HIST-4880|Ojukwu in Ahiara.jpg|Odumegwu Ojukwu, the leader of Biafra
 I|HIST-5250|Golden Bauhinia Square 20080830.JPG|This square remembers the handover
 I|HIST-5250|Official photo of Christopher Patten (cropped).jpg|Chris Patten, the last British governor
+I|HIST-3985|Chinese republic forever.jpg|A poster for the new republic

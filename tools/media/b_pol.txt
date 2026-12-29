@@ -94,8 +94,6 @@ I|POL-1555|Women's Suffrage Petition 1893 (9365778997).jpg|The petition of 1893,
 I|POL-1570|The First International Peace Conference, the Hague, May - June 1899 HU67224.jpg|The meeting in The Hague, 1899
 I|POL-1575|Portrait of Julia Lathrop.jpg|Julia Lathrop
 I|POL-1600|Women in Finnish Parliament (1907).jpg|Some of the first women in parliament, 1907
-I|POL-1630|孙中山肖像.jpg|Sun Yat-sen
-I|POL-1630|Chinese republic forever.jpg|A poster for the new republic
 I|POL-1645|Congreso Constituyente de 1917.jpg|The assembly in Querétaro, 1917
 I|POL-1645|Portrait of Venustiano Carranza (cropped)(b).jpg|Venustiano Carranza
 I|POL-1650|Albert Thomas 02.jpg|Albert Thomas, the first director
@@ -224,9 +222,6 @@ V|POL-2310|ZMIr4VyvLcg|A Victory for the Rights of Nature at Los Cedros Reserve|
 I|POL-2310|Rio Intag Ecuador 978.jpg|The Intag valley in Ecuador, near the protected cloud forest
 I|POL-2312|An aerial view of new look of Rwanda Parliament Building in Kimihurura, Kigali on May 16, 2019. Emmanuel Kwizera.jpg|The parliament in Kigali
 V|POL-2312|a7K1SPhiriw|Rwanda women win majority rule|Al Jazeera English|2:28
-I|POL-2315|Tunisian Revolution Protest.jpg|A protest in Tunisia, January 2011
-I|POL-2315|Tahrir Square on February11.png|Cairo on the day the ruler of Egypt fell, 11 February 2011
-V|POL-2315|Fgcd5ZcxDys|Here's How the Arab Spring Started and How It Affected the World|HISTORY|3:55
 I|POL-2320|COP21 participants - 30 Nov 2015 (23430273715).jpg|Leaders at the Paris meeting, 2015
 I|POL-2320|-1heart1tree - Tour Eiffel à -Paris - Eiffel Tower - COP 21 (22779585433).jpg|The Eiffel Tower during the meeting
 V|POL-2320|wq3ImIovZ3c|What's in the Paris Climate Agreement?|CBS News|2:13
