@@ -10,7 +10,7 @@
   {"name": "From egg to animal", "after": "BIO-1540", "events": ["BIO-2290", "BIO-2882", "BIO-3060", "BIO-3490", "BIO-3700", "BIO-3760", "BIO-3820"]},
   {"name": "Heredity", "after": "BIO-1720", "events": ["BIO-1930", "BIO-1990", "BIO-2050", "BIO-2095", "BIO-2110", "BIO-2140", "BIO-2200", "BIO-2310", "BIO-2530", "BIO-2710", "BIO-3050"]},
   {"name": "DNA and its code", "after": "BIO-1780", "events": ["BIO-2350", "BIO-2560", "BIO-2650", "BIO-2740", "BIO-2830", "BIO-2890", "BIO-2920", "BIO-3010", "BIO-3020", "BIO-3130", "BIO-3220", "BIO-3460", "BIO-3636", "BIO-3780"]},
-  {"name": "Nerves and senses", "after": "BIO-1810", "events": ["BIO-1900", "BIO-2260", "BIO-2770", "BIO-3350", "BIO-3633", "BIO-3805", "BIO-3815", "BIO-3990"]},
+  {"name": "Nerves and senses", "after": "BIO-1810", "events": ["BIO-1900", "BIO-2260", "BIO-2770", "BIO-3350", "BIO-3633", "BIO-3805", "BIO-3990"]},
   {"name": "Proteins and enzymes", "after": "BIO-2300", "events": ["BIO-2860", "BIO-2950", "BIO-3520", "BIO-3640", "BIO-3940"]},
   {"name": "Reading and editing genes", "after": "BIO-3190", "events": ["BIO-3250", "BIO-3370", "BIO-3550", "BIO-3610", "BIO-3730", "BIO-3770", "BIO-3790", "BIO-3880", "BIO-3890", "BIO-3910", "BIO-3970"]}
 ];

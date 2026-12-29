@@ -9,6 +9,7 @@
   {"name": "Inside the atom", "after": "PHY-2170", "events": ["PHY-2200", "PHY-2230", "PHY-2380", "PHY-2440", "PHY-2530", "PHY-2620", "PHY-3010", "PHY-3060", "PHY-3130", "PHY-3160", "PHY-3190", "PHY-3205", "PHY-3350", "PHY-4000"]},
   {"name": "Quantum physics", "after": "PHY-2260", "events": ["PHY-2290", "PHY-2650", "PHY-2680", "PHY-2710", "PHY-2740", "PHY-2770", "PHY-2800", "PHY-2830", "PHY-2860", "PHY-3070", "PHY-3250", "PHY-3460", "PHY-3610", "PHY-3685", "PHY-3775"]},
   {"name": "The very cold", "after": "PHY-2360", "events": ["PHY-2410", "PHY-3120", "PHY-3340", "PHY-3385", "PHY-3700", "PHY-3730"]},
-  {"name": "Particles", "after": "PHY-2450", "events": ["PHY-2470", "PHY-2890", "PHY-2980", "PHY-3040", "PHY-3100", "PHY-3235", "PHY-3268", "PHY-3280", "PHY-3310", "PHY-3400", "PHY-3430", "PHY-3490", "PHY-3550", "PHY-3565", "PHY-3585", "PHY-3640", "PHY-3670", "PHY-3760", "PHY-3820", "PHY-3880", "PHY-3910", "PHY-3925"]},
-  {"name": "Solids and electronics", "after": "PHY-2500", "events": ["PHY-3220", "PHY-3590", "PHY-3600", "PHY-3715", "PHY-3850"]}
+  {"name": "Particles", "after": "PHY-2450", "events": ["PHY-2470", "PHY-2890", "PHY-2980", "PHY-3040", "PHY-3100", "PHY-3235", "PHY-3268", "PHY-3280", "PHY-3310", "PHY-3490", "PHY-3670", "PHY-3820", "PHY-3925"]},
+  {"name": "Solids and electronics", "after": "PHY-2500", "events": ["PHY-3220", "PHY-3590", "PHY-3600", "PHY-3715", "PHY-3850"]},
+  {"name": "Quarks and the Higgs boson", "after": "PHY-3400", "events": ["PHY-3430", "PHY-3550", "PHY-3565", "PHY-3585", "PHY-3640", "PHY-3760", "PHY-3880", "PHY-3910"]}
 ];

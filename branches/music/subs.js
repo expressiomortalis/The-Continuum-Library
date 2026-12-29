@@ -11,6 +11,7 @@
   {"name": "Modern classical", "after": "MUS-1930", "events": ["MUS-2020", "MUS-2070", "MUS-2085", "MUS-2110"]},
   {"name": "Latin America", "after": "MUS-1950", "events": ["MUS-2212", "MUS-2425", "MUS-2500"]},
   {"name": "Gospel, soul and funk", "after": "MUS-2055", "events": ["MUS-2148", "MUS-2160", "MUS-2167"]},
-  {"name": "Rock and pop", "after": "MUS-2140", "events": ["MUS-2146", "MUS-2153", "MUS-2158", "MUS-2170", "MUS-2205", "MUS-2210", "MUS-2270", "MUS-2280", "MUS-2320", "MUS-2390", "MUS-2400", "MUS-2480"]},
-  {"name": "Hip-hop and electronic", "after": "MUS-2230", "events": ["MUS-2240", "MUS-2380", "MUS-2395"]}
+  {"name": "Rock and pop", "after": "MUS-2140", "events": ["MUS-2146", "MUS-2153", "MUS-2158", "MUS-2170", "MUS-2205", "MUS-2210", "MUS-2270", "MUS-2320", "MUS-2390", "MUS-2400", "MUS-2480"]},
+  {"name": "Music around the world", "after": "MUS-2144", "events": ["MUS-2260", "MUS-2275", "MUS-2450", "MUS-2510", "MUS-2520"]},
+  {"name": "Hip-hop, disco and electronic", "after": "MUS-2230", "events": ["MUS-2240", "MUS-2280", "MUS-2380", "MUS-2395"]}
 ];

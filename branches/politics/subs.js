@@ -2,7 +2,9 @@
 (LIBRARY.subs ??= {})["politics"] = [
   {"name": "Law codes", "after": "POL-0970", "events": ["POL-1030", "POL-1055", "POL-1090", "POL-1360"]},
   {"name": "Democracy", "after": "POL-1015", "events": ["POL-1045", "POL-1105", "POL-1120", "POL-1150", "POL-1400", "POL-1450", "POL-1700", "POL-2115", "POL-2295", "POL-2425"]},
-  {"name": "Limits on power", "after": "POL-1135", "events": ["POL-1210", "POL-1240", "POL-1255", "POL-1370", "POL-2005"]},
+  {"name": "Crime and justice", "after": "POL-1128", "events": ["POL-1265", "POL-1390", "POL-1575", "POL-2005", "POL-2170"]},
+  {"name": "Limits on power", "after": "POL-1135", "events": ["POL-1210", "POL-1240", "POL-1255", "POL-1370"]},
+  {"name": "Freedom from slavery and empire", "after": "POL-1260", "events": ["POL-1480", "POL-1945", "POL-2365"]},
   {"name": "Constitutions", "after": "POL-1270", "events": ["POL-1345", "POL-1352", "POL-1547", "POL-1645", "POL-2175"]},
   {"name": "Human rights", "after": "POL-1300", "events": ["POL-1795", "POL-1965", "POL-2010", "POL-2100", "POL-2110", "POL-2200", "POL-2300", "POL-2305"]},
   {"name": "Women's rights", "after": "POL-1330", "events": ["POL-1420", "POL-1555", "POL-1600", "POL-1665", "POL-1930", "POL-2080", "POL-2085", "POL-2130", "POL-2312", "POL-2440"]},
