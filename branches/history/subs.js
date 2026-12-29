@@ -5,7 +5,7 @@
   {"name": "Rome", "after": "HIST-1150", "events": ["HIST-1420", "HIST-1465", "HIST-1472", "HIST-1480", "HIST-1540", "HIST-1550", "HIST-1570", "HIST-1660", "HIST-1700", "HIST-1710", "HIST-1720"]},
   {"name": "Greece", "after": "HIST-1180", "events": ["HIST-1210", "HIST-1240", "HIST-1270", "HIST-1300", "HIST-3430"]},
   {"name": "South Asia", "after": "HIST-1330", "events": ["HIST-1360", "HIST-1585", "HIST-1690", "HIST-1960", "HIST-2140", "HIST-2290", "HIST-2740", "HIST-2785", "HIST-2830", "HIST-3010", "HIST-3130", "HIST-3640", "HIST-4120", "HIST-4390", "HIST-4420", "HIST-4540", "HIST-4930", "HIST-5050"]},
-  {"name": "Native American states", "after": "HIST-1630", "events": ["HIST-2000", "HIST-2470", "HIST-2680", "HIST-2770"]},
+  {"name": "Empires of the Americas", "after": "HIST-1630", "events": ["HIST-2000", "HIST-2470", "HIST-2680", "HIST-2770"]},
   {"name": "Middle East and Islamic world", "after": "HIST-1810", "events": ["HIST-1830", "HIST-1840", "HIST-2080", "HIST-2500", "HIST-2620", "HIST-3040", "HIST-4030", "HIST-4150", "HIST-4600", "HIST-4690", "HIST-5020", "HIST-5035", "HIST-5160", "HIST-5290", "HIST-5350", "HIST-5365", "HIST-5395", "HIST-5420", "HIST-5440"]},
   {"name": "Southeast Asia", "after": "HIST-1825", "events": ["HIST-1910", "HIST-4675", "HIST-4960", "HIST-4990"]},
   {"name": "Medieval Europe", "after": "HIST-1860", "events": ["HIST-1870", "HIST-2020", "HIST-2050", "HIST-2320", "HIST-2350", "HIST-2440", "HIST-2590"]},
