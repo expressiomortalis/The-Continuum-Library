@@ -335,6 +335,7 @@ V|BIO-3790|AhsIF-cmoQQ|The race to sequence the human genome|TED-Ed|5:00
 V|BIO-3790|qOW5e4BgEa4|Lessons from the Human Genome Project|National Human Genome Research Institute|7:27
 I|BIO-3805|Karl Deisseroth by Christopher Michel, December 16, 2025.jpg|Karl Deisseroth in 2025
 I|BIO-3805|2026-Nobel-Prize-Channelrhodopsin-Hegasy Illustration.png|How light opens the protein from algae
+I|BIO-3805|Chlamydomonas EPA.jpg|A tiny green alga of the kind that gave the light switch
 V|BIO-3805|CVML3Cjta5Y|Optogenetics Explained: The Science Behind the 2026 Nobel Prize|Stanford Medicine|4:14
 I|BIO-3820|Shinya Yamanaka 20141226.jpg|Shinya Yamanaka in 2014
 I|BIO-3820|Human induced pluripotent stem cell colony (51816035910).jpg|Human cells that were turned back into stem cells

@@ -131,6 +131,10 @@
    "after": "LANG-1095"
   },
   {
+   "name": "Invented scripts and languages",
+   "after": "LANG-1124"
+  },
+  {
    "name": "Romance languages",
    "after": "LANG-1186"
   },
@@ -299,6 +303,10 @@
   {
    "name": "Highest mountains",
    "after": "GEO-1810"
+  },
+  {
+   "name": "Earth seen from space",
+   "after": "GEO-2110"
   }
  ],
  "music": [
@@ -351,7 +359,11 @@
    "after": "MUS-2140"
   },
   {
-   "name": "Hip-hop and electronic",
+   "name": "Music around the world",
+   "after": "MUS-2144"
+  },
+  {
+   "name": "Hip-hop, disco and electronic",
    "after": "MUS-2230"
   }
  ],
@@ -677,7 +689,7 @@
    "after": "HIST-1630"
   },
   {
-   "name": "Middle East and Islamic world",
+   "name": "Islamic empires",
    "after": "HIST-1810"
   },
   {
@@ -713,12 +725,24 @@
    "after": "HIST-2815"
   },
   {
+   "name": "South Asia since 1600",
+   "after": "HIST-2830"
+  },
+  {
    "name": "United States",
    "after": "HIST-2890"
   },
   {
+   "name": "China since 1839",
+   "after": "HIST-3490"
+  },
+  {
    "name": "World wars",
    "after": "HIST-4000"
+  },
+  {
+   "name": "Middle East since 1948",
+   "after": "HIST-4600"
   },
   {
    "name": "Cold War",
@@ -769,6 +793,10 @@
   {
    "name": "Solids and electronics",
    "after": "PHY-2500"
+  },
+  {
+   "name": "Quarks and the Higgs boson",
+   "after": "PHY-3400"
   }
  ],
  "media": [
@@ -803,6 +831,10 @@
   {
    "name": "Animation",
    "after": "MEDIA-1675"
+  },
+  {
+   "name": "Cinema in the digital age",
+   "after": "MEDIA-1935"
   },
   {
    "name": "Online media",
@@ -895,6 +927,10 @@
   {
    "name": "Imagined worlds",
    "after": "LIT-2260"
+  },
+  {
+   "name": "The modern novel",
+   "after": "LIT-2320"
   }
  ],
  "politics": [
@@ -907,8 +943,16 @@
    "after": "POL-1015"
   },
   {
+   "name": "Crime and justice",
+   "after": "POL-1128"
+  },
+  {
    "name": "Limits on power",
    "after": "POL-1135"
+  },
+  {
+   "name": "Freedom from slavery and empire",
+   "after": "POL-1260"
   },
   {
    "name": "Constitutions",
@@ -1077,6 +1121,10 @@
    "after": "PSY-1045"
   },
   {
+   "name": "Checking the science",
+   "after": "PSY-1060"
+  },
+  {
    "name": "The brain",
    "after": "PSY-1150"
   },
@@ -1117,8 +1165,8 @@
    "after": "PSY-2800"
   },
   {
-   "name": "Checking the science",
-   "after": "PSY-3715"
+   "name": "Watching the living brain",
+   "after": "PSY-3460"
   }
  ],
  "biology": [
@@ -1193,6 +1241,10 @@
    "after": "COMP-1390"
   },
   {
+   "name": "Neural networks",
+   "after": "COMP-1435"
+  },
+  {
    "name": "Artificial intelligence",
    "after": "COMP-1660"
   },
@@ -1219,10 +1271,6 @@
   {
    "name": "Security",
    "after": "COMP-2710"
-  },
-  {
-   "name": "Supercomputers",
-   "after": "COMP-2740"
   },
   {
    "name": "Quantum computers",
@@ -1263,16 +1311,16 @@
    "after": "EARTH-1480"
   },
   {
+   "name": "Ozone and the upper air",
+   "after": "EARTH-1700"
+  },
+  {
    "name": "Inside the Earth",
    "after": "EARTH-1720"
   },
   {
    "name": "Moving continents",
    "after": "EARTH-1840"
-  },
-  {
-   "name": "Ozone layer",
-   "after": "EARTH-1870"
   }
  ]
 }
