@@ -7,7 +7,7 @@
   {"name": "Bubbles and crises", "after": "ECON-1420", "events": ["ECON-1535", "ECON-1540", "ECON-2020", "ECON-2050", "ECON-2512", "ECON-2525", "ECON-2560", "ECON-2710", "ECON-2745", "ECON-2800", "ECON-2810", "ECON-2845"]},
   {"name": "Economic ideas", "after": "ECON-1630", "events": ["ECON-1690", "ECON-1840", "ECON-1870", "ECON-1900", "ECON-1960", "ECON-1975", "ECON-2100", "ECON-2105", "ECON-2110", "ECON-2120", "ECON-2130", "ECON-2150", "ECON-2260", "ECON-2300", "ECON-2350", "ECON-2355", "ECON-2655", "ECON-2750"]},
   {"name": "Taxes", "after": "ECON-1915", "events": ["ECON-1995", "ECON-2005", "ECON-2612", "ECON-2850"]},
-  {"name": "Oil", "after": "ECON-1925", "events": ["ECON-2320", "ECON-2480", "ECON-2880"]},
+  {"name": "Oil", "after": "ECON-1925", "events": ["ECON-1985", "ECON-2125", "ECON-2320", "ECON-2480", "ECON-2615", "ECON-2880"]},
   {"name": "Choices and information", "after": "ECON-2220", "events": ["ECON-2410", "ECON-2510", "ECON-2535", "ECON-2620", "ECON-2668", "ECON-2690", "ECON-2760", "ECON-2790"]},
   {"name": "Planned and open economies", "after": "ECON-2375", "events": ["ECON-2400", "ECON-2500", "ECON-2515", "ECON-2600", "ECON-2650"]}
 ];

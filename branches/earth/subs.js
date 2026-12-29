@@ -8,7 +8,7 @@
   {"name": "Volcanoes", "after": "EARTH-1340", "events": ["EARTH-1660", "EARTH-2420", "EARTH-2510", "EARTH-2590"]},
   {"name": "Warming climate", "after": "EARTH-1390", "events": ["EARTH-1540", "EARTH-1690", "EARTH-1990", "EARTH-2140", "EARTH-2290", "EARTH-2390", "EARTH-2470", "EARTH-2540", "EARTH-2620"]},
   {"name": "Ice ages", "after": "EARTH-1480", "events": ["EARTH-2020", "EARTH-2275", "EARTH-2400", "EARTH-2520", "EARTH-2560"]},
-  {"name": "Ozone and the upper air", "after": "EARTH-1700", "events": ["EARTH-1870", "EARTH-2440", "EARTH-2455"]},
+  {"name": "Ozone and the upper air", "after": "EARTH-1700", "events": ["EARTH-1870", "EARTH-1915", "EARTH-1925", "EARTH-2440", "EARTH-2455", "EARTH-2580"]},
   {"name": "Inside the Earth", "after": "EARTH-1720", "events": ["EARTH-1730", "EARTH-1810", "EARTH-1960", "EARTH-2605"]},
   {"name": "Moving continents", "after": "EARTH-1840", "events": ["EARTH-1920", "EARTH-2080", "EARTH-2230", "EARTH-2260", "EARTH-2320", "EARTH-2330"]}
 ];

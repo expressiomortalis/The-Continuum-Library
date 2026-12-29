@@ -2,7 +2,7 @@
 (LIBRARY.subs ??= {})["sport"] = [
   {"name": "Combat sports", "after": "SPORT-0980", "events": ["SPORT-1022", "SPORT-1065", "SPORT-1090", "SPORT-1140", "SPORT-1330", "SPORT-1480", "SPORT-1512", "SPORT-2035", "SPORT-2120"]},
   {"name": "Racing", "after": "SPORT-1030", "events": ["SPORT-1175", "SPORT-1285", "SPORT-1630", "SPORT-1670", "SPORT-1825"]},
-  {"name": "Chess", "after": "SPORT-1060", "events": ["SPORT-2010", "SPORT-2260", "SPORT-2320"]},
+  {"name": "Chess", "after": "SPORT-1060", "events": ["SPORT-1490", "SPORT-1715", "SPORT-2010", "SPORT-2155", "SPORT-2260", "SPORT-2320"]},
   {"name": "Cricket", "after": "SPORT-1150", "events": ["SPORT-1180", "SPORT-1420", "SPORT-2040", "SPORT-2080", "SPORT-2170", "SPORT-2270", "SPORT-2285"]},
   {"name": "Swimming and surfing", "after": "SPORT-1170", "events": ["SPORT-1405", "SPORT-1710", "SPORT-1875"]},
   {"name": "North American sports", "after": "SPORT-1240", "events": ["SPORT-1345", "SPORT-1400", "SPORT-1510", "SPORT-1540", "SPORT-1810", "SPORT-1950", "SPORT-2115"]},
