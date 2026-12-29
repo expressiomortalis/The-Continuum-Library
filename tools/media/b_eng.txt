@@ -230,9 +230,6 @@ I|ENG-2470|RIAN archive 409173 World's first nuclear power plant in Obninsk.jpg|
 I|ENG-2500|Malcolm McLean at railing, Port Newark, 1957 (7312751706).jpg|Malcom McLean, who had the idea, 1957
 I|ENG-2500|Line3174 - Shipping Containers at the terminal at Port Elizabeth, New Jersey - NOAA.jpg|Containers in a port in New Jersey
 V|ENG-2500|Gn7IoT_WSRA|How containerization shaped the modern world|TED-Ed|4:47
-I|ENG-2510|USS Nautilus SSN-571 -underway.jpg|The Nautilus
-I|ENG-2510|Hyman Rickover inspecting USS Nautilus.jpg|Hyman Rickover, who led the building of the ship
-V|ENG-2510|H-1tXpNVFeg|First Nuclear Submarine: USS Nautilus & Its Secret Mission|The Best Film Archives|14:12
 I|ENG-2520|Seatbelt.jpg|A belt of this kind
 V|ENG-2520|G_o6r4HUhJw|The invention of the seat belt - Witness History|BBC World Service|13:56
 I|ENG-2520|Volvo P 12104 4-Door Sedan 1959.jpg|A Volvo of 1959
@@ -253,7 +250,6 @@ V|ENG-2645|OhtMtoex2uA|The World Saves Abu Simbel|UNESCO|27:26
 I|ENG-2650|2007Computex e21Forum-MartinCooper.jpg|Martin Cooper with the phone, 2007
 I|ENG-2650|DynaTAC8000X.jpg|The first mobile phone of this kind in the shops
 V|ENG-2650|weg0qTB63BQ|Cell phone inventor Marty Cooper on making his first public call|CBS Sunday Morning|1:50
-I|ENG-2660|GTIN Barcodes of coke bottles - what you see and what the barcode scanner see 2 IMG 2908 2913 2919.JPG|Codes as we see them, and as a scanner sees them
 I|ENG-2670|British Airways Concorde G-BOAC 03.jpg|Concorde
 I|ENG-2670|ConcordeCockpitSinsheim.jpg|The cockpit
 V|ENG-2670|a_wuykzfFzE|This plane could cross the Atlantic in 3.5 hours. Why did it fail?|Vox|10:23

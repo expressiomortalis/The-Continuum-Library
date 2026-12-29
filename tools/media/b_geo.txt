@@ -252,3 +252,5 @@ V|GEO-2300|wwfvKO9LUnA|NISAR: Watching the Earth Move Under Our Feet|NASA Jet Pr
 I|GEO-2310|Equal Earth projection SW.jpg|The Equal Earth map
 I|GEO-2310|Mercator projection Square.JPG|The Mercator map, where the north looks too big
 V|GEO-2310|uQ0DLSaIuUc|UN votes to adopt new world map to reflect Africa's true size|BBC News|7:33
+I|GEO-2060|Hyman Rickover inspecting USS Nautilus.jpg|Hyman Rickover, who led the building of the ship
+V|GEO-2060|H-1tXpNVFeg|First Nuclear Submarine: USS Nautilus & Its Secret Mission|The Best Film Archives|14:12

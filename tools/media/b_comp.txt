@@ -373,3 +373,4 @@ V|COMP-4135|KTonvXhsxpc|What is DeepSeek? AI Model Basics Explained|IBM Technolo
 I|COMP-4150|TOPIO 3.jpg|TOPIO, an older table tennis robot
 V|COMP-4150|RbuRkje9dTg|A robot is beating human pros at table tennis|Associated Press|1:23
 I|COMP-4165|IBM Q system (Fraunhofer 2).jpg|An earlier IBM quantum computer in Germany
+I|COMP-2630|GTIN Barcodes of coke bottles - what you see and what the barcode scanner see 2 IMG 2908 2913 2919.JPG|Codes as we see them, and as a scanner sees them
